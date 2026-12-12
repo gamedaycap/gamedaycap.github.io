@@ -25,7 +25,7 @@ Runs that change nothing commit nothing.
 4. **Actions** tab: enable workflows if asked, open "Update reports", click **Run workflow** once.
 5. Your page: `https://<your-username>.github.io/<repo-name>/`
 
-Optional: a repository variable `GEMINI_MODEL` picks a different Gemini model (default `gemini-2.5-flash`).
+Optional: a repository variable `GEMINI_MODEL` picks a specific Gemini model. Without it, the script asks Google for the newest Flash model each run, so retired model names don't break it.
 
 Each push (or manual \"Run workflow\") also runs a quick Gemini check and prints whether Gemini is working in the run's log.
 

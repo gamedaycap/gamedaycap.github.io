@@ -375,11 +375,46 @@ def allowed_amounts(A, H):
     return {f"{v:.2f}" for v in vals} | {f"{v:.1f}" for v in vals}
 
 
+_model = []
+
+
+def gemini_model(keyv):
+    """GEMINI_MODEL if set; otherwise ask Google which Flash models exist and take the newest."""
+    if _model:
+        return _model[0]
+    chosen = os.environ.get("GEMINI_MODEL")
+    if not chosen:
+        try:
+            req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                                         headers={"x-goog-api-key": keyv})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                models = json.loads(r.read()).get("models", [])
+        except Exception as err:
+            log(f"Gemini: couldn't list models: {err}")
+            models = []
+        names = [m["name"].split("/", 1)[-1] for m in models
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+        flash = [n for n in names if "flash" in n and not re.search(r"lite|image|tts|audio|live|thinking|exp|preview|8b", n)]
+        if "gemini-flash-latest" in names:
+            chosen = "gemini-flash-latest"
+        elif flash:
+            ver = lambda n: [int(x) for x in re.findall(r"\d+", n)]
+            chosen = max(flash, key=ver)
+        else:
+            log("Gemini: no usable Flash model found" + (f" among {names[:12]}" if names else ""))
+    _model.append(chosen)
+    if chosen:
+        log(f"Gemini model: {chosen}")
+    return chosen
+
+
 def gemini_text(g, A, H, fallback):
     keyv = os.environ.get("GEMINI_API_KEY")
     if not keyv:
         return fallback, False
-    model = os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash"
+    model = gemini_model(keyv)
+    if not model:
+        return fallback, False
     slim = lambda t: {k: t[k] for k in ("name", "abbr", "cap_total", "dressed_total", "fwd", "def", "goalies", "avg_skater", "top_paid", "lineup_status")} | {
         "lines": [{"label": l["label"], "total": l["total"], "players": [{"name": p["n"], "cap_m": p["cap"], "contract": p["yrs"], "note": p.get("note")} for p in l["players"]]} for l in t["lines"]],
         "not_dressed": t["injuries"]}
@@ -466,6 +501,7 @@ def build_report(g, prev):
               "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 90 and 20 minutes before the game.")
     return {
         "id": g["id"], "puck_drop": g["puck_drop"], "nhl_id": g["nhl_id"],
+        "away_nick": g["away_nick"], "home_nick": g["home_nick"],
         "headline": headline, "date": drop.strftime("%a, %b %-d, %Y"), "time": drop.strftime("%-I:%M %p ET"), "venue": g["venue"],
         "status_note": status + " Cap figures come from Daily Faceoff (PuckPedia data).",
         "figures": [
@@ -580,9 +616,10 @@ def check_gemini():
         return
     r = json.loads(files[0].read_text())
     g = {"id": r["id"], "away": r["away"]["name"], "home": r["home"]["name"], "puck_drop": r["puck_drop"]}
-    fallback = template_text({**g, "away_nick": r["away"]["name"].split()[-1], "home_nick": r["home"]["name"].split()[-1]}, r["away"], r["home"])
+    nick = lambda side: r.get(f"{side}_nick") or {"Blue Jackets": "Blue Jackets", "Maple Leafs": "Maple Leafs", "Red Wings": "Red Wings", "Golden Knights": "Golden Knights"}.get(" ".join(r[side]["name"].split()[-2:]), r[side]["name"].split()[-1])
+    fallback = template_text({**g, "away_nick": nick("away"), "home_nick": nick("home")}, r["away"], r["home"])
     (headline, matchups, notes), used = gemini_text(g, r["away"], r["home"], fallback)
-    print(f"Gemini check ({os.environ.get('GEMINI_MODEL') or 'gemini-2.5-flash'}): " + ("WORKING" if used else "NOT used, see messages above"))
+    print(f"Gemini check ({_model[0] if _model else 'no model'}): " + ("WORKING" if used else "NOT used, see messages above"))
     print("  headline:", headline)
     for n in notes:
         print("  note:", n)
