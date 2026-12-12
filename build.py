@@ -12,7 +12,7 @@ doesn't match, or Gemini is unavailable, the plain template text is used instead
 Each run:
   1. deletes reports more than 12 hours past puck drop,
   2. creates a report for every game 24 hours before puck drop,
-  3. re-checks lineups about 6 hours, 90 minutes and 20 minutes before puck drop, and once more from
+  3. re-checks lineups about 12, 6 and 3 hours and 90 and 20 minutes before puck drop, and once more from
      the NHL's dressed list after the game starts,
   4. writes docs/index.html (served by GitHub Pages).
 
@@ -39,7 +39,9 @@ ET = ZoneInfo("America/New_York")
 UA = "GameDayCapAnalysis/1.0 (personal hobby page; a few requests per game)"
 NOW = dt.datetime.fromisoformat(os.environ["NOW"]) if os.environ.get("NOW") else dt.datetime.now(dt.timezone.utc)
 CREATE_LEAD = dt.timedelta(hours=24)     # report appears this long before puck drop
-PASSES = [("t360", 360), ("t90", 100), ("t20", 30)]  # lineup re-checks: name, minutes before puck drop
+# lineup re-checks: (name, due once within this many minutes of puck drop, nominal minutes before, label)
+PASSES = [("t720", 720, 720, "12 hours"), ("t360", 360, 360, "6 hours"), ("t180", 180, 180, "3 hours"),
+          ("t90", 100, 90, "90 minutes"), ("t20", 30, 20, "20 minutes")]
 KEEP_AFTER = dt.timedelta(hours=12)      # report is deleted this long after puck drop
 SHOW_BEFORE = dt.timedelta(hours=24)     # game appears in the dropdown this long before
 STARTED = {"LIVE", "CRIT", "OFF", "FINAL"}
@@ -504,7 +506,7 @@ def build_report(g, prev):
     hurt = lambda t: round(sum(i["cap"] or 0 for i in t["injuries"]), 2)
     drop = dt.datetime.fromisoformat(g["puck_drop"])
     status = ("Lineups are the NHL's official game rosters." if started else
-              "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 6 hours, 90 minutes and 20 minutes before the game.")
+              "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game.")
     gaps = []
     for t in (A, H):
         nf = sum(len(l["players"]) for l in t["lines"] if l["label"][0] in "LE")
@@ -549,10 +551,21 @@ def due_check(g, rep):
     done = set(rep.get("lineup_checks", [])) if rep else set()
     if g["state"] in STARTED:
         return None if "roster" in done else "roster"
-    for name, before in reversed(PASSES):  # the latest pass that's due
+    for name, before, _, _ in reversed(PASSES):  # the latest pass that's due
         if mins <= before and name not in done:
             return name
     return None
+
+
+def next_check(drop, mins, done):
+    """When the next lineup check will happen, for the line at the top of the report."""
+    if "roster" in done:
+        return None  # final: official game roster already used
+    left = [p for p in PASSES if p[0] not in done and p[1] < mins]
+    if left:
+        name, _, nominal, label = max(left, key=lambda p: p[1])
+        return {"at": (drop - dt.timedelta(minutes=nominal)).isoformat(), "label": f"about {label} before puck drop"}
+    return {"at": drop.isoformat(), "label": "official game roster at puck drop"}
 
 
 def main():
@@ -585,16 +598,19 @@ def main():
             continue
         done = set(rep["lineup_checks"]) | ({check} if check != "new" else set())
         mins = (drop - NOW).total_seconds() / 60
-        done |= {name for name, before in PASSES if mins <= before}  # fresh data covers earlier passes
+        done |= {p[0] for p in PASSES if mins <= p[1]}  # fresh data covers earlier passes
         if g["state"] in STARTED:
-            done |= {name for name, _ in PASSES} | {"roster"}
+            done |= {p[0] for p in PASSES} | {"roster"}
         rep["lineup_checks"] = sorted(done)
+        rep["next_check"] = next_check(drop, mins, done)
         f.write_text(json.dumps(rep, indent=1))
         log(f"{g['id']}: {check} -> {rep['headline']}" + (f" | changes: {len(rep['lineup_changes'])}" if rep["lineup_changes"] else ""))
     # 4. page
     reports = {}
     for f in sorted(REPORTS.glob("*.json")):
         r = json.loads(f.read_text())
+        drop = dt.datetime.fromisoformat(r["puck_drop"])
+        r["next_check"] = next_check(drop, (drop - NOW).total_seconds() / 60, set(r.get("lineup_checks", [])))
         for side in ("away", "home"):
             r[side] = {k: v for k, v in r[side].items() if not k.startswith("_")}
             for l in r[side]["lines"]:

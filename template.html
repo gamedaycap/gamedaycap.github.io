@@ -101,6 +101,9 @@ html,body{overflow-x:clip}
 .chg-h{margin:0;font-weight:600;display:flex;align-items:center;gap:8px}
 .chg .dot{width:9px;height:9px;border-radius:50%;background:var(--red);flex:none}
 .chg ul{margin:6px 0 0;padding-inline-start:20px}.chg li{margin:2px 0}.chg-none{margin:4px 0 0;color:var(--mute)}
+.upd{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:15px}
+.upd span{display:inline-flex;align-items:center;gap:6px}.upd b{font-weight:600}
+.upd .live{width:9px;height:9px;border-radius:50%;background:var(--red);flex:none}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -109,7 +112,7 @@ html,body{overflow-x:clip}
 <img class="emb" src="logo.webp" alt="" width="1024" height="1024">
 <div><span class="kick">Game Day</span><h1><b>Head to Head</b> <i>Cap Analysis</i></h1><p>Every dollar on the ice tonight, line by line.</p></div>
 </div></header>
-<nav class="pick"><div class="wrap"><label for="game">Game</label><select id="game"></select><small>Each game's report posts 24 hours before puck drop, gets lineup checks about 6 hours, 90 minutes and 20 minutes out, and stays up until 12 hours after puck drop.</small></div></nav>
+<nav class="pick"><div class="wrap"><label for="game">Game</label><select id="game"></select><small>Each game's report posts 24 hours before puck drop, gets lineup checks about 12, 6 and 3 hours and 90 and 20 minutes out, and stays up until 12 hours after puck drop.</small></div></nav>
 <section class="empty" id="empty" hidden><h1>No games in the window right now</h1><p>Games show up here 24 hours before puck drop.</p></section>
 <section class="empty" id="pending" hidden></section>
 <div id="report">
@@ -165,6 +168,15 @@ pend.innerHTML=`<h1>${e(g.away)} at ${e(g.home)}</h1><p class="meta">${e(tf.form
 sel.addEventListener('change',()=>{location.hash=sel.value});
 window.addEventListener('hashchange',fill);
 setInterval(fill,6e4);
+function upd(D){
+const tz=new Intl.DateTimeFormat(undefined,{weekday:'short',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
+const rel=iso=>{const m=Math.round((Date.parse(D.puck_drop)-Date.parse(iso))/6e4);const a=Math.abs(m),h=Math.round(a/60);
+ const s=a<60?`${a} min`:`${h} hr${h===1?'':'s'}`;return m>=0?`${s} before puck drop`:`${s} after puck drop`};
+const when=D.lineup_checked?`<span><span class="live"></span><b>Updated</b> ${e(tz.format(new Date(D.lineup_checked)))} · ${e(rel(D.lineup_checked))}</span>`:'';
+const nx=D.next_check?`<span><b>Next lineup check:</b> ${e(D.next_check.label)}${D.next_check.at?` (${e(tz.format(new Date(D.next_check.at)))})`:''}</span>`:
+ (D.lineup_checked?'<span><b>Final:</b> official NHL game roster</span>':'');
+return when||nx?`<div class="upd">${when}${nx}</div>`:'';
+}
 function render(D){
 const _=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const m=v=>v==null||v===''?'unconfirmed':(typeof v==='number'?'$'+v.toFixed(2)+'M':e(v));
@@ -173,7 +185,8 @@ const at=Number(A.dressed_total)||0,ht=Number(H.dressed_total)||0,tot=at+ht||1;
 document.getElementById('top').innerHTML=`
 <h1>${e(D.headline)}</h1>
 <p class="meta">${e(A.name)} at ${e(H.name)} · ${e(D.date)}${D.time?' · '+e(D.time):''}${D.venue?' · '+e(D.venue):''}</p>
-${D.status_note?`<div class="note">${e(D.status_note)}</div>`:''}${(D.lineup_checked||(D.lineup_changes||[]).length)?`<div class="chg"><p class="chg-h"><span class="dot"></span>${D.lineup_checked?`Lineups checked ${e(new Date(D.lineup_checked).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit',timeZoneName:'short'}))}`:'Lineup changes'}</p>${(D.lineup_changes||[]).length?`<ul>${D.lineup_changes.map(c=>`<li>${e(c)}</li>`).join('')}</ul>`:'<p class="chg-none">No changes from the first report.</p>'}</div>`:''}
+${upd(D)}
+${D.status_note?`<div class="note">${e(D.status_note)}</div>`:''}${(D.lineup_changes||[]).length?`<div class="chg"><p class="chg-h"><span class="dot"></span>Lineup changes since the first report</p><ul>${D.lineup_changes.map(c=>`<li>${e(c)}</li>`).join('')}</ul></div>`:''}
 <div class="split">
 <div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="big">${m(A.dressed_total)}</div><div class="lbl">dressed tonight · ${m(A.cap_total)} total cap hit</div></div>
 <div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="big">${m(H.dressed_total)}</div><div class="lbl">dressed tonight · ${m(H.cap_total)} total cap hit</div></div>
