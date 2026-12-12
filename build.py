@@ -272,7 +272,7 @@ def team_block(name, abbr, goalie_info, dressed_keys):
         "top_paid": f"{top['n']} ${top['cap']:.2f}M" if top and top["cap"] else "unconfirmed",
         "lineup_status": "Confirmed (NHL game roster)" if dressed_keys is not None else "Projected",
         "lineup_source": "NHL.com game roster + Daily Faceoff" if dressed_keys is not None else
-                         f"Daily Faceoff, updated {upd_txt}" + (f" (via {combo['sourceName']})" if combo.get("sourceName") else ""),
+                         f"Daily Faceoff, updated {upd_txt}" + (f" (via {combo['sourceName']})" if (combo.get("sourceName") or "").lower() not in ("", "projected") else " (projected)"),
         "lines": lines, "injuries": injuries,
         "_src": url, "_starter": gs[0]["n"] if gs else None, "_starter_status": status,
         "_dressed": {p["key"]: (p["n"], p["cap"]) for p in dressed},

@@ -2,8 +2,9 @@ name: Update reports
 
 on:
   schedule:
-    # every 15 minutes, around the clock (GitHub may start a few minutes late); runs with nothing due finish in seconds
-    - cron: "*/15 * * * *"
+    # every 15 minutes, around the clock, off the busy :00/:15/:30/:45 marks (GitHub delays or skips those most);
+    # runs with nothing due finish in seconds
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
