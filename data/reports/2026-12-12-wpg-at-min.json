@@ -4,7 +4,7 @@
  "nhl_id": 2026020517,
  "away_nick": "Jets",
  "home_nick": "Wild",
- "headline": "Jets dress $8.37M more than the Wild today",
+ "headline": "Jets dress $5.71M more than the Wild today",
  "date": "Sat, Dec 12, 2026",
  "time": "3:30 PM ET",
  "venue": "Grand Casino Arena",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top-line gap",
-   "value": "$6.57M",
-   "sub": "WPG $21.57M vs MIN $15.00M"
+   "value": "$4.42M",
+   "sub": "WPG $21.57M vs MIN $17.15M"
   },
   {
    "label": "In net",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, MIN",
-   "value": "$30.90M",
-   "sub": "Maatta, Kaprizov, Trenin, Brodin"
+   "value": "$27.40M",
+   "sub": "Kaprizov, Trenin, Brodin, N. Foligno"
   }
  ],
  "away": {
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ndaws",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Skinner",
@@ -299,7 +299,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Daws",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -392,50 +392,17 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.38,
-  "fwd": 37.5,
-  "def": 26.88,
+  "dressed_total": 76.04,
+  "fwd": 37.51,
+  "def": 29.53,
   "goalies": 9.0,
-  "avg_skater": 3.58,
+  "avg_skater": 3.72,
   "top_paid": "Faber $8.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 1:31 PM ET (via Projected)",
+  "lineup_source": "Daily Faceoff, updated Dec 12, 3:02 PM ET (via Michael Russo)",
   "lines": [
    {
     "label": "L1",
-    "players": [
-     {
-      "n": "Boldy",
-      "full": "Matt Boldy",
-      "cap": 7.0,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mboldy"
-     },
-     {
-      "n": "Eriksson Ek",
-      "full": "Joel Eriksson Ek",
-      "cap": 5.25,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jerikssonek"
-     },
-     {
-      "n": "Brink",
-      "full": "Bobby Brink",
-      "cap": 2.75,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "bbrink"
-     }
-    ],
-    "total": 15.0
-   },
-   {
-    "label": "L2",
     "players": [
      {
       "n": "Coleman",
@@ -447,13 +414,46 @@
       "key": "bcoleman"
      },
      {
-      "n": "Yurov",
-      "full": "Danila Yurov",
-      "cap": 0.973,
-      "yrs": "2 yrs, RFA",
+      "n": "Eriksson Ek",
+      "full": "Joel Eriksson Ek",
+      "cap": 5.25,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jerikssonek"
+     },
+     {
+      "n": "Boldy",
+      "full": "Matt Boldy",
+      "cap": 7.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mboldy"
+     }
+    ],
+    "total": 17.15
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Brink",
+      "full": "Bobby Brink",
+      "cap": 2.75,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
       "kind": "RFA",
-      "key": "dyurov"
+      "key": "bbrink"
+     },
+     {
+      "n": "Hartman",
+      "full": "Ryan Hartman",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "rhartman"
      },
      {
       "n": "Shabanov",
@@ -465,7 +465,7 @@
       "key": "mshabanov"
      }
     ],
-    "total": 7.47
+    "total": 8.35
    },
    {
     "label": "L3",
@@ -480,6 +480,15 @@
       "key": "mfoligno"
      },
      {
+      "n": "Yurov",
+      "full": "Danila Yurov",
+      "cap": 0.973,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dyurov"
+     },
+     {
       "n": "McCarron",
       "full": "Michael McCarron",
       "cap": 3.333,
@@ -487,18 +496,9 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "mmccarron"
-     },
-     {
-      "n": "Hartman",
-      "full": "Ryan Hartman",
-      "cap": 4.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "rhartman"
      }
     ],
-    "total": 11.33
+    "total": 8.31
    },
    {
     "label": "L4",
@@ -594,16 +594,16 @@
       "key": "zbogosian"
      },
      {
-      "n": "Spacek",
-      "full": "David Spacek",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "dspacek"
+      "n": "Maatta",
+      "full": "Olli Maatta",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "omaatta"
      }
     ],
-    "total": 2.1
+    "total": 4.75
    },
    {
     "label": "G",
@@ -634,11 +634,6 @@
   ],
   "injuries": [
    {
-    "n": "Maatta",
-    "status": "IR",
-    "cap": 3.5
-   },
-   {
     "n": "Kaprizov",
     "status": "IR",
     "cap": 17.0
@@ -663,25 +658,25 @@
   "_starter": "Wallstedt",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "mboldy": [
-    "Boldy",
-    7.0
+   "bcoleman": [
+    "Coleman",
+    4.9
    ],
    "jerikssonek": [
     "Eriksson Ek",
     5.25
    ],
+   "mboldy": [
+    "Boldy",
+    7.0
+   ],
    "bbrink": [
     "Brink",
     2.75
    ],
-   "bcoleman": [
-    "Coleman",
-    4.9
-   ],
-   "dyurov": [
-    "Yurov",
-    0.973
+   "rhartman": [
+    "Hartman",
+    4.0
    ],
    "mshabanov": [
     "Shabanov",
@@ -691,13 +686,13 @@
     "M. Foligno",
     4.0
    ],
+   "dyurov": [
+    "Yurov",
+    0.973
+   ],
    "mmccarron": [
     "McCarron",
     3.333
-   ],
-   "rhartman": [
-    "Hartman",
-    4.0
    ],
    "nsturm": [
     "Sturm",
@@ -731,9 +726,9 @@
     "Bogosian",
     1.25
    ],
-   "dspacek": [
-    "Spacek",
-    0.85
+   "omaatta": [
+    "Maatta",
+    3.5
    ],
    "jwallstedt": [
     "Wallstedt",
@@ -749,8 +744,8 @@
   {
    "label": "Top line vs top line",
    "away": 21.57,
-   "home": 16.25,
-   "take": "Jets' top line costs $5.32M more; Wild need theirs to outplay the price tag."
+   "home": 17.15,
+   "take": "Jets' top line costs $4.42M more; Wild need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -762,15 +757,15 @@
    "label": "Goalie vs goalie",
    "away": 1.1,
    "home": 2.2,
-   "take": "Daws (likely starter) vs Wallstedt (confirmed starter)."
+   "take": "Daws ($1.10M, confirmed starter) vs Wallstedt ($2.20M, confirmed starter): Wallstedt costs $1.10M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Connor (WPG) at $12.00M.",
   "Bargain in a top spot: Salomonsson (WPG) plays D1 for $0.86M.",
-  "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Namestnikov (WPG, $3.00M, UFA), Thrun (WPG, $0.85M, RFA), Hartman (MIN, $4.00M, UFA).",
+  "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Namestnikov (WPG, $3.00M, UFA), Thrun (WPG, $0.85M, RFA), Coleman (MIN, $4.90M, UFA).",
   "WPG has $10.32M of cap hit not dressed (Bjugstad, DeMelo, Iafallo).",
-  "MIN has $30.90M of cap hit not dressed (Maatta, Kaprizov, Trenin, Brodin, N. Foligno)."
+  "MIN has $27.40M of cap hit not dressed (Kaprizov, Trenin, Brodin, N. Foligno)."
  ],
  "sources": [
   {
@@ -791,18 +786,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 12, 2:48 PM ET",
- "lineup_checked": "2026-12-12T14:48-05:00",
+ "generated": "Updated Sat Dec 12, 3:37 PM ET",
+ "lineup_checked": "2026-12-12T15:37-05:00",
  "lineup_checks": [
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "WPG: Daws confirmed as starter",
+  "MIN: Maatta ($3.50M) in; Spacek ($0.85M) out"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-12T15:10:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2026-12-12T15:30:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
