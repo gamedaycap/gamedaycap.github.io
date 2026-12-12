@@ -505,6 +505,17 @@ def build_report(g, prev):
     drop = dt.datetime.fromisoformat(g["puck_drop"])
     status = ("Lineups are the NHL's official game rosters." if started else
               "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 6 hours, 90 minutes and 20 minutes before the game.")
+    gaps = []
+    for t in (A, H):
+        nf = sum(len(l["players"]) for l in t["lines"] if l["label"][0] in "LE")
+        nd = sum(len(l["players"]) for l in t["lines"] if l["label"][0] == "D")
+        if nf < 12 or nd < 6:
+            gaps.append(f"{t['abbr']} lineup lists only {nf} forwards and {nd} defensemen, so its dressed total may be low")
+        nocap = [p["n"] for l in t["lines"] for p in l["players"] if not p["cap"]]
+        if nocap:
+            gaps.append(f"no cap figure found for {', '.join(nocap)} ({t['abbr']}), counted as $0")
+    if gaps:
+        status += " Data gaps: " + "; ".join(gaps) + "."
     return {
         "id": g["id"], "puck_drop": g["puck_drop"], "nhl_id": g["nhl_id"],
         "away_nick": g["away_nick"], "home_nick": g["home_nick"],
