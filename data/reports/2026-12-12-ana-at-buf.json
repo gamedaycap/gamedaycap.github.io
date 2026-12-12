@@ -1,0 +1,792 @@
+{
+ "id": "2026-12-12-ana-at-buf",
+ "puck_drop": "2026-12-12T19:00:00-05:00",
+ "nhl_id": 2026020518,
+ "away_nick": "Ducks",
+ "home_nick": "Sabres",
+ "headline": "Ducks dress $1.87M more than the Sabres tonight",
+ "date": "Sat, Dec 12, 2026",
+ "time": "7:00 PM ET",
+ "venue": "KeyBank Center",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 6 hours, 90 minutes and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top-line gap",
+   "value": "$10.80M",
+   "sub": "ANA $32.39M vs BUF $21.59M"
+  },
+  {
+   "label": "In net",
+   "value": "$2.20M vs $4.75M",
+   "sub": "Husso vs Luukkonen"
+  },
+  {
+   "label": "Not dressed, ANA",
+   "value": "$7.81M",
+   "sub": "Washe, Terry"
+  },
+  {
+   "label": "Not dressed, BUF",
+   "value": "$13.97M",
+   "sub": "Grzelcyk, Samuelsson, Norris, Ostlund"
+  }
+ ],
+ "away": {
+  "name": "Anaheim Ducks",
+  "abbr": "ANA",
+  "color": "#000000",
+  "cap_total": 103.01,
+  "cap_space": 1.59,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 87.96,
+  "fwd": 59.0,
+  "def": 20.26,
+  "goalies": 8.7,
+  "avg_skater": 4.4,
+  "top_paid": "Carlsson $18.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 11, 9:57 AM ET (via Last Game (2026-12-10))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Wahlberg",
+      "full": "Anton Wahlberg",
+      "cap": 0.893,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "awahlberg"
+     },
+     {
+      "n": "Carlsson",
+      "full": "Leo Carlsson",
+      "cap": 18.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lcarlsson"
+     },
+     {
+      "n": "Gauthier",
+      "full": "Cutter Gauthier",
+      "cap": 13.5,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cgauthier"
+     }
+    ],
+    "total": 32.39
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Killorn",
+      "full": "Alex Killorn",
+      "cap": 6.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "akillorn"
+     },
+     {
+      "n": "Granlund",
+      "full": "Mikael Granlund",
+      "cap": 7.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mgranlund"
+     },
+     {
+      "n": "Sennecke",
+      "full": "Beckett Sennecke",
+      "cap": 0.954,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bsennecke"
+     }
+    ],
+    "total": 14.2
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Malott",
+      "full": "Jeff Malott",
+      "cap": 1.85,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmalott"
+     },
+     {
+      "n": "Poehling",
+      "full": "Ryan Poehling",
+      "cap": 3.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rpoehling"
+     },
+     {
+      "n": "Caulfield",
+      "full": "Judd Caulfield",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jcaulfield"
+     }
+    ],
+    "total": 6.47
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Greer",
+      "full": "A.J. Greer",
+      "cap": 4.25,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "agreer"
+     },
+     {
+      "n": "Nesterenko",
+      "full": "Nikita Nesterenko",
+      "cap": 0.838,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "nnesterenko"
+     },
+     {
+      "n": "Colangelo",
+      "full": "Sam Colangelo",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "scolangelo"
+     }
+    ],
+    "total": 5.94
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Lacombe",
+      "full": "Jackson Lacombe",
+      "cap": 9.0,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jlacombe"
+     },
+     {
+      "n": "Moore",
+      "full": "Ian Moore",
+      "cap": 1.15,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "imoore"
+     }
+    ],
+    "total": 10.15
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Solberg",
+      "full": "Stian Solberg",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ssolberg"
+     },
+     {
+      "n": "Luneau",
+      "full": "Tristan Luneau",
+      "cap": 0.865,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "tluneau"
+     }
+    ],
+    "total": 1.81
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Mintyukov",
+      "full": "Pavel Mintyukov",
+      "cap": 7.2,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "pmintyukov"
+     },
+     {
+      "n": "Helleson",
+      "full": "Drew Helleson",
+      "cap": 1.1,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dhelleson"
+     }
+    ],
+    "total": 8.3
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Husso",
+      "full": "Ville Husso",
+      "cap": 2.2,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "vhusso",
+      "note": "projected starter"
+     },
+     {
+      "n": "Dostal",
+      "full": "Lukas Dostal",
+      "cap": 6.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ldostal",
+      "note": "backup"
+     }
+    ],
+    "total": 8.7
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Washe",
+    "status": "IR",
+    "cap": 0.812
+   },
+   {
+    "n": "Terry",
+    "status": "Out",
+    "cap": 7.0
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
+  "_starter": "Husso",
+  "_starter_status": null,
+  "_dressed": {
+   "awahlberg": [
+    "Wahlberg",
+    0.893
+   ],
+   "lcarlsson": [
+    "Carlsson",
+    18.0
+   ],
+   "cgauthier": [
+    "Gauthier",
+    13.5
+   ],
+   "akillorn": [
+    "Killorn",
+    6.25
+   ],
+   "mgranlund": [
+    "Granlund",
+    7.0
+   ],
+   "bsennecke": [
+    "Sennecke",
+    0.954
+   ],
+   "jmalott": [
+    "Malott",
+    1.85
+   ],
+   "rpoehling": [
+    "Poehling",
+    3.75
+   ],
+   "jcaulfield": [
+    "Caulfield",
+    0.875
+   ],
+   "agreer": [
+    "Greer",
+    4.25
+   ],
+   "nnesterenko": [
+    "Nesterenko",
+    0.838
+   ],
+   "scolangelo": [
+    "Colangelo",
+    0.85
+   ],
+   "jlacombe": [
+    "Lacombe",
+    9.0
+   ],
+   "imoore": [
+    "Moore",
+    1.15
+   ],
+   "ssolberg": [
+    "Solberg",
+    0.942
+   ],
+   "tluneau": [
+    "Luneau",
+    0.865
+   ],
+   "pmintyukov": [
+    "Mintyukov",
+    7.2
+   ],
+   "dhelleson": [
+    "Helleson",
+    1.1
+   ],
+   "vhusso": [
+    "Husso",
+    2.2
+   ],
+   "ldostal": [
+    "Dostal",
+    6.5
+   ]
+  }
+ },
+ "home": {
+  "name": "Buffalo Sabres",
+  "abbr": "BUF",
+  "color": "#003087",
+  "cap_total": 102.03,
+  "cap_space": 3.16,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 86.09,
+  "fwd": 48.79,
+  "def": 31.05,
+  "goalies": 6.25,
+  "avg_skater": 4.44,
+  "top_paid": "Dahlin $11.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 12, 10:47 AM ET (via Paul Hamilton)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Benson",
+      "full": "Zach Benson",
+      "cap": 7.5,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "zbenson"
+     },
+     {
+      "n": "Thompson",
+      "full": "Tage Thompson",
+      "cap": 7.143,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tthompson"
+     },
+     {
+      "n": "Doan",
+      "full": "Josh Doan",
+      "cap": 6.95,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdoan"
+     }
+    ],
+    "total": 21.59
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Zucker",
+      "full": "Jason Zucker",
+      "cap": 4.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jzucker"
+     },
+     {
+      "n": "Kulich",
+      "full": "Jiri Kulich",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jkulich"
+     },
+     {
+      "n": "Quinn",
+      "full": "Jack Quinn",
+      "cap": 3.375,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jquinn"
+     }
+    ],
+    "total": 9.01
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Norris",
+      "full": "Josh Norris",
+      "cap": 7.95,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jnorris",
+      "note": "game-time decision"
+     },
+     {
+      "n": "Helenius",
+      "full": "Konsta Helenius",
+      "cap": 0.954,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "khelenius"
+     },
+     {
+      "n": "Krebs",
+      "full": "Peyton Krebs",
+      "cap": 4.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "pkrebs"
+     }
+    ],
+    "total": 13.4
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Malenstyn",
+      "full": "Beck Malenstyn",
+      "cap": 2.917,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmalenstyn"
+     },
+     {
+      "n": "Kozak",
+      "full": "Tyson Kozak",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "tkozak"
+     },
+     {
+      "n": "Carrick",
+      "full": "Sam Carrick",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "scarrick"
+     }
+    ],
+    "total": 4.79
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Zellweger",
+      "full": "Olen Zellweger",
+      "cap": 3.1,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "ozellweger"
+     },
+     {
+      "n": "Dahlin",
+      "full": "Rasmus Dahlin",
+      "cap": 11.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rdahlin"
+     }
+    ],
+    "total": 14.1
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Power",
+      "full": "Owen Power",
+      "cap": 8.35,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "opower"
+     },
+     {
+      "n": "Schneider",
+      "full": "Braden Schneider",
+      "cap": 5.5,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bschneider"
+     }
+    ],
+    "total": 13.85
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Crevier",
+      "full": "Louis Crevier",
+      "cap": 0.9,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "lcrevier"
+     },
+     {
+      "n": "Timmins",
+      "full": "Conor Timmins",
+      "cap": 2.2,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ctimmins"
+     }
+    ],
+    "total": 3.1
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Luukkonen",
+      "full": "Ukko-Pekka Luukkonen",
+      "cap": 4.75,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "uluukkonen",
+      "note": "likely starter"
+     },
+     {
+      "n": "Lyon",
+      "full": "Alex Lyon",
+      "cap": 1.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "alyon",
+      "note": "backup"
+     }
+    ],
+    "total": 6.25
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Grzelcyk",
+    "status": "IR",
+    "cap": 0.85
+   },
+   {
+    "n": "Samuelsson",
+    "status": "Out",
+    "cap": 4.286
+   },
+   {
+    "n": "Norris",
+    "status": "Day-to-day",
+    "cap": 7.95
+   },
+   {
+    "n": "Ostlund",
+    "status": "Day-to-day",
+    "cap": 0.887
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
+  "_starter": "Luukkonen",
+  "_starter_status": "Likely",
+  "_dressed": {
+   "zbenson": [
+    "Benson",
+    7.5
+   ],
+   "tthompson": [
+    "Thompson",
+    7.143
+   ],
+   "jdoan": [
+    "Doan",
+    6.95
+   ],
+   "jzucker": [
+    "Zucker",
+    4.75
+   ],
+   "jkulich": [
+    "Kulich",
+    0.887
+   ],
+   "jquinn": [
+    "Quinn",
+    3.375
+   ],
+   "jnorris": [
+    "Norris",
+    7.95
+   ],
+   "khelenius": [
+    "Helenius",
+    0.954
+   ],
+   "pkrebs": [
+    "Krebs",
+    4.5
+   ],
+   "bmalenstyn": [
+    "Malenstyn",
+    2.917
+   ],
+   "tkozak": [
+    "Kozak",
+    0.875
+   ],
+   "scarrick": [
+    "Carrick",
+    1.0
+   ],
+   "ozellweger": [
+    "Zellweger",
+    3.1
+   ],
+   "rdahlin": [
+    "Dahlin",
+    11.0
+   ],
+   "opower": [
+    "Power",
+    8.35
+   ],
+   "bschneider": [
+    "Schneider",
+    5.5
+   ],
+   "lcrevier": [
+    "Crevier",
+    0.9
+   ],
+   "ctimmins": [
+    "Timmins",
+    2.2
+   ],
+   "uluukkonen": [
+    "Luukkonen",
+    4.75
+   ],
+   "alyon": [
+    "Lyon",
+    1.5
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 32.39,
+   "home": 21.59,
+   "take": "Ducks' top line costs $10.80M more; Sabres need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 10.15,
+   "home": 14.1,
+   "take": "Sabres' top pair costs $3.95M more; Ducks need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 2.2,
+   "home": 4.75,
+   "take": "Husso ($2.20M, projected starter) vs Luukkonen ($4.75M, likely starter): Luukkonen costs $2.55M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Carlsson (ANA) at $18.00M.",
+  "Bargain in a top spot: Kulich (BUF) plays L2 for $0.89M.",
+  "Contracts ending this season: Killorn (ANA, $6.25M, UFA), Sennecke (ANA, $0.95M, RFA), Nesterenko (ANA, $0.84M, RFA), Colangelo (ANA, $0.85M, RFA), Solberg (ANA, $0.94M, RFA).",
+  "ANA has $7.81M of cap hit not dressed (Washe, Terry).",
+  "BUF has $13.97M of cap hit not dressed (Grzelcyk, Samuelsson, Norris, Ostlund)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Anaheim Ducks lines",
+   "url": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Buffalo Sabres lines",
+   "url": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-12"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020518"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Sat Dec 12, 2:35 PM ET",
+ "lineup_checked": "2026-12-12T14:35-05:00",
+ "lineup_checks": [
+  "t360"
+ ],
+ "lineup_changes": [],
+ "_ai": false
+}

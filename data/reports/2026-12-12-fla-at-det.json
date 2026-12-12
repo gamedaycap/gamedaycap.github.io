@@ -1,0 +1,772 @@
+{
+ "id": "2026-12-12-fla-at-det",
+ "puck_drop": "2026-12-12T19:00:00-05:00",
+ "nhl_id": 2026020521,
+ "away_nick": "Panthers",
+ "home_nick": "Red Wings",
+ "headline": "Florida dresses $26.91M more than Detroit.",
+ "date": "Sat, Dec 12, 2026",
+ "time": "7:00 PM ET",
+ "venue": "Little Caesars Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 6 hours, 90 minutes and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top-line gap",
+   "value": "$6.92M",
+   "sub": "FLA $25.62M vs DET $18.70M"
+  },
+  {
+   "label": "In net",
+   "value": "$6.00M vs $6.40M",
+   "sub": "Markstrom vs Gibson"
+  },
+  {
+   "label": "Not dressed, FLA",
+   "value": "$1.75M",
+   "sub": "Gadjovich, Eller"
+  },
+  {
+   "label": "Not dressed, DET",
+   "value": "$9.25M",
+   "sub": "Montembeault, Appleton, Rasmussen"
+  }
+ ],
+ "away": {
+  "name": "Florida Panthers",
+  "abbr": "FLA",
+  "color": "#C8213F",
+  "cap_total": 105.37,
+  "cap_space": 0.0,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 105.16,
+  "fwd": 68.76,
+  "def": 28.4,
+  "goalies": 8.0,
+  "avg_skater": 5.4,
+  "top_paid": "Barkov $10.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 12, 12:21 PM ET (via Rob Darragh)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Verhaeghe",
+      "full": "Carter Verhaeghe",
+      "cap": 7.0,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cverhaeghe"
+     },
+     {
+      "n": "Barkov",
+      "full": "Aleksander Barkov",
+      "cap": 10.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "abarkov"
+     },
+     {
+      "n": "Reinhart",
+      "full": "Sam Reinhart",
+      "cap": 8.625,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sreinhart"
+     }
+    ],
+    "total": 25.62
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "B. Tkachuk",
+      "full": "Brady Tkachuk",
+      "cap": 8.206,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "btkachuk"
+     },
+     {
+      "n": "Bennett",
+      "full": "Sam Bennett",
+      "cap": 8.0,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sbennett"
+     },
+     {
+      "n": "M. Tkachuk",
+      "full": "Matthew Tkachuk",
+      "cap": 9.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mtkachuk"
+     }
+    ],
+    "total": 25.71
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Luostarinen",
+      "full": "Eetu Luostarinen",
+      "cap": 3.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "eluostarinen"
+     },
+     {
+      "n": "Lundell",
+      "full": "Anton Lundell",
+      "cap": 5.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "alundell"
+     },
+     {
+      "n": "Marchand",
+      "full": "Brad Marchand",
+      "cap": 5.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmarchand"
+     }
+    ],
+    "total": 13.25
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Imama",
+      "full": "Bokondji Imama",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bimama"
+     },
+     {
+      "n": "Vilmanis",
+      "full": "Sandis Vilmanis",
+      "cap": 0.93,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "svilmanis"
+     },
+     {
+      "n": "Hathaway",
+      "full": "Garnet Hathaway",
+      "cap": 2.4,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ghathaway"
+     }
+    ],
+    "total": 4.18
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Forsling",
+      "full": "Gustav Forsling",
+      "cap": 5.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "gforsling"
+     },
+     {
+      "n": "Ekblad",
+      "full": "Aaron Ekblad",
+      "cap": 6.1,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "aekblad"
+     }
+    ],
+    "total": 11.85
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Mikkola",
+      "full": "Niko Mikkola",
+      "cap": 5.0,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nmikkola"
+     },
+     {
+      "n": "Jones",
+      "full": "Seth Jones",
+      "cap": 9.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sjones"
+     }
+    ],
+    "total": 14.5
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Kulikov",
+      "full": "Dmitry Kulikov",
+      "cap": 1.18,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dkulikov"
+     },
+     {
+      "n": "Balinskis",
+      "full": "Uvis Balinskis",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ubalinskis"
+     }
+    ],
+    "total": 2.05
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Markstrom",
+      "full": "Jacob Markstrom",
+      "cap": 6.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmarkstrom",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Schmid",
+      "full": "Akira Schmid",
+      "cap": 2.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "aschmid",
+      "note": "backup"
+     }
+    ],
+    "total": 8.0
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Gadjovich",
+    "status": "IR",
+    "cap": 0.905
+   },
+   {
+    "n": "Eller",
+    "status": "Day-to-day",
+    "cap": 0.85
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
+  "_starter": "Markstrom",
+  "_starter_status": "Confirmed",
+  "_dressed": {
+   "cverhaeghe": [
+    "Verhaeghe",
+    7.0
+   ],
+   "abarkov": [
+    "Barkov",
+    10.0
+   ],
+   "sreinhart": [
+    "Reinhart",
+    8.625
+   ],
+   "btkachuk": [
+    "B. Tkachuk",
+    8.206
+   ],
+   "sbennett": [
+    "Bennett",
+    8.0
+   ],
+   "mtkachuk": [
+    "M. Tkachuk",
+    9.5
+   ],
+   "eluostarinen": [
+    "Luostarinen",
+    3.0
+   ],
+   "alundell": [
+    "Lundell",
+    5.0
+   ],
+   "bmarchand": [
+    "Marchand",
+    5.25
+   ],
+   "bimama": [
+    "Imama",
+    0.85
+   ],
+   "svilmanis": [
+    "Vilmanis",
+    0.93
+   ],
+   "ghathaway": [
+    "Hathaway",
+    2.4
+   ],
+   "gforsling": [
+    "Forsling",
+    5.75
+   ],
+   "aekblad": [
+    "Ekblad",
+    6.1
+   ],
+   "nmikkola": [
+    "Mikkola",
+    5.0
+   ],
+   "sjones": [
+    "Jones",
+    9.5
+   ],
+   "dkulikov": [
+    "Kulikov",
+    1.18
+   ],
+   "ubalinskis": [
+    "Balinskis",
+    0.875
+   ],
+   "jmarkstrom": [
+    "Markstrom",
+    6.0
+   ],
+   "aschmid": [
+    "Schmid",
+    2.0
+   ]
+  }
+ },
+ "home": {
+  "name": "Detroit Red Wings",
+  "abbr": "DET",
+  "color": "#EC1F26",
+  "cap_total": 88.87,
+  "cap_space": 24.25,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 78.25,
+  "fwd": 41.45,
+  "def": 30.4,
+  "goalies": 6.4,
+  "avg_skater": 4.23,
+  "top_paid": "Edvinsson $9.50M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 12, 10:04 AM ET (via Last Game (2026-12-11))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Arvidsson",
+      "full": "Viktor Arvidsson",
+      "cap": 5.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "varvidsson"
+     },
+     {
+      "n": "Copp",
+      "full": "Andrew Copp",
+      "cap": 5.625,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "acopp"
+     },
+     {
+      "n": "Raymond",
+      "full": "Lucas Raymond",
+      "cap": 8.075,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lraymond"
+     }
+    ],
+    "total": 18.7
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "DeBrincat",
+      "full": "Alex DeBrincat",
+      "cap": 7.875,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "adebrincat"
+     },
+     {
+      "n": "Finnie",
+      "full": "Emmitt Finnie",
+      "cap": 0.922,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "efinnie"
+     },
+     {
+      "n": "Brandsegg-Nyg\u00e5rd",
+      "full": "Michael Brandsegg-Nyg\u00e5rd",
+      "cap": 0.954,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mbrandseggnygard"
+     }
+    ],
+    "total": 9.75
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Kasper",
+      "full": "Marco Kasper",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mkasper"
+     },
+     {
+      "n": "Danielson",
+      "full": "Nate Danielson",
+      "cap": 0.909,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "ndanielson"
+     },
+     {
+      "n": "Compher",
+      "full": "J.T. Compher",
+      "cap": 5.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jcompher"
+     }
+    ],
+    "total": 6.9
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Dach",
+      "full": "Kirby Dach",
+      "cap": 3.6,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "kdach"
+     },
+     {
+      "n": "Kolesar",
+      "full": "Keegan Kolesar",
+      "cap": 2.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kkolesar"
+     }
+    ],
+    "total": 6.1
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Johansson",
+      "full": "Albert Johansson",
+      "cap": 1.125,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ajohansson"
+     },
+     {
+      "n": "Seider",
+      "full": "Moritz Seider",
+      "cap": 8.55,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mseider"
+     }
+    ],
+    "total": 9.68
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Edvinsson",
+      "full": "Simon Edvinsson",
+      "cap": 9.5,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "sedvinsson"
+     },
+     {
+      "n": "Faulk",
+      "full": "Justin Faulk",
+      "cap": 6.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jfaulk"
+     }
+    ],
+    "total": 16.0
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Chiarot",
+      "full": "Ben Chiarot",
+      "cap": 3.85,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bchiarot"
+     },
+     {
+      "n": "Wallinder",
+      "full": "William Wallinder",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "wwallinder"
+     }
+    ],
+    "total": 4.72
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Gibson",
+      "full": "John Gibson",
+      "cap": 6.4,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jgibson",
+      "note": "projected starter"
+     },
+     {
+      "n": "Tarasov",
+      "full": "Daniil Tarasov",
+      "cap": null,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": null,
+      "key": "dtarasov",
+      "note": "backup"
+     }
+    ],
+    "total": 6.4
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Montembeault",
+    "status": "IR",
+    "cap": 3.15
+   },
+   {
+    "n": "Appleton",
+    "status": "Out",
+    "cap": 2.9
+   },
+   {
+    "n": "Rasmussen",
+    "status": "Out",
+    "cap": 3.2
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
+  "_starter": "Gibson",
+  "_starter_status": null,
+  "_dressed": {
+   "varvidsson": [
+    "Arvidsson",
+    5.0
+   ],
+   "acopp": [
+    "Copp",
+    5.625
+   ],
+   "lraymond": [
+    "Raymond",
+    8.075
+   ],
+   "adebrincat": [
+    "DeBrincat",
+    7.875
+   ],
+   "efinnie": [
+    "Finnie",
+    0.922
+   ],
+   "mbrandseggnygard": [
+    "Brandsegg-Nyg\u00e5rd",
+    0.954
+   ],
+   "mkasper": [
+    "Kasper",
+    0.887
+   ],
+   "ndanielson": [
+    "Danielson",
+    0.909
+   ],
+   "jcompher": [
+    "Compher",
+    5.1
+   ],
+   "kdach": [
+    "Dach",
+    3.6
+   ],
+   "kkolesar": [
+    "Kolesar",
+    2.5
+   ],
+   "ajohansson": [
+    "Johansson",
+    1.125
+   ],
+   "mseider": [
+    "Seider",
+    8.55
+   ],
+   "sedvinsson": [
+    "Edvinsson",
+    9.5
+   ],
+   "jfaulk": [
+    "Faulk",
+    6.5
+   ],
+   "bchiarot": [
+    "Chiarot",
+    3.85
+   ],
+   "wwallinder": [
+    "Wallinder",
+    0.875
+   ],
+   "jgibson": [
+    "Gibson",
+    6.4
+   ],
+   "dtarasov": [
+    "Tarasov",
+    null
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 25.62,
+   "home": 18.7,
+   "take": "Florida's top line accounts for $25.62M compared to $18.70M for Detroit's first line."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 11.85,
+   "home": 9.68,
+   "take": "On the top defensive pair, Florida commits $11.85M while Detroit dresses $9.68M."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 6.0,
+   "home": 6.4,
+   "take": "Detroit's projected starting goalie Gibson carries a $6.40M cap hit versus $6.00M for Florida's Markstrom."
+  }
+ ],
+ "notes": [
+  "Rasmussen ($3.20M) and Appleton ($2.90M) are both sitting out for Detroit.",
+  "Detroit goaltender Montembeault is sidelined on injured reserve at $3.15M.",
+  "Faulk is on an expiring contract with a $6.50M cap hit for Detroit.",
+  "Barkov represents the highest cap hit in the matchup at $10.00M."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Florida Panthers lines",
+   "url": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Detroit Red Wings lines",
+   "url": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-12"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020521"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sat Dec 12, 2:35 PM ET",
+ "lineup_checked": "2026-12-12T14:35-05:00",
+ "lineup_checks": [
+  "t360"
+ ],
+ "lineup_changes": [],
+ "_ai": true
+}

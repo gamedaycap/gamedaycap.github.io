@@ -2,11 +2,13 @@
  "id": "2026-12-12-pit-at-tbl",
  "puck_drop": "2026-12-12T15:30:00-05:00",
  "nhl_id": 2026020516,
+ "away_nick": "Penguins",
+ "home_nick": "Lightning",
  "headline": "Penguins dress $2.10M more than the Lightning today",
  "date": "Sat, Dec 12, 2026",
  "time": "3:30 PM ET",
  "venue": "Benchmark International Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 6 hours, 90 minutes and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -791,9 +793,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 12, 2:04 PM ET",
- "lineup_checked": "2026-12-12T14:04-05:00",
+ "generated": "Updated Sat Dec 12, 2:35 PM ET",
+ "lineup_checked": "2026-12-12T14:35-05:00",
  "lineup_checks": [
+  "t360",
   "t90"
  ],
  "lineup_changes": [],
