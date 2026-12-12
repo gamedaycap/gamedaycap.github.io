@@ -8,7 +8,7 @@
  "date": "Sat, Dec 12, 2026",
  "time": "7:00 PM ET",
  "venue": "Little Caesars Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 6 hours, 90 minutes and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: DET lineup lists only 11 forwards and 6 defensemen, so its dressed total may be low; no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -762,11 +762,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 12, 2:35 PM ET",
- "lineup_checked": "2026-12-12T14:35-05:00",
+ "generated": "Updated Sat Dec 12, 2:48 PM ET",
+ "lineup_checked": "2026-12-12T14:48-05:00",
  "lineup_checks": [
-  "t360"
+  "t360",
+  "t720"
  ],
  "lineup_changes": [],
- "_ai": true
+ "_ai": true,
+ "next_check": {
+  "at": "2026-12-12T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
+ }
 }

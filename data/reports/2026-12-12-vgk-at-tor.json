@@ -4,11 +4,11 @@
  "nhl_id": 2026020519,
  "away_nick": "Golden Knights",
  "home_nick": "Maple Leafs",
- "headline": "Vegas dresses $7.33M more cap money than Toronto.",
+ "headline": "Vegas dresses $14.59M more cap hit than Toronto tonight.",
  "date": "Sat, Dec 12, 2026",
  "time": "7:00 PM ET",
  "venue": "Scotiabank Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 6 hours, 90 minutes and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, VGK",
-   "value": "$8.14M",
-   "sub": "Hertl"
+   "value": "$0.00M",
+   "sub": "Nobody listed"
   },
   {
    "label": "Not dressed, TOR",
@@ -35,16 +35,16 @@
   "name": "Vegas Golden Knights",
   "abbr": "VGK",
   "color": "#010101",
-  "cap_total": null,
-  "cap_space": null,
+  "cap_total": 112.99,
+  "cap_space": 0.0,
   "ltir": "n/a",
-  "roster": "?/23 active",
+  "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 96.87,
-  "fwd": 56.7,
+  "dressed_total": 104.13,
+  "fwd": 63.96,
   "def": 31.92,
   "goalies": 8.25,
-  "avg_skater": 4.92,
+  "avg_skater": 5.33,
   "top_paid": "Eichel $13.50M",
   "lineup_status": "Projected",
   "lineup_source": "Daily Faceoff, updated Dec 12, 10:16 AM ET (via Projected)",
@@ -56,7 +56,7 @@
       "n": "Barbashev",
       "full": "Ivan Barbashev",
       "cap": 5.0,
-      "yrs": null,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ibarbashev"
@@ -65,7 +65,7 @@
       "n": "Eichel",
       "full": "Jack Eichel",
       "cap": 13.5,
-      "yrs": null,
+      "yrs": "8 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jeichel"
@@ -74,8 +74,8 @@
       "n": "Stone",
       "full": "Mark Stone",
       "cap": 9.5,
-      "yrs": null,
-      "exp_this_season": false,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
       "key": "mstone"
      }
@@ -89,7 +89,7 @@
       "n": "Connelly",
       "full": "Trevor Connelly",
       "cap": 0.974,
-      "yrs": null,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
       "key": "tconnelly"
@@ -98,8 +98,8 @@
       "n": "Karlsson",
       "full": "William Karlsson",
       "cap": 5.9,
-      "yrs": null,
-      "exp_this_season": false,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
       "key": "wkarlsson"
      },
@@ -107,7 +107,7 @@
       "n": "Marner",
       "full": "Mitch Marner",
       "cap": 12.0,
-      "yrs": null,
+      "yrs": "7 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "mmarner"
@@ -119,34 +119,34 @@
     "label": "L3",
     "players": [
      {
-      "n": "Olofsson",
-      "full": "Victor Olofsson",
-      "cap": 1.638,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "volofsson"
-     },
-     {
       "n": "Howden",
       "full": "Brett Howden",
       "cap": 2.5,
-      "yrs": null,
+      "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "bhowden"
      },
      {
-      "n": "Bowman",
-      "full": "Braeden Bowman",
-      "cap": 0.912,
-      "yrs": null,
+      "n": "Hertl",
+      "full": "Tomas Hertl",
+      "cap": 8.137,
+      "yrs": "4 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "bbowman"
+      "kind": "UFA",
+      "key": "thertl"
+     },
+     {
+      "n": "Olofsson",
+      "full": "Victor Olofsson",
+      "cap": 1.638,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "volofsson"
      }
     ],
-    "total": 5.05
+    "total": 12.28
    },
    {
     "label": "L4",
@@ -155,8 +155,8 @@
       "n": "Lavoie",
       "full": "Raphael Lavoie",
       "cap": 0.9,
-      "yrs": null,
-      "exp_this_season": false,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
       "kind": "RFA",
       "key": "rlavoie"
      },
@@ -164,22 +164,22 @@
       "n": "Dowd",
       "full": "Nic Dowd",
       "cap": 3.0,
-      "yrs": null,
-      "exp_this_season": false,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
       "key": "ndowd"
      },
      {
-      "n": "Gatcomb",
-      "full": "Marc Gatcomb",
-      "cap": 0.875,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mgatcomb"
+      "n": "Bowman",
+      "full": "Braeden Bowman",
+      "cap": 0.912,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bbowman"
      }
     ],
-    "total": 4.78
+    "total": 4.81
    },
    {
     "label": "D1",
@@ -188,7 +188,7 @@
       "n": "McNabb",
       "full": "Brayden McNabb",
       "cap": 3.65,
-      "yrs": null,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "bmcnabb"
@@ -197,7 +197,7 @@
       "n": "Theodore",
       "full": "Shea Theodore",
       "cap": 7.425,
-      "yrs": null,
+      "yrs": "6 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "stheodore"
@@ -212,8 +212,8 @@
       "n": "Wotherspoon",
       "full": "Parker Wotherspoon",
       "cap": 1.0,
-      "yrs": null,
-      "exp_this_season": false,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
       "key": "pwotherspoon"
      },
@@ -221,7 +221,7 @@
       "n": "Andersson",
       "full": "Rasmus Andersson",
       "cap": 8.5,
-      "yrs": null,
+      "yrs": "7 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "randersson"
@@ -236,7 +236,7 @@
       "n": "Lauzon",
       "full": "Jeremy Lauzon",
       "cap": 4.0,
-      "yrs": null,
+      "yrs": "6 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jlauzon"
@@ -245,7 +245,7 @@
       "n": "Hanifin",
       "full": "Noah Hanifin",
       "cap": 7.35,
-      "yrs": null,
+      "yrs": "6 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "nhanifin"
@@ -260,7 +260,7 @@
       "n": "Hill",
       "full": "Adin Hill",
       "cap": 6.25,
-      "yrs": null,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ahill",
@@ -270,8 +270,8 @@
       "n": "Hart",
       "full": "Carter Hart",
       "cap": 2.0,
-      "yrs": null,
-      "exp_this_season": false,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
       "key": "chart",
       "note": "backup"
@@ -280,13 +280,7 @@
     "total": 8.25
    }
   ],
-  "injuries": [
-   {
-    "n": "Hertl",
-    "status": "Day-to-day",
-    "cap": 8.137
-   }
-  ],
+  "injuries": [],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
   "_starter": "Hill",
   "_starter_status": null,
@@ -315,17 +309,17 @@
     "Marner",
     12.0
    ],
-   "volofsson": [
-    "Olofsson",
-    1.638
-   ],
    "bhowden": [
     "Howden",
     2.5
    ],
-   "bbowman": [
-    "Bowman",
-    0.912
+   "thertl": [
+    "Hertl",
+    8.137
+   ],
+   "volofsson": [
+    "Olofsson",
+    1.638
    ],
    "rlavoie": [
     "Lavoie",
@@ -335,9 +329,9 @@
     "Dowd",
     3.0
    ],
-   "mgatcomb": [
-    "Gatcomb",
-    0.875
+   "bbowman": [
+    "Bowman",
+    0.912
    ],
    "bmcnabb": [
     "McNabb",
@@ -751,27 +745,26 @@
    "label": "Top line vs top line",
    "away": 28.0,
    "home": 18.15,
-   "take": "Vegas holds a massive advantage on the top line, with its $28.00M unit outpacing Toronto's $18.15M trio."
+   "take": "Vegas holds a major spending advantage up front, dressing a $28.00M top line that costs $9.85M more than Toronto's $18.15M unit."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.07,
    "home": 13.01,
-   "take": "Toronto edges Vegas on the top defensive pairing, dressing $13.01M compared to $11.07M for the Golden Knights."
+   "take": "Toronto counters on defense, where its $13.01M top pairing dresses $1.94M more than the $11.07M top pair for Vegas."
   },
   {
    "label": "Goalie vs goalie",
    "away": 6.25,
    "home": 3.75,
-   "take": "Between the pipes, projected starter Hill ($6.25M) commands more than confirmed starter Stolarz ($3.75M), even as Toronto dresses $10.75M overall in net."
+   "take": "In net, Vegas projected starter Hill carries a $6.25M cap hit, which is $2.50M more than Toronto confirmed starter Stolarz at $3.75M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Eichel (VGK) at $13.50M.",
-  "Bargain in a top spot: Cowan (TOR) plays L1 for $0.90M.",
-  "Contracts ending this season: Marchenko (TOR, $3.85M, RFA), Mermis (TOR, $0.81M, UFA), Blankenburg (TOR, $1.40M, UFA).",
-  "VGK has $8.14M of cap hit not dressed (Hertl).",
-  "TOR has $21.57M of cap hit not dressed (Merzlikins, Domi, Tanev, Rifai, Wood)."
+  "Toronto backup goaltender Bobrovsky carries a $7.00M cap hit on the bench.",
+  "Toronto has substantial money sidelined on IR, including defenseman Tanev at $4.50M and forward Domi at $3.75M.",
+  "Vegas forward Stone enters the final season of his contract with a $9.50M cap hit.",
+  "Toronto gets top-line minutes from Cowan at an entry-level cap hit of just $0.90M."
  ],
  "sources": [
   {
@@ -792,11 +785,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 12, 2:35 PM ET",
- "lineup_checked": "2026-12-12T14:35-05:00",
+ "generated": "Updated Sat Dec 12, 2:48 PM ET",
+ "lineup_checked": "2026-12-12T14:48-05:00",
  "lineup_checks": [
-  "t360"
+  "t360",
+  "t720"
  ],
- "lineup_changes": [],
- "_ai": true
+ "lineup_changes": [
+  "VGK: Hertl ($8.14M) in; Gatcomb ($0.88M) out"
+ ],
+ "_ai": true,
+ "next_check": {
+  "at": "2026-12-12T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
+ }
 }
