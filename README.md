@@ -11,8 +11,8 @@ A free web page comparing how much salary-cap money each NHL team dresses, game 
 GitHub Actions runs `build.py` every 15 minutes from 9 AM to 3 AM Eastern. Each run:
 
 1. deletes reports more than 12 hours past puck drop,
-2. creates a report for each game about 3 hours before puck drop,
-3. re-checks lineups about 90 and 20 minutes before puck drop, and once more from the NHL's official game roster after puck drop, listing any changes on the report,
+2. creates a report for each game 24 hours before puck drop,
+3. re-checks lineups about 6 hours, 90 minutes and 20 minutes before puck drop, and once more from the NHL's official game roster after puck drop, listing any changes on the report,
 4. rebuilds `docs/index.html`, which GitHub Pages serves.
 
 Runs that change nothing commit nothing.

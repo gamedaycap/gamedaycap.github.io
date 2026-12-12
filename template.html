@@ -109,7 +109,7 @@ html,body{overflow-x:clip}
 <img class="emb" src="logo.webp" alt="" width="1024" height="1024">
 <div><span class="kick">Game Day</span><h1><b>Head to Head</b> <i>Cap Analysis</i></h1><p>Every dollar on the ice tonight, line by line.</p></div>
 </div></header>
-<nav class="pick"><div class="wrap"><label for="game">Game</label><select id="game"></select><small>Games appear 24 hours before puck drop. Each report posts about 3 hours before puck drop, gets lineup checks at 90 and 20 minutes out, and stays until 12 hours after.</small></div></nav>
+<nav class="pick"><div class="wrap"><label for="game">Game</label><select id="game"></select><small>Each game's report posts 24 hours before puck drop, gets lineup checks about 6 hours, 90 minutes and 20 minutes out, and stays up until 12 hours after puck drop.</small></div></nav>
 <section class="empty" id="empty" hidden><h1>No games in the window right now</h1><p>Games show up here 24 hours before puck drop.</p></section>
 <section class="empty" id="pending" hidden></section>
 <div id="report">
@@ -157,10 +157,10 @@ document.getElementById('report').hidden=!r;
 pend.hidden=!!r||(!g&&!live().length);
 if(r){if(cur!==g.id){cur=g.id;render(r)}return}
 cur=null;
-if(!g){document.title='Game Day Head to Head Cap Analysis';pend.innerHTML='<h1>Pick a game</h1><p>Games marked "report ready" open right away. Reports post about 3 hours before puck drop.</p>';return}
+if(!g){document.title='Game Day Head to Head Cap Analysis';pend.innerHTML='<h1>Pick a game</h1><p>Games marked "report ready" open right away. Reports post 24 hours before puck drop.</p>';return}
 document.title=`${g.away_abbr} at ${g.home_abbr} · Game Day Head to Head Cap Analysis`;
-const at=new Date(Date.parse(g.puck_drop)-108e5);
-pend.innerHTML=`<h1>${e(g.away)} at ${e(g.home)}</h1><p class="meta">${e(tf.format(new Date(g.puck_drop)))}${g.venue?' · '+e(g.venue):''}</p><p>${Date.now()<at?`The report posts about 3 hours before puck drop, around ${e(tf.format(at))}. Check back then.`:'The report is being built and should appear within 20 minutes. Reload the page then.'}</p>`;
+const at=new Date(Date.parse(g.puck_drop)-864e5);
+pend.innerHTML=`<h1>${e(g.away)} at ${e(g.home)}</h1><p class="meta">${e(tf.format(new Date(g.puck_drop)))}${g.venue?' · '+e(g.venue):''}</p><p>${Date.now()<at?`The report posts 24 hours before puck drop, around ${e(tf.format(at))}. Check back then.`:'The report is being built and should appear within 20 minutes. Reload the page then.'}</p>`;
 }
 sel.addEventListener('change',()=>{location.hash=sel.value});
 window.addEventListener('hashchange',fill);
