@@ -569,5 +569,24 @@ def main():
     log(f"Built docs/index.html: {len(page_games)} games, {len(reports)} reports")
 
 
+def check_gemini():
+    """Try Gemini on an existing report without saving anything."""
+    if not os.environ.get("GEMINI_API_KEY"):
+        print("Gemini check: no key set (secret GEMINI_API_KEY or FREE_GEMINI_KEY); template text will be used.")
+        return
+    files = sorted(REPORTS.glob("*.json"))
+    if not files:
+        print("Gemini check: no report to test with yet.")
+        return
+    r = json.loads(files[0].read_text())
+    g = {"id": r["id"], "away": r["away"]["name"], "home": r["home"]["name"], "puck_drop": r["puck_drop"]}
+    fallback = template_text({**g, "away_nick": r["away"]["name"].split()[-1], "home_nick": r["home"]["name"].split()[-1]}, r["away"], r["home"])
+    (headline, matchups, notes), used = gemini_text(g, r["away"], r["home"], fallback)
+    print(f"Gemini check ({os.environ.get('GEMINI_MODEL') or 'gemini-2.5-flash'}): " + ("WORKING" if used else "NOT used, see messages above"))
+    print("  headline:", headline)
+    for n in notes:
+        print("  note:", n)
+
+
 if __name__ == "__main__":
-    main()
+    check_gemini() if "--check-gemini" in sys.argv else main()

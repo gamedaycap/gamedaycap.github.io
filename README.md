@@ -21,11 +21,13 @@ Runs that change nothing commit nothing.
 
 1. Create a **public** repository on GitHub and push this folder to it.
 2. **Settings → Pages:** Source "Deploy from a branch", branch `main`, folder `/docs`. Save.
-3. **Settings → Secrets and variables → Actions → New repository secret:** name `GEMINI_API_KEY`, value your key from Google AI Studio. (Optional. Without it the page uses template text.)
+3. **Settings → Secrets and variables → Actions → New repository secret:** name `GEMINI_API_KEY` (or `FREE_GEMINI_KEY`), value your key from Google AI Studio. (Optional. Without it the page uses template text.)
 4. **Actions** tab: enable workflows if asked, open "Update reports", click **Run workflow** once.
 5. Your page: `https://<your-username>.github.io/<repo-name>/`
 
 Optional: a repository variable `GEMINI_MODEL` picks a different Gemini model (default `gemini-2.5-flash`).
+
+Each push (or manual \"Run workflow\") also runs a quick Gemini check and prints whether Gemini is working in the run's log.
 
 ## Run locally
 
