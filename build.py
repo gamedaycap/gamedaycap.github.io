@@ -430,7 +430,7 @@ def gemini_text(g, A, H, fallback):
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                                  data=body, headers={"Content-Type": "application/json", "x-goog-api-key": keyv})
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with urllib.request.urlopen(req, timeout=150) as r:
             res = json.loads(r.read())
         out = json.loads(res["candidates"][0]["content"]["parts"][0]["text"])
     except Exception as err:
