@@ -1,0 +1,40 @@
+name: Update reports
+
+on:
+  schedule:
+    # every 15 minutes from 9 AM to 3 AM Eastern (GitHub runs on UTC and may start a few minutes late)
+    - cron: "*/15 14-23 * * *"
+    - cron: "*/15 0-7 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "docs/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-reports
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build reports and page
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python build.py
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data docs
+          if git diff --cached --quiet; then echo "No changes"; else git commit -m "Update reports" && git push; fi

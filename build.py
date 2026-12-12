@@ -1,0 +1,573 @@
+#!/usr/bin/env python3
+"""Game Day Head to Head Cap Analysis: builds NHL head-to-head cap reports.
+
+No AI is needed for the numbers. Sources:
+  - NHL public feed (api-web.nhle.com): schedule, and who actually dressed once a game starts.
+  - Daily Faceoff team line-combination pages: lines, pairs, goalies, cap hits, contracts.
+  - Daily Faceoff starting-goalies page: starter and whether it is confirmed.
+Optional: Gemini writes the headline, matchup takes and notes (set GEMINI_API_KEY).
+Every dollar figure Gemini writes is checked against the real numbers; if anything
+doesn't match, or Gemini is unavailable, the plain template text is used instead.
+
+Each run:
+  1. deletes reports more than 12 hours past puck drop,
+  2. creates a report for every game within 3 hours of puck drop,
+  3. re-checks lineups about 90 and 20 minutes before puck drop, and once more from
+     the NHL's dressed list after the game starts,
+  4. writes docs/index.html (served by GitHub Pages).
+
+Usage: python3 build.py            (env: GEMINI_API_KEY, GEMINI_MODEL, SITE_URL, NOW for testing)
+Standard library only.
+"""
+import datetime as dt
+import json
+import os
+import pathlib
+import re
+import shutil
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.request
+from zoneinfo import ZoneInfo
+
+ROOT = pathlib.Path(__file__).resolve().parent
+REPORTS = ROOT / "data" / "reports"
+DOCS = ROOT / "docs"
+ET = ZoneInfo("America/New_York")
+UA = "GameDayCapAnalysis/1.0 (personal hobby page; a few requests per game)"
+NOW = dt.datetime.fromisoformat(os.environ["NOW"]) if os.environ.get("NOW") else dt.datetime.now(dt.timezone.utc)
+CREATE_LEAD = dt.timedelta(hours=3)      # report appears this long before puck drop
+KEEP_AFTER = dt.timedelta(hours=12)      # report is deleted this long after puck drop
+SHOW_BEFORE = dt.timedelta(hours=24)     # game appears in the dropdown this long before
+STARTED = {"LIVE", "CRIT", "OFF", "FINAL"}
+
+log = lambda *a: print(*a, file=sys.stderr)
+
+
+# ---------------------------------------------------------------- fetching
+_cache = {}
+_last_dfo = [0.0]
+
+
+def fetch(url, as_json=True):
+    if url in _cache:
+        return _cache[url]
+    if "dailyfaceoff.com" in url:  # be gentle with Daily Faceoff
+        wait = 1.5 - (time.time() - _last_dfo[0])
+        if wait > 0:
+            time.sleep(wait)
+        _last_dfo[0] = time.time()
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json" if as_json else "text/html"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                body = r.read().decode("utf-8", "replace")
+            val = json.loads(body) if as_json else body
+            _cache[url] = val
+            return val
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as err:
+            if attempt == 2:
+                raise RuntimeError(f"{url}: {err}") from err
+            time.sleep(3 * (attempt + 1))
+
+
+def next_data(url):
+    html = fetch(url, as_json=False)
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    if not m:
+        raise RuntimeError(f"{url}: page layout changed (no __NEXT_DATA__)")
+    return json.loads(m.group(1))["props"]["pageProps"]
+
+
+def plain(s):
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", plain(name).lower().replace(".", "").replace("'", "")).strip("-")
+
+
+def key(first_initial, last):
+    return (first_initial[:1] + re.sub(r"[^a-z]", "", plain(last).lower())).lower()
+
+
+def dfo_key(full):
+    parts = full.split()
+    return key(parts[0], "".join(parts[1:]))
+
+
+def nhl_key(abbrev_name):  # "J. Slafkovský" / "L. Del Bel Belluz"
+    first, _, last = abbrev_name.partition(" ")
+    return key(first, last)
+
+
+# ---------------------------------------------------------------- schedule
+def schedule():
+    start = (NOW.astimezone(ET) - dt.timedelta(days=1)).date().isoformat()
+    data = fetch(f"https://api-web.nhle.com/v1/schedule/{start}")
+    games = []
+    for day in data.get("gameWeek", []):
+        for g in day.get("games", []):
+            if g.get("gameType") not in (2, 3):  # regular season, playoffs
+                continue
+            drop = dt.datetime.fromisoformat(g["startTimeUTC"].replace("Z", "+00:00"))
+            if not (NOW - KEEP_AFTER <= drop <= NOW + SHOW_BEFORE):
+                continue
+            a, h = g["awayTeam"], g["homeTeam"]
+            team = lambda t: (t["placeName"]["default"] + " " + t["commonName"]["default"])
+            d = drop.astimezone(ET)
+            games.append({
+                "id": f"{d.date().isoformat()}-{a['abbrev'].lower()}-at-{h['abbrev'].lower()}",
+                "nhl_id": g["id"], "state": g.get("gameState", "FUT"),
+                "date": d.date().isoformat(), "puck_drop": d.isoformat(),
+                "away": team(a), "home": team(h), "away_abbr": a["abbrev"], "home_abbr": h["abbrev"],
+                "away_nick": a["commonName"]["default"], "home_nick": h["commonName"]["default"],
+                "venue": g.get("venue", {}).get("default", ""),
+            })
+    return sorted(games, key=lambda g: g["puck_drop"])
+
+
+# ---------------------------------------------------------------- one team
+def dark_enough(hex_color):
+    try:
+        r, g, b = (int(hex_color.lstrip("#")[i:i + 2], 16) / 255 for i in (0, 2, 4))
+    except ValueError:
+        return "#333333"
+    lum = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    if lum <= 0.45:
+        return hex_color
+    f = 0.45 / lum
+    return "#%02x%02x%02x" % tuple(int(c * f * 255) for c in (r, g, b))
+
+
+def team_block(name, abbr, goalie_info, dressed_keys):
+    """Build one team's half of the report. dressed_keys: set of NHL keys once the game started, else None."""
+    url = f"https://www.dailyfaceoff.com/teams/{slug(name)}/line-combinations"
+    pp = next_data(url)
+    combo, cap = pp["combinations"], pp.get("capSummary") or {}
+    season = (cap.get("currentSeason") or {})
+    season_end = season.get("year")
+    players = combo["players"]
+    lasts = {}
+    roster_names = []
+    try:  # full NHL roster: used to tell same-name players apart and to find scratches
+        ros = fetch(f"https://api-web.nhle.com/v1/roster/{abbr}/current")
+        roster_names = [rp["firstName"]["default"] + " " + rp["lastName"]["default"]
+                        for grp in ("forwards", "defensemen", "goalies") for rp in ros.get(grp, [])]
+    except Exception as err:
+        log("roster:", err)
+    for full in [p["name"] for p in players] + roster_names:
+        lasts.setdefault(plain(full.split()[-1]), set()).add(dfo_key(full))
+    def short(full):
+        last = " ".join(full.split()[1:]) or full
+        return (full[0] + ". " + last) if len(lasts.get(plain(full.split()[-1]), ())) > 1 else last
+    def player(p, note=None):
+        c = p.get("cap") or {}
+        hit = c.get("capHit")
+        yrs = None
+        exp, kind = c.get("contractExpiryYear"), c.get("contractExpiresAs")
+        if season_end and exp and exp >= season_end:
+            left = exp - season_end + 1
+            yrs = f"{left} yr{'s' if left > 1 else ''}" + (f", {kind}" if kind else "")
+        d = {"n": short(p["name"]), "full": p["name"], "cap": round(hit / 1e6, 3) if hit else None, "yrs": yrs,
+             "exp_this_season": bool(exp and season_end and exp == season_end), "kind": kind,
+             "key": dfo_key(p["name"])}
+        if note:
+            d["note"] = note
+        return d
+
+    ev = [p for p in players if p.get("categoryIdentifier") == "ev"]
+    out = [p for p in players if p.get("categoryIdentifier") == "ir" or p.get("injuryStatus")]
+    groups = {}
+    for p in ev:
+        groups.setdefault(p["groupIdentifier"], []).append(p)
+    lines, injuries, extra = [], [], []
+    for gid, label in [("f1", "L1"), ("f2", "L2"), ("f3", "L3"), ("f4", "L4"), ("d1", "D1"), ("d2", "D2"), ("d3", "D3")]:
+        ps = []
+        for p in groups.get(gid, []):
+            pl = player(p, "game-time decision" if p.get("gameTimeDecision") else None)
+            if dressed_keys is not None and pl["key"] not in dressed_keys:
+                injuries.append({"n": pl["n"], "status": "Not dressed", "cap": pl["cap"]})
+                continue
+            ps.append(pl)
+        if ps:
+            lines.append({"label": label, "players": ps})
+
+    # goalies: starter first
+    gs = [player(p) for p in groups.get("g", [])]
+    starter_name, status = goalie_info or (None, None)
+    if starter_name:
+        sk = dfo_key(starter_name)
+        gs.sort(key=lambda g: g["key"] != sk)
+        if gs and gs[0]["key"] == sk:
+            gs[0]["note"] = {"Confirmed": "confirmed starter", "Likely": "likely starter"}.get(status, "projected starter")
+    elif gs:
+        gs[0]["note"] = "listed first, starter not announced"
+    for g in gs[1:]:
+        g["note"] = "backup"
+    if dressed_keys is not None:
+        for g in [g for g in gs if g["key"] not in dressed_keys]:
+            gs.remove(g)
+            injuries.append({"n": g["n"], "status": "Not dressed", "cap": g["cap"]})
+    if gs:
+        lines.append({"label": "G", "players": gs})
+
+    # dressed players Daily Faceoff didn't list
+    if dressed_keys is not None:
+        listed = {p["key"] for ln in lines for p in ln["players"]}
+        by_key = {dfo_key(p["name"]): p for p in players}
+        for k, disp in sorted(dressed_keys.items()):
+            if k in listed:
+                continue
+            p = by_key.get(k)
+            extra.append(player(p, "dressed, not in projected lines") if p else
+                         {"n": disp, "full": disp, "cap": None, "yrs": None, "key": k, "note": "dressed; cap hit not found"})
+        if extra:
+            lines.insert(len([l for l in lines if l["label"].startswith("L")]), {"label": "Extra", "players": extra})
+
+    if dressed_keys is not None:  # whoever is on the NHL roster but didn't dress
+        by_key = {dfo_key(p["name"]): p for p in players}
+        listed_out = {i["n"] for i in injuries} | {player(p)["n"] for p in out}
+        for full in roster_names:
+            k = dfo_key(full)
+            if k in dressed_keys or any(dfo_key(o["name"]) == k for o in out):
+                continue
+            pl = player(by_key[k]) if k in by_key else {"n": short(full), "cap": None}
+            if pl["n"] not in listed_out:
+                injuries.append({"n": pl["n"], "status": "Scratched or injured", "cap": pl["cap"]})
+    for p in out:
+        if dressed_keys is not None and dfo_key(p["name"]) in dressed_keys:
+            continue
+        st = {"ir": "IR", "ltir": "LTIR", "dtd": "Day-to-day", "out": "Out"}.get((p.get("injuryStatus") or "").lower(), (p.get("injuryStatus") or "Out").upper())
+        pl = player(p)
+        if not any(i["n"] == pl["n"] for i in injuries):
+            injuries.append({"n": pl["n"], "status": st, "cap": pl["cap"]})
+
+    for ln in lines:
+        ln["total"] = round(sum(p["cap"] or 0 for p in ln["players"]), 2)
+    fwd = round(sum(l["total"] for l in lines if l["label"][0] in "LE"), 2)
+    dfn = round(sum(l["total"] for l in lines if l["label"][0] == "D"), 2)
+    gol = round(sum(l["total"] for l in lines if l["label"] == "G"), 2)
+    skaters = sum(len(l["players"]) for l in lines if l["label"] != "G") or 1
+    dressed = [p for l in lines for p in l["players"]]
+    top = max(dressed, key=lambda p: p["cap"] or 0) if dressed else None
+    upd = combo.get("updatedAt", "")
+    try:
+        upd_txt = dt.datetime.fromisoformat(upd.replace("Z", "+00:00")).astimezone(ET).strftime("%b %-d, %-I:%M %p ET")
+    except ValueError:
+        upd_txt = upd
+    m = lambda v: round(v / 1e6, 2) if isinstance(v, (int, float)) else None
+    return {
+        "name": name, "abbr": abbr, "color": dark_enough(combo.get("teamPrimaryColor") or "#333333"),
+        "cap_total": m(season.get("projectedCapHit")), "cap_space": m(season.get("currentCapSpace")),
+        "ltir": "n/a", "roster": f"{season.get('activePlayers', '?')}/{season.get('rosterLimit', 23)} active",
+        "cap_source": "Daily Faceoff (PuckPedia data)",
+        "dressed_total": round(fwd + dfn + gol, 2), "fwd": fwd, "def": dfn, "goalies": gol,
+        "avg_skater": round((fwd + dfn) / skaters, 2),
+        "top_paid": f"{top['n']} ${top['cap']:.2f}M" if top and top["cap"] else "unconfirmed",
+        "lineup_status": "Confirmed (NHL game roster)" if dressed_keys is not None else "Projected",
+        "lineup_source": "NHL.com game roster + Daily Faceoff" if dressed_keys is not None else
+                         f"Daily Faceoff, updated {upd_txt}" + (f" (via {combo['sourceName']})" if combo.get("sourceName") else ""),
+        "lines": lines, "injuries": injuries,
+        "_src": url, "_starter": gs[0]["n"] if gs else None, "_starter_status": status,
+        "_dressed": {p["key"]: (p["n"], p["cap"]) for p in dressed},
+    }
+
+
+def goalie_lookup(date, team_slug_name):
+    try:
+        data = next_data(f"https://www.dailyfaceoff.com/starting-goalies/{date}")["data"]
+    except Exception as err:  # goalie page is a nice-to-have
+        log("goalies:", err)
+        return None
+    s = slug(team_slug_name)
+    for g in data:
+        for side in ("home", "away"):
+            if g.get(f"{side}TeamSlug") == s:
+                return g.get(f"{side}GoalieName"), g.get(f"{side}NewsStrengthName")
+    return None
+
+
+def dressed_from_boxscore(nhl_id, side):
+    b = fetch(f"https://api-web.nhle.com/v1/gamecenter/{nhl_id}/boxscore")
+    t = (b.get("playerByGameStats") or {}).get(f"{side}Team")
+    if not t:
+        return None
+    ps = t.get("forwards", []) + t.get("defense", []) + t.get("goalies", [])
+    return {nhl_key(p["name"]["default"]): p["name"]["default"] for p in ps} or None
+
+
+# ---------------------------------------------------------------- words
+M = lambda v: "unconfirmed" if v is None else f"${v:.2f}M"
+
+
+def goalie_take(ga, gh):
+    if not (ga and gh):
+        return "Starters not known yet."
+    a, h = ga[0], gh[0]
+    d = round((a["cap"] or 0) - (h["cap"] or 0), 2)
+    who = f"{a['n']} ({M(a['cap'])}, {a.get('note', 'starter')}) vs {h['n']} ({M(h['cap'])}, {h.get('note', 'starter')})"
+    if abs(d) < 0.5:
+        return who + ": a wash in dollars, so it comes down to who's hotter."
+    return who + f": {(a if d > 0 else h)['n']} costs {M(abs(d))} more in the crease."
+
+
+def template_text(g, A, H):
+    na, nh = g["away_nick"], g["home_nick"]
+    when = "tonight" if dt.datetime.fromisoformat(g["puck_drop"]).hour >= 17 else "today"
+    gap = round(A["dressed_total"] - H["dressed_total"], 2)
+    headline = (f"{na if gap > 0 else nh} dress {M(abs(gap))} more than the {nh if gap > 0 else na} {when}"
+                if abs(gap) >= 0.01 else f"{na} and {nh} dress the same money {when}")
+    unit = lambda t, lab: next((l for l in t["lines"] if l["label"] == lab), {"total": 0, "players": []})
+    def take(lab, what):
+        a, h = unit(A, lab)["total"], unit(H, lab)["total"]
+        d = round(a - h, 2)
+        if abs(d) < 0.5:
+            return f"Within {M(abs(d))} of each other: an even {what} in dollars."
+        rich, poor = (na, nh) if d > 0 else (nh, na)
+        return f"{rich}' {what} costs {M(abs(d))} more; {poor} need theirs to outplay the price tag."
+    ga, gh = unit(A, "G")["players"][:1], unit(H, "G")["players"][:1]
+    gcap = lambda gs: gs[0]["cap"] if gs else None
+    matchups = [
+        {"label": "Top line vs top line", "away": unit(A, "L1")["total"], "home": unit(H, "L1")["total"], "take": take("L1", "top line")},
+        {"label": "Top pair vs top pair", "away": unit(A, "D1")["total"], "home": unit(H, "D1")["total"], "take": take("D1", "top pair")},
+        {"label": "Goalie vs goalie", "away": gcap(ga), "home": gcap(gh),
+         "take": goalie_take(ga, gh)},
+    ]
+    everyone = [(t, p) for t in (A, H) for l in t["lines"] for p in l["players"] if p["cap"]]
+    notes = []
+    if everyone:
+        t, p = max(everyone, key=lambda x: x[1]["cap"])
+        notes.append(f"Biggest cap hit in the game: {p['n']} ({t['abbr']}) at {M(p['cap'])}.")
+        top6 = [(t, p) for t in (A, H) for l in t["lines"] if l["label"] in ("L1", "L2", "D1") for p in l["players"] if p["cap"]]
+        if top6:
+            t, p = min(top6, key=lambda x: x[1]["cap"])
+            notes.append(f"Bargain in a top spot: {p['n']} ({t['abbr']}) plays {next(l['label'] for l in t['lines'] if p in l['players'])} for {M(p['cap'])}.")
+        exp = [f"{p['n']} ({t['abbr']}, {M(p['cap'])}, {p['kind']})" for t, p in everyone if p.get("exp_this_season")]
+        if exp:
+            notes.append("Contracts ending this season: " + ", ".join(exp[:5]) + ".")
+    for t in (A, H):
+        hurt = round(sum(i["cap"] or 0 for i in t["injuries"]), 2)
+        if hurt >= 1:
+            notes.append(f"{t['abbr']} has {M(hurt)} of cap hit not dressed ({', '.join(i['n'] for i in t['injuries'][:5])}).")
+    for t in (A, H):
+        gs = unit(t, "G")["players"]
+        if len(gs) > 1 and (gs[1]["cap"] or 0) >= 3:
+            notes.append(f"{gs[1]['n']} is a {M(gs[1]['cap'])} backup for {t['abbr']}.")
+    return headline, matchups, notes[:5]
+
+
+def allowed_amounts(A, H):
+    vals = set()
+    for t in (A, H):
+        for k in ("cap_total", "cap_space", "dressed_total", "fwd", "def", "goalies", "avg_skater"):
+            if isinstance(t.get(k), (int, float)):
+                vals.add(round(t[k], 2))
+        for l in t["lines"]:
+            vals.add(round(l["total"], 2))
+            vals.update(round(p["cap"], 2) for p in l["players"] if p["cap"])
+        vals.update(round(i["cap"], 2) for i in t["injuries"] if i["cap"])
+        vals.add(round(sum(i["cap"] or 0 for i in t["injuries"]), 2))
+    base = list(vals)
+    vals.update(round(abs(a - b), 2) for a in base for b in base)
+    return {f"{v:.2f}" for v in vals} | {f"{v:.1f}" for v in vals}
+
+
+def gemini_text(g, A, H, fallback):
+    keyv = os.environ.get("GEMINI_API_KEY")
+    if not keyv:
+        return fallback, False
+    model = os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash"
+    slim = lambda t: {k: t[k] for k in ("name", "abbr", "cap_total", "dressed_total", "fwd", "def", "goalies", "avg_skater", "top_paid", "lineup_status")} | {
+        "lines": [{"label": l["label"], "total": l["total"], "players": [{"name": p["n"], "cap_m": p["cap"], "contract": p["yrs"], "note": p.get("note")} for p in l["players"]]} for l in t["lines"]],
+        "not_dressed": t["injuries"]}
+    facts = {"game": f"{g['away']} at {g['home']}", "puck_drop_et": g["puck_drop"], "away": slim(A), "home": slim(H)}
+    prompt = ("You write punchy, plain-English copy for a hockey fan page comparing how much salary-cap money each team dresses. "
+              "Use ONLY the facts in this JSON; do not invent players, injuries, stats or records. Dollar amounts must be written like $4.20M "
+              "and must be values from the facts (or exact differences of two of them). Return JSON: "
+              '{"headline": one sentence under 90 characters stating who dresses more money and by how much, '
+              '"takes": [three one-sentence takes: top line vs top line, top pair vs top pair, goalie vs goalie], '
+              '"notes": [3 to 5 short value notes: bargains, overpays, expiring contracts, money sitting out]}.\n\nFACTS:\n' + json.dumps(facts))
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                       "generationConfig": {"responseMimeType": "application/json", "temperature": 0.6}}).encode()
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                 data=body, headers={"Content-Type": "application/json", "x-goog-api-key": keyv})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            res = json.loads(r.read())
+        out = json.loads(res["candidates"][0]["content"]["parts"][0]["text"])
+    except Exception as err:
+        log(f"Gemini unavailable for {g['id']}: {err}")
+        return fallback, False
+    ok_amounts = allowed_amounts(A, H)
+    def clean(s, limit):
+        if not isinstance(s, str) or not s.strip() or len(s) > limit:
+            return None
+        for amt in re.findall(r"\$(\d+(?:\.\d+)?)\s*M", s):
+            if amt not in ok_amounts:
+                log(f"Gemini amount ${amt}M not in facts; using template text")
+                return None
+        return s.strip()
+    headline, matchups, notes = fallback
+    used = False
+    h = clean(out.get("headline"), 120)
+    if h:
+        headline, used = h, True
+    takes = out.get("takes") or []
+    if len(takes) == 3 and all(clean(t, 260) for t in takes):
+        matchups = [dict(m, take=clean(t, 260)) for m, t in zip(matchups, takes)]
+        used = True
+    ns = [clean(n, 260) for n in (out.get("notes") or [])]
+    if 3 <= len(ns) <= 5 and all(ns):
+        notes, used = ns, True
+    return (headline, matchups, notes), used
+
+
+# ---------------------------------------------------------------- one report
+def build_report(g, prev):
+    started = g["state"] in STARTED
+    teams = {}
+    for side in ("away", "home"):
+        dk = dressed_from_boxscore(g["nhl_id"], side) if started else None
+        teams[side] = team_block(g[side], g[f"{side}_abbr"], goalie_lookup(g["date"], g[side]), dk)
+    A, H = teams["away"], teams["home"]
+
+    # what changed since the last version
+    changes = list((prev or {}).get("lineup_changes", []))
+    if prev:
+        for t, old in ((A, prev["away"]), (H, prev["home"])):
+            was, now = old.get("_dressed", {}), t["_dressed"]
+            ins = [f"{now[k][0]} ({M(now[k][1])})" for k in now if k not in was]
+            outs = [f"{was[k][0]} ({M(was[k][1])})" for k in was if k not in now]
+            if ins or outs:
+                changes.append(f"{t['abbr']}: " + "; ".join(([", ".join(ins) + " in"] if ins else []) + ([", ".join(outs) + " out"] if outs else [])))
+            if t["_starter"] and t["_starter"] != old.get("_starter"):
+                changes.append(f"{t['abbr']}: {t['_starter']} now in net (was {old.get('_starter') or 'not announced'})")
+            elif t["_starter_status"] == "Confirmed" and old.get("_starter_status") != "Confirmed":
+                changes.append(f"{t['abbr']}: {t['_starter']} confirmed as starter")
+        changes = list(dict.fromkeys(changes))
+
+    fallback = template_text(g, A, H)
+    changed = not prev or len(changes) != len(prev.get("lineup_changes", []))
+    if changed:
+        (headline, matchups, notes), ai = gemini_text(g, A, H, fallback)
+    else:  # nothing moved: keep the earlier wording (saves Gemini quota)
+        headline, matchups, notes, ai = prev["headline"], prev["matchups"], prev["notes"], prev.get("_ai", False)
+        if abs(sum(m["away"] or 0 for m in matchups) - sum(m["away"] or 0 for m in fallback[1])) > 0.01:
+            headline, matchups, notes, ai = (*fallback, False)
+
+    unit = lambda t, lab: next((l for l in t["lines"] if l["label"] == lab), {"total": 0, "players": []})
+    l1a, l1h = unit(A, "L1")["total"], unit(H, "L1")["total"]
+    hurt = lambda t: round(sum(i["cap"] or 0 for i in t["injuries"]), 2)
+    drop = dt.datetime.fromisoformat(g["puck_drop"])
+    status = ("Lineups are the NHL's official game rosters." if started else
+              "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 90 and 20 minutes before the game.")
+    return {
+        "id": g["id"], "puck_drop": g["puck_drop"], "nhl_id": g["nhl_id"],
+        "headline": headline, "date": drop.strftime("%a, %b %-d, %Y"), "time": drop.strftime("%-I:%M %p ET"), "venue": g["venue"],
+        "status_note": status + " Cap figures come from Daily Faceoff (PuckPedia data).",
+        "figures": [
+            {"label": "Top-line gap", "value": M(abs(round(l1a - l1h, 2))), "sub": f"{A['abbr']} {M(l1a)} vs {H['abbr']} {M(l1h)}"},
+            {"label": "In net", "value": f"{M(unit(A, 'G')['players'][0]['cap'] if unit(A, 'G')['players'] else None)} vs {M(unit(H, 'G')['players'][0]['cap'] if unit(H, 'G')['players'] else None)}",
+             "sub": f"{A['_starter'] or '?'} vs {H['_starter'] or '?'}"},
+            {"label": f"Not dressed, {A['abbr']}", "value": M(hurt(A)), "sub": ", ".join(i["n"] for i in A["injuries"][:4]) or "Nobody listed"},
+            {"label": f"Not dressed, {H['abbr']}", "value": M(hurt(H)), "sub": ", ".join(i["n"] for i in H["injuries"][:4]) or "Nobody listed"},
+        ],
+        "away": A, "home": H, "matchups": matchups, "notes": notes,
+        "sources": [{"label": f"Daily Faceoff: {A['name']} lines", "url": A["_src"]},
+                    {"label": f"Daily Faceoff: {H['name']} lines", "url": H["_src"]},
+                    {"label": "Daily Faceoff: starting goalies", "url": f"https://www.dailyfaceoff.com/starting-goalies/{g['date']}"},
+                    {"label": "NHL.com game center", "url": f"https://www.nhl.com/gamecenter/{g['nhl_id']}"}],
+        "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. "
+                   + ("Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data." if ai else
+                      "Headline and notes are generated from the numbers."),
+        "generated": "Updated " + NOW.astimezone(ET).strftime("%a %b %-d, %-I:%M %p ET"),
+        "lineup_checked": NOW.astimezone(ET).isoformat(timespec="minutes"),
+        "lineup_checks": list((prev or {}).get("lineup_checks", [])),
+        "lineup_changes": changes, "_ai": ai,
+    }
+
+
+# ---------------------------------------------------------------- main
+def due_check(g, rep):
+    mins = (dt.datetime.fromisoformat(g["puck_drop"]) - NOW).total_seconds() / 60
+    done = set(rep.get("lineup_checks", [])) if rep else set()
+    if g["state"] in STARTED:
+        return None if "roster" in done else "roster"
+    if mins <= 30 and "t20" not in done:
+        return "t20"
+    if mins <= 100 and "t90" not in done:
+        return "t90"
+    return None
+
+
+def main():
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    DOCS.mkdir(parents=True, exist_ok=True)
+    # 1. clean up
+    for f in REPORTS.glob("*.json"):
+        r = json.loads(f.read_text())
+        if dt.datetime.fromisoformat(r["puck_drop"]) + KEEP_AFTER < NOW:
+            f.unlink()
+            log("deleted", f.name)
+    # 2-3. create / re-check
+    games = schedule()
+    for g in games:
+        f = REPORTS / f"{g['id']}.json"
+        prev = json.loads(f.read_text()) if f.exists() else None
+        drop = dt.datetime.fromisoformat(g["puck_drop"])
+        if prev is None and not (drop - CREATE_LEAD <= NOW <= drop + KEEP_AFTER):
+            continue
+        check = due_check(g, prev) if prev else "new"
+        if not check:
+            continue
+        try:
+            rep = build_report(g, prev)
+        except Exception as err:
+            log(f"{g['id']}: {err}")
+            if prev and check != "new":
+                prev["lineup_checks"] = sorted(set(prev.get("lineup_checks", [])) | {check})
+                f.write_text(json.dumps(prev, indent=1))
+            continue
+        done = set(rep["lineup_checks"]) | ({check} if check != "new" else set())
+        mins = (drop - NOW).total_seconds() / 60
+        if check in ("new", "roster") or mins <= 30:
+            done |= {"t90"} if mins <= 100 else set()
+        if g["state"] in STARTED:
+            done |= {"t90", "t20", "roster"}
+        elif mins <= 30:
+            done |= {"t20"}
+        rep["lineup_checks"] = sorted(done)
+        f.write_text(json.dumps(rep, indent=1))
+        log(f"{g['id']}: {check} -> {rep['headline']}" + (f" | changes: {len(rep['lineup_changes'])}" if rep["lineup_changes"] else ""))
+    # 4. page
+    reports = {}
+    for f in sorted(REPORTS.glob("*.json")):
+        r = json.loads(f.read_text())
+        for side in ("away", "home"):
+            r[side] = {k: v for k, v in r[side].items() if not k.startswith("_")}
+            for l in r[side]["lines"]:
+                l["players"] = [{k: v for k, v in p.items() if k in ("n", "cap", "yrs", "note")} for p in l["players"]]
+        reports[r["id"]] = {k: v for k, v in r.items() if not k.startswith("_")}
+    page_games = [{k: g[k] for k in ("id", "date", "puck_drop", "away", "home", "away_abbr", "home_abbr", "venue")} for g in games]
+    for rid, r in reports.items():
+        if not any(x["id"] == rid for x in page_games):
+            page_games.append({"id": rid, "date": r["puck_drop"][:10], "puck_drop": r["puck_drop"], "away": r["away"]["name"],
+                               "home": r["home"]["name"], "away_abbr": r["away"]["abbr"], "home_abbr": r["home"]["abbr"], "venue": r["venue"]})
+    data = {"games": sorted(page_games, key=lambda g: g["puck_drop"]), "reports": reports}
+    site = os.environ.get("SITE_URL", "").rstrip("/") + "/"
+    html = ((ROOT / "template.html").read_text()
+            .replace("__SITE_URL__", site if site != "/" else "")
+            .replace("__DATA__", json.dumps(data).replace("</", "<\\/")))
+    (DOCS / "index.html").write_text(html)
+    for asset in ("logo.webp", "og.png"):
+        if (ROOT / "assets" / asset).exists():
+            shutil.copyfile(ROOT / "assets" / asset, DOCS / asset)
+    (DOCS / ".nojekyll").write_text("")
+    log(f"Built docs/index.html: {len(page_games)} games, {len(reports)} reports")
+
+
+if __name__ == "__main__":
+    main()

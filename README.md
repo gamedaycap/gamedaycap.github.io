@@ -1,0 +1,41 @@
+# Game Day Head to Head Cap Analysis
+
+A free web page comparing how much salary-cap money each NHL team dresses, game by game.
+
+- **Schedule and dressed lineups:** the NHL's public feed (`api-web.nhle.com`).
+- **Lines, pairs, goalies, cap hits, contracts:** Daily Faceoff team and starting-goalie pages (cap data from PuckPedia). Two to three page loads per game.
+- **Headline and notes:** written by Gemini when a `GEMINI_API_KEY` secret is set, otherwise from templates. Every dollar figure Gemini writes is checked against the data before it's used.
+
+## How it runs
+
+GitHub Actions runs `build.py` every 15 minutes from 9 AM to 3 AM Eastern. Each run:
+
+1. deletes reports more than 12 hours past puck drop,
+2. creates a report for each game about 3 hours before puck drop,
+3. re-checks lineups about 90 and 20 minutes before puck drop, and once more from the NHL's official game roster after puck drop, listing any changes on the report,
+4. rebuilds `docs/index.html`, which GitHub Pages serves.
+
+Runs that change nothing commit nothing.
+
+## Setup (one time)
+
+1. Create a **public** repository on GitHub and push this folder to it.
+2. **Settings → Pages:** Source "Deploy from a branch", branch `main`, folder `/docs`. Save.
+3. **Settings → Secrets and variables → Actions → New repository secret:** name `GEMINI_API_KEY`, value your key from Google AI Studio. (Optional. Without it the page uses template text.)
+4. **Actions** tab: enable workflows if asked, open "Update reports", click **Run workflow** once.
+5. Your page: `https://<your-username>.github.io/<repo-name>/`
+
+Optional: a repository variable `GEMINI_MODEL` picks a different Gemini model (default `gemini-2.5-flash`).
+
+## Run locally
+
+```bash
+python3 build.py
+```
+
+Then open `docs/index.html`. Set `GEMINI_API_KEY` in your shell to test the Gemini text.
+
+## Notes
+
+- GitHub pauses scheduled workflows after 60 days with no repository activity (for example in the off-season). Re-enable it from the Actions tab.
+- If Daily Faceoff changes its page layout, `build.py` logs an error for that game instead of guessing; the fix is in `team_block()`.

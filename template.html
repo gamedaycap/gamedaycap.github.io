@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Day Head to Head Cap Analysis</title>
+<meta property="og:title" content="Game Day Head to Head Cap Analysis">
+<meta property="og:description" content="Every NHL game, dollar for dollar: cap hits, lines and goalies head to head.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="__SITE_URL__">
+<meta property="og:image" content="__SITE_URL__og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.webp">
+<meta name="description" content="Every NHL game, dollar for dollar: cap hits, lines and goalies head to head.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f8fb,#0c1420);--ice:light-dark(#ffffff,#121d2c);--ink:light-dark(#0f1b2b,#e8eef5);--mute:light-dark(#566577,#9aabbd);--line:light-dark(#dbe4ec,#24344a);--red:#2e8b57;--blue:#3f64b5}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5.5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:14px}
+h3{font-size:22px}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--ice);border-bottom:6px solid var(--red);position:relative;overflow:hidden}
+header .rink{position:absolute;inset:0;pointer-events:none;opacity:.14}
+header .wrap{position:relative}
+.meta{color:var(--mute);margin:10px 0 0}
+.note{background:light-dark(#fff4d6,#3a2f10);border-left:4px solid #e0a800;padding:10px 14px;margin-top:16px;font-size:15px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,3vw,40px);margin-top:28px}
+.team .big{font-size:clamp(44px,8vw,88px)}
+.team .lbl{color:var(--mute);font-size:14px}
+.team.home{text-align:end}
+.tag{display:inline-block;padding:2px 10px;border-radius:4px;color:#fff;font-weight:600;font-size:14px}
+.bar{display:flex;height:42px;border-radius:6px;overflow:hidden;margin-top:18px;border:1px solid var(--line)}
+.bar div{display:flex;align-items:center;padding:0 12px;color:#fff;font-weight:600;font-size:14px;white-space:nowrap}
+.bar div:last-child{justify-content:flex-end}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.fig{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px}
+.fig .big{font-size:30px}
+.fig small{color:var(--mute);display:block;font-size:13px}
+table{width:100%;border-collapse:collapse;background:var(--ice)}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.cmp{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 9em minmax(0,1fr);align-items:center;gap:10px}
+.row .l{display:flex;justify-content:flex-end}
+.row b{display:block;height:24px;border-radius:4px}
+.row span{font-size:14px;color:var(--mute);text-align:center}
+.row .v{font-variant-numeric:tabular-nums;font-weight:600;font-size:14px}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:24px}
+.ln{background:var(--ice);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ln h3{padding:12px 14px;color:#fff}
+.ln .src{padding:8px 14px;color:var(--mute);font-size:14px}
+.ln td:first-child{font-weight:600;width:3.2em}
+.pl{display:block}
+.pl em{color:var(--mute);font-style:normal;font-size:14px}
+.mu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--ice);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card .vs{display:flex;justify-content:space-between;gap:8px;font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700;margin:6px 0}
+ul{padding-inline-start:20px;margin:0}
+li{margin-bottom:6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+footer{color:var(--mute);font-size:14px}
+.pick{background:#0f1b2b;color:#fff;padding:10px max(5vw,16px);position:sticky;top:0;z-index:5}
+.pick .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.pick label{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:20px}
+.pick select{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:0 12px;border-radius:6px;border:0;flex:1 1 260px;max-width:460px;background:#fff;color:#0f1b2b}
+.pick select:focus-visible{outline:3px solid #4cc27a;outline-offset:2px}
+.pick small{color:#b8c6d6;font-size:13px}
+.empty{padding:60px max(5vw,16px);text-align:center}
+.empty h1{margin-bottom:10px}
+.empty button{font:600 16px Inter,sans-serif;min-height:44px;padding:0 22px;border:0;border-radius:6px;background:var(--red);color:#fff;cursor:pointer}
+.empty button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+footer li{overflow-wrap:anywhere}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}.row{grid-template-columns:minmax(0,1fr) 6.5em minmax(0,1fr)}}
+
+
+.hero{background:radial-gradient(ellipse at 12% 50%,rgba(46,139,87,.35),transparent 55%),radial-gradient(ellipse at 90% 40%,rgba(63,100,181,.35),transparent 55%),linear-gradient(180deg,#07101f 0,#0b1830 100%);color:#fff;border-bottom:4px solid #2e8b57;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:#3f64b5;bottom:6px}
+.hero .in{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:clamp(14px,3vw,28px);padding:clamp(14px,2.5vw,22px) max(4vw,16px)}
+.hero .emb{flex:0 0 auto;width:clamp(118px,22vw,204px);height:auto;margin-block:-6px;filter:drop-shadow(0 6px 16px rgba(0,0,0,.6))}
+.hero .kick{display:inline-flex;align-items:center;gap:8px;font:700 clamp(12px,1.6vw,14px)/1 Inter,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#c9d6ea}
+.hero .kick::before{content:"";width:22px;height:3px;background:linear-gradient(90deg,#2e8b57 50%,#3f64b5 50%)}
+.hero h1{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(24px,4.6vw,44px);line-height:1;margin:6px 0 0}
+.hero h1 b{color:#4cc27a;font-weight:700}.hero h1 i{font-style:normal;color:#8fb0f0}
+.hero p{margin:6px 0 0;color:#b8c6d6;font-size:clamp(13px,1.7vw,15px)}
+
+html,body{overflow-x:clip}
+#cap td.n{white-space:normal}
+@media(max-width:600px){.stack td.n{white-space:normal;overflow-wrap:anywhere}.pick{padding-block:8px}.pick small{display:none}.pick label{font-size:17px}}
+
+.chg{border:1px solid var(--line);border-left:4px solid var(--blue);background:var(--ice);padding:10px 14px;margin-top:12px;font-size:15px;border-radius:0 6px 6px 0}
+.chg-h{margin:0;font-weight:600;display:flex;align-items:center;gap:8px}
+.chg .dot{width:9px;height:9px;border-radius:50%;background:var(--red);flex:none}
+.chg ul{margin:6px 0 0;padding-inline-start:20px}.chg li{margin:2px 0}.chg-none{margin:4px 0 0;color:var(--mute)}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="hero" aria-label="Game Day Head to Head Cap Analysis"><div class="in">
+<img class="emb" src="logo.webp" alt="" width="1024" height="1024">
+<div><span class="kick">Game Day</span><h1><b>Head to Head</b> <i>Cap Analysis</i></h1><p>Every dollar on the ice tonight, line by line.</p></div>
+</div></header>
+<nav class="pick"><div class="wrap"><label for="game">Game</label><select id="game"></select><small>Games appear 24 hours before puck drop. Each report posts about 3 hours before puck drop, gets lineup checks at 90 and 20 minutes out, and stays until 12 hours after.</small></div></nav>
+<section class="empty" id="empty" hidden><h1>No games in the window right now</h1><p>Games show up here 24 hours before puck drop.</p></section>
+<section class="empty" id="pending" hidden></section>
+<div id="report">
+<header class="band">
+<svg class="rink" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+<line x1="500" y1="0" x2="500" y2="300" stroke="#2e8b57" stroke-width="10"/>
+<line x1="330" y1="0" x2="330" y2="300" stroke="#3f64b5" stroke-width="8"/>
+<line x1="670" y1="0" x2="670" y2="300" stroke="#3f64b5" stroke-width="8"/>
+<circle cx="500" cy="150" r="70" fill="none" stroke="#3f64b5" stroke-width="3"/>
+</svg>
+<div class="wrap" id="top"></div>
+</header>
+<main>
+<section class="band"><div class="wrap"><h2>Where the money is dressed</h2><div class="cmp" id="cmp"></div></div></section>
+<section class="band" style="background:var(--ice)"><div class="wrap"><h2>Cap snapshot</h2><div class="scroll"><table class="stack" id="cap"></table></div></div></section>
+<section class="band"><div class="wrap"><h2>Lineups with cap hits</h2><div class="lines" id="lines"></div></div></section>
+<section class="band" style="background:var(--ice)"><div class="wrap"><h2>Notable matchups</h2><div class="mu" id="mu"></div></div></section>
+<section class="band"><div class="wrap two"><div><h2>Injuries and scratches</h2><div id="inj"></div></div><div><h2>Value notes</h2><ul id="notes"></ul></div></div></section>
+</main>
+<footer class="band"><div class="wrap"><h3>Sources</h3><ul id="src"></ul><p id="caveats"></p><p id="gen"></p></div></footer>
+</div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const DATA=JSON.parse(document.getElementById('data').textContent);
+const ALL=DATA.games||[],REP=DATA.reports||{};
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const H24=864e5,H12=432e5,sel=document.getElementById('game'),pend=document.getElementById('pending');
+const tf=new Intl.DateTimeFormat(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'});
+function live(){const now=Date.now();return ALL.filter(g=>{const t=Date.parse(g.puck_drop);return t&&now>=t-H24&&now<=t+H12}).sort((a,b)=>Date.parse(a.puck_drop)-Date.parse(b.puck_drop))}
+let shown=null,cur=null;
+const label=g=>`${g.away_abbr} at ${g.home_abbr} · ${tf.format(new Date(g.puck_drop))}${REP[g.id]?' · report ready':''}`;
+function fill(){
+const games=live(),ids=games.map(g=>g.id).join();
+if(ids!==shown){shown=ids;sel.innerHTML='<option value="">Choose a game</option>'+games.map(g=>`<option value="${e(g.id)}">${e(label(g))}</option>`).join('')}
+document.getElementById('empty').hidden=games.length>0;
+sel.disabled=!games.length;
+const g=games.find(x=>x.id===location.hash.slice(1));
+sel.value=g?g.id:'';
+show(g);
+}
+function show(g){
+const r=g&&REP[g.id];
+document.getElementById('report').hidden=!r;
+pend.hidden=!!r||(!g&&!live().length);
+if(r){if(cur!==g.id){cur=g.id;render(r)}return}
+cur=null;
+if(!g){document.title='Game Day Head to Head Cap Analysis';pend.innerHTML='<h1>Pick a game</h1><p>Games marked "report ready" open right away. Reports post about 3 hours before puck drop.</p>';return}
+document.title=`${g.away_abbr} at ${g.home_abbr} · Game Day Head to Head Cap Analysis`;
+const at=new Date(Date.parse(g.puck_drop)-108e5);
+pend.innerHTML=`<h1>${e(g.away)} at ${e(g.home)}</h1><p class="meta">${e(tf.format(new Date(g.puck_drop)))}${g.venue?' · '+e(g.venue):''}</p><p>${Date.now()<at?`The report posts about 3 hours before puck drop, around ${e(tf.format(at))}. Check back then.`:'The report is being built and should appear within 20 minutes. Reload the page then.'}</p>`;
+}
+sel.addEventListener('change',()=>{location.hash=sel.value});
+window.addEventListener('hashchange',fill);
+setInterval(fill,6e4);
+function render(D){
+const _=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const m=v=>v==null||v===''?'unconfirmed':(typeof v==='number'?'$'+v.toFixed(2)+'M':e(v));
+const A=D.away,H=D.home,ac=A.color||'#333',hc=H.color||'#777';
+const at=Number(A.dressed_total)||0,ht=Number(H.dressed_total)||0,tot=at+ht||1;
+document.getElementById('top').innerHTML=`
+<h1>${e(D.headline)}</h1>
+<p class="meta">${e(A.name)} at ${e(H.name)} · ${e(D.date)}${D.time?' · '+e(D.time):''}${D.venue?' · '+e(D.venue):''}</p>
+${D.status_note?`<div class="note">${e(D.status_note)}</div>`:''}${(D.lineup_checked||(D.lineup_changes||[]).length)?`<div class="chg"><p class="chg-h"><span class="dot"></span>${D.lineup_checked?`Lineups checked ${e(new Date(D.lineup_checked).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit',timeZoneName:'short'}))}`:'Lineup changes'}</p>${(D.lineup_changes||[]).length?`<ul>${D.lineup_changes.map(c=>`<li>${e(c)}</li>`).join('')}</ul>`:'<p class="chg-none">No changes from the first report.</p>'}</div>`:''}
+<div class="split">
+<div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="big">${m(A.dressed_total)}</div><div class="lbl">dressed tonight · ${m(A.cap_total)} total cap hit</div></div>
+<div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="big">${m(H.dressed_total)}</div><div class="lbl">dressed tonight · ${m(H.cap_total)} total cap hit</div></div>
+</div>
+<div class="bar"><div style="width:${at/tot*100}%;background:${e(ac)}">${e(A.abbr)}</div><div style="width:${ht/tot*100}%;background:${e(hc)}">${e(H.abbr)}</div></div>
+<div class="figs">${(D.figures||[]).map(f=>`<div class="fig"><small>${e(f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>`;
+const rows=[['Forwards','fwd'],['Defense','def'],['Goalies','goalies'],['Total dressed','dressed_total'],['Avg per skater','avg_skater']];
+const mx=Math.max(...rows.flatMap(([,k])=>[Number(A[k])||0,Number(H[k])||0]),1);
+document.getElementById('cmp').innerHTML=rows.map(([l,k])=>`<div class="row">
+<div class="l"><div style="width:100%;display:flex;align-items:center;gap:8px;justify-content:flex-end"><span class="v">${m(A[k])}</span><b style="width:${(Number(A[k])||0)/mx*80}%;background:${e(ac)}"></b></div></div>
+<span>${l}</span>
+<div style="display:flex;align-items:center;gap:8px"><b style="width:${(Number(H[k])||0)/mx*80}%;background:${e(hc)}"></b><span class="v">${m(H[k])}</span></div></div>`).join('')+
+`<div class="row"><div class="l v">${e(A.top_paid)}</div><span>Highest paid</span><div class="v">${e(H.top_paid)}</div></div>`;
+document.getElementById('cap').innerHTML=`<thead><tr><th>Team</th><th class="n">Total cap hit</th><th class="n">Cap space</th><th class="n">LTIR</th><th>Roster</th><th>Source</th></tr></thead><tbody>${[A,H].map(t=>`<tr><td>${e(t.name)}</td><td class="n">${m(t.cap_total)}</td><td class="n">${m(t.cap_space)}</td><td class="n">${m(t.ltir)}</td><td>${e(t.roster)}</td><td>${e(t.cap_source)}</td></tr>`).join('')}</tbody>`;
+document.getElementById('lines').innerHTML=[[A,ac],[H,hc]].map(([t,c])=>`<div class="ln"><h3 style="background:${e(c)}">${e(t.name)}</h3><p class="src">${e(t.lineup_status)} · ${e(t.lineup_source)}</p><div class="scroll"><table><thead><tr><th>Unit</th><th>Players (cap hit, years left)</th><th class="n">Total</th></tr></thead><tbody>${(t.lines||[]).map(u=>`<tr><td>${e(u.label)}</td><td>${(u.players||[]).map(p=>`<span class="pl">${e(p.n)} <em>${m(p.cap)}${p.yrs!=null&&p.yrs!==''?' · '+e(p.yrs):''}${p.note?' · '+e(p.note):''}</em></span>`).join('')}</td><td class="n">${m(u.total)}</td></tr>`).join('')}</tbody></table></div></div>`).join('');
+document.getElementById('mu').innerHTML=(D.matchups||[]).map(x=>`<div class="card"><h3>${e(x.label)}</h3><div class="vs"><span style="color:${e(ac)}">${m(x.away)}</span><span style="color:${e(hc)}">${m(x.home)}</span></div><p style="margin:0">${e(x.take)}</p></div>`).join('');
+document.getElementById('inj').innerHTML=[A,H].map(t=>`<h3>${e(t.name)}</h3><ul>${(t.injuries||[]).length?t.injuries.map(i=>`<li>${e(i.n)} (${e(i.status)}) · ${m(i.cap)}</li>`).join(''):'<li>None reported</li>'}</ul>`).join('');
+document.getElementById('notes').innerHTML=(D.notes||[]).map(n=>`<li>${e(n)}</li>`).join('');
+document.getElementById('src').innerHTML=(D.sources||[]).map(s=>`<li><a href="${e(s.url)}" rel="noopener">${e(s.label||s.url)}</a></li>`).join('');
+document.getElementById('caveats').textContent=D.caveats||'';
+document.getElementById('gen').textContent=D.generated||'';
+document.title=`${D.away.abbr} at ${D.home.abbr} · Game Day Head to Head Cap Analysis`;
+}
+fill();
+}
+</script>
+</body>
+</html>
