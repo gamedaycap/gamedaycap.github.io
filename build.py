@@ -421,7 +421,9 @@ def gemini_text(g, A, H, fallback):
         "not_dressed": t["injuries"]}
     facts = {"game": f"{g['away']} at {g['home']}", "puck_drop_et": g["puck_drop"], "away": slim(A), "home": slim(H)}
     prompt = ("You write punchy, plain-English copy for a hockey fan page comparing how much salary-cap money each team dresses. "
-              "Use ONLY the facts in this JSON; do not invent players, injuries, stats or records. Dollar amounts must be written like $4.20M "
+              "Use ONLY the facts in this JSON; do not invent players, injuries, stats or records. The comparison is cap HIT dressed in tonight's lineup: "
+              "say 'cap hit' or 'dresses $X more', never 'cap space' (cap space is unused room under the cap and is not what is being compared). "
+              "Dollar amounts must be written like $4.20M with two decimals "
               "and must be values from the facts (or exact differences of two of them). Return JSON: "
               '{"headline": one sentence under 90 characters stating who dresses more money and by how much, '
               '"takes": [three one-sentence takes: top line vs top line, top pair vs top pair, goalie vs goalie], '
@@ -449,6 +451,9 @@ def gemini_text(g, A, H, fallback):
     headline, matchups, notes = fallback
     used = False
     h = clean(out.get("headline"), 120)
+    if h and re.search(r"cap space|cap room", h, re.I):
+        log("Gemini headline talked about cap space; using template headline")
+        h = None
     if h:
         headline, used = h, True
     takes = out.get("takes") or []
