@@ -4,11 +4,11 @@
  "nhl_id": 2026020519,
  "away_nick": "Golden Knights",
  "home_nick": "Maple Leafs",
- "headline": "Vegas dresses $14.59M more cap hit than Toronto tonight.",
+ "headline": "Vegas dresses $15.38M more in cap hit than Toronto tonight.",
  "date": "Sat, Dec 12, 2026",
  "time": "7:00 PM ET",
  "venue": "Scotiabank Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: TOR lineup lists only 13 forwards and 5 defensemen, so its dressed total may be low; no cap figure found for D. Mermis (TOR), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, VGK",
    "value": "$0.00M",
-   "sub": "Nobody listed"
+   "sub": "Lavoie, Coghlan"
   },
   {
    "label": "Not dressed, TOR",
-   "value": "$21.57M",
-   "sub": "Merzlikins, Domi, Tanev, Rifai"
+   "value": "$21.44M",
+   "sub": "Danford, Haymes, MacEwen, Chadwick"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 104.13,
-  "fwd": 63.96,
+  "dressed_total": 104.11,
+  "fwd": 63.94,
   "def": 31.92,
   "goalies": 8.25,
   "avg_skater": 5.33,
   "top_paid": "Eichel $13.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 10:16 AM ET (via Projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Lavoie",
-      "full": "Raphael Lavoie",
-      "cap": 0.9,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "rlavoie"
+      "n": "Gatcomb",
+      "full": "Marc Gatcomb",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mgatcomb"
      },
      {
       "n": "Dowd",
@@ -179,7 +179,7 @@
       "key": "bbowman"
      }
     ],
-    "total": 4.81
+    "total": 4.79
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ahill",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Hart",
@@ -280,10 +280,21 @@
     "total": 8.25
    }
   ],
-  "injuries": [],
+  "injuries": [
+   {
+    "n": "Lavoie",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Coghlan",
+    "status": "Scratched or injured",
+    "cap": null
+   }
+  ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
   "_starter": "Hill",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ibarbashev": [
     "Barbashev",
@@ -321,9 +332,9 @@
     "Olofsson",
     1.638
    ],
-   "rlavoie": [
-    "Lavoie",
-    0.9
+   "mgatcomb": [
+    "Gatcomb",
+    0.875
    ],
    "ndowd": [
     "Dowd",
@@ -371,19 +382,19 @@
   "name": "Toronto Maple Leafs",
   "abbr": "TOR",
   "color": "#003777",
-  "cap_total": 110.49,
-  "cap_space": 4.17,
+  "cap_total": 111.08,
+  "cap_space": 3.24,
   "ltir": "n/a",
-  "roster": "22/23 active",
+  "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.54,
+  "dressed_total": 88.73,
   "fwd": 54.72,
-  "def": 24.07,
+  "def": 23.26,
   "goalies": 10.75,
-  "avg_skater": 4.38,
+  "avg_skater": 4.33,
   "top_paid": "Matthews $13.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 11, 1:11 PM ET (via Arun Srinivasan)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -461,8 +472,7 @@
       "yrs": "3 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "gmckenna",
-      "note": "game-time decision"
+      "key": "gmckenna"
      },
      {
       "n": "Sissons",
@@ -519,6 +529,20 @@
     "total": 8.35
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "D. Mermis",
+      "full": "D. Mermis",
+      "cap": null,
+      "yrs": null,
+      "key": "dmermis",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -570,15 +594,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Mermis",
-      "full": "Dakota Mermis",
-      "cap": 0.812,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "dmermis"
-     },
-     {
       "n": "Blankenburg",
       "full": "Nick Blankenburg",
       "cap": 1.4,
@@ -588,7 +603,7 @@
       "key": "nblankenburg"
      }
     ],
-    "total": 2.21
+    "total": 1.4
    },
    {
     "label": "G",
@@ -619,6 +634,31 @@
   ],
   "injuries": [
    {
+    "n": "Danford",
+    "status": "Not dressed",
+    "cap": 0.936
+   },
+   {
+    "n": "Haymes",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "MacEwen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Chadwick",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "McWard",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Merzlikins",
     "status": "IR",
     "cap": 5.4
@@ -642,11 +682,6 @@
     "n": "Wood",
     "status": "IR",
     "cap": 2.5
-   },
-   {
-    "n": "McKenna",
-    "status": "IR",
-    "cap": 1.075
    },
    {
     "n": "Ekman-Larsson",
@@ -706,6 +741,10 @@
     "Joshua",
     3.25
    ],
+   "dmermis": [
+    "D. Mermis",
+    null
+   ],
    "jmccabe": [
     "McCabe",
     4.513
@@ -721,10 +760,6 @@
    "tstecher": [
     "Stecher",
     1.35
-   ],
-   "dmermis": [
-    "Mermis",
-    0.812
    ],
    "nblankenburg": [
     "Blankenburg",
@@ -745,26 +780,26 @@
    "label": "Top line vs top line",
    "away": 28.0,
    "home": 18.15,
-   "take": "Vegas holds a major spending advantage up front, dressing a $28.00M top line that costs $9.85M more than Toronto's $18.15M unit."
+   "take": "Vegas features a massive $28.00M top line, outpacing Toronto's $18.15M first line by $9.85M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.07,
    "home": 13.01,
-   "take": "Toronto counters on defense, where its $13.01M top pairing dresses $1.94M more than the $11.07M top pair for Vegas."
+   "take": "Toronto has the edge on the blue line with a $13.01M top pair compared to Vegas' $11.07M unit."
   },
   {
    "label": "Goalie vs goalie",
    "away": 6.25,
    "home": 3.75,
-   "take": "In net, Vegas projected starter Hill carries a $6.25M cap hit, which is $2.50M more than Toronto confirmed starter Stolarz at $3.75M."
+   "take": "Between the pipes, Vegas starting goaltender Hill carries a $6.25M cap hit versus Stolarz at $3.75M."
   }
  ],
  "notes": [
-  "Toronto backup goaltender Bobrovsky carries a $7.00M cap hit on the bench.",
-  "Toronto has substantial money sidelined on IR, including defenseman Tanev at $4.50M and forward Domi at $3.75M.",
-  "Vegas forward Stone enters the final season of his contract with a $9.50M cap hit.",
-  "Toronto gets top-line minutes from Cowan at an entry-level cap hit of just $0.90M."
+  "Toronto backup goalie Bobrovsky carries a $7.00M cap hit on the bench.",
+  "Toronto has significant cap hit sidelined on injured reserve, including Merzlikins at $5.40M and Tanev at $4.50M.",
+  "Stone is playing on an expiring deal for Vegas at a $9.50M cap hit.",
+  "Cowan skates on Toronto's top forward line at a bargain cap hit of $0.90M."
  ],
  "sources": [
   {
@@ -785,18 +820,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 12, 2:48 PM ET",
- "lineup_checked": "2026-12-12T14:48-05:00",
+ "generated": "Updated Sun Dec 13, 3:54 AM ET",
+ "lineup_checked": "2026-12-13T03:54-05:00",
  "lineup_checks": [
+  "roster",
+  "t180",
+  "t20",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
-  "VGK: Hertl ($8.14M) in; Gatcomb ($0.88M) out"
+  "VGK: Hertl ($8.14M) in; Gatcomb ($0.88M) out",
+  "VGK: Gatcomb ($0.88M) in; Lavoie ($0.90M) out",
+  "VGK: Hill confirmed as starter"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-12T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
- }
+ "next_check": null
 }

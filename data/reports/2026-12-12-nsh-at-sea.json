@@ -4,11 +4,11 @@
  "nhl_id": 2026020526,
  "away_nick": "Predators",
  "home_nick": "Kraken",
- "headline": "Predators dress $10.52M more than the Kraken tonight",
+ "headline": "Nashville dresses $10.52M more in cap hit than Seattle tonight.",
  "date": "Sat, Dec 12, 2026",
  "time": "10:00 PM ET",
  "venue": "Climate Pledge Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Fisker M\u00f8lgaard (SEA), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for O. Fisker Molgaard (SEA), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, NSH",
    "value": "$4.00M",
-   "sub": "Niederreiter"
+   "sub": "Pinchuk, Hunt, Niederreiter"
   },
   {
    "label": "Not dressed, SEA",
    "value": "$9.80M",
-   "sub": "McCann, Catton, Samoskevich"
+   "sub": "Fisker M\u00f8lgaard, Douglas, Fleury, McCann"
   }
  ],
  "away": {
@@ -36,7 +36,7 @@
   "abbr": "NSH",
   "color": "#98701c",
   "cap_total": 93.94,
-  "cap_space": 16.13,
+  "cap_space": 16.26,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -46,8 +46,8 @@
   "goalies": 8.99,
   "avg_skater": 4.24,
   "top_paid": "Josi $9.06M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 11, 10:38 AM ET (via Last Game (2026-12-10))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jsaros",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Annunen",
@@ -282,6 +282,16 @@
   ],
   "injuries": [
    {
+    "n": "Pinchuk",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Hunt",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Niederreiter",
     "status": "Day-to-day",
     "cap": 4.0
@@ -289,7 +299,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
   "_starter": "Saros",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "sstamkos": [
     "Stamkos",
@@ -377,8 +387,8 @@
   "name": "Seattle Kraken",
   "abbr": "SEA",
   "color": "#727272",
-  "cap_total": 89.28,
-  "cap_space": 23.6,
+  "cap_total": 88.73,
+  "cap_space": 24.69,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -388,8 +398,8 @@
   "goalies": 10.9,
   "avg_skater": 3.55,
   "top_paid": "Dunn $7.35M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 11, 3:18 PM ET (via @sound_hockey)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -503,15 +513,6 @@
       "key": "jmelanson"
      },
      {
-      "n": "Fisker M\u00f8lgaard",
-      "full": "Oscar Fisker M\u00f8lgaard",
-      "cap": null,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": null,
-      "key": "ofiskermlgaard"
-     },
-     {
       "n": "Meyers",
       "full": "Ben Meyers",
       "cap": 1.0,
@@ -522,6 +523,20 @@
      }
     ],
     "total": 2.45
+   },
+   {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "O. Fisker Molgaard",
+      "full": "O. Fisker Molgaard",
+      "cap": null,
+      "yrs": null,
+      "key": "ofiskermolgaard",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
    },
    {
     "label": "D1",
@@ -606,7 +621,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pgrubauer",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Daccord",
@@ -623,6 +638,21 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Fisker M\u00f8lgaard",
+    "status": "Not dressed",
+    "cap": null
+   },
+   {
+    "n": "Douglas",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Fleury",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "McCann",
     "status": "IR",
@@ -641,7 +671,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
   "_starter": "Grubauer",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "kkakko": [
     "Kakko",
@@ -683,13 +713,13 @@
     "Melanson",
     1.45
    ],
-   "ofiskermlgaard": [
-    "Fisker M\u00f8lgaard",
-    null
-   ],
    "bmeyers": [
     "Meyers",
     1.0
+   ],
+   "ofiskermolgaard": [
+    "O. Fisker Molgaard",
+    null
    ],
    "vdunn": [
     "Dunn",
@@ -730,27 +760,26 @@
    "label": "Top line vs top line",
    "away": 18.0,
    "home": 17.17,
-   "take": "Predators' top line costs $0.83M more; Kraken need theirs to outplay the price tag."
+   "take": "Nashville's top line carries an $18.00M cap hit, edging Seattle's first unit at $17.17M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.91,
    "home": 9.4,
-   "take": "Predators' top pair costs $0.51M more; Kraken need theirs to outplay the price tag."
+   "take": "On the blue line, Nashville's top pair edges Seattle $9.91M to $9.40M, led by Josi at $9.06M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 7.74,
    "home": 5.9,
-   "take": "Saros ($7.74M, projected starter) vs Grubauer ($5.90M, likely starter): Saros costs $1.84M more in the crease."
+   "take": "In net, confirmed starter Saros brings a $7.74M cap hit against Grubauer at $5.90M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Josi (NSH) at $9.06M.",
-  "Bargain in a top spot: Wilsby (NSH) plays D1 for $0.85M.",
-  "Contracts ending this season: O'Reilly (NSH, $4.50M, UFA), Colton (NSH, $4.00M, UFA), Edstrom (NSH, $0.97M, RFA), Wilsby (NSH, $0.85M, RFA), Perbix (NSH, $2.75M, UFA).",
-  "NSH has $4.00M of cap hit not dressed (Niederreiter).",
-  "SEA has $9.80M of cap hit not dressed (McCann, Catton, Samoskevich)."
+  "Seattle is missing significant money on IR, including McCann at $5.00M and Samoskevich at $3.85M.",
+  "Nashville has $4.00M sitting out with Niederreiter listed as day-to-day.",
+  "Seattle's top-earning defenseman Dunn is playing on an expiring contract at a $7.35M cap hit.",
+  "Seattle dresses $10.90M between the pipes tonight, split between Grubauer at $5.90M and backup Daccord at $5.00M."
  ],
  "sources": [
   {
@@ -770,16 +799,22 @@
    "url": "https://www.nhl.com/gamecenter/2026020526"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 12, 2:48 PM ET",
- "lineup_checked": "2026-12-12T14:48-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sun Dec 13, 3:54 AM ET",
+ "lineup_checked": "2026-12-13T03:54-05:00",
  "lineup_checks": [
-  "t720"
+  "roster",
+  "t180",
+  "t20",
+  "t360",
+  "t720",
+  "t90"
  ],
- "lineup_changes": [],
- "_ai": false,
- "next_check": {
-  "at": "2026-12-12T16:00:00-05:00",
-  "label": "about 6 hours before puck drop"
- }
+ "lineup_changes": [
+  "NSH: Saros confirmed as starter",
+  "SEA: O. Fisker Molgaard (unconfirmed) in; Fisker M\u00f8lgaard (unconfirmed) out",
+  "SEA: Grubauer confirmed as starter"
+ ],
+ "_ai": true,
+ "next_check": null
 }

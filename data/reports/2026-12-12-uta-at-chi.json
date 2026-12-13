@@ -4,11 +4,11 @@
  "nhl_id": 2026020522,
  "away_nick": "Mammoth",
  "home_nick": "Blackhawks",
- "headline": "Utah dresses $29.20M more money than Chicago.",
+ "headline": "Utah dresses $29.11M more cap hit than Chicago tonight.",
  "date": "Sat, Dec 12, 2026",
  "time": "7:00 PM ET",
  "venue": "United Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, UTA",
    "value": "$10.25M",
-   "sub": "Carcone, Sergachev"
+   "sub": "O'Brien, DeSimone, Lamoureux, Carcone"
   },
   {
    "label": "Not dressed, CHI",
-   "value": "$34.75M",
-   "sub": "Byram, Bedard, Kane, Bertuzzi"
+   "value": "$29.25M",
+   "sub": "Boucher, Slaggert, Korchinski, Mackey"
   }
  ],
  "away": {
@@ -36,7 +36,7 @@
   "abbr": "UTA",
   "color": "#010101",
   "cap_total": 100.39,
-  "cap_space": 5.78,
+  "cap_space": 5.83,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -46,8 +46,8 @@
   "goalies": 6.75,
   "avg_skater": 4.4,
   "top_paid": "Cooley $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 11, 10:37 AM ET (via Last Game (2026-12-10))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "kvejmelka",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Cossa",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "O'Brien",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "DeSimone",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Lamoureux",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Carcone",
     "status": "Out",
     "cap": 1.75
@@ -294,7 +309,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
   "_starter": "Vejmelka",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ckeller": [
     "Keller",
@@ -383,18 +398,18 @@
   "abbr": "CHI",
   "color": "#E3263A",
   "cap_total": 102.8,
-  "cap_space": 1.92,
+  "cap_space": 1.94,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 56.68,
-  "fwd": 36.81,
+  "dressed_total": 56.77,
+  "fwd": 36.9,
   "def": 13.16,
   "goalies": 6.71,
   "avg_skater": 2.78,
   "top_paid": "Nazar $6.60M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 10:37 AM ET (via Last Game (2026-12-10))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -424,8 +439,7 @@
       "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "tbertuzzi",
-      "note": "game-time decision"
+      "key": "tbertuzzi"
      }
     ],
     "total": 7.56
@@ -434,13 +448,13 @@
     "label": "L2",
     "players": [
      {
-      "n": "Teravainen",
-      "full": "Teuvo Teravainen",
-      "cap": 5.4,
-      "yrs": "1 yr, UFA",
+      "n": "Moore",
+      "full": "Oliver Moore",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "tteravainen"
+      "kind": "RFA",
+      "key": "omoore"
      },
      {
       "n": "Nazar",
@@ -461,7 +475,7 @@
       "key": "rdonato"
      }
     ],
-    "total": 16.0
+    "total": 11.54
    },
    {
     "label": "L3",
@@ -485,16 +499,16 @@
       "key": "rgreene"
      },
      {
-      "n": "Boucher",
-      "full": "Dillon Boucher",
-      "cap": 0.85,
+      "n": "Teravainen",
+      "full": "Teuvo Teravainen",
+      "cap": 5.4,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "dboucher"
+      "key": "tteravainen"
      }
     ],
-    "total": 5.8
+    "total": 10.35
    },
    {
     "label": "L4",
@@ -612,7 +626,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sknight",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Commesso",
@@ -630,6 +644,26 @@
   ],
   "injuries": [
    {
+    "n": "Boucher",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Slaggert",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Korchinski",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Mackey",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Byram",
     "status": "IR",
     "cap": 6.25
@@ -643,16 +677,11 @@
     "n": "Kane",
     "status": "Out",
     "cap": 8.0
-   },
-   {
-    "n": "Bertuzzi",
-    "status": "Day-to-day",
-    "cap": 5.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
   "_starter": "Knight",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "afrondell": [
     "Frondell",
@@ -666,9 +695,9 @@
     "Bertuzzi",
     5.5
    ],
-   "tteravainen": [
-    "Teravainen",
-    5.4
+   "omoore": [
+    "Moore",
+    0.942
    ],
    "fnazar": [
     "Nazar",
@@ -686,9 +715,9 @@
     "Greene",
     0.95
    ],
-   "dboucher": [
-    "Boucher",
-    0.85
+   "tteravainen": [
+    "Teravainen",
+    5.4
    ],
    "csmith": [
     "Smith",
@@ -741,27 +770,26 @@
    "label": "Top line vs top line",
    "away": 20.77,
    "home": 7.56,
-   "take": "Mammoth' top line costs $13.21M more; Blackhawks need theirs to outplay the price tag."
+   "take": "Utah's top line costs $20.77M in cap hit, outpacing Chicago's $7.56M first line by $13.21M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 7.22,
    "home": 5.54,
-   "take": "Mammoth' top pair costs $1.68M more; Blackhawks need theirs to outplay the price tag."
+   "take": "On defense, Utah's top pair carries a $7.22M cap hit compared to Chicago's $5.54M pairing."
   },
   {
    "label": "Goalie vs goalie",
    "away": 4.75,
    "home": 5.833,
-   "take": "Vejmelka ($4.75M, projected starter) vs Knight ($5.83M, likely starter): Knight costs $1.08M more in the crease."
+   "take": "In goal, Chicago confirmed starter Knight brings a $5.83M cap hit against Utah starter Vejmelka at $4.75M."
   }
  ],
  "notes": [
-  "Bedard sits out for Chicago with a team-high $15.00M cap hit.",
-  "Utah has $8.50M sidelined on defense with Sergachev listed as day-to-day.",
-  "Kane is also out for Chicago, leaving another $8.00M in cap on the shelf.",
-  "Teravainen is on an expiring 1-year contract worth $5.40M for Chicago.",
-  "Utah forward Crouse is playing on an expiring 1-year UFA deal at $4.30M."
+  "Chicago has massive money sitting out, including Bedard ($15.00M), Kane ($8.00M), and Byram ($6.25M).",
+  "Utah is missing defenseman Sergachev and his $8.50M cap hit due to an injury status.",
+  "Teravainen is playing on an expiring contract carrying a $5.40M cap hit for Chicago.",
+  "Cooley represents Utah's highest-paid dressed skater tonight with a $10.00M cap hit."
  ],
  "sources": [
   {
@@ -782,16 +810,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 12, 2:48 PM ET",
- "lineup_checked": "2026-12-12T14:48-05:00",
+ "generated": "Updated Sun Dec 13, 3:54 AM ET",
+ "lineup_checked": "2026-12-13T03:54-05:00",
  "lineup_checks": [
+  "roster",
+  "t180",
+  "t20",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "UTA: Vejmelka confirmed as starter",
+  "CHI: Moore ($0.94M) in; Boucher ($0.85M) out",
+  "CHI: Knight confirmed as starter"
+ ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-12T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
- }
+ "next_check": null
 }

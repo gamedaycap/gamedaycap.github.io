@@ -8,7 +8,7 @@
  "date": "Sun, Dec 13, 2026",
  "time": "1:00 PM ET",
  "venue": "Lenovo Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 6 hours, 90 minutes and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -35,8 +35,8 @@
   "name": "Boston Bruins",
   "abbr": "BOS",
   "color": "#000000",
-  "cap_total": 99.05,
-  "cap_space": 7.94,
+  "cap_total": 99.57,
+  "cap_space": 7.15,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -293,7 +293,7 @@
    },
    {
     "n": "Zadorov",
-    "status": "Out",
+    "status": "IR",
     "cap": 5.0
    }
   ],
@@ -388,7 +388,7 @@
   "abbr": "CAR",
   "color": "#E03A3E",
   "cap_total": 96.67,
-  "cap_space": 11.75,
+  "cap_space": 11.85,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -772,9 +772,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 12, 2:35 PM ET",
- "lineup_checked": "2026-12-12T14:35-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sun Dec 13, 3:54 AM ET",
+ "lineup_checked": "2026-12-13T03:54-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
- "_ai": false
+ "_ai": false,
+ "next_check": {
+  "at": "2026-12-13T07:00:00-05:00",
+  "label": "about 6 hours before puck drop"
+ }
 }

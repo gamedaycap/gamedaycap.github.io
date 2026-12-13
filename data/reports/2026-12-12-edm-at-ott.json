@@ -8,7 +8,7 @@
  "date": "Sat, Dec 12, 2026",
  "time": "7:00 PM ET",
  "venue": "Canadian Tire Centre",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -23,20 +23,20 @@
   {
    "label": "Not dressed, EDM",
    "value": "$8.20M",
-   "sub": "Regula, Andersen, Hyman, Hallander"
+   "sub": "Janmark, Marjala, Walman, Regula"
   },
   {
    "label": "Not dressed, OTT",
    "value": "$9.10M",
-   "sub": "Eklund, Foegele"
+   "sub": "Tomasino, Eklund, Foegele"
   }
  ],
  "away": {
   "name": "Edmonton Oilers",
   "abbr": "EDM",
   "color": "#003777",
-  "cap_total": 102.53,
-  "cap_space": 2.39,
+  "cap_total": 102.0,
+  "cap_space": 3.26,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -46,8 +46,8 @@
   "goalies": 6.19,
   "avg_skater": 4.19,
   "top_paid": "Draisaitl $14.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 11, 9:52 AM ET (via Last Game (2026-12-10))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Jones",
-      "full": "Max Jones",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Frederic",
+      "full": "Trent Frederic",
+      "cap": 3.85,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "mjones"
+      "key": "tfrederic"
      },
      {
       "n": "Michaels",
@@ -170,13 +170,13 @@
       "key": "omichaels"
      },
      {
-      "n": "Frederic",
-      "full": "Trent Frederic",
-      "cap": 3.85,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Jones",
+      "full": "Max Jones",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "tfrederic"
+      "key": "mjones"
      }
     ],
     "total": 5.6
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Janmark",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Marjala",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Walman",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Regula",
     "status": "IR",
     "cap": 0.85
@@ -342,17 +357,17 @@
     "Joseph",
     1.0
    ],
-   "mjones": [
-    "Jones",
-    0.85
+   "tfrederic": [
+    "Frederic",
+    3.85
    ],
    "omichaels": [
     "Michaels",
     0.9
    ],
-   "tfrederic": [
-    "Frederic",
-    3.85
+   "mjones": [
+    "Jones",
+    0.85
    ],
    "mekholm": [
     "Ekholm",
@@ -393,7 +408,7 @@
   "abbr": "OTT",
   "color": "#000000",
   "cap_total": 100.35,
-  "cap_space": 5.85,
+  "cap_space": 5.9,
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -403,8 +418,8 @@
   "goalies": 10.45,
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 10:32 AM ET (via Andrew Wilimek)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -639,6 +654,11 @@
   ],
   "injuries": [
    {
+    "n": "Tomasino",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Eklund",
     "status": "IR",
     "cap": 5.6
@@ -780,16 +800,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 12, 2:48 PM ET",
- "lineup_checked": "2026-12-12T14:48-05:00",
+ "generated": "Updated Sun Dec 13, 3:54 AM ET",
+ "lineup_checked": "2026-12-13T03:54-05:00",
  "lineup_checks": [
+  "roster",
+  "t180",
+  "t20",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-12T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
- }
+ "next_check": null
 }

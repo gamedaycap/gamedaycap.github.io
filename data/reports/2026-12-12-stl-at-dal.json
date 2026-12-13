@@ -8,7 +8,7 @@
  "date": "Sat, Dec 12, 2026",
  "time": "8:00 PM ET",
  "venue": "American Airlines Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, STL",
    "value": "$8.97M",
-   "sub": "Dube, Thomas"
+   "sub": "Walker, Rosen, Tucker, Dube"
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$8.29M",
-   "sub": "Duchene, Capobianco, Bichsel, Faksa"
+   "value": "$7.42M",
+   "sub": "Blackwell, Capobianco, Duchene, Bichsel"
   }
  ],
  "away": {
@@ -36,7 +36,7 @@
   "abbr": "STL",
   "color": "#0172B8",
   "cap_total": 102.26,
-  "cap_space": 2.79,
+  "cap_space": 2.82,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -46,8 +46,8 @@
   "goalies": 9.4,
   "avg_skater": 4.1,
   "top_paid": "Buchnevich $8.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 1:38 PM ET (via Jeremy Rutherford)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Walker",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Rosen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Tucker",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Dube",
     "status": "IR",
     "cap": 0.85
@@ -393,8 +408,8 @@
   "goalies": 9.3,
   "avg_skater": 4.89,
   "top_paid": "Robertson $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 11:48 AM ET (via Robert Tiffin)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -595,7 +610,8 @@
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "tmyers"
+      "key": "tmyers",
+      "note": "game-time decision"
      }
     ],
     "total": 3.85
@@ -629,14 +645,19 @@
   ],
   "injuries": [
    {
-    "n": "Duchene",
-    "status": "IR",
-    "cap": 4.5
+    "n": "Blackwell",
+    "status": "Scratched or injured",
+    "cap": null
    },
    {
     "n": "Capobianco",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Duchene",
     "status": "IR",
-    "cap": 0.875
+    "cap": 4.5
    },
    {
     "n": "Bichsel",
@@ -781,16 +802,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 12, 2:48 PM ET",
- "lineup_checked": "2026-12-12T14:48-05:00",
+ "generated": "Updated Sun Dec 13, 3:54 AM ET",
+ "lineup_checked": "2026-12-13T03:54-05:00",
  "lineup_checks": [
+  "roster",
+  "t180",
+  "t20",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-12T17:00:00-05:00",
-  "label": "about 3 hours before puck drop"
- }
+ "next_check": null
 }
