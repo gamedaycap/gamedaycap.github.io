@@ -36,7 +36,7 @@
   "abbr": "BUF",
   "color": "#003087",
   "cap_total": 102.0,
-  "cap_space": 3.24,
+  "cap_space": 3.26,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -388,7 +388,7 @@
   "abbr": "OTT",
   "color": "#000000",
   "cap_total": 100.35,
-  "cap_space": 5.9,
+  "cap_space": 5.95,
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -775,13 +775,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sun Dec 13, 7:48 PM ET",
- "lineup_checked": "2026-12-13T19:48-05:00",
- "lineup_checks": [],
+ "generated": "Updated Mon Dec 14, 10:02 AM ET",
+ "lineup_checked": "2026-12-14T10:02-05:00",
+ "lineup_checks": [
+  "t360",
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-14T02:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-14T11:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
