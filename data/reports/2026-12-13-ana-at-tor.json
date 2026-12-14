@@ -4,11 +4,11 @@
  "nhl_id": 2026020529,
  "away_nick": "Ducks",
  "home_nick": "Maple Leafs",
- "headline": "Toronto dresses $1.71M more cap hit than Anaheim tonight.",
+ "headline": "Anaheim dresses $1.73M more in cap hit than Toronto tonight.",
  "date": "Sun, Dec 13, 2026",
  "time": "7:00 PM ET",
  "venue": "Scotiabank Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -17,18 +17,18 @@
   },
   {
    "label": "In net",
-   "value": "$2.20M vs $3.75M",
-   "sub": "Husso vs Stolarz"
+   "value": "$2.20M vs $7.00M",
+   "sub": "Husso vs Bobrovsky"
   },
   {
    "label": "Not dressed, ANA",
    "value": "$7.81M",
-   "sub": "Washe, Terry"
+   "sub": "Vatrano, Hinds, Washe, Terry"
   },
   {
    "label": "Not dressed, TOR",
    "value": "$20.50M",
-   "sub": "Merzlikins, Domi, Tanev, Rifai"
+   "sub": "Haymes, MacEwen, Blankenburg, Chadwick"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 8.7,
   "avg_skater": 4.4,
   "top_paid": "Carlsson $18.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 6:56 PM ET (via @AnaheimDucks)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "vhusso",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Dostal",
@@ -282,6 +282,16 @@
   ],
   "injuries": [
    {
+    "n": "Vatrano",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Hinds",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Washe",
     "status": "IR",
     "cap": 0.812
@@ -294,7 +304,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
   "_starter": "Husso",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "awahlberg": [
     "Wahlberg",
@@ -387,14 +397,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.67,
+  "dressed_total": 86.23,
   "fwd": 54.72,
-  "def": 24.2,
-  "goalies": 10.75,
-  "avg_skater": 4.38,
+  "def": 23.61,
+  "goalies": 7.9,
+  "avg_skater": 4.35,
   "top_paid": "Matthews $13.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 11:59 PM ET (via DFO Projections)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -580,13 +590,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Blankenburg",
-      "full": "Nick Blankenburg",
-      "cap": 1.4,
+      "n": "Mermis",
+      "full": "Dakota Mermis",
+      "cap": 0.812,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "nblankenburg"
+      "key": "dmermis"
      },
      {
       "n": "Danford",
@@ -598,21 +608,11 @@
       "key": "bdanford"
      }
     ],
-    "total": 2.34
+    "total": 1.75
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Stolarz",
-      "full": "Anthony Stolarz",
-      "cap": 3.75,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "astolarz",
-      "note": "projected starter"
-     },
      {
       "n": "Bobrovsky",
       "full": "Sergei Bobrovsky",
@@ -621,13 +621,53 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sbobrovsky",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Akhtyamov",
+      "full": "Artur Akhtyamov",
+      "cap": 0.9,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "aakhtyamov",
       "note": "backup"
      }
     ],
-    "total": 10.75
+    "total": 7.9
    }
   ],
   "injuries": [
+   {
+    "n": "Haymes",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "MacEwen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Blankenburg",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Chadwick",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "McWard",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Stolarz",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Merzlikins",
     "status": "IR",
@@ -660,8 +700,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
-  "_starter": "Stolarz",
-  "_starter_status": null,
+  "_starter": "Bobrovsky",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ecowan": [
     "Cowan",
@@ -727,21 +767,21 @@
     "Stecher",
     1.35
    ],
-   "nblankenburg": [
-    "Blankenburg",
-    1.4
+   "dmermis": [
+    "Mermis",
+    0.812
    ],
    "bdanford": [
     "Danford",
     0.936
    ],
-   "astolarz": [
-    "Stolarz",
-    3.75
-   ],
    "sbobrovsky": [
     "Bobrovsky",
     7.0
+   ],
+   "aakhtyamov": [
+    "Akhtyamov",
+    0.9
    ]
   }
  },
@@ -750,26 +790,26 @@
    "label": "Top line vs top line",
    "away": 32.39,
    "home": 18.15,
-   "take": "Anaheim's top line commands a massive $32.39M cap hit, easily topping Toronto's $18.15M unit."
+   "take": "Anaheim's top line carries a massive $32.39M cap hit, exceeding Toronto's top trio by $14.24M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 10.15,
    "home": 13.01,
-   "take": "Toronto holds the edge on the top defensive pairing, dressing $13.01M compared to Anaheim's $10.15M duo."
+   "take": "On defense, Toronto's top pairing dresses $13.01M, topping Anaheim's first pair by $2.86M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.2,
-   "home": 3.75,
-   "take": "Between the pipes, Toronto projected starter Stolarz carries a $3.75M cap hit against Anaheim starter Husso at $2.20M."
+   "home": 7.0,
+   "take": "Between the pipes, Toronto gives the start to Bobrovsky at $7.00M compared to Anaheim's Husso at $2.20M."
   }
  ],
  "notes": [
-  "Anaheim's Carlsson represents the highest cap hit on either roster at $18.00M.",
-  "Toronto has major money on injured reserve, including Merzlikins at $5.40M and Tanev at $4.50M.",
-  "Anaheim forward Terry is sidelined tonight, leaving his $7.00M cap hit out of the lineup.",
-  "Ducks forward Killorn is on an expiring contract carrying a $6.25M cap hit."
+  "Carlsson holds the highest cap hit in tonight's game at $18.00M.",
+  "Anaheim is missing Terry and his $7.00M cap hit from the lineup.",
+  "Toronto has significant money sidelined on IR, including Merzlikins at $5.40M and Tanev at $4.50M.",
+  "Ducks winger Killorn enters on an expiring $6.25M cap hit."
  ],
  "sources": [
   {
@@ -790,13 +830,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sun Dec 13, 3:54 AM ET",
- "lineup_checked": "2026-12-13T03:54-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Sun Dec 13, 7:48 PM ET",
+ "lineup_checked": "2026-12-13T19:48-05:00",
+ "lineup_checks": [
+  "roster",
+  "t180",
+  "t20",
+  "t360",
+  "t720",
+  "t90"
+ ],
+ "lineup_changes": [
+  "ANA: Husso confirmed as starter",
+  "TOR: Mermis ($0.81M), Akhtyamov ($0.90M) in; Blankenburg ($1.40M), Stolarz ($3.75M) out",
+  "TOR: Bobrovsky now in net (was Stolarz)"
+ ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-13T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
- }
+ "next_check": null
 }

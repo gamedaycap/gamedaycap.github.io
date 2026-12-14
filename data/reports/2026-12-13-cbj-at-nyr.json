@@ -4,11 +4,11 @@
  "nhl_id": 2026020528,
  "away_nick": "Blue Jackets",
  "home_nick": "Rangers",
- "headline": "Columbus dresses $12.76M more cap hit than New York tonight.",
+ "headline": "Columbus dresses $15.78M more in cap hit than New York tonight.",
  "date": "Sun, Dec 13, 2026",
  "time": "6:00 PM ET",
  "venue": "Madison Square Garden",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -17,18 +17,18 @@
   },
   {
    "label": "In net",
-   "value": "$0.95M vs $4.00M",
-   "sub": "Talbot vs Korpisalo"
+   "value": "$5.00M vs $0.88M",
+   "sub": "Greaves vs Garand"
   },
   {
    "label": "Not dressed, CBJ",
    "value": "$3.00M",
-   "sub": "Olivier"
+   "sub": "Lomberg, Voronkov, Christiansen, Olivier"
   },
   {
    "label": "Not dressed, NYR",
    "value": "$31.79M",
-   "sub": "Shesterkin, Veleno, Tolvanen, Perreault"
+   "sub": "Blidh, Gawdin, Sykora, Del Gaizo"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.36,
+  "dressed_total": 92.51,
   "fwd": 55.46,
-  "def": 27.95,
+  "def": 31.1,
   "goalies": 5.95,
-  "avg_skater": 4.63,
+  "avg_skater": 4.81,
   "top_paid": "Fantilli $13.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 12:37 PM ET (via Mark Scheig)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -233,15 +233,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Christiansen",
-      "full": "Jake Christiansen",
-      "cap": 0.975,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jchristiansen"
-     },
-     {
       "n": "Gudbranson",
       "full": "Erik Gudbranson",
       "cap": 1.75,
@@ -249,23 +240,22 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "egudbranson"
+     },
+     {
+      "n": "Fabbro",
+      "full": "Dante Fabbro",
+      "cap": 4.125,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dfabbro"
      }
     ],
-    "total": 2.73
+    "total": 5.88
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Talbot",
-      "full": "Cam Talbot",
-      "cap": 0.95,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "ctalbot",
-      "note": "projected starter"
-     },
      {
       "n": "Greaves",
       "full": "Jet Greaves",
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jgreaves",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Talbot",
+      "full": "Cam Talbot",
+      "cap": 0.95,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ctalbot",
       "note": "backup"
      }
     ],
@@ -282,14 +282,29 @@
   ],
   "injuries": [
    {
+    "n": "Lomberg",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Voronkov",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Christiansen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Olivier",
     "status": "IR",
     "cap": 3.0
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
-  "_starter": "Talbot",
-  "_starter_status": null,
+  "_starter": "Greaves",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "mknies": [
     "Knies",
@@ -355,21 +370,21 @@
     "Mateychuk",
     0.887
    ],
-   "jchristiansen": [
-    "Christiansen",
-    0.975
-   ],
    "egudbranson": [
     "Gudbranson",
     1.75
    ],
-   "ctalbot": [
-    "Talbot",
-    0.95
+   "dfabbro": [
+    "Fabbro",
+    4.125
    ],
    "jgreaves": [
     "Greaves",
     5.0
+   ],
+   "ctalbot": [
+    "Talbot",
+    0.95
    ]
   }
  },
@@ -382,14 +397,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 76.6,
-  "fwd": 42.02,
+  "dressed_total": 76.73,
+  "fwd": 42.15,
   "def": 29.7,
   "goalies": 4.88,
-  "avg_skater": 3.98,
+  "avg_skater": 3.99,
   "top_paid": "Fox $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 10:03 AM ET (via Last Game (2026-12-11))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -494,13 +509,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Blidh",
-      "full": "Anton Blidh",
-      "cap": 0.85,
+      "n": "Raddysh",
+      "full": "Taylor Raddysh",
+      "cap": 1.5,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "ablidh"
+      "key": "traddysh"
      },
      {
       "n": "Laba",
@@ -512,16 +527,16 @@
       "key": "nlaba"
      },
      {
-      "n": "Raddysh",
-      "full": "Taylor Raddysh",
-      "cap": 1.5,
-      "yrs": "1 yr, UFA",
+      "n": "Rempe",
+      "full": "Matt Rempe",
+      "cap": 0.975,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "traddysh"
+      "kind": "RFA",
+      "key": "mrempe"
      }
     ],
-    "total": 3.29
+    "total": 3.42
    },
    {
     "label": "D1",
@@ -599,16 +614,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Korpisalo",
-      "full": "Joonas Korpisalo",
-      "cap": 4.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jkorpisalo",
-      "note": "projected starter"
-     },
-     {
       "n": "Garand",
       "full": "Dylan Garand",
       "cap": 0.875,
@@ -616,6 +621,16 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "dgarand",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Korpisalo",
+      "full": "Joonas Korpisalo",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jkorpisalo",
       "note": "backup"
      }
     ],
@@ -623,6 +638,26 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Blidh",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Gawdin",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Sykora",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Del Gaizo",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Shesterkin",
     "status": "IR",
@@ -660,8 +695,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
-  "_starter": "Korpisalo",
-  "_starter_status": null,
+  "_starter": "Garand",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "tkartye": [
     "Kartye",
@@ -699,17 +734,17 @@
     "Chmelar",
     0.943
    ],
-   "ablidh": [
-    "Blidh",
-    0.85
+   "traddysh": [
+    "Raddysh",
+    1.5
    ],
    "nlaba": [
     "Laba",
     0.945
    ],
-   "traddysh": [
-    "Raddysh",
-    1.5
+   "mrempe": [
+    "Rempe",
+    0.975
    ],
    "vgavrikov": [
     "Gavrikov",
@@ -735,13 +770,13 @@
     "Morrow",
     0.85
    ],
-   "jkorpisalo": [
-    "Korpisalo",
-    4.0
-   ],
    "dgarand": [
     "Garand",
     0.875
+   ],
+   "jkorpisalo": [
+    "Korpisalo",
+    4.0
    ]
   }
  },
@@ -750,26 +785,26 @@
    "label": "Top line vs top line",
    "away": 10.41,
    "home": 17.2,
-   "take": "New York's top line costs $17.20M, outpacing Columbus's top unit ($10.41M) by $6.79M."
+   "take": "New York's top line dresses $17.20M, topping Columbus's first line of $10.41M by $6.79M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 15.83,
    "home": 16.5,
-   "take": "On defense, the Rangers' top pair edges Columbus with a $16.50M cap hit versus $15.83M."
+   "take": "On the blue line, New York's top pair dresses $16.50M, edging Columbus's top duo at $15.83M by $0.67M."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.95,
-   "home": 4.0,
-   "take": "Projected starter Talbot carries a $0.95M cap hit for Columbus against New York's Korpisalo at $4.00M."
+   "away": 5.0,
+   "home": 0.875,
+   "take": "Between the pipes, Columbus dresses $5.95M in goalie cap hit, which is $1.07M more than New York's $4.88M tandem."
   }
  ],
  "notes": [
-  "Fantilli leads all dressed skaters tonight with a $13.75M cap hit on the Columbus second line.",
-  "The Rangers have substantial cap hit sidelined on IR, including Dorofeyev at $11.00M and Bjorkstrand at $4.50M.",
-  "Columbus gets bargain goaltending from projected starter Talbot on an expiring $0.95M cap hit.",
-  "Olivier represents Columbus's lone injured skater, sitting on IR with a $3.00M cap hit."
+  "Fantilli is the highest-paid skater in the game, carrying a $13.75M cap hit on the Blue Jackets' second line.",
+  "Injuries hit New York hard with Dorofeyev and Bjorkstrand sidelined on IR at $11.00M and $4.50M respectively.",
+  "Columbus has forward Olivier sitting out on IR with a $3.00M cap hit.",
+  "Gudbranson is playing on an expiring one-year contract with a $1.75M cap hit for Columbus."
  ],
  "sources": [
   {
@@ -790,13 +825,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sun Dec 13, 3:54 AM ET",
- "lineup_checked": "2026-12-13T03:54-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Sun Dec 13, 7:48 PM ET",
+ "lineup_checked": "2026-12-13T19:48-05:00",
+ "lineup_checks": [
+  "roster",
+  "t180",
+  "t20",
+  "t360",
+  "t720",
+  "t90"
+ ],
+ "lineup_changes": [
+  "CBJ: Fabbro ($4.12M) in; Christiansen ($0.97M) out",
+  "CBJ: Greaves now in net (was Talbot)",
+  "NYR: Rempe ($0.97M) in; Blidh ($0.85M) out",
+  "NYR: Garand now in net (was Korpisalo)"
+ ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-13T06:00:00-05:00",
-  "label": "about 12 hours before puck drop"
- }
+ "next_check": null
 }

@@ -1,0 +1,792 @@
+{
+ "id": "2026-12-14-edm-at-mtl",
+ "puck_drop": "2026-12-14T19:30:00-05:00",
+ "nhl_id": 2026020533,
+ "away_nick": "Oilers",
+ "home_nick": "Canadiens",
+ "headline": "Montr\u00e9al dresses $8.01M more cap hit than Edmonton tonight.",
+ "date": "Mon, Dec 14, 2026",
+ "time": "7:30 PM ET",
+ "venue": "Centre Bell",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top-line gap",
+   "value": "$6.13M",
+   "sub": "EDM $29.45M vs MTL $23.32M"
+  },
+  {
+   "label": "In net",
+   "value": "$0.81M vs $0.95M",
+   "sub": "Levi vs Fowler"
+  },
+  {
+   "label": "Not dressed, EDM",
+   "value": "$8.20M",
+   "sub": "Regula, Andersen, Hyman, Hallander"
+  },
+  {
+   "label": "Not dressed, MTL",
+   "value": "$3.09M",
+   "sub": "Kreider, Demidov"
+  }
+ ],
+ "away": {
+  "name": "Edmonton Oilers",
+  "abbr": "EDM",
+  "color": "#003777",
+  "cap_total": 102.0,
+  "cap_space": 3.26,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 81.67,
+  "fwd": 49.83,
+  "def": 25.65,
+  "goalies": 6.19,
+  "avg_skater": 4.19,
+  "top_paid": "Draisaitl $14.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 12, 6:36 PM ET (via Edmonton Oilers)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Podkolzin",
+      "full": "Vasily Podkolzin",
+      "cap": 2.95,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vpodkolzin"
+     },
+     {
+      "n": "McDavid",
+      "full": "Connor McDavid",
+      "cap": 12.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cmcdavid"
+     },
+     {
+      "n": "Draisaitl",
+      "full": "Leon Draisaitl",
+      "cap": 14.0,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ldraisaitl"
+     }
+    ],
+    "total": 29.45
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Dach",
+      "full": "Colton Dach",
+      "cap": 1.2,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "cdach"
+     },
+     {
+      "n": "Nugent-Hopkins",
+      "full": "Ryan Nugent-Hopkins",
+      "cap": 5.125,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rnugenthopkins"
+     },
+     {
+      "n": "Kapanen",
+      "full": "Kasperi Kapanen",
+      "cap": 2.6,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "kkapanen"
+     }
+    ],
+    "total": 8.93
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Formenton",
+      "full": "Alex Formenton",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "aformenton"
+     },
+     {
+      "n": "Dickinson",
+      "full": "Jason Dickinson",
+      "cap": 4.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdickinson"
+     },
+     {
+      "n": "Joseph",
+      "full": "Mathieu Joseph",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mjoseph"
+     }
+    ],
+    "total": 5.85
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Frederic",
+      "full": "Trent Frederic",
+      "cap": 3.85,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tfrederic"
+     },
+     {
+      "n": "Michaels",
+      "full": "Owen Michaels",
+      "cap": 0.9,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "omichaels"
+     },
+     {
+      "n": "Jones",
+      "full": "Max Jones",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mjones"
+     }
+    ],
+    "total": 5.6
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Ekholm",
+      "full": "Mattias Ekholm",
+      "cap": 4.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mekholm"
+     },
+     {
+      "n": "Bouchard",
+      "full": "Evan Bouchard",
+      "cap": 10.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ebouchard"
+     }
+    ],
+    "total": 14.5
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Shea",
+      "full": "Ryan Shea",
+      "cap": 4.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rshea"
+     },
+     {
+      "n": "Murphy",
+      "full": "Connor Murphy",
+      "cap": 4.1,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cmurphy"
+     }
+    ],
+    "total": 8.1
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Mukhamadullin",
+      "full": "Shakir Mukhamadullin",
+      "cap": 1.75,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "smukhamadullin"
+     },
+     {
+      "n": "Emberson",
+      "full": "Ty Emberson",
+      "cap": 1.3,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "temberson"
+     }
+    ],
+    "total": 3.05
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Levi",
+      "full": "Devon Levi",
+      "cap": 0.812,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dlevi",
+      "note": "projected starter"
+     },
+     {
+      "n": "Jarry",
+      "full": "Tristan Jarry",
+      "cap": 5.375,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tjarry",
+      "note": "backup"
+     }
+    ],
+    "total": 6.19
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Regula",
+    "status": "IR",
+    "cap": 0.85
+   },
+   {
+    "n": "Andersen",
+    "status": "IR",
+    "cap": 1.0
+   },
+   {
+    "n": "Hyman",
+    "status": "Day-to-day",
+    "cap": 5.5
+   },
+   {
+    "n": "Hallander",
+    "status": "Out",
+    "cap": 0.85
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
+  "_starter": "Levi",
+  "_starter_status": null,
+  "_dressed": {
+   "vpodkolzin": [
+    "Podkolzin",
+    2.95
+   ],
+   "cmcdavid": [
+    "McDavid",
+    12.5
+   ],
+   "ldraisaitl": [
+    "Draisaitl",
+    14.0
+   ],
+   "cdach": [
+    "Dach",
+    1.2
+   ],
+   "rnugenthopkins": [
+    "Nugent-Hopkins",
+    5.125
+   ],
+   "kkapanen": [
+    "Kapanen",
+    2.6
+   ],
+   "aformenton": [
+    "Formenton",
+    0.85
+   ],
+   "jdickinson": [
+    "Dickinson",
+    4.0
+   ],
+   "mjoseph": [
+    "Joseph",
+    1.0
+   ],
+   "tfrederic": [
+    "Frederic",
+    3.85
+   ],
+   "omichaels": [
+    "Michaels",
+    0.9
+   ],
+   "mjones": [
+    "Jones",
+    0.85
+   ],
+   "mekholm": [
+    "Ekholm",
+    4.0
+   ],
+   "ebouchard": [
+    "Bouchard",
+    10.5
+   ],
+   "rshea": [
+    "Shea",
+    4.0
+   ],
+   "cmurphy": [
+    "Murphy",
+    4.1
+   ],
+   "smukhamadullin": [
+    "Mukhamadullin",
+    1.75
+   ],
+   "temberson": [
+    "Emberson",
+    1.3
+   ],
+   "dlevi": [
+    "Levi",
+    0.812
+   ],
+   "tjarry": [
+    "Jarry",
+    5.375
+   ]
+  }
+ },
+ "home": {
+  "name": "Montr\u00e9al Canadiens",
+  "abbr": "MTL",
+  "color": "#BF2F38",
+  "cap_total": 104.64,
+  "cap_space": 0.67,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 89.68,
+  "fwd": 57.26,
+  "def": 30.51,
+  "goalies": 1.91,
+  "avg_skater": 4.88,
+  "top_paid": "Dobson $9.50M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 13, 3:17 PM ET (via Last Game (2026-12-12))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Caufield",
+      "full": "Cole Caufield",
+      "cap": 7.85,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ccaufield"
+     },
+     {
+      "n": "Suzuki",
+      "full": "Nick Suzuki",
+      "cap": 7.875,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nsuzuki"
+     },
+     {
+      "n": "Slafkovsky",
+      "full": "Juraj Slafkovsky",
+      "cap": 7.6,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jslafkovsky"
+     }
+    ],
+    "total": 23.32
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Newhook",
+      "full": "Alex Newhook",
+      "cap": 2.9,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "anewhook"
+     },
+     {
+      "n": "Larkin",
+      "full": "Dylan Larkin",
+      "cap": 8.7,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dlarkin"
+     },
+     {
+      "n": "Kapanen",
+      "full": "Oliver Kapanen",
+      "cap": 0.943,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "okapanen"
+     }
+    ],
+    "total": 12.54
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Beck",
+      "full": "Owen Beck",
+      "cap": 0.853,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "obeck"
+     },
+     {
+      "n": "Evans",
+      "full": "Jake Evans",
+      "cap": 2.85,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jevans"
+     },
+     {
+      "n": "Anderson",
+      "full": "Josh Anderson",
+      "cap": 5.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "janderson"
+     }
+    ],
+    "total": 9.2
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Bolduc",
+      "full": "Zack Bolduc",
+      "cap": 4.2,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "zbolduc"
+     },
+     {
+      "n": "Danault",
+      "full": "Phillip Danault",
+      "cap": 5.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pdanault"
+     },
+     {
+      "n": "Texier",
+      "full": "Alexandre Texier",
+      "cap": 2.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "atexier"
+     }
+    ],
+    "total": 12.2
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Hutson",
+      "full": "Lane Hutson",
+      "cap": 8.85,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lhutson"
+     },
+     {
+      "n": "Reinbacher",
+      "full": "David Reinbacher",
+      "cap": 0.909,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dreinbacher"
+     }
+    ],
+    "total": 9.76
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Matheson",
+      "full": "Mike Matheson",
+      "cap": 6.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mmatheson"
+     },
+     {
+      "n": "Dobson",
+      "full": "Noah Dobson",
+      "cap": 9.5,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ndobson"
+     }
+    ],
+    "total": 15.5
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "A. Xhekaj",
+      "full": "Arber Xhekaj",
+      "cap": 1.5,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "axhekaj"
+     },
+     {
+      "n": "Carrier",
+      "full": "Alexandre Carrier",
+      "cap": 3.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "acarrier"
+     }
+    ],
+    "total": 5.25
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Fowler",
+      "full": "Jacob Fowler",
+      "cap": 0.946,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jfowler",
+      "note": "projected starter"
+     },
+     {
+      "n": "Dobes",
+      "full": "Jakub Dobes",
+      "cap": 0.965,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jdobes",
+      "note": "backup"
+     }
+    ],
+    "total": 1.91
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Kreider",
+    "status": "IR",
+    "cap": 2.15
+   },
+   {
+    "n": "Demidov",
+    "status": "Day-to-day",
+    "cap": 0.941
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
+  "_starter": "Fowler",
+  "_starter_status": null,
+  "_dressed": {
+   "ccaufield": [
+    "Caufield",
+    7.85
+   ],
+   "nsuzuki": [
+    "Suzuki",
+    7.875
+   ],
+   "jslafkovsky": [
+    "Slafkovsky",
+    7.6
+   ],
+   "anewhook": [
+    "Newhook",
+    2.9
+   ],
+   "dlarkin": [
+    "Larkin",
+    8.7
+   ],
+   "okapanen": [
+    "Kapanen",
+    0.943
+   ],
+   "obeck": [
+    "Beck",
+    0.853
+   ],
+   "jevans": [
+    "Evans",
+    2.85
+   ],
+   "janderson": [
+    "Anderson",
+    5.5
+   ],
+   "zbolduc": [
+    "Bolduc",
+    4.2
+   ],
+   "pdanault": [
+    "Danault",
+    5.5
+   ],
+   "atexier": [
+    "Texier",
+    2.5
+   ],
+   "lhutson": [
+    "Hutson",
+    8.85
+   ],
+   "dreinbacher": [
+    "Reinbacher",
+    0.909
+   ],
+   "mmatheson": [
+    "Matheson",
+    6.0
+   ],
+   "ndobson": [
+    "Dobson",
+    9.5
+   ],
+   "axhekaj": [
+    "A. Xhekaj",
+    1.5
+   ],
+   "acarrier": [
+    "Carrier",
+    3.75
+   ],
+   "jfowler": [
+    "Fowler",
+    0.946
+   ],
+   "jdobes": [
+    "Dobes",
+    0.965
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 29.45,
+   "home": 23.32,
+   "take": "Edmonton's top line dresses $6.13M more cap hit than Montr\u00e9al's first trio, $29.45M to $23.32M."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 14.5,
+   "home": 9.76,
+   "take": "On the blue line, the Oilers' top pair outspends Montr\u00e9al's top duo $14.50M to $9.76M."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 0.812,
+   "home": 0.946,
+   "take": "Edmonton dresses $4.28M more cap hit in goal, committing $6.19M against Montr\u00e9al's $1.91M tandem."
+  }
+ ],
+ "notes": [
+  "Hyman represents $5.50M in cap hit sitting out for Edmonton as day-to-day.",
+  "Montr\u00e9al's Danault and Anderson each carry an expiring $5.50M cap hit on one-year deals.",
+  "Dobson is Montr\u00e9al's highest-paid skater in the lineup with a $9.50M cap hit.",
+  "Kreider sits on injured reserve for Montr\u00e9al with a $2.15M cap hit."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Edmonton Oilers lines",
+   "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Montr\u00e9al Canadiens lines",
+   "url": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-14"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020533"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sun Dec 13, 7:48 PM ET",
+ "lineup_checked": "2026-12-13T19:48-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": true,
+ "next_check": {
+  "at": "2026-12-14T07:30:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
