@@ -118,6 +118,12 @@ html,body{overflow-x:clip}
 .ms .tip:hover::after,.ms .tip:focus::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);width:max-content;max-width:220px;background:#0b1830;color:#fff;font-size:12px;line-height:1.35;padding:6px 9px;border-radius:6px;z-index:9;text-align:left;white-space:normal}
 .ms .pl{display:block;line-height:1.5}
 .lt td:nth-child(2){width:auto}.lt td:nth-child(3),.lt th:nth-child(3){padding-right:6px;width:5.5em}.lt td.adv{color:var(--mute);font-size:14px;width:9.5em}
+.lt td{vertical-align:top}.lt .pg{display:inline-grid;grid-template-columns:auto auto;column-gap:14px;row-gap:2px}
+.lt .pg em{color:var(--mute);font-style:normal;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+.lt td.tot{width:6em;font-variant-numeric:tabular-nums}.lt .av{display:inline-grid;grid-template-columns:auto auto;column-gap:10px;row-gap:2px;text-align:left;font-size:14px}
+.lt .av span{color:var(--mute)}.lt .av b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.ms .pt{display:inline-grid;grid-template-columns:auto auto auto;column-gap:8px;row-gap:3px;text-align:left;font-variant-numeric:tabular-nums}
+.ms .pt .p{text-align:right}.ms .pt .k{margin-left:0}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -222,8 +228,8 @@ const st=p=>p&&p.note?`<span class="k">${e(String(p.note).replace(' starter','')
 const num=(v,d)=>v==null?'–':(v>0&&d===1?'+':'')+Number(v).toFixed(d);
 const pp=v=>v==null?'–':v.toFixed(3).replace(/^0/,'');
 const P=S.players||{},Pa=P[a]||{},Ph=P[h]||{};
-const top=x=>(x.top||[]).map(p=>`<span class="pl">${e(p.n)} ${p.pts} pts${rk(p.rk,'NHL')}</span>`).join('')||'–';
-const dm=x=>(x.d||[]).map(p=>`<span class="pl">${e(p.n)} ${p.pts} pts${rk(p.rk,'D')}</span><span class="pl k">${e(p.toi)} per game</span>`).join('')||'–';
+const top=x=>(x.top||[]).length?`<div class="pt">${x.top.map(p=>`<span>${e(p.n)}</span><span class="p">${p.pts} pts</span>${rk(p.rk,'NHL')||'<span></span>'}`).join('')}</div>`:'–';
+const dm=x=>(x.d||[]).length?`<div class="pt">${x.d.map(p=>`<span>${e(p.n)}</span><span class="p">${p.pts} pts</span>${rk(p.rk,'D')||'<span></span>'}<span class="k">${e(p.toi)} per game</span><span></span><span></span>`).join('')}</div>`:'–';
 const po=X=>X.playoff?`<span class="${X.in?'win':''}">${X.in?'In':'Out'}</span><span class="k">${e(X.in?X.playoff:X.playoff.replace(/^out,?\s*/,''))}</span>`:'–';
 const N=S.news||{},nw=ab=>(N[ab]||[]).map(n=>`<a href="${e(n.u)}" rel="noopener" target="_blank">${e(n.t)}${n.s?` <span class="k">${e(n.s)}</span>`:''}</a>`).join('')||'<span class="k">No preview or storyline pieces right now</span>';
 el.innerHTML=`<div class="hd"><div style="text-align:right;padding-right:12px"><b style="color:${e(ac)}">${e(a)}</b> <span class="k">${e(A.record||'')}</span></div><div style="text-align:center;font-size:13px;color:var(--mute)">Record</div><div style="padding-left:12px"><b style="color:${e(hc)}">${e(h)}</b> <span class="k">${e(H.record||'')}</span></div></div>`+
@@ -276,10 +282,14 @@ document.getElementById('cmp').innerHTML=rows.map(([l,k])=>`<div class="row">
 `<div class="row"><div class="l v">${e(A.top_paid)}</div><span>Highest paid</span><div class="v">${e(H.top_paid)}</div></div>`;
 {const c=(D.lineup_changes||[]),cb=document.getElementById('chgband');cb.hidden=!c.length;document.getElementById('chg').innerHTML=c.length?`<p class="chg-h"><span class="dot"></span>Lineup changes since the first report</p><ul>${c.map(x=>`<li>${e(x)}</li>`).join('')}</ul>`:''}
 {const n=document.getElementById('lnote');n.textContent=D.status_note||'';n.hidden=!D.status_note}
-{const LS=(DATA.stats||{}).lines||{},nk=s=>String(s).replace(/^[A-Z]\.\s*/,'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().split('-');
-const adv=(ab,u)=>{if(u.label==='G'||u.label==='Extra')return'';const k=(u.players||[]).flatMap(p=>nk(p.n)).sort().join('|'),x=(LS[ab]||{})[k];
- const pc=v=>v==null?'NA':(v*100).toFixed(1)+'%';return x?`${pc(x.cf)} · ${pc(x.xgf)}`:'NA · NA'};
-document.getElementById('lines').innerHTML=[[A,ac],[H,hc]].map(([t,c])=>`<div class="ln"><h3 style="background:${e(c)}">${e(t.name)}</h3><p class="src">${e(t.lineup_status)} · ${e(t.lineup_source)}</p><div class="scroll"><table class="lt"><thead><tr><th>Unit</th><th>Players</th><th class="n">Total</th><th class="n">Corsi · xG%</th></tr></thead><tbody>${(t.lines||[]).map(u=>`<tr><td>${e(u.label)}</td><td>${(u.players||[]).map(p=>`<span class="pl">${e(p.n)} <em>${m(p.cap)}</em></span>`).join('')}</td><td class="n">${m(u.total)}</td><td class="n adv">${adv(t.abbr,u)}</td></tr>`).join('')}</tbody></table></div></div>`).join('');}
+{const LS=(DATA.stats||{}).lines||{};
+const nkA=s=>String(s).replace(/^[A-Z]\.\s*/,'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().split('-');
+const nkB=s=>String(s).replace(/^[A-Z]\.\s*/,'').replace(/[^\x00-\x7F]/g,'').toLowerCase().split('-');
+const adv=(ab,u)=>{if(u.label==='G'||u.label==='Extra')return'';const T=LS[ab]||{},ps=u.players||[];
+ const x=T[ps.flatMap(p=>nkA(p.n)).sort().join('|')]||T[ps.flatMap(p=>nkB(p.n)).sort().join('|')];
+ const pc=v=>v==null?'NA':(v*100).toFixed(1)+'%';
+ return `<div class="av"><span>Corsi</span><b>${x?pc(x.cf):'NA'}</b><span>xG%</span><b>${x?pc(x.xgf):'NA'}</b></div>`};
+document.getElementById('lines').innerHTML=[[A,ac],[H,hc]].map(([t,c])=>`<div class="ln"><h3 style="background:${e(c)}">${e(t.name)}</h3><p class="src">${e(t.lineup_status)} · ${e(t.lineup_source)}</p><div class="scroll"><table class="lt"><thead><tr><th>Unit</th><th>Players</th><th class="n">Total</th><th class="n">5-on-5</th></tr></thead><tbody>${(t.lines||[]).map(u=>`<tr><td>${e(u.label)}</td><td><div class="pg">${(u.players||[]).map(p=>`<span>${e(p.n)}</span><em>${m(p.cap)}</em>`).join('')}</div></td><td class="n tot">${m(u.total)}</td><td class="n">${adv(t.abbr,u)}</td></tr>`).join('')}</tbody></table></div></div>`).join('');}
 document.getElementById('mu').innerHTML=(D.matchups||[]).map(x=>`<div class="card"><h3>${e(x.label)}</h3><div class="vs"><span style="color:${e(ac)}">${m(x.away)}</span><span style="color:${e(hc)}">${m(x.home)}</span></div><p style="margin:0">${e(x.take)}</p></div>`).join('');
 document.getElementById('inj').innerHTML=[A,H].map(t=>`<h3>${e(t.name)}</h3><ul>${(t.injuries||[]).length?t.injuries.map(i=>`<li>${e(i.n)} (${e(i.status)}) · ${m(i.cap)}</li>`).join(''):'<li>None reported</li>'}</ul>`).join('');
 document.getElementById('notes').innerHTML=(D.notes||[]).map(n=>`<li>${e(n)}</li>`).join('');
