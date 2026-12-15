@@ -646,6 +646,19 @@ def gather_stats(abbrs):
     except Exception as err:
         log("MoneyPuck:", err)
         mp_goalies = {}
+    mp_lines = {}
+    try:  # 5-on-5 numbers for each forward line and defense pair
+        for r in _csv(f"https://moneypuck.com/moneypuck/playerData/seasonSummary/{mp_season}/regular/lines.csv"):
+            if r.get("team") not in abbrs or r.get("situation") != "5on5" or (_f(r.get("icetime")) or 0) < 300:
+                continue  # 5+ minutes together
+            caf, caa, xf, xa = (_f(r.get(k)) for k in ("shotAttemptsFor", "shotAttemptsAgainst", "xGoalsFor", "xGoalsAgainst"))
+            key = "|".join(sorted(plain(n).lower() for n in r["name"].split("-")))
+            mp_lines.setdefault(r["team"], {})[key] = {
+                "cf": round(caf / (caf + caa), 4) if caf is not None and caa and caf + caa else _f(r.get("corsiPercentage")),
+                "xgf": round(xf / (xf + xa), 4) if xf is not None and xa and xf + xa else _f(r.get("xGoalsPercentage")),
+                "toi": int(_f(r.get("icetime")) or 0)}
+    except Exception as err:
+        log("MoneyPuck lines:", err)
     players, goalies, news = {}, {}, {}
     league, league_g = [], []
     for ab in sorted(teams):
@@ -721,7 +734,7 @@ def gather_stats(abbrs):
         except Exception as err:
             log(f"news {ab}:", err)
     return {"fetched": NOW.isoformat(timespec="minutes"), "season": nhl_season, "teams": teams,
-            "players": players, "goalies": goalies, "news": news}
+            "players": players, "goalies": goalies, "news": news, "lines": mp_lines}
 
 
 RECAP = re.compile(r"(?i)\brecap\b|\bpostgame\b|\bpost-game\b|\bhighlights?\b|\btakeaways\b|\bobservations\b|\bgrades?\b|player ratings"
@@ -746,7 +759,7 @@ def story_score(title):
 def load_stats(abbrs):
     old = json.loads(STATS_FILE.read_text()) if STATS_FILE.exists() else {}
     fresh = old.get("fetched") and NOW - dt.datetime.fromisoformat(old["fetched"]) < STATS_MAX_AGE
-    if fresh and set(abbrs) <= set(old.get("players", {})):
+    if fresh and "lines" in old and set(abbrs) <= set(old.get("players", {})):
         return old
     try:
         new = gather_stats(abbrs)

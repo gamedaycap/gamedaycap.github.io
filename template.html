@@ -117,6 +117,7 @@ html,body{overflow-x:clip}
 .ms .tip{position:relative;cursor:help;border-bottom:1px dotted currentColor;outline:none}
 .ms .tip:hover::after,.ms .tip:focus::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);width:max-content;max-width:220px;background:#0b1830;color:#fff;font-size:12px;line-height:1.35;padding:6px 9px;border-radius:6px;z-index:9;text-align:left;white-space:normal}
 .ms .pl{display:block;line-height:1.5}
+.lt td:nth-child(2){width:auto}.lt td:nth-child(3),.lt th:nth-child(3){padding-right:6px;width:5.5em}.lt td.adv{color:var(--mute);font-size:14px;width:9.5em}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -275,7 +276,10 @@ document.getElementById('cmp').innerHTML=rows.map(([l,k])=>`<div class="row">
 `<div class="row"><div class="l v">${e(A.top_paid)}</div><span>Highest paid</span><div class="v">${e(H.top_paid)}</div></div>`;
 {const c=(D.lineup_changes||[]),cb=document.getElementById('chgband');cb.hidden=!c.length;document.getElementById('chg').innerHTML=c.length?`<p class="chg-h"><span class="dot"></span>Lineup changes since the first report</p><ul>${c.map(x=>`<li>${e(x)}</li>`).join('')}</ul>`:''}
 {const n=document.getElementById('lnote');n.textContent=D.status_note||'';n.hidden=!D.status_note}
-document.getElementById('lines').innerHTML=[[A,ac],[H,hc]].map(([t,c])=>`<div class="ln"><h3 style="background:${e(c)}">${e(t.name)}</h3><p class="src">${e(t.lineup_status)} · ${e(t.lineup_source)}</p><div class="scroll"><table><thead><tr><th>Unit</th><th>Players (cap hit, years left)</th><th class="n">Total</th></tr></thead><tbody>${(t.lines||[]).map(u=>`<tr><td>${e(u.label)}</td><td>${(u.players||[]).map(p=>`<span class="pl">${e(p.n)} <em>${m(p.cap)}${p.yrs!=null&&p.yrs!==''?' · '+e(p.yrs):''}${p.note?' · '+e(p.note):''}</em></span>`).join('')}</td><td class="n">${m(u.total)}</td></tr>`).join('')}</tbody></table></div></div>`).join('');
+{const LS=(DATA.stats||{}).lines||{},nk=s=>String(s).replace(/^[A-Z]\.\s*/,'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().split('-');
+const adv=(ab,u)=>{if(u.label==='G'||u.label==='Extra')return'';const k=(u.players||[]).flatMap(p=>nk(p.n)).sort().join('|'),x=(LS[ab]||{})[k];
+ const pc=v=>v==null?'NA':(v*100).toFixed(1)+'%';return x?`${pc(x.cf)} · ${pc(x.xgf)}`:'NA · NA'};
+document.getElementById('lines').innerHTML=[[A,ac],[H,hc]].map(([t,c])=>`<div class="ln"><h3 style="background:${e(c)}">${e(t.name)}</h3><p class="src">${e(t.lineup_status)} · ${e(t.lineup_source)}</p><div class="scroll"><table class="lt"><thead><tr><th>Unit</th><th>Players</th><th class="n">Total</th><th class="n">Corsi · xG%</th></tr></thead><tbody>${(t.lines||[]).map(u=>`<tr><td>${e(u.label)}</td><td>${(u.players||[]).map(p=>`<span class="pl">${e(p.n)} <em>${m(p.cap)}</em></span>`).join('')}</td><td class="n">${m(u.total)}</td><td class="n adv">${adv(t.abbr,u)}</td></tr>`).join('')}</tbody></table></div></div>`).join('');}
 document.getElementById('mu').innerHTML=(D.matchups||[]).map(x=>`<div class="card"><h3>${e(x.label)}</h3><div class="vs"><span style="color:${e(ac)}">${m(x.away)}</span><span style="color:${e(hc)}">${m(x.home)}</span></div><p style="margin:0">${e(x.take)}</p></div>`).join('');
 document.getElementById('inj').innerHTML=[A,H].map(t=>`<h3>${e(t.name)}</h3><ul>${(t.injuries||[]).length?t.injuries.map(i=>`<li>${e(i.n)} (${e(i.status)}) · ${m(i.cap)}</li>`).join(''):'<li>None reported</li>'}</ul>`).join('');
 document.getElementById('notes').innerHTML=(D.notes||[]).map(n=>`<li>${e(n)}</li>`).join('');
