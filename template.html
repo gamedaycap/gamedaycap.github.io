@@ -114,6 +114,9 @@ html,body{overflow-x:clip}
 .ms a{color:inherit}.ms .nw{font-size:14px;line-height:1.35}.ms .nw a{display:block;margin:2px 0}
 .ms .cr{font-size:12px;color:var(--mute);text-align:center;margin-top:12px}
 @media(max-width:600px){.ms .r,.ms .hd{grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr)}.ms .r{font-size:14px}.ms .r .m{font-size:12px}}
+.ms .tip{position:relative;cursor:help;border-bottom:1px dotted currentColor;outline:none}
+.ms .tip:hover::after,.ms .tip:focus::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);width:max-content;max-width:220px;background:#0b1830;color:#fff;font-size:12px;line-height:1.35;padding:6px 9px;border-radius:6px;z-index:9;text-align:left;white-space:normal}
+.ms .pl{display:block;line-height:1.5}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -193,41 +196,59 @@ function stats(D){
 const S=DATA.stats||{},T=S.teams||{},a=D.away.abbr,h=D.home.abbr,A=T[a]||{},H=T[h]||{},ac=D.away.color||'#333',hc=D.home.color||'#777';
 const el=document.getElementById('ms'),band=document.getElementById('msband');
 if(!S.teams||(!T[a]&&!T[h])){band.hidden=true;return}band.hidden=false;
+const DEF={
+'Points %':'Share of possible standings points. Rank is within the conference.',
+'Playoff spot':'Top 3 in each division plus 2 wild cards per conference make it.',
+'Shot attempts share':'Above 50% means taking more shot attempts than the opposition.',
+'Expected goals %':'Above 50% means creating better scoring chances than the opposition.',
+'PDO':'Shooting % plus save %. Far above 1.000 often means luck that cools off.',
+'Faceoffs':'Share of faceoffs won.',
+'Goal differential':'Goals scored minus goals allowed.',
+'Power play':'Share of power plays that score.',
+'Penalty kill':'Share of opponent power plays stopped.',
+'GSAx':'Goals saved above expected. Above 0 means better than an average goalie.'};
+const lab=m=>DEF[m]?`<span class="tip" tabindex="0" data-tip="${e(DEF[m])}">${e(m)}</span>`:e(m);
 const pct=v=>v==null?'–':(v*100).toFixed(1)+'%';
 const ord=n=>{if(!n)return'';const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
-const rk=n=>n?`<span class="k">${ord(n)}</span>`:'';
+const rk=(n,x)=>n?`<span class="k">${ord(n)}${x?' '+x:''}</span>`:'';
 const row=(m,av,hv,an,hn,hi)=>{let aw='',hw='';if(hi!=null&&an!=null&&hn!=null&&an!==hn){const ab=hi?an>hn:an<hn;aw=ab?' win':'';hw=ab?'':' win'}
- return `<div class="r"><div class="a${aw}">${av}</div><div class="m">${m}</div><div class="h${hw}">${hv}</div></div>`};
+ return `<div class="r"><div class="a${aw}">${av}</div><div class="m">${lab(m)}</div><div class="h${hw}">${hv}</div></div>`};
 const sec=s=>`<div class="sec">${s}</div>`;
 const G=t=>{const g=(t.lines||[]).find(l=>l.label==='G');return g&&g.players[0]?g.players[0]:null};
 const gl=(ab,p)=>{if(!p)return null;const last=String(p.n).replace(/^[A-Z]\.\s*/,'').toLowerCase();return ((S.goalies||{})[ab]||[]).find(x=>x.n.toLowerCase()===last)||null};
 const ga=G(D.away),gh=G(D.home),Ga=gl(a,ga)||{},Gh=gl(h,gh)||{};
 const st=p=>p&&p.note?`<span class="k">${e(String(p.note).replace(' starter',''))}</span>`:'';
 const num=(v,d)=>v==null?'–':(v>0&&d===1?'+':'')+Number(v).toFixed(d);
+const pp=v=>v==null?'–':v.toFixed(3).replace(/^0/,'');
 const P=S.players||{},Pa=P[a]||{},Ph=P[h]||{};
-const top=x=>(x.top||[]).map(p=>`${e(p.n)} ${p.pts}`).join(' · ')||'–';
-const dm=x=>(x.d||[]).map(p=>`${e(p.n)} ${p.pts}<span class="k">${e(p.toi)} TOI</span>`).join('')||'–';
-const N=S.news||{},nw=ab=>(N[ab]||[]).map(n=>`<a href="${e(n.u)}" rel="noopener" target="_blank">${e(n.t)}${n.s?` <span class="k">${e(n.s)}</span>`:''}</a>`).join('')||'<span class="k">No recent stories</span>';
-el.innerHTML=`<div class="hd"><div style="text-align:right;padding-right:12px"><b style="color:${e(ac)}">${e(a)}</b> <span class="k">${e(A.record||'')}</span></div><div class="m" style="text-align:center;font-size:13px;color:var(--mute)">Record</div><div style="padding-left:12px"><b style="color:${e(hc)}">${e(h)}</b> <span class="k">${e(H.record||'')}</span></div></div>`+
+const top=x=>(x.top||[]).map(p=>`<span class="pl">${e(p.n)} ${p.pts} pts${rk(p.rk,'NHL')}</span>`).join('')||'–';
+const dm=x=>(x.d||[]).map(p=>`<span class="pl">${e(p.n)} ${p.pts} pts${rk(p.rk,'D')}</span><span class="pl k">${e(p.toi)} per game</span>`).join('')||'–';
+const po=X=>X.playoff?`<span class="${X.in?'win':''}">${X.in?'In':'Out'}</span><span class="k">${e(X.in?X.playoff:X.playoff.replace(/^out,?\s*/,''))}</span>`:'–';
+const N=S.news||{},nw=ab=>(N[ab]||[]).map(n=>`<a href="${e(n.u)}" rel="noopener" target="_blank">${e(n.t)}${n.s?` <span class="k">${e(n.s)}</span>`:''}</a>`).join('')||'<span class="k">No preview or storyline pieces right now</span>';
+el.innerHTML=`<div class="hd"><div style="text-align:right;padding-right:12px"><b style="color:${e(ac)}">${e(a)}</b> <span class="k">${e(A.record||'')}</span></div><div style="text-align:center;font-size:13px;color:var(--mute)">Record</div><div style="padding-left:12px"><b style="color:${e(hc)}">${e(h)}</b> <span class="k">${e(H.record||'')}</span></div></div>`+
+sec('Standings')+
+row('Points %',pp(A.ptspct)+rk(A.conf_rank,A.conf),pp(H.ptspct)+rk(H.conf_rank,H.conf),A.ptspct,H.ptspct,1)+
+row('Goal differential',A.gd==null?'–':(A.gd>0?'+':'')+A.gd+rk(A.gd_rank),H.gd==null?'–':(H.gd>0?'+':'')+H.gd+rk(H.gd_rank),A.gd,H.gd,1)+
+row('Playoff spot',po(A),po(H))+
 row('Last 10 · streak',`${e(A.l10||'–')} · ${e(A.streak||'')}`,`${e(H.l10||'–')} · ${e(H.streak||'')}`)+
 sec('5-on-5 play')+
-row('Corsi (shot share)',pct(A.cf)+rk(A.cf_rank),pct(H.cf)+rk(H.cf_rank),A.cf,H.cf,1)+
+row('Shot attempts share',pct(A.cf)+rk(A.cf_rank),pct(H.cf)+rk(H.cf_rank),A.cf,H.cf,1)+
 row('Expected goals %',pct(A.xgf)+rk(A.xgf_rank),pct(H.xgf)+rk(H.xgf_rank),A.xgf,H.xgf,1)+
-row('PDO',A.pdo==null?'–':A.pdo.toFixed(3),H.pdo==null?'–':H.pdo.toFixed(3))+
+row('PDO',(A.pdo==null?'–':A.pdo.toFixed(3))+rk(A.pdo_rank),(H.pdo==null?'–':H.pdo.toFixed(3))+rk(H.pdo_rank))+
+row('Faceoffs',pct(A.fo)+rk(A.fo_rank),pct(H.fo)+rk(H.fo_rank),A.fo,H.fo,1)+
 sec('Special teams')+
 row('Power play',pct(A.pp)+rk(A.pp_rank),pct(H.pp)+rk(H.pp_rank),A.pp,H.pp,1)+
 row('Penalty kill',pct(A.pk)+rk(A.pk_rank),pct(H.pk)+rk(H.pk_rank),A.pk,H.pk,1)+
-row('Faceoffs',pct(A.fo)+rk(A.fo_rank),pct(H.fo)+rk(H.fo_rank),A.fo,H.fo,1)+
 sec('In goal tonight')+
 row('Starter',ga?e(ga.n)+st(ga):'–',gh?e(gh.n)+st(gh):'–')+
-row('GSAx',num(Ga.gsax,1),num(Gh.gsax,1),Ga.gsax,Gh.gsax,1)+
-row('SV% · GAA',Ga.sv==null?'–':Ga.sv.toFixed(3).replace(/^0/,'')+' · '+num(Ga.gaa,2),Gh.sv==null?'–':Gh.sv.toFixed(3).replace(/^0/,'')+' · '+num(Gh.gaa,2),Ga.sv,Gh.sv,1)+
-sec('Top players (points)')+
-row('Top 3 scorers',top(Pa),top(Ph))+
-row('Top defenseman',dm(Pa),dm(Ph))+
+row('GSAx',num(Ga.gsax,1)+rk(Ga.gsax_rk),num(Gh.gsax,1)+rk(Gh.gsax_rk),Ga.gsax,Gh.gsax,1)+
+row('Save %',Ga.sv==null?'–':pp(Ga.sv)+rk(Ga.sv_rk),Gh.sv==null?'–':pp(Gh.sv)+rk(Gh.sv_rk),Ga.sv,Gh.sv,1)+
+sec('Top players')+
+`<div class="r" style="align-items:start"><div class="a">${top(Pa)}</div><div class="m">Top 3 scorers</div><div class="h">${top(Ph)}</div></div>`+
+`<div class="r" style="align-items:start"><div class="a">${dm(Pa)}</div><div class="m">Top defenseman</div><div class="h">${dm(Ph)}</div></div>`+
 sec('Latest news')+
-`<div class="r" style="align-items:start"><div class="a nw">${nw(a)}</div><div class="m">2 per team</div><div class="h nw">${nw(h)}</div></div>`+
-`<p class="cr">Green marks the better side · 5-on-5 and GSAx: <a href="https://moneypuck.com" rel="noopener" target="_blank">MoneyPuck.com</a> · Stats: NHL.com · Headlines via Google News${S.fetched?' · Stats updated '+e(new Date(S.fetched).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})):''}</p>`;
+`<div class="r" style="align-items:start"><div class="a nw">${nw(a)}</div><div class="m">Previews and storylines</div><div class="h nw">${nw(h)}</div></div>`+
+`<p class="cr">Green marks the better side · Ranks are league-wide unless marked · Hover or tap a dotted stat for its meaning<br>5-on-5 and GSAx: <a href="https://moneypuck.com" rel="noopener" target="_blank">MoneyPuck.com</a> · Stats: NHL.com · Headlines via Google News${S.fetched?' · Stats updated '+e(new Date(S.fetched).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})):''}</p>`;
 }
 function render(D){
 const _=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

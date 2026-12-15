@@ -586,7 +586,25 @@ def gather_stats(abbrs):
         name_to_abbr[plain(s["teamName"]["default"]).lower()] = ab
         teams[ab] = {"record": f"{s.get('wins', 0)}-{s.get('losses', 0)}-{s.get('otLosses', 0)}",
                      "points": s.get("points"), "l10": f"{s.get('l10Wins', 0)}-{s.get('l10Losses', 0)}-{s.get('l10OtLosses', 0)}",
-                     "streak": f"{s.get('streakCode', '')}{s.get('streakCount', '')}"}
+                     "streak": f"{s.get('streakCode', '')}{s.get('streakCount', '')}",
+                     "ptspct": _f(s.get("pointPctg")), "winpct": _f(s.get("winPctg")),
+                     "conf": (s.get("conferenceName") or "").replace("ern", "") or s.get("conferenceAbbrev", ""),
+                     "conf_rank": s.get("conferenceSequence"), "div": s.get("divisionName", ""),
+                     "div_rank": s.get("divisionSequence"), "wc": s.get("wildcardSequence"),
+                     "gd": s.get("goalDifferential")}
+    _rank(list(teams.values()), "gd")
+    for conf in {v.get("conf") for v in teams.values()}:  # playoff picture: top 3 per division + 2 wild cards
+        members = [v for v in teams.values() if v.get("conf") == conf]
+        cut = next((v.get("points") for v in members if v.get("wc") == 2), None)
+        for v in members:
+            inside = (v.get("div_rank") or 99) <= 3 or v.get("wc") in (1, 2)
+            if inside:
+                v["playoff"] = f"{v['div_rank']} in {v['div']}" if (v.get("div_rank") or 99) <= 3 else f"wild card {v['wc']}"
+                v["in"] = True
+            else:
+                back = (cut - v["points"]) if cut is not None and v.get("points") is not None else None
+                v["playoff"] = f"out, {back} pts back" if back is not None else "out"
+                v["in"] = False
     summ = fetch("https://api.nhle.com/stats/rest/en/team/summary?cayenneExp=seasonId=%s%%20and%%20gameTypeId=2" % nhl_season).get("data", [])
     rows = []
     for r in summ:
@@ -610,7 +628,7 @@ def gather_stats(abbrs):
             cf = caf / (caf + caa) if caf and caa else _f(r.get("corsiPercentage"))
             xgf = xf / (xf + xa) if xf and xa else _f(r.get("xGoalsPercentage"))
             adv.append({"abbr": r["team"], "cf": cf, "xgf": xgf, "pdo": pdo})
-        for k in ("cf", "xgf"):
+        for k in ("cf", "xgf", "pdo"):
             _rank(adv, k)
         for row in adv:
             teams.setdefault(row["abbr"], {}).update({k: v for k, v in row.items() if k != "abbr"})
@@ -622,10 +640,33 @@ def gather_stats(abbrs):
             xg, g = _f(r.get("xGoals")), _f(r.get("goals"))
             mp_goalies.setdefault(r["team"], []).append({"name": r["name"], "gsax": round(xg - g, 1) if xg is not None and g is not None else None,
                                                          "xga": round(xg, 1) if xg is not None else None, "gp": int(_f(r.get("games_played")) or 0)})
+        qualified = sorted((g for gs in mp_goalies.values() for g in gs if g["gp"] >= 5 and g["gsax"] is not None), key=lambda g: -g["gsax"])
+        for i, g in enumerate(qualified, 1):
+            g["rk"] = i  # league rank among goalies with 5+ games
     except Exception as err:
         log("MoneyPuck:", err)
         mp_goalies = {}
     players, goalies, news = {}, {}, {}
+    league, league_g = [], []
+    for ab in sorted(teams):
+        try:
+            club = fetch(f"https://api-web.nhle.com/v1/club-stats/{ab}/now")
+            for p in club.get("skaters", []):
+                league.append((p.get("playerId"), p.get("points", 0) or 0, p.get("positionCode")))
+            for p in club.get("goalies", []):
+                if (p.get("gamesPlayed") or 0) >= 5 and p.get("savePercentage") is not None:
+                    league_g.append((p.get("playerId"), p["savePercentage"]))
+        except Exception as err:
+            log(f"club stats {ab}:", err)
+    def ranks(rows):
+        out, prev, rank = {}, None, 0
+        for i, (pid, pts, _) in enumerate(sorted(rows, key=lambda r: -r[1]), 1):
+            if pts != prev:
+                rank, prev = i, pts
+            out[pid] = rank
+        return out
+    pts_rank, d_rank = ranks(league), ranks([r for r in league if r[2] == "D"])
+    sv_rank = {pid: i for i, (pid, _) in enumerate(sorted(league_g, key=lambda g: -g[1]), 1)}  # goalies with 5+ games
     for ab in sorted(abbrs):
         try:
             cs = fetch(f"https://api-web.nhle.com/v1/club-stats/{ab}/now")
@@ -637,8 +678,10 @@ def gather_stats(abbrs):
             top = sorted(sk, key=lambda p: (p.get("points", 0), p.get("goals", 0)), reverse=True)[:3]
             dmen = sorted([p for p in sk if p.get("positionCode") == "D"], key=lambda p: (p.get("points", 0), p.get("avgTimeOnIcePerGame", 0)), reverse=True)[:1]
             toi = lambda s: f"{int(round(s)) // 60}:{int(round(s)) % 60:02d}"
-            players[ab] = {"top": [{"n": nm(p), "pts": p.get("points", 0), "g": p.get("goals", 0)} for p in top],
-                           "d": [{"n": nm(p), "pts": p.get("points", 0), "toi": toi(p.get("avgTimeOnIcePerGame", 0) or 0)} for p in dmen]}
+            players[ab] = {"top": [{"n": nm(p), "pts": p.get("points", 0), "g": p.get("goals", 0), "a": p.get("assists", 0),
+                                    "rk": pts_rank.get(p.get("playerId"))} for p in top],
+                           "d": [{"n": nm(p), "pts": p.get("points", 0), "toi": toi(p.get("avgTimeOnIcePerGame", 0) or 0),
+                                  "rk": d_rank.get(p.get("playerId"))} for p in dmen]}
             gs = []
             for p in cs.get("goalies", []):
                 last = nm(p)
@@ -647,7 +690,8 @@ def gather_stats(abbrs):
                       next((m for m in mp_goalies.get(ab, []) if plain(m["name"]).lower().endswith(plain(p["lastName"]["default"]).lower())), {})
                 gs.append({"n": p["lastName"]["default"], "full": full_name, "gp": p.get("gamesPlayed", 0),
                            "sv": _f(p.get("savePercentage")), "gaa": _f(p.get("goalsAgainstAverage")),
-                           "gsax": mpm.get("gsax"), "xga": mpm.get("xga")})
+                           "gsax": mpm.get("gsax"), "xga": mpm.get("xga"), "gsax_rk": mpm.get("rk"),
+                           "sv_rk": sv_rank.get(p.get("playerId"))})
             goalies[ab] = gs
         except Exception as err:
             log(f"club stats {ab}:", err)
@@ -657,7 +701,7 @@ def gather_stats(abbrs):
             q = urllib.request.quote(f'"{team_name}" when:3d')
             xml = fetch(f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en", as_json=False)
             items = []
-            for it in re.findall(r"<item>(.*?)</item>", xml, re.S)[:12]:
+            for it in re.findall(r"<item>(.*?)</item>", xml, re.S)[:40]:
                 title = re.search(r"<title>(.*?)</title>", it, re.S)
                 link = re.search(r"<link>(.*?)</link>", it, re.S)
                 src = re.search(r"<source[^>]*>(.*?)</source>", it, re.S)
@@ -669,14 +713,34 @@ def gather_stats(abbrs):
                     tt = tt[: -len(so) - 3]
                 if re.search(r"(?i)\bodds\b|\bpicks?\b|\bprediction|\bbet(ting|s)?\b|\bparlay", tt):
                     continue  # skip betting spam
-                items.append({"t": tt, "u": link.group(1).strip(), "s": so})
-                if len(items) == 2:
-                    break
-            news[ab] = items
+                if is_recap(tt):
+                    continue  # no recaps of games already played
+                items.append({"t": tt, "u": link.group(1).strip(), "s": so, "score": story_score(tt)})
+            items.sort(key=lambda x: -x["score"])  # previews, opinion and storylines first (stable: newest first within a tier)
+            news[ab] = [{k: v for k, v in x.items() if k != "score"} for x in items[:2]]
         except Exception as err:
             log(f"news {ab}:", err)
     return {"fetched": NOW.isoformat(timespec="minutes"), "season": nhl_season, "teams": teams,
             "players": players, "goalies": goalies, "news": news}
+
+
+RECAP = re.compile(r"(?i)\brecap\b|\bpostgame\b|\bpost-game\b|\bhighlights?\b|\btakeaways\b|\bobservations\b|\bgrades?\b|player ratings"
+                   r"|\b(beat|beats|defeat|defeats|topple|topples|edge|edges|top|tops|blank|blanks|rout|routs|rally|rallies|outlast|outlasts|"
+                   r"double|doubles|down|downs|stun|stuns|hold off|holds off|fall to|falls to|fell to|lose to|loses to|lost to|drop|drops|"
+                   r"snap|snaps|extend|extends|win|wins|won)\b.*\b(over|to|past|in (overtime|ot|shootout)|streak|skid)\b"
+                   r"|\b\d{1,2}-\d{1,2}\b(?!\s*(season|year|contract))|\bgive up\b.*\blead\b|^GAME DAY\b|^.+ - .+ - [A-Z][a-z]{2} \d{1,2}, \d{4}$")
+PREVIEW = re.compile(r"(?i)\bpreview\b|need to know|what to watch|keys to|storyline|\bmailbag\b|\bopinion\b|\bcolumn\b|\banalysis\b|"
+                     r"\bwhy\b|\bshould\b|\bwhat (the|it|this)\b|\bhow (the|they)\b|\bquestions?\b|\btrade\b|\brumou?rs?\b|"
+                     r"\bdeadline\b|\bstruggl|\bturnaround\b|\bplayoff (race|push|picture)\b|\bfuture\b|\bextension\b|\bnotebook\b|"
+                     r"\bmorning skate\b|\blines?\b|\binjur|\breturn")
+
+
+def is_recap(title):
+    return bool(RECAP.search(title))
+
+
+def story_score(title):
+    return 2 if PREVIEW.search(title) else 1
 
 
 def load_stats(abbrs):
