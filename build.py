@@ -549,7 +549,7 @@ def build_report(g, prev):
 # ---------------------------------------------------------------- matchup stats (refreshed every 6 hours)
 STATS_FILE = ROOT / "data" / "stats.json"
 STATS_MAX_AGE = dt.timedelta(hours=6)
-STATS_VERSION = 6  # bump when gathering changes, to refresh right away
+STATS_VERSION = 7  # bump when gathering changes, to refresh right away
 
 
 def season_ids():
@@ -786,7 +786,7 @@ PREVIEW = re.compile(r"(?i)\bpreview\b|need to know|what to watch|keys to|storyl
 NOT_STORY = re.compile(r"(?i)line combinations?|line combos?\b|lines?,? (and )?(defensive |defense |d )?pairings|defensive pairings|"
                        r"projected lineups?|lineups? for|starting goalies|"
                        r"depth chart|roster \| |schedule|tickets|standings")
-PREVIEWISH = re.compile(r"(?i)\bpreview\b|\bvs\.?\b|\bversus\b| @ |\bgm \d+|\bgame ?day\b|need to know|what to watch|\bat\b.*\|")
+PREVIEWISH = re.compile(r"(?i)\bpreview\b|\bvs\.?\b|\bversus\b| @ |\bgm \d+|\bgame ?day\b|need to know|what to watch|countdown|how to watch|game central|\bat\b.*\|")
 
 
 # team news aggregators (sportsaggr.com network): only the Canadian teams have one
