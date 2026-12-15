@@ -105,6 +105,15 @@ html,body{overflow-x:clip}
 .upd span{display:inline-flex;align-items:center;gap:6px}.upd b{font-weight:600}
 .upd .live{width:9px;height:9px;border-radius:50%;background:var(--red);flex:none}
 .legal{padding:18px max(5vw,16px) 28px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);text-align:center}
+.ms{max-width:760px;margin:0 auto}
+.ms .sec{font:700 13px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px}
+.ms .r{display:grid;grid-template-columns:minmax(0,1fr) 132px minmax(0,1fr);align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.ms .r .a{text-align:right;padding-right:12px}.ms .r .h{padding-left:12px}.ms .r .m{text-align:center;font-size:13px;color:var(--mute)}
+.ms .k{font-size:12px;color:var(--mute);margin-left:4px}.ms .win{color:#2e8b57;font-weight:700}
+.ms .hd{display:grid;grid-template-columns:minmax(0,1fr) 132px minmax(0,1fr);align-items:end}.ms .hd b{font-family:"Barlow Condensed",sans-serif;font-size:22px}
+.ms a{color:inherit}.ms .nw{font-size:14px;line-height:1.35}.ms .nw a{display:block;margin:2px 0}
+.ms .cr{font-size:12px;color:var(--mute);text-align:center;margin-top:12px}
+@media(max-width:600px){.ms .r,.ms .hd{grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr)}.ms .r{font-size:14px}.ms .r .m{font-size:12px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -127,6 +136,7 @@ html,body{overflow-x:clip}
 <div class="wrap" id="top"></div>
 </header>
 <main>
+<section class="band" id="msband"><div class="wrap"><h2>Matchup stats</h2><div class="ms" id="ms"></div></div></section>
 <section class="band"><div class="wrap"><h2>Where the money is dressed</h2><div class="cmp" id="cmp"></div></div></section>
 <section class="band" style="background:var(--ice)"><div class="wrap"><h2>Cap snapshot</h2><div class="scroll"><table class="stack" id="cap"></table></div></div></section>
 <section class="band"><div class="wrap"><h2>Lineups with cap hits</h2><div class="lines" id="lines"></div></div></section>
@@ -135,7 +145,7 @@ html,body{overflow-x:clip}
 </main>
 <footer class="band"><div class="wrap"><h3>Sources</h3><ul id="src"></ul><p id="caveats"></p><p id="gen"></p></div></footer>
 </div>
-<footer class="legal"><div class="wrap">Not affiliated with or endorsed by the NHL or any team. Team names and marks belong to their owners. Cap figures via Daily Faceoff (PuckPedia data); rosters via the NHL's public feed.</div></footer>
+<footer class="legal"><div class="wrap">Not affiliated with or endorsed by the NHL or any team. Team names and marks belong to their owners. Cap figures via Daily Faceoff (PuckPedia data); rosters and stats via the NHL's public feed; advanced stats via MoneyPuck.com; headlines via Google News.</div></footer>
 <script type="application/json" id="data">__DATA__</script>
 <script>
 {
@@ -179,6 +189,46 @@ const nx=D.next_check?`<span><b>Next lineup check:</b> ${e(D.next_check.label)}$
  (D.lineup_checked?'<span><b>Final:</b> official NHL game roster</span>':'');
 return when||nx?`<div class="upd">${when}${nx}</div>`:'';
 }
+function stats(D){
+const S=DATA.stats||{},T=S.teams||{},a=D.away.abbr,h=D.home.abbr,A=T[a]||{},H=T[h]||{},ac=D.away.color||'#333',hc=D.home.color||'#777';
+const el=document.getElementById('ms'),band=document.getElementById('msband');
+if(!S.teams||(!T[a]&&!T[h])){band.hidden=true;return}band.hidden=false;
+const pct=v=>v==null?'–':(v*100).toFixed(1)+'%';
+const ord=n=>{if(!n)return'';const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
+const rk=n=>n?`<span class="k">${ord(n)}</span>`:'';
+const row=(m,av,hv,an,hn,hi)=>{let aw='',hw='';if(hi!=null&&an!=null&&hn!=null&&an!==hn){const ab=hi?an>hn:an<hn;aw=ab?' win':'';hw=ab?'':' win'}
+ return `<div class="r"><div class="a${aw}">${av}</div><div class="m">${m}</div><div class="h${hw}">${hv}</div></div>`};
+const sec=s=>`<div class="sec">${s}</div>`;
+const G=t=>{const g=(t.lines||[]).find(l=>l.label==='G');return g&&g.players[0]?g.players[0]:null};
+const gl=(ab,p)=>{if(!p)return null;const last=String(p.n).replace(/^[A-Z]\.\s*/,'').toLowerCase();return ((S.goalies||{})[ab]||[]).find(x=>x.n.toLowerCase()===last)||null};
+const ga=G(D.away),gh=G(D.home),Ga=gl(a,ga)||{},Gh=gl(h,gh)||{};
+const st=p=>p&&p.note?`<span class="k">${e(String(p.note).replace(' starter',''))}</span>`:'';
+const num=(v,d)=>v==null?'–':(v>0&&d===1?'+':'')+Number(v).toFixed(d);
+const P=S.players||{},Pa=P[a]||{},Ph=P[h]||{};
+const top=x=>(x.top||[]).map(p=>`${e(p.n)} ${p.pts}`).join(' · ')||'–';
+const dm=x=>(x.d||[]).map(p=>`${e(p.n)} ${p.pts}<span class="k">${e(p.toi)} TOI</span>`).join('')||'–';
+const N=S.news||{},nw=ab=>(N[ab]||[]).map(n=>`<a href="${e(n.u)}" rel="noopener" target="_blank">${e(n.t)}${n.s?` <span class="k">${e(n.s)}</span>`:''}</a>`).join('')||'<span class="k">No recent stories</span>';
+el.innerHTML=`<div class="hd"><div style="text-align:right;padding-right:12px"><b style="color:${e(ac)}">${e(a)}</b> <span class="k">${e(A.record||'')}</span></div><div class="m" style="text-align:center;font-size:13px;color:var(--mute)">Record</div><div style="padding-left:12px"><b style="color:${e(hc)}">${e(h)}</b> <span class="k">${e(H.record||'')}</span></div></div>`+
+row('Last 10 · streak',`${e(A.l10||'–')} · ${e(A.streak||'')}`,`${e(H.l10||'–')} · ${e(H.streak||'')}`)+
+sec('5-on-5 play')+
+row('Corsi (shot share)',pct(A.cf)+rk(A.cf_rank),pct(H.cf)+rk(H.cf_rank),A.cf,H.cf,1)+
+row('Expected goals %',pct(A.xgf)+rk(A.xgf_rank),pct(H.xgf)+rk(H.xgf_rank),A.xgf,H.xgf,1)+
+row('PDO',A.pdo==null?'–':A.pdo.toFixed(3),H.pdo==null?'–':H.pdo.toFixed(3))+
+sec('Special teams')+
+row('Power play',pct(A.pp)+rk(A.pp_rank),pct(H.pp)+rk(H.pp_rank),A.pp,H.pp,1)+
+row('Penalty kill',pct(A.pk)+rk(A.pk_rank),pct(H.pk)+rk(H.pk_rank),A.pk,H.pk,1)+
+row('Faceoffs',pct(A.fo)+rk(A.fo_rank),pct(H.fo)+rk(H.fo_rank),A.fo,H.fo,1)+
+sec('In goal tonight')+
+row('Starter',ga?e(ga.n)+st(ga):'–',gh?e(gh.n)+st(gh):'–')+
+row('GSAx',num(Ga.gsax,1),num(Gh.gsax,1),Ga.gsax,Gh.gsax,1)+
+row('SV% · GAA',Ga.sv==null?'–':Ga.sv.toFixed(3).replace(/^0/,'')+' · '+num(Ga.gaa,2),Gh.sv==null?'–':Gh.sv.toFixed(3).replace(/^0/,'')+' · '+num(Gh.gaa,2),Ga.sv,Gh.sv,1)+
+sec('Top players (points)')+
+row('Top 3 scorers',top(Pa),top(Ph))+
+row('Top defenseman',dm(Pa),dm(Ph))+
+sec('Latest news')+
+`<div class="r" style="align-items:start"><div class="a nw">${nw(a)}</div><div class="m">2 per team</div><div class="h nw">${nw(h)}</div></div>`+
+`<p class="cr">Green marks the better side · 5-on-5 and GSAx: <a href="https://moneypuck.com" rel="noopener" target="_blank">MoneyPuck.com</a> · Stats: NHL.com · Headlines via Google News${S.fetched?' · Stats updated '+e(new Date(S.fetched).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})):''}</p>`;
+}
 function render(D){
 const _=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const m=v=>v==null||v===''?'unconfirmed':(typeof v==='number'?'$'+v.toFixed(2)+'M':e(v));
@@ -211,6 +261,7 @@ document.getElementById('src').innerHTML=(D.sources||[]).map(s=>`<li><a href="${
 document.getElementById('caveats').textContent=D.caveats||'';
 document.getElementById('gen').textContent=D.generated||'';
 document.title=`${D.away.abbr} at ${D.home.abbr} · Game Day Head to Head Cap Analysis`;
+stats(D);
 }
 fill();
 }

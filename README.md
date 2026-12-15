@@ -4,6 +4,7 @@ A free web page comparing how much salary-cap money each NHL team dresses, game 
 
 - **Schedule and dressed lineups:** the NHL's public feed (`api-web.nhle.com`).
 - **Lines, pairs, goalies, cap hits, contracts:** Daily Faceoff team and starting-goalie pages (cap data from PuckPedia). Two to three page loads per game.
+- **Matchup stats** (refreshed every 6 hours, saved in `data/stats.json`): record, last 10 and streak, power play, penalty kill and faceoff % with league ranks, top 3 scorers and top defenseman, and starting goalies' save % and GAA from the NHL's public stats feed; 5-on-5 Corsi %, expected goals %, PDO and goalie GSAx from MoneyPuck's free data files (non-commercial use, credited on the page); two recent headlines per team via Google News (headline and link only).
 - **Headline and notes:** written by Gemini when a `GEMINI_API_KEY` secret is set, otherwise from templates. Every dollar figure Gemini writes is checked against the data before it's used.
 
 ## How it runs

@@ -36,7 +36,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 REPORTS = ROOT / "data" / "reports"
 DOCS = ROOT / "docs"
 ET = ZoneInfo("America/New_York")
-UA = "GameDayCapAnalysis/1.0 (personal hobby page; a few requests per game)"
+UA = "GameDayCapAnalysis/1.0 (+https://gamedaycapclash.com; non-commercial fan page; a few requests per game)"
 NOW = dt.datetime.fromisoformat(os.environ["NOW"]) if os.environ.get("NOW") else dt.datetime.now(dt.timezone.utc)
 CREATE_LEAD = dt.timedelta(hours=24)     # report appears this long before puck drop
 # lineup re-checks: (name, due once within this many minutes of puck drop, nominal minutes before, label)
@@ -546,6 +546,154 @@ def build_report(g, prev):
 
 
 # ---------------------------------------------------------------- main
+# ---------------------------------------------------------------- matchup stats (refreshed every 6 hours)
+STATS_FILE = ROOT / "data" / "stats.json"
+STATS_MAX_AGE = dt.timedelta(hours=6)
+
+
+def season_ids():
+    d = NOW.astimezone(ET)
+    start = d.year if d.month >= 9 else d.year - 1
+    return f"{start}{start + 1}", str(start)   # NHL "20262027", MoneyPuck "2026"
+
+
+def _csv(url):
+    import csv, io
+    return list(csv.DictReader(io.StringIO(fetch(url, as_json=False))))
+
+
+def _f(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def _rank(values, key, reverse=True):
+    order = sorted((v for v in values if v.get(key) is not None), key=lambda v: v[key], reverse=reverse)
+    for i, v in enumerate(order, 1):
+        v[key + "_rank"] = i
+
+
+def gather_stats(abbrs):
+    """Team, player, goalie and news numbers for the teams on the page. Free sources only."""
+    nhl_season, mp_season = season_ids()
+    teams = {}
+    standings = fetch("https://api-web.nhle.com/v1/standings/now").get("standings", [])
+    name_to_abbr = {}
+    for s in standings:
+        ab = s["teamAbbrev"]["default"]
+        name_to_abbr[plain(s["teamName"]["default"]).lower()] = ab
+        teams[ab] = {"record": f"{s.get('wins', 0)}-{s.get('losses', 0)}-{s.get('otLosses', 0)}",
+                     "points": s.get("points"), "l10": f"{s.get('l10Wins', 0)}-{s.get('l10Losses', 0)}-{s.get('l10OtLosses', 0)}",
+                     "streak": f"{s.get('streakCode', '')}{s.get('streakCount', '')}"}
+    summ = fetch("https://api.nhle.com/stats/rest/en/team/summary?cayenneExp=seasonId=%s%%20and%%20gameTypeId=2" % nhl_season).get("data", [])
+    rows = []
+    for r in summ:
+        ab = name_to_abbr.get(plain(r.get("teamFullName", "")).lower())
+        if not ab:
+            continue
+        row = {"abbr": ab, "pp": _f(r.get("powerPlayPct")), "pk": _f(r.get("penaltyKillPct")), "fo": _f(r.get("faceoffWinPct"))}
+        rows.append(row)
+    for k in ("pp", "pk", "fo"):
+        _rank(rows, k)
+    for row in rows:
+        teams.setdefault(row["abbr"], {}).update({k: v for k, v in row.items() if k != "abbr"})
+    try:  # MoneyPuck: free for non-commercial use with credit
+        mp = _csv(f"https://moneypuck.com/moneypuck/playerData/seasonSummary/{mp_season}/regular/teams.csv")
+        five = [r for r in mp if r.get("situation") == "5on5"]
+        adv = []
+        for r in five:
+            gf, ga, sf, sa = (_f(r.get(k)) for k in ("goalsFor", "goalsAgainst", "shotsOnGoalFor", "shotsOnGoalAgainst"))
+            pdo = (gf / sf + 1 - ga / sa) if sf and sa and gf is not None and ga is not None else None
+            caf, caa, xf, xa = (_f(r.get(k)) for k in ("shotAttemptsFor", "shotAttemptsAgainst", "xGoalsFor", "xGoalsAgainst"))
+            cf = caf / (caf + caa) if caf and caa else _f(r.get("corsiPercentage"))
+            xgf = xf / (xf + xa) if xf and xa else _f(r.get("xGoalsPercentage"))
+            adv.append({"abbr": r["team"], "cf": cf, "xgf": xgf, "pdo": pdo})
+        for k in ("cf", "xgf"):
+            _rank(adv, k)
+        for row in adv:
+            teams.setdefault(row["abbr"], {}).update({k: v for k, v in row.items() if k != "abbr"})
+        gl = _csv(f"https://moneypuck.com/moneypuck/playerData/seasonSummary/{mp_season}/regular/goalies.csv")
+        mp_goalies = {}
+        for r in gl:
+            if r.get("situation") != "all":
+                continue
+            xg, g = _f(r.get("xGoals")), _f(r.get("goals"))
+            mp_goalies.setdefault(r["team"], []).append({"name": r["name"], "gsax": round(xg - g, 1) if xg is not None and g is not None else None,
+                                                         "xga": round(xg, 1) if xg is not None else None, "gp": int(_f(r.get("games_played")) or 0)})
+    except Exception as err:
+        log("MoneyPuck:", err)
+        mp_goalies = {}
+    players, goalies, news = {}, {}, {}
+    for ab in sorted(abbrs):
+        try:
+            cs = fetch(f"https://api-web.nhle.com/v1/club-stats/{ab}/now")
+            sk = cs.get("skaters", [])
+            lasts = {}
+            for p in sk + cs.get("goalies", []):
+                lasts[p["lastName"]["default"]] = lasts.get(p["lastName"]["default"], 0) + 1
+            nm = lambda p: (p["firstName"]["default"][0] + ". " if lasts.get(p["lastName"]["default"], 0) > 1 else "") + p["lastName"]["default"]
+            top = sorted(sk, key=lambda p: (p.get("points", 0), p.get("goals", 0)), reverse=True)[:3]
+            dmen = sorted([p for p in sk if p.get("positionCode") == "D"], key=lambda p: (p.get("points", 0), p.get("avgTimeOnIcePerGame", 0)), reverse=True)[:1]
+            toi = lambda s: f"{int(round(s)) // 60}:{int(round(s)) % 60:02d}"
+            players[ab] = {"top": [{"n": nm(p), "pts": p.get("points", 0), "g": p.get("goals", 0)} for p in top],
+                           "d": [{"n": nm(p), "pts": p.get("points", 0), "toi": toi(p.get("avgTimeOnIcePerGame", 0) or 0)} for p in dmen]}
+            gs = []
+            for p in cs.get("goalies", []):
+                last = nm(p)
+                full_name = p["firstName"]["default"] + " " + p["lastName"]["default"]
+                mpm = next((m for m in mp_goalies.get(ab, []) if plain(m["name"]).lower() == plain(full_name).lower()), None) or \
+                      next((m for m in mp_goalies.get(ab, []) if plain(m["name"]).lower().endswith(plain(p["lastName"]["default"]).lower())), {})
+                gs.append({"n": p["lastName"]["default"], "full": full_name, "gp": p.get("gamesPlayed", 0),
+                           "sv": _f(p.get("savePercentage")), "gaa": _f(p.get("goalsAgainstAverage")),
+                           "gsax": mpm.get("gsax"), "xga": mpm.get("xga")})
+            goalies[ab] = gs
+        except Exception as err:
+            log(f"club stats {ab}:", err)
+        try:  # headlines and links only
+            full = next((n for n, a in name_to_abbr.items() if a == ab), ab)
+            team_name = next((s["teamName"]["default"] for s in standings if s["teamAbbrev"]["default"] == ab), full)
+            q = urllib.request.quote(f'"{team_name}" when:3d')
+            xml = fetch(f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en", as_json=False)
+            items = []
+            for it in re.findall(r"<item>(.*?)</item>", xml, re.S)[:12]:
+                title = re.search(r"<title>(.*?)</title>", it, re.S)
+                link = re.search(r"<link>(.*?)</link>", it, re.S)
+                src = re.search(r"<source[^>]*>(.*?)</source>", it, re.S)
+                if not (title and link):
+                    continue
+                import html as _h
+                tt, so = _h.unescape(title.group(1)).strip(), _h.unescape(src.group(1)).strip() if src else ""
+                if so and tt.endswith(" - " + so):
+                    tt = tt[: -len(so) - 3]
+                if re.search(r"(?i)\bodds\b|\bpicks?\b|\bprediction|\bbet(ting|s)?\b|\bparlay", tt):
+                    continue  # skip betting spam
+                items.append({"t": tt, "u": link.group(1).strip(), "s": so})
+                if len(items) == 2:
+                    break
+            news[ab] = items
+        except Exception as err:
+            log(f"news {ab}:", err)
+    return {"fetched": NOW.isoformat(timespec="minutes"), "season": nhl_season, "teams": teams,
+            "players": players, "goalies": goalies, "news": news}
+
+
+def load_stats(abbrs):
+    old = json.loads(STATS_FILE.read_text()) if STATS_FILE.exists() else {}
+    fresh = old.get("fetched") and NOW - dt.datetime.fromisoformat(old["fetched"]) < STATS_MAX_AGE
+    if fresh and set(abbrs) <= set(old.get("players", {})):
+        return old
+    try:
+        new = gather_stats(abbrs)
+    except Exception as err:
+        log("stats:", err)
+        return old
+    STATS_FILE.write_text(json.dumps(new, indent=1))
+    log(f"stats refreshed for {len(abbrs)} teams")
+    return new
+
+
 def due_check(g, rep):
     mins = (dt.datetime.fromisoformat(g["puck_drop"]) - NOW).total_seconds() / 60
     done = set(rep.get("lineup_checks", [])) if rep else set()
@@ -621,7 +769,9 @@ def main():
         if not any(x["id"] == rid for x in page_games):
             page_games.append({"id": rid, "date": r["puck_drop"][:10], "puck_drop": r["puck_drop"], "away": r["away"]["name"],
                                "home": r["home"]["name"], "away_abbr": r["away"]["abbr"], "home_abbr": r["home"]["abbr"], "venue": r["venue"]})
-    data = {"games": sorted(page_games, key=lambda g: g["puck_drop"]), "reports": reports}
+    abbrs = {r[side]["abbr"] for r in reports.values() for side in ("away", "home")}
+    stats = load_stats(abbrs) if abbrs else {}
+    data = {"games": sorted(page_games, key=lambda g: g["puck_drop"]), "reports": reports, "stats": stats}
     site = os.environ.get("SITE_URL", "")
     cname = (ROOT / "CNAME").read_text().strip() if (ROOT / "CNAME").exists() else ""
     if cname:  # custom domain: GitHub Pages reads docs/CNAME
