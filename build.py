@@ -524,7 +524,7 @@ def build_report(g, prev):
         "headline": headline, "date": drop.strftime("%a, %b %-d, %Y"), "time": drop.strftime("%-I:%M %p ET"), "venue": g["venue"],
         "status_note": status + " Cap figures come from Daily Faceoff (PuckPedia data).",
         "figures": [
-            {"label": "Top-line gap", "value": M(abs(round(l1a - l1h, 2))), "sub": f"{A['abbr']} {M(l1a)} vs {H['abbr']} {M(l1h)}"},
+            {"label": "Top lines comparison", "value": M(abs(round(l1a - l1h, 2))), "sub": f"{A['abbr']} {M(l1a)} vs {H['abbr']} {M(l1h)}"},
             {"label": "In net", "value": f"{M(unit(A, 'G')['players'][0]['cap'] if unit(A, 'G')['players'] else None)} vs {M(unit(H, 'G')['players'][0]['cap'] if unit(H, 'G')['players'] else None)}",
              "sub": f"{A['_starter'] or '?'} vs {H['_starter'] or '?'}"},
             {"label": f"Not dressed, {A['abbr']}", "value": M(hurt(A)), "sub": ", ".join(i["n"] for i in A["injuries"][:4]) or "Nobody listed"},

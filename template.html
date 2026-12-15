@@ -134,6 +134,7 @@ html,body{overflow-x:clip}
 .upd{margin-top:14px}
 @media(max-width:600px){.bar{gap:12px}.bar div{font-size:16px;padding:0 10px}}
 .team .lbl.dt{margin-top:8px;font-weight:600}
+#top .figs{margin-top:18px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -279,8 +280,8 @@ document.getElementById('top').innerHTML=`
 <div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(A.dressed_total)}</div><div class="lbl">${m(A.cap_total)} full roster cap hit</div></div>
 <div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(H.dressed_total)}</div><div class="lbl">${m(H.cap_total)} full roster cap hit</div></div>
 </div>
-<div class="bar"><div style="flex:${at||1} 1 0;background:${e(ac)}">${e(A.name)}</div><div style="flex:${ht||1} 1 0;background:${e(hc)}">${e(H.name)}</div></div>
-<div class="figs">${(D.figures||[]).map(f=>`<div class="fig"><small>${e(f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>
+
+<div class="figs">${(D.figures||[]).map(f=>`<div class="fig"><small>${e(f.label==='Top-line gap'?'Top lines comparison':f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>
 ${upd(D)}`;
 const rows=[['Forwards','fwd'],['Defense','def'],['Goalies','goalies'],['Total dressed','dressed_total'],['Avg per skater','avg_skater']];
 const mx=Math.max(...rows.flatMap(([,k])=>[Number(A[k])||0,Number(H[k])||0]),1);
