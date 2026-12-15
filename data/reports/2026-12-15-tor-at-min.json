@@ -11,7 +11,7 @@
  "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
-   "label": "Top-line gap",
+   "label": "Top lines gap comparison",
    "value": "$1.00M",
    "sub": "TOR $18.15M vs MIN $17.15M"
   },
@@ -786,12 +786,13 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 5:00 PM ET",
- "lineup_checked": "2026-12-15T17:00-05:00",
+ "generated": "Updated Tue Dec 15, 6:20 PM ET",
+ "lineup_checked": "2026-12-15T18:20-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "TOR: Ekman-Larsson ($3.50M) in; Mermis ($0.81M) out",
@@ -799,7 +800,7 @@
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T18:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-15T19:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
