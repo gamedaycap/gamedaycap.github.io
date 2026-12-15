@@ -37,8 +37,8 @@ header .wrap{position:relative}
 .team .lbl{color:var(--mute);font-size:14px}
 .team.home{text-align:end}
 .tag{display:inline-block;padding:2px 10px;border-radius:4px;color:#fff;font-weight:600;font-size:14px}
-.bar{display:flex;height:42px;border-radius:6px;overflow:hidden;margin-top:18px;border:1px solid var(--line)}
-.bar div{display:flex;align-items:center;padding:0 12px;color:#fff;font-weight:600;font-size:14px;white-space:nowrap}
+.bar{display:flex;gap:24px;height:42px;margin-top:18px}
+.bar div{display:flex;align-items:center;padding:0 14px;color:#fff;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:10px;min-width:0}
 .bar div:last-child{justify-content:flex-end}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
 .fig{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px}
@@ -132,6 +132,7 @@ html,body{overflow-x:clip}
 .pick .uinfo{position:relative;font-size:13px;color:#b8c6d6;border-bottom:1px dotted currentColor;cursor:help;outline:none;white-space:nowrap}
 .pick .uinfo:hover::after,.pick .uinfo:focus::after{content:attr(data-tip);position:absolute;right:0;top:calc(100% + 8px);width:260px;background:#0b1830;color:#fff;font-size:12px;line-height:1.4;padding:8px 10px;border-radius:6px;z-index:20;white-space:normal;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 .upd{margin-top:14px}
+@media(max-width:600px){.bar{gap:12px}.bar div{font-size:16px;padding:0 10px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -277,7 +278,7 @@ document.getElementById('top').innerHTML=`
 <div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="big">${m(A.dressed_total)}</div><div class="lbl">dressed tonight · ${m(A.cap_total)} total cap hit</div></div>
 <div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="big">${m(H.dressed_total)}</div><div class="lbl">dressed tonight · ${m(H.cap_total)} total cap hit</div></div>
 </div>
-<div class="bar"><div style="width:${at/tot*100}%;background:${e(ac)}">${e(A.abbr)}</div><div style="width:${ht/tot*100}%;background:${e(hc)}">${e(H.abbr)}</div></div>
+<div class="bar"><div style="flex:${at||1} 1 0;background:${e(ac)}">${e(A.name)}</div><div style="flex:${ht||1} 1 0;background:${e(hc)}">${e(H.name)}</div></div>
 <div class="figs">${(D.figures||[]).map(f=>`<div class="fig"><small>${e(f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>
 ${upd(D)}`;
 const rows=[['Forwards','fwd'],['Defense','def'],['Goalies','goalies'],['Total dressed','dressed_total'],['Avg per skater','avg_skater']];
