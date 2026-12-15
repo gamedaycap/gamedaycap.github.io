@@ -4,31 +4,31 @@
  "nhl_id": 2026020535,
  "away_nick": "Canucks",
  "home_nick": "Sharks",
- "headline": "Sharks dress $15.02M more than the Canucks tonight",
+ "headline": "Sharks dress $6.42M more than the Canucks tonight",
  "date": "Mon, Dec 14, 2026",
  "time": "10:00 PM ET",
  "venue": "SAP Center at San Jose",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: VAN lineup lists only 12 forwards and 5 defensemen, so its dressed total may be low; no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
-   "value": "$21.80M",
-   "sub": "VAN $23.85M vs SJS $2.05M"
+   "value": "$18.95M",
+   "sub": "VAN $21.00M vs SJS $2.05M"
   },
   {
    "label": "In net",
-   "value": "$4.50M vs $3.00M",
-   "sub": "Lankinen vs Nedeljkovic"
+   "value": "$4.50M vs $2.00M",
+   "sub": "Lankinen vs Askarov"
   },
   {
    "label": "Not dressed, VAN",
-   "value": "$19.41M",
-   "sub": "Demko, Chytil, Buium, DeBrusk"
+   "value": "$20.32M",
+   "sub": "E. Nils Pettersson, Bains, Reinhardt, Brisebois"
   },
   {
    "label": "Not dressed, SJS",
-   "value": "$1.85M",
-   "sub": "Chernyshov, Musty"
+   "value": "$7.85M",
+   "sub": "Dellandrea, Allan, Chernyshov, Musty"
   }
  ],
  "away": {
@@ -36,30 +36,30 @@
   "abbr": "VAN",
   "color": "#07346F",
   "cap_total": 89.61,
-  "cap_space": 23.46,
+  "cap_space": 23.66,
   "ltir": "n/a",
-  "roster": "22/23 active",
+  "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 59.07,
-  "fwd": 36.18,
-  "def": 17.29,
+  "dressed_total": 63.67,
+  "fwd": 41.7,
+  "def": 16.37,
   "goalies": 5.6,
-  "avg_skater": 2.97,
+  "avg_skater": 3.42,
   "top_paid": "E. Pettersson $11.60M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 9:40 PM ET (via Brendan Batchelor)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Rossi",
-      "full": "Marco Rossi",
-      "cap": 5.0,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "mrossi"
+      "n": "Cotter",
+      "full": "Paul Cotter",
+      "cap": 2.15,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pcotter"
      },
      {
       "n": "E. Pettersson",
@@ -80,7 +80,7 @@
       "key": "bboeser"
      }
     ],
-    "total": 23.85
+    "total": 21.0
    },
    {
     "label": "L2",
@@ -95,13 +95,13 @@
       "key": "lohgren"
      },
      {
-      "n": "Cootes",
-      "full": "Braeden Cootes",
-      "cap": 0.974,
+      "n": "Rossi",
+      "full": "Marco Rossi",
+      "cap": 5.0,
       "yrs": "2 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "bcootes"
+      "key": "mrossi"
      },
      {
       "n": "Lekkerimaki",
@@ -113,7 +113,7 @@
       "key": "jlekkerimaki"
      }
     ],
-    "total": 2.78
+    "total": 6.8
    },
    {
     "label": "L3",
@@ -170,19 +170,34 @@
       "key": "cwouters"
      },
      {
-      "n": "Cotter",
-      "full": "Paul Cotter",
-      "cap": 2.15,
+      "n": "Gallagher",
+      "full": "Brendan Gallagher",
+      "cap": 6.5,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "pcotter"
+      "key": "bgallagher"
      }
     ],
-    "total": 3.85
+    "total": 8.2
    },
    {
     "label": "D1",
+    "players": [
+     {
+      "n": "Hronek",
+      "full": "Filip Hronek",
+      "cap": 7.25,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fhronek"
+     }
+    ],
+    "total": 7.25
+   },
+   {
+    "label": "D2",
     "players": [
      {
       "n": "Oleksiak",
@@ -194,30 +209,6 @@
       "key": "joleksiak"
      },
      {
-      "n": "Hronek",
-      "full": "Filip Hronek",
-      "cap": 7.25,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "fhronek"
-     }
-    ],
-    "total": 12.25
-   },
-   {
-    "label": "D2",
-    "players": [
-     {
-      "n": "E. Nils Pettersson",
-      "full": "Elias Nils Pettersson",
-      "cap": 0.913,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "enilspettersson"
-     },
-     {
       "n": "Willander",
       "full": "Tom Willander",
       "cap": 0.973,
@@ -227,7 +218,7 @@
       "key": "twillander"
      }
     ],
-    "total": 1.89
+    "total": 5.97
    },
    {
     "label": "D3",
@@ -264,7 +255,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "klankinen",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Merilainen",
@@ -281,6 +272,31 @@
    }
   ],
   "injuries": [
+   {
+    "n": "E. Nils Pettersson",
+    "status": "Not dressed",
+    "cap": 0.913
+   },
+   {
+    "n": "Bains",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Reinhardt",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Brisebois",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Crotty",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Demko",
     "status": "IR",
@@ -304,11 +320,11 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
   "_starter": "Lankinen",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
-   "mrossi": [
-    "Rossi",
-    5.0
+   "pcotter": [
+    "Cotter",
+    2.15
    ],
    "epettersson": [
     "E. Pettersson",
@@ -322,9 +338,9 @@
     "Ohgren",
     0.887
    ],
-   "bcootes": [
-    "Cootes",
-    0.974
+   "mrossi": [
+    "Rossi",
+    5.0
    ],
    "jlekkerimaki": [
     "Lekkerimaki",
@@ -350,21 +366,17 @@
     "Wouters",
     0.85
    ],
-   "pcotter": [
-    "Cotter",
-    2.15
-   ],
-   "joleksiak": [
-    "Oleksiak",
-    5.0
+   "bgallagher": [
+    "Gallagher",
+    6.5
    ],
    "fhronek": [
     "Hronek",
     7.25
    ],
-   "enilspettersson": [
-    "E. Nils Pettersson",
-    0.913
+   "joleksiak": [
+    "Oleksiak",
+    5.0
    ],
    "twillander": [
     "Willander",
@@ -393,18 +405,18 @@
   "abbr": "SJS",
   "color": "#05535D",
   "cap_total": 101.35,
-  "cap_space": 4.32,
+  "cap_space": 4.36,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 74.09,
-  "fwd": 38.72,
+  "dressed_total": 70.09,
+  "fwd": 34.72,
   "def": 30.37,
   "goalies": 5.0,
-  "avg_skater": 3.84,
+  "avg_skater": 3.62,
   "top_paid": "Nurse $9.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 10:06 AM ET (via Last Game (2026-12-11))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -443,13 +455,13 @@
     "label": "L2",
     "players": [
      {
-      "n": "Toffoli",
-      "full": "Tyler Toffoli",
-      "cap": 6.0,
-      "yrs": "2 yrs, UFA",
+      "n": "Marchment",
+      "full": "Mason Marchment",
+      "cap": 6.75,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "ttoffoli"
+      "key": "mmarchment"
      },
      {
       "n": "Wennberg",
@@ -470,19 +482,19 @@
       "key": "cgraf"
      }
     ],
-    "total": 16.25
+    "total": 17.0
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "Marchment",
-      "full": "Mason Marchment",
-      "cap": 6.75,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mmarchment"
+      "n": "Lund",
+      "full": "Cameron Lund",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "clund"
      },
      {
       "n": "Misa",
@@ -503,7 +515,7 @@
       "key": "ksherwood"
      }
     ],
-    "total": 13.49
+    "total": 7.68
    },
    {
     "label": "L4",
@@ -527,16 +539,16 @@
       "key": "zostapchuk"
      },
      {
-      "n": "Lund",
-      "full": "Cameron Lund",
-      "cap": 0.942,
-      "yrs": "1 yr, RFA",
+      "n": "Gaudette",
+      "full": "Adam Gaudette",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "clund"
+      "kind": "UFA",
+      "key": "agaudette"
      }
     ],
-    "total": 6.93
+    "total": 7.99
    },
    {
     "label": "D1",
@@ -614,16 +626,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Nedeljkovic",
-      "full": "Alex Nedeljkovic",
-      "cap": 3.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "anedeljkovic",
-      "note": "projected starter"
-     },
-     {
       "n": "Askarov",
       "full": "Yaroslav Askarov",
       "cap": 2.0,
@@ -631,6 +633,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "yaskarov",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Nedeljkovic",
+      "full": "Alex Nedeljkovic",
+      "cap": 3.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "anedeljkovic",
       "note": "backup"
      }
     ],
@@ -638,6 +650,16 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Dellandrea",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Allan",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Chernyshov",
     "status": "IR",
@@ -647,11 +669,16 @@
     "n": "Musty",
     "status": "IR",
     "cap": 0.909
+   },
+   {
+    "n": "Toffoli",
+    "status": "Day-to-day",
+    "cap": 6.0
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
-  "_starter": "Nedeljkovic",
-  "_starter_status": null,
+  "_starter": "Askarov",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "istenberg": [
     "Stenberg",
@@ -665,9 +692,9 @@
     "Smith",
     null
    ],
-   "ttoffoli": [
-    "Toffoli",
-    6.0
+   "mmarchment": [
+    "Marchment",
+    6.75
    ],
    "awennberg": [
     "Wennberg",
@@ -677,9 +704,9 @@
     "Graf",
     4.25
    ],
-   "mmarchment": [
-    "Marchment",
-    6.75
+   "clund": [
+    "Lund",
+    0.942
    ],
    "mmisa": [
     "Misa",
@@ -697,9 +724,9 @@
     "Ostapchuk",
     2.35
    ],
-   "clund": [
-    "Lund",
-    0.942
+   "agaudette": [
+    "Gaudette",
+    2.0
    ],
    "dnurse": [
     "Nurse",
@@ -725,42 +752,42 @@
     "Cagnoni",
     0.92
    ],
-   "anedeljkovic": [
-    "Nedeljkovic",
-    3.0
-   ],
    "yaskarov": [
     "Askarov",
     2.0
+   ],
+   "anedeljkovic": [
+    "Nedeljkovic",
+    3.0
    ]
   }
  },
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 23.85,
+   "away": 21.0,
    "home": 2.05,
-   "take": "Canucks' top line costs $21.80M more; Sharks need theirs to outplay the price tag."
+   "take": "Canucks' top line costs $18.95M more; Sharks need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 12.25,
+   "away": 7.25,
    "home": 13.75,
-   "take": "Sharks' top pair costs $1.50M more; Canucks need theirs to outplay the price tag."
+   "take": "Sharks' top pair costs $6.50M more; Canucks need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 4.5,
-   "home": 3.0,
-   "take": "Lankinen ($4.50M, projected starter) vs Nedeljkovic ($3.00M, projected starter): Lankinen costs $1.50M more in the crease."
+   "home": 2.0,
+   "take": "Lankinen ($4.50M, confirmed starter) vs Askarov ($2.00M, confirmed starter): Lankinen costs $2.50M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: E. Pettersson (VAN) at $11.60M.",
   "Bargain in a top spot: Ohgren (VAN) plays L2 for $0.89M.",
-  "Contracts ending this season: O'Connor (VAN, $2.50M, UFA), Mueller (VAN, $0.94M, RFA), Quillan (VAN, $0.85M, RFA), Wouters (VAN, $0.85M, UFA), Cotter (VAN, $2.15M, UFA).",
-  "VAN has $19.41M of cap hit not dressed (Demko, Chytil, Buium, DeBrusk).",
-  "SJS has $1.85M of cap hit not dressed (Chernyshov, Musty)."
+  "Contracts ending this season: Cotter (VAN, $2.15M, UFA), O'Connor (VAN, $2.50M, UFA), Mueller (VAN, $0.94M, RFA), Quillan (VAN, $0.85M, RFA), Wouters (VAN, $0.85M, UFA).",
+  "VAN has $20.32M of cap hit not dressed (E. Nils Pettersson, Bains, Reinhardt, Brisebois, Crotty).",
+  "SJS has $7.85M of cap hit not dressed (Dellandrea, Allan, Chernyshov, Musty, Toffoli)."
  ],
  "sources": [
   {
@@ -781,15 +808,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 14, 10:02 AM ET",
- "lineup_checked": "2026-12-14T10:02-05:00",
+ "generated": "Updated Tue Dec 15, 6:58 AM ET",
+ "lineup_checked": "2026-12-15T06:58-05:00",
  "lineup_checks": [
-  "t720"
+  "roster",
+  "t180",
+  "t20",
+  "t360",
+  "t720",
+  "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "VAN: Gallagher ($6.50M) in; Cootes ($0.97M), E. Nils Pettersson ($0.91M) out",
+  "VAN: Lankinen confirmed as starter",
+  "SJS: Gaudette ($2.00M) in; Toffoli ($6.00M) out",
+  "SJS: Askarov now in net (was Nedeljkovic)"
+ ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-14T16:00:00-05:00",
-  "label": "about 6 hours before puck drop"
- }
+ "next_check": null
 }

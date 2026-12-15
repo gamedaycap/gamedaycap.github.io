@@ -1,0 +1,793 @@
+{
+ "id": "2026-12-15-nyi-at-uta",
+ "puck_drop": "2026-12-15T21:00:00-05:00",
+ "nhl_id": 2026020545,
+ "away_nick": "Islanders",
+ "home_nick": "Mammoth",
+ "headline": "Mammoth dress $10.47M more than the Islanders tonight",
+ "date": "Tue, Dec 15, 2026",
+ "time": "9:00 PM ET",
+ "venue": "Delta Center",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top-line gap",
+   "value": "$0.50M",
+   "sub": "NYI $21.27M vs UTA $20.77M"
+  },
+  {
+   "label": "In net",
+   "value": "$8.25M vs $4.75M",
+   "sub": "Sorokin vs Vejmelka"
+  },
+  {
+   "label": "Not dressed, NYI",
+   "value": "$20.65M",
+   "sub": "Romanov, Palmieri, Pulock, Duclair"
+  },
+  {
+   "label": "Not dressed, UTA",
+   "value": "$10.25M",
+   "sub": "Carcone, Sergachev"
+  }
+ ],
+ "away": {
+  "name": "New York Islanders",
+  "abbr": "NYI",
+  "color": "#00529B",
+  "cap_total": 102.93,
+  "cap_space": 1.75,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 75.41,
+  "fwd": 47.27,
+  "def": 17.14,
+  "goalies": 11.0,
+  "avg_skater": 3.58,
+  "top_paid": "Barzal $9.15M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 13, 7:13 PM ET (via Stefen Rosner)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Holmstrom",
+      "full": "Simon Holmstrom",
+      "cap": 3.625,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "sholmstrom"
+     },
+     {
+      "n": "Horvat",
+      "full": "Bo Horvat",
+      "cap": 8.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bhorvat"
+     },
+     {
+      "n": "Barzal",
+      "full": "Mathew Barzal",
+      "cap": 9.15,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mbarzal"
+     }
+    ],
+    "total": 21.27
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Heineman",
+      "full": "Emil Heineman",
+      "cap": 1.1,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "eheineman"
+     },
+     {
+      "n": "Schenn",
+      "full": "Brayden Schenn",
+      "cap": 6.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bschenn"
+     },
+     {
+      "n": "Eklund",
+      "full": "Victor Eklund",
+      "cap": 0.974,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "veklund"
+     }
+    ],
+    "total": 8.57
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Palat",
+      "full": "Ondrej Palat",
+      "cap": 6.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "opalat"
+     },
+     {
+      "n": "Pageau",
+      "full": "Jean-Gabriel Pageau",
+      "cap": 4.85,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jpageau"
+     },
+     {
+      "n": "Maccelli",
+      "full": "Matias Maccelli",
+      "cap": 2.25,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mmaccelli"
+     }
+    ],
+    "total": 13.1
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Finley",
+      "full": "Quinn Finley",
+      "cap": 0.98,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "qfinley"
+     },
+     {
+      "n": "Cizikas",
+      "full": "Casey Cizikas",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ccizikas"
+     },
+     {
+      "n": "Chaffee",
+      "full": "Mitchell Chaffee",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mchaffee"
+     }
+    ],
+    "total": 4.33
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Stanley",
+      "full": "Logan Stanley",
+      "cap": 1.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "lstanley"
+     },
+     {
+      "n": "Schaefer",
+      "full": "Matthew Schaefer",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mschaefer"
+     }
+    ],
+    "total": 2.49
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Pelech",
+      "full": "Adam Pelech",
+      "cap": 5.75,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "apelech"
+     },
+     {
+      "n": "DeAngelo",
+      "full": "Tony DeAngelo",
+      "cap": 4.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tdeangelo"
+     }
+    ],
+    "total": 10.25
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Hutton",
+      "full": "Ben Hutton",
+      "cap": 0.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bhutton"
+     },
+     {
+      "n": "Mayfield",
+      "full": "Scott Mayfield",
+      "cap": 3.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "smayfield"
+     }
+    ],
+    "total": 4.4
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Sorokin",
+      "full": "Ilya Sorokin",
+      "cap": 8.25,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "isorokin",
+      "note": "projected starter"
+     },
+     {
+      "n": "Varlamov",
+      "full": "Semyon Varlamov",
+      "cap": 2.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "svarlamov",
+      "note": "backup"
+     }
+    ],
+    "total": 11.0
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Romanov",
+    "status": "IR",
+    "cap": 6.25
+   },
+   {
+    "n": "Palmieri",
+    "status": "IR",
+    "cap": 4.75
+   },
+   {
+    "n": "Pulock",
+    "status": "Out",
+    "cap": 6.15
+   },
+   {
+    "n": "Duclair",
+    "status": "Out",
+    "cap": 3.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
+  "_starter": "Sorokin",
+  "_starter_status": null,
+  "_dressed": {
+   "sholmstrom": [
+    "Holmstrom",
+    3.625
+   ],
+   "bhorvat": [
+    "Horvat",
+    8.5
+   ],
+   "mbarzal": [
+    "Barzal",
+    9.15
+   ],
+   "eheineman": [
+    "Heineman",
+    1.1
+   ],
+   "bschenn": [
+    "Schenn",
+    6.5
+   ],
+   "veklund": [
+    "Eklund",
+    0.974
+   ],
+   "opalat": [
+    "Palat",
+    6.0
+   ],
+   "jpageau": [
+    "Pageau",
+    4.85
+   ],
+   "mmaccelli": [
+    "Maccelli",
+    2.25
+   ],
+   "qfinley": [
+    "Finley",
+    0.98
+   ],
+   "ccizikas": [
+    "Cizikas",
+    2.5
+   ],
+   "mchaffee": [
+    "Chaffee",
+    0.85
+   ],
+   "lstanley": [
+    "Stanley",
+    1.5
+   ],
+   "mschaefer": [
+    "Schaefer",
+    0.986
+   ],
+   "apelech": [
+    "Pelech",
+    5.75
+   ],
+   "tdeangelo": [
+    "DeAngelo",
+    4.5
+   ],
+   "bhutton": [
+    "Hutton",
+    0.9
+   ],
+   "smayfield": [
+    "Mayfield",
+    3.5
+   ],
+   "isorokin": [
+    "Sorokin",
+    8.25
+   ],
+   "svarlamov": [
+    "Varlamov",
+    2.75
+   ]
+  }
+ },
+ "home": {
+  "name": "Utah Mammoth",
+  "abbr": "UTA",
+  "color": "#010101",
+  "cap_total": 100.39,
+  "cap_space": 5.93,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 85.88,
+  "fwd": 62.13,
+  "def": 17.0,
+  "goalies": 6.75,
+  "avg_skater": 4.4,
+  "top_paid": "Cooley $10.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 12, 6:38 PM ET (via Utah Mammoth)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Keller",
+      "full": "Clayton Keller",
+      "cap": 7.15,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ckeller"
+     },
+     {
+      "n": "Trocheck",
+      "full": "Vincent Trocheck",
+      "cap": 5.625,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vtrocheck"
+     },
+     {
+      "n": "Schmaltz",
+      "full": "Nick Schmaltz",
+      "cap": 8.0,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nschmaltz"
+     }
+    ],
+    "total": 20.77
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Lee",
+      "full": "Anders Lee",
+      "cap": 5.4,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "alee"
+     },
+     {
+      "n": "Cooley",
+      "full": "Logan Cooley",
+      "cap": 10.0,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lcooley"
+     },
+     {
+      "n": "Guenther",
+      "full": "Dylan Guenther",
+      "cap": 7.143,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dguenther"
+     }
+    ],
+    "total": 22.54
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "McBain",
+      "full": "Jack McBain",
+      "cap": 4.25,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmcbain"
+     },
+     {
+      "n": "Hayton",
+      "full": "Barrett Hayton",
+      "cap": 4.775,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bhayton"
+     },
+     {
+      "n": "Crouse",
+      "full": "Lawson Crouse",
+      "cap": 4.3,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "lcrouse"
+     }
+    ],
+    "total": 13.32
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Borikov",
+      "full": "Yegor Borikov",
+      "cap": 0.995,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "yborikov"
+     },
+     {
+      "n": "Stenlund",
+      "full": "Kevin Stenlund",
+      "cap": 2.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "kstenlund"
+     },
+     {
+      "n": "Yamamoto",
+      "full": "Kailer Yamamoto",
+      "cap": 1.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kyamamoto"
+     }
+    ],
+    "total": 5.5
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Simashev",
+      "full": "Dmitri Simashev",
+      "cap": 0.973,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dsimashev"
+     },
+     {
+      "n": "Weegar",
+      "full": "MacKenzie Weegar",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mweegar"
+     }
+    ],
+    "total": 7.22
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Schmidt",
+      "full": "Nate Schmidt",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nschmidt"
+     },
+     {
+      "n": "Marino",
+      "full": "John Marino",
+      "cap": 4.4,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jmarino"
+     }
+    ],
+    "total": 7.9
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Jones",
+      "full": "Zac Jones",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "zjones"
+     },
+     {
+      "n": "Peeke",
+      "full": "Andrew Peeke",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "apeeke"
+     }
+    ],
+    "total": 1.88
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Vejmelka",
+      "full": "Karel Vejmelka",
+      "cap": 4.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kvejmelka",
+      "note": "projected starter"
+     },
+     {
+      "n": "Cossa",
+      "full": "Sebastian Cossa",
+      "cap": 2.0,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "scossa",
+      "note": "backup"
+     }
+    ],
+    "total": 6.75
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Carcone",
+    "status": "Out",
+    "cap": 1.75
+   },
+   {
+    "n": "Sergachev",
+    "status": "Day-to-day",
+    "cap": 8.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
+  "_starter": "Vejmelka",
+  "_starter_status": null,
+  "_dressed": {
+   "ckeller": [
+    "Keller",
+    7.15
+   ],
+   "vtrocheck": [
+    "Trocheck",
+    5.625
+   ],
+   "nschmaltz": [
+    "Schmaltz",
+    8.0
+   ],
+   "alee": [
+    "Lee",
+    5.4
+   ],
+   "lcooley": [
+    "Cooley",
+    10.0
+   ],
+   "dguenther": [
+    "Guenther",
+    7.143
+   ],
+   "jmcbain": [
+    "McBain",
+    4.25
+   ],
+   "bhayton": [
+    "Hayton",
+    4.775
+   ],
+   "lcrouse": [
+    "Crouse",
+    4.3
+   ],
+   "yborikov": [
+    "Borikov",
+    0.995
+   ],
+   "kstenlund": [
+    "Stenlund",
+    2.75
+   ],
+   "kyamamoto": [
+    "Yamamoto",
+    1.75
+   ],
+   "dsimashev": [
+    "Simashev",
+    0.973
+   ],
+   "mweegar": [
+    "Weegar",
+    6.25
+   ],
+   "nschmidt": [
+    "Schmidt",
+    3.5
+   ],
+   "jmarino": [
+    "Marino",
+    4.4
+   ],
+   "zjones": [
+    "Jones",
+    0.875
+   ],
+   "apeeke": [
+    "Peeke",
+    1.0
+   ],
+   "kvejmelka": [
+    "Vejmelka",
+    4.75
+   ],
+   "scossa": [
+    "Cossa",
+    2.0
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 21.27,
+   "home": 20.77,
+   "take": "Islanders' top line costs $0.50M more; Mammoth need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 2.49,
+   "home": 7.22,
+   "take": "Mammoth' top pair costs $4.73M more; Islanders need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 8.25,
+   "home": 4.75,
+   "take": "Sorokin ($8.25M, projected starter) vs Vejmelka ($4.75M, projected starter): Sorokin costs $3.50M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Cooley (UTA) at $10.00M.",
+  "Bargain in a top spot: Simashev (UTA) plays D1 for $0.97M.",
+  "Contracts ending this season: Holmstrom (NYI, $3.62M, RFA), Heineman (NYI, $1.10M, RFA), Palat (NYI, $6.00M, UFA), Maccelli (NYI, $2.25M, RFA), Cizikas (NYI, $2.50M, UFA).",
+  "NYI has $20.65M of cap hit not dressed (Romanov, Palmieri, Pulock, Duclair).",
+  "UTA has $10.25M of cap hit not dressed (Carcone, Sergachev)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: New York Islanders lines",
+   "url": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Utah Mammoth lines",
+   "url": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-15"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020545"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Tue Dec 15, 6:58 AM ET",
+ "lineup_checked": "2026-12-15T06:58-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "next_check": {
+  "at": "2026-12-15T09:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}

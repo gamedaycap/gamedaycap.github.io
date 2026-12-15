@@ -4,11 +4,11 @@
  "nhl_id": 2026020532,
  "away_nick": "Panthers",
  "home_nick": "Flyers",
- "headline": "Panthers dress $23.20M more than the Flyers tonight",
+ "headline": "Panthers dress $15.14M more than the Flyers tonight",
  "date": "Mon, Dec 14, 2026",
  "time": "7:00 PM ET",
  "venue": "Xfinity Mobile Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, FLA",
-   "value": "$11.26M",
-   "sub": "Gadjovich, M. Tkachuk, Eller"
+   "value": "$10.40M",
+   "sub": "Gudas, Gadjovich, M. Tkachuk"
   },
   {
    "label": "Not dressed, PHI",
-   "value": "$19.33M",
-   "sub": "Grebenkin, Vladar, Martone, Konecny"
+   "value": "$5.43M",
+   "sub": "Jiricek, Seeler, Grebenkin, Vladar"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 105.16,
-  "fwd": 68.76,
+  "dressed_total": 96.51,
+  "fwd": 60.11,
   "def": 28.4,
   "goalies": 8.0,
-  "avg_skater": 5.4,
+  "avg_skater": 4.92,
   "top_paid": "Barkov $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 9:06 PM ET (via Rob Darragh)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -104,17 +104,16 @@
       "key": "sbennett"
      },
      {
-      "n": "M. Tkachuk",
-      "full": "Matthew Tkachuk",
-      "cap": 9.5,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mtkachuk",
-      "note": "game-time decision"
+      "n": "Vilmanis",
+      "full": "Sandis Vilmanis",
+      "cap": 0.93,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "svilmanis"
      }
     ],
-    "total": 24.5
+    "total": 15.93
    },
    {
     "label": "L3",
@@ -162,13 +161,13 @@
       "key": "bimama"
      },
      {
-      "n": "Vilmanis",
-      "full": "Sandis Vilmanis",
-      "cap": 0.93,
-      "yrs": "1 yr, RFA",
+      "n": "Eller",
+      "full": "Lars Eller",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "svilmanis"
+      "kind": "UFA",
+      "key": "leller"
      },
      {
       "n": "Hathaway",
@@ -180,7 +179,7 @@
       "key": "ghathaway"
      }
     ],
-    "total": 4.18
+    "total": 4.1
    },
    {
     "label": "D1",
@@ -265,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "aschmid",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Markstrom",
@@ -283,6 +282,11 @@
   ],
   "injuries": [
    {
+    "n": "Gudas",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Gadjovich",
     "status": "IR",
     "cap": 0.905
@@ -291,16 +295,11 @@
     "n": "M. Tkachuk",
     "status": "Day-to-day",
     "cap": 9.5
-   },
-   {
-    "n": "Eller",
-    "status": "Day-to-day",
-    "cap": 0.85
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
   "_starter": "Schmid",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "btkachuk": [
     "B. Tkachuk",
@@ -322,9 +321,9 @@
     "Bennett",
     8.0
    ],
-   "mtkachuk": [
-    "M. Tkachuk",
-    9.5
+   "svilmanis": [
+    "Vilmanis",
+    0.93
    ],
    "eluostarinen": [
     "Luostarinen",
@@ -342,9 +341,9 @@
     "Imama",
     0.85
    ],
-   "svilmanis": [
-    "Vilmanis",
-    0.93
+   "leller": [
+    "Eller",
+    0.85
    ],
    "ghathaway": [
     "Hathaway",
@@ -389,18 +388,18 @@
   "abbr": "PHI",
   "color": "#c36133",
   "cap_total": 92.16,
-  "cap_space": 19.3,
+  "cap_space": 19.47,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.96,
+  "dressed_total": 81.37,
   "fwd": 51.61,
-  "def": 25.85,
+  "def": 25.26,
   "goalies": 4.5,
-  "avg_skater": 4.3,
+  "avg_skater": 4.27,
   "top_paid": "Zegras $9.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 13, 7:15 PM ET (via Jackie Spiegel)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -412,8 +411,7 @@
       "yrs": "7 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "tkonecny",
-      "note": "game-time decision"
+      "key": "tkonecny"
      },
      {
       "n": "Cates",
@@ -593,20 +591,19 @@
       "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "cyork",
-      "note": "game-time decision"
+      "key": "cyork"
      },
      {
-      "n": "Jiricek",
-      "full": "David Jiricek",
-      "cap": 1.5,
-      "yrs": "2 yrs, RFA",
+      "n": "Bonk",
+      "full": "Oliver Bonk",
+      "cap": 0.909,
+      "yrs": null,
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "djiricek"
+      "key": "obonk"
      }
     ],
-    "total": 6.65
+    "total": 6.06
    },
    {
     "label": "G",
@@ -619,7 +616,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jwoll",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Portillo",
@@ -637,6 +634,16 @@
   ],
   "injuries": [
    {
+    "n": "Jiricek",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Seeler",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Grebenkin",
     "status": "IR",
     "cap": 1.1
@@ -650,21 +657,11 @@
     "n": "Martone",
     "status": "Day-to-day",
     "cap": 0.978
-   },
-   {
-    "n": "Konecny",
-    "status": "Day-to-day",
-    "cap": 8.75
-   },
-   {
-    "n": "York",
-    "status": "Day-to-day",
-    "cap": 5.15
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Woll",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "tkonecny": [
     "Konecny",
@@ -734,9 +731,9 @@
     "York",
     5.15
    ],
-   "djiricek": [
-    "Jiricek",
-    1.5
+   "obonk": [
+    "Bonk",
+    0.909
    ],
    "jwoll": [
     "Woll",
@@ -765,15 +762,15 @@
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 3.667,
-   "take": "Schmid ($2.00M, projected starter) vs Woll ($3.67M, projected starter): Woll costs $1.67M more in the crease."
+   "take": "Schmid ($2.00M, confirmed starter) vs Woll ($3.67M, confirmed starter): Woll costs $1.67M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Barkov (FLA) at $10.00M.",
-  "Bargain in a top spot: Michkov (PHI) plays L1 for $0.95M.",
-  "Contracts ending this season: Luostarinen (FLA, $3.00M, UFA), Imama (FLA, $0.85M, UFA), Vilmanis (FLA, $0.93M, RFA), Hathaway (FLA, $2.40M, UFA), Michkov (PHI, $0.95M, RFA).",
-  "FLA has $11.26M of cap hit not dressed (Gadjovich, M. Tkachuk, Eller).",
-  "PHI has $19.33M of cap hit not dressed (Grebenkin, Vladar, Martone, Konecny, York)."
+  "Bargain in a top spot: Vilmanis (FLA) plays L2 for $0.93M.",
+  "Contracts ending this season: Vilmanis (FLA, $0.93M, RFA), Luostarinen (FLA, $3.00M, UFA), Imama (FLA, $0.85M, UFA), Eller (FLA, $0.85M, UFA), Hathaway (FLA, $2.40M, UFA).",
+  "FLA has $10.40M of cap hit not dressed (Gudas, Gadjovich, M. Tkachuk).",
+  "PHI has $5.43M of cap hit not dressed (Jiricek, Seeler, Grebenkin, Vladar, Martone)."
  ],
  "sources": [
   {
@@ -794,17 +791,23 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 14, 10:02 AM ET",
- "lineup_checked": "2026-12-14T10:02-05:00",
+ "generated": "Updated Tue Dec 15, 6:58 AM ET",
+ "lineup_checked": "2026-12-15T06:58-05:00",
  "lineup_checks": [
-  "t720"
+  "roster",
+  "t180",
+  "t20",
+  "t360",
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
-  "FLA: Schmid now in net (was Markstrom)"
+  "FLA: Schmid now in net (was Markstrom)",
+  "FLA: Eller ($0.85M) in; M. Tkachuk ($9.50M) out",
+  "FLA: Schmid confirmed as starter",
+  "PHI: Bonk ($0.91M) in; Jiricek ($1.50M) out",
+  "PHI: Woll confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-14T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
- }
+ "next_check": null
 }

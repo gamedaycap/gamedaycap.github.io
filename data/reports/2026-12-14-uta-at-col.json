@@ -4,11 +4,11 @@
  "nhl_id": 2026020534,
  "away_nick": "Mammoth",
  "home_nick": "Avalanche",
- "headline": "Mammoth dress $3.92M more than the Avalanche tonight",
+ "headline": "Mammoth dress $4.17M more than the Avalanche tonight",
  "date": "Mon, Dec 14, 2026",
  "time": "9:00 PM ET",
  "venue": "Ball Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top-line gap",
@@ -17,18 +17,18 @@
   },
   {
    "label": "In net",
-   "value": "$4.75M vs $0.97M",
-   "sub": "Vejmelka vs Nabokov"
+   "value": "$4.75M vs $2.50M",
+   "sub": "Vejmelka vs Wedgewood"
   },
   {
    "label": "Not dressed, UTA",
    "value": "$10.25M",
-   "sub": "Carcone, Sergachev"
+   "sub": "O'Brien, DeSimone, Lamoureux, Carcone"
   },
   {
    "label": "Not dressed, COL",
-   "value": "$29.30M",
-   "sub": "Manson, MacKinnon, Blackwood, Nelson"
+   "value": "$21.80M",
+   "sub": "Juulsen, Manson, MacKinnon, Blackwood"
   }
  ],
  "away": {
@@ -36,7 +36,7 @@
   "abbr": "UTA",
   "color": "#010101",
   "cap_total": 100.39,
-  "cap_space": 5.88,
+  "cap_space": 5.93,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -46,8 +46,8 @@
   "goalies": 6.75,
   "avg_skater": 4.4,
   "top_paid": "Cooley $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 6:38 PM ET (via Utah Mammoth)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "kvejmelka",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Cossa",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "O'Brien",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "DeSimone",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Lamoureux",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Carcone",
     "status": "Out",
     "cap": 1.75
@@ -294,7 +309,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
   "_starter": "Vejmelka",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ckeller": [
     "Keller",
@@ -383,18 +398,18 @@
   "abbr": "COL",
   "color": "#8B2942",
   "cap_total": 105.29,
-  "cap_space": 2.8,
+  "cap_space": 1.92,
   "ltir": "n/a",
-  "roster": "21/23 active",
+  "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.96,
+  "dressed_total": 81.71,
   "fwd": 51.03,
-  "def": 27.45,
+  "def": 27.2,
   "goalies": 3.48,
-  "avg_skater": 4.36,
+  "avg_skater": 4.35,
   "top_paid": "Necas $11.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 13, 1:19 AM ET (via Evan Rawal)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -415,8 +430,7 @@
       "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bnelson",
-      "note": "game-time decision"
+      "key": "bnelson"
      },
      {
       "n": "Hughes",
@@ -452,16 +466,16 @@
       "key": "nkadri"
      },
      {
-      "n": "Necas",
-      "full": "Martin Necas",
-      "cap": 11.5,
-      "yrs": "8 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Roy",
+      "full": "Nicolas Roy",
+      "cap": 3.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "mnecas"
+      "key": "nroy"
      }
     ],
-    "total": 25.5
+    "total": 17.0
    },
    {
     "label": "L3",
@@ -485,28 +499,28 @@
       "key": "fsvechkov"
      },
      {
-      "n": "Roy",
-      "full": "Nicolas Roy",
-      "cap": 3.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Necas",
+      "full": "Martin Necas",
+      "cap": 11.5,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "nroy"
+      "key": "mnecas"
      }
     ],
-    "total": 7.5
+    "total": 16.0
    },
    {
     "label": "L4",
     "players": [
      {
-      "n": "Jedlicka",
-      "full": "Maros Jedlicka",
-      "cap": 0.885,
+      "n": "L'Heureux",
+      "full": "Zachary L'Heureux",
+      "cap": 0.875,
       "yrs": "2 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "mjedlicka"
+      "key": "zlheureux"
      },
      {
       "n": "Kelly",
@@ -533,13 +547,13 @@
     "label": "D1",
     "players": [
      {
-      "n": "Toews",
-      "full": "Devon Toews",
-      "cap": 7.25,
+      "n": "Kulak",
+      "full": "Brett Kulak",
+      "cap": 4.5,
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "dtoews"
+      "key": "bkulak"
      },
      {
       "n": "Makar",
@@ -551,19 +565,19 @@
       "key": "cmakar"
      }
     ],
-    "total": 16.25
+    "total": 13.5
    },
    {
     "label": "D2",
     "players": [
      {
-      "n": "Kulak",
-      "full": "Brett Kulak",
-      "cap": 4.5,
+      "n": "Toews",
+      "full": "Devon Toews",
+      "cap": 7.25,
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bkulak"
+      "key": "dtoews"
      },
      {
       "n": "Malinski",
@@ -575,19 +589,19 @@
       "key": "smalinski"
      }
     ],
-    "total": 9.25
+    "total": 12.0
    },
    {
     "label": "D3",
     "players": [
      {
-      "n": "Juulsen",
-      "full": "Noah Juulsen",
-      "cap": 1.1,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Reilly",
+      "full": "Mike Reilly",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "njuulsen"
+      "key": "mreilly"
      },
      {
       "n": "Burns",
@@ -599,21 +613,11 @@
       "key": "bburns"
      }
     ],
-    "total": 1.95
+    "total": 1.7
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Nabokov",
-      "full": "Ilya Nabokov",
-      "cap": 0.975,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "inabokov",
-      "note": "projected starter"
-     },
      {
       "n": "Wedgewood",
       "full": "Scott Wedgewood",
@@ -622,6 +626,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "swedgewood",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Nabokov",
+      "full": "Ilya Nabokov",
+      "cap": 0.975,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "inabokov",
       "note": "backup"
      }
     ],
@@ -629,6 +643,11 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Juulsen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Manson",
     "status": "IR",
@@ -643,16 +662,11 @@
     "n": "Blackwood",
     "status": "Out",
     "cap": 5.25
-   },
-   {
-    "n": "Nelson",
-    "status": "Day-to-day",
-    "cap": 7.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
-  "_starter": "Nabokov",
-  "_starter_status": null,
+  "_starter": "Wedgewood",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "alehkonen": [
     "Lehkonen",
@@ -674,9 +688,9 @@
     "Kadri",
     7.0
    ],
-   "mnecas": [
-    "Necas",
-    11.5
+   "nroy": [
+    "Roy",
+    3.0
    ],
    "jschwartz": [
     "Schwartz",
@@ -686,13 +700,13 @@
     "Svechkov",
     1.25
    ],
-   "nroy": [
-    "Roy",
-    3.0
+   "mnecas": [
+    "Necas",
+    11.5
    ],
-   "mjedlicka": [
-    "Jedlicka",
-    0.885
+   "zlheureux": [
+    "L'Heureux",
+    0.875
    ],
    "pkelly": [
     "Kelly",
@@ -702,37 +716,37 @@
     "O'Connor",
     2.5
    ],
-   "dtoews": [
-    "Toews",
-    7.25
+   "bkulak": [
+    "Kulak",
+    4.5
    ],
    "cmakar": [
     "Makar",
     9.0
    ],
-   "bkulak": [
-    "Kulak",
-    4.5
+   "dtoews": [
+    "Toews",
+    7.25
    ],
    "smalinski": [
     "Malinski",
     4.75
    ],
-   "njuulsen": [
-    "Juulsen",
-    1.1
+   "mreilly": [
+    "Reilly",
+    0.85
    ],
    "bburns": [
     "Burns",
     0.85
    ],
-   "inabokov": [
-    "Nabokov",
-    0.975
-   ],
    "swedgewood": [
     "Wedgewood",
     2.5
+   ],
+   "inabokov": [
+    "Nabokov",
+    0.975
    ]
   }
  },
@@ -746,22 +760,22 @@
   {
    "label": "Top pair vs top pair",
    "away": 7.22,
-   "home": 16.25,
-   "take": "Avalanche' top pair costs $9.03M more; Mammoth need theirs to outplay the price tag."
+   "home": 13.5,
+   "take": "Avalanche' top pair costs $6.28M more; Mammoth need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 4.75,
-   "home": 0.975,
-   "take": "Vejmelka ($4.75M, projected starter) vs Nabokov ($0.97M, projected starter): Vejmelka costs $3.77M more in the crease."
+   "home": 2.5,
+   "take": "Vejmelka ($4.75M, confirmed starter) vs Wedgewood ($2.50M, confirmed starter): Vejmelka costs $2.25M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Necas (COL) at $11.50M.",
   "Bargain in a top spot: Hughes (COL) plays L1 for $0.95M.",
   "Contracts ending this season: Hayton (UTA, $4.78M, UFA), Crouse (UTA, $4.30M, UFA), Stenlund (UTA, $2.75M, UFA), Marino (UTA, $4.40M, UFA), Peeke (UTA, $1.00M, UFA).",
-  "UTA has $10.25M of cap hit not dressed (Carcone, Sergachev).",
-  "COL has $29.30M of cap hit not dressed (Manson, MacKinnon, Blackwood, Nelson)."
+  "UTA has $10.25M of cap hit not dressed (O'Brien, DeSimone, Lamoureux, Carcone, Sergachev).",
+  "COL has $21.80M of cap hit not dressed (Juulsen, Manson, MacKinnon, Blackwood)."
  ],
  "sources": [
   {
@@ -782,15 +796,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 14, 10:02 AM ET",
- "lineup_checked": "2026-12-14T10:02-05:00",
+ "generated": "Updated Tue Dec 15, 6:58 AM ET",
+ "lineup_checked": "2026-12-15T06:58-05:00",
  "lineup_checks": [
-  "t720"
+  "roster",
+  "t180",
+  "t20",
+  "t360",
+  "t720",
+  "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "UTA: Vejmelka confirmed as starter",
+  "COL: L'Heureux ($0.88M), Reilly ($0.85M) in; Jedlicka ($0.89M), Juulsen ($1.10M) out",
+  "COL: Wedgewood now in net (was Nabokov)"
+ ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-14T15:00:00-05:00",
-  "label": "about 6 hours before puck drop"
- }
+ "next_check": null
 }

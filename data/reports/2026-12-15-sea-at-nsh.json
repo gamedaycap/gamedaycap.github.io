@@ -1,0 +1,783 @@
+{
+ "id": "2026-12-15-sea-at-nsh",
+ "puck_drop": "2026-12-15T20:00:00-05:00",
+ "nhl_id": 2026020543,
+ "away_nick": "Kraken",
+ "home_nick": "Predators",
+ "headline": "Predators dress $10.52M more than the Kraken tonight",
+ "date": "Tue, Dec 15, 2026",
+ "time": "8:00 PM ET",
+ "venue": "Bridgestone Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Fisker M\u00f8lgaard (SEA), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top-line gap",
+   "value": "$0.83M",
+   "sub": "SEA $17.17M vs NSH $18.00M"
+  },
+  {
+   "label": "In net",
+   "value": "$5.90M vs $7.74M",
+   "sub": "Grubauer vs Saros"
+  },
+  {
+   "label": "Not dressed, SEA",
+   "value": "$9.80M",
+   "sub": "McCann, Catton, Samoskevich"
+  },
+  {
+   "label": "Not dressed, NSH",
+   "value": "$4.00M",
+   "sub": "Niederreiter"
+  }
+ ],
+ "away": {
+  "name": "Seattle Kraken",
+  "abbr": "SEA",
+  "color": "#727272",
+  "cap_total": 88.73,
+  "cap_space": 25.11,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 74.79,
+  "fwd": 36.69,
+  "def": 27.2,
+  "goalies": 10.9,
+  "avg_skater": 3.55,
+  "top_paid": "Dunn $7.35M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 12, 9:44 PM ET (via Emerald City Hockey)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Kakko",
+      "full": "Kaapo Kakko",
+      "cap": 4.525,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kkakko"
+     },
+     {
+      "n": "Beniers",
+      "full": "Matty Beniers",
+      "cap": 7.143,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mbeniers"
+     },
+     {
+      "n": "Eberle",
+      "full": "Jordan Eberle",
+      "cap": 5.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jeberle"
+     }
+    ],
+    "total": 17.17
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Stephenson",
+      "full": "Chandler Stephenson",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cstephenson"
+     },
+     {
+      "n": "Gaudreau",
+      "full": "Frederick Gaudreau",
+      "cap": 2.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fgaudreau"
+     },
+     {
+      "n": "McMann",
+      "full": "Bobby McMann",
+      "cap": 5.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmcmann"
+     }
+    ],
+    "total": 14.1
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Firkus",
+      "full": "Jagger Firkus",
+      "cap": 0.892,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jfirkus"
+     },
+     {
+      "n": "Wood",
+      "full": "Matthew Wood",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mwood"
+     },
+     {
+      "n": "Winterton",
+      "full": "Ryan Winterton",
+      "cap": 1.125,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "rwinterton"
+     }
+    ],
+    "total": 2.97
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Melanson",
+      "full": "Jacob Melanson",
+      "cap": 1.45,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jmelanson"
+     },
+     {
+      "n": "Fisker M\u00f8lgaard",
+      "full": "Oscar Fisker M\u00f8lgaard",
+      "cap": null,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": null,
+      "key": "ofiskermlgaard"
+     },
+     {
+      "n": "Meyers",
+      "full": "Ben Meyers",
+      "cap": 1.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmeyers"
+     }
+    ],
+    "total": 2.45
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Dunn",
+      "full": "Vince Dunn",
+      "cap": 7.35,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "vdunn"
+     },
+     {
+      "n": "Evans",
+      "full": "Ryker Evans",
+      "cap": 2.05,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "revans"
+     }
+    ],
+    "total": 9.4
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Mahura",
+      "full": "Joshua Mahura",
+      "cap": 0.907,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jmahura"
+     },
+     {
+      "n": "Montour",
+      "full": "Brandon Montour",
+      "cap": 7.143,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmontour"
+     }
+    ],
+    "total": 8.05
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Lindgren",
+      "full": "Ryan Lindgren",
+      "cap": 4.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rlindgren"
+     },
+     {
+      "n": "Larsson",
+      "full": "Adam Larsson",
+      "cap": 5.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "alarsson"
+     }
+    ],
+    "total": 9.75
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Grubauer",
+      "full": "Philipp Grubauer",
+      "cap": 5.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pgrubauer",
+      "note": "projected starter"
+     },
+     {
+      "n": "Daccord",
+      "full": "Joey Daccord",
+      "cap": 5.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdaccord",
+      "note": "backup"
+     }
+    ],
+    "total": 10.9
+   }
+  ],
+  "injuries": [
+   {
+    "n": "McCann",
+    "status": "IR",
+    "cap": 5.0
+   },
+   {
+    "n": "Catton",
+    "status": "IR",
+    "cap": 0.954
+   },
+   {
+    "n": "Samoskevich",
+    "status": "IR",
+    "cap": 3.85
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
+  "_starter": "Grubauer",
+  "_starter_status": null,
+  "_dressed": {
+   "kkakko": [
+    "Kakko",
+    4.525
+   ],
+   "mbeniers": [
+    "Beniers",
+    7.143
+   ],
+   "jeberle": [
+    "Eberle",
+    5.5
+   ],
+   "cstephenson": [
+    "Stephenson",
+    6.25
+   ],
+   "fgaudreau": [
+    "Gaudreau",
+    2.1
+   ],
+   "bmcmann": [
+    "McMann",
+    5.75
+   ],
+   "jfirkus": [
+    "Firkus",
+    0.892
+   ],
+   "mwood": [
+    "Wood",
+    0.95
+   ],
+   "rwinterton": [
+    "Winterton",
+    1.125
+   ],
+   "jmelanson": [
+    "Melanson",
+    1.45
+   ],
+   "ofiskermlgaard": [
+    "Fisker M\u00f8lgaard",
+    null
+   ],
+   "bmeyers": [
+    "Meyers",
+    1.0
+   ],
+   "vdunn": [
+    "Dunn",
+    7.35
+   ],
+   "revans": [
+    "Evans",
+    2.05
+   ],
+   "jmahura": [
+    "Mahura",
+    0.907
+   ],
+   "bmontour": [
+    "Montour",
+    7.143
+   ],
+   "rlindgren": [
+    "Lindgren",
+    4.5
+   ],
+   "alarsson": [
+    "Larsson",
+    5.25
+   ],
+   "pgrubauer": [
+    "Grubauer",
+    5.9
+   ],
+   "jdaccord": [
+    "Daccord",
+    5.0
+   ]
+  }
+ },
+ "home": {
+  "name": "Nashville Predators",
+  "abbr": "NSH",
+  "color": "#98701c",
+  "cap_total": 93.94,
+  "cap_space": 16.54,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 85.31,
+  "fwd": 49.75,
+  "def": 26.57,
+  "goalies": 8.99,
+  "avg_skater": 4.24,
+  "top_paid": "Josi $9.06M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 12, 9:36 PM ET (via Brooks Bratten)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Stamkos",
+      "full": "Steven Stamkos",
+      "cap": 8.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sstamkos"
+     },
+     {
+      "n": "O'Reilly",
+      "full": "Ryan O'Reilly",
+      "cap": 4.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "roreilly"
+     },
+     {
+      "n": "Bourque",
+      "full": "Mavrik Bourque",
+      "cap": 5.5,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mbourque"
+     }
+    ],
+    "total": 18.0
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Forsberg",
+      "full": "Filip Forsberg",
+      "cap": 8.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fforsberg"
+     },
+     {
+      "n": "Wright",
+      "full": "Shane Wright",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "swright"
+     },
+     {
+      "n": "Hoglander",
+      "full": "Nils Hoglander",
+      "cap": 3.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nhoglander"
+     }
+    ],
+    "total": 12.39
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Schaefer",
+      "full": "Reid Schaefer",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "rschaefer"
+     },
+     {
+      "n": "Kerfoot",
+      "full": "Alex Kerfoot",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "akerfoot"
+     },
+     {
+      "n": "Marchessault",
+      "full": "Jonathan Marchessault",
+      "cap": 5.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmarchessault"
+     }
+    ],
+    "total": 9.89
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Colton",
+      "full": "Ross Colton",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "rcolton"
+     },
+     {
+      "n": "Drury",
+      "full": "Jack Drury",
+      "cap": 4.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdrury"
+     },
+     {
+      "n": "Edstrom",
+      "full": "Adam Edstrom",
+      "cap": 0.975,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "aedstrom"
+     }
+    ],
+    "total": 9.47
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Josi",
+      "full": "Roman Josi",
+      "cap": 9.059,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rjosi"
+     },
+     {
+      "n": "Wilsby",
+      "full": "Adam Wilsby",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "awilsby"
+     }
+    ],
+    "total": 9.91
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Skjei",
+      "full": "Brady Skjei",
+      "cap": 7.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bskjei"
+     },
+     {
+      "n": "Perbix",
+      "full": "Nick Perbix",
+      "cap": 2.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nperbix"
+     }
+    ],
+    "total": 9.75
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Hague",
+      "full": "Nicolas Hague",
+      "cap": 5.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nhague"
+     },
+     {
+      "n": "Struble",
+      "full": "Jayden Struble",
+      "cap": 1.413,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jstruble"
+     }
+    ],
+    "total": 6.91
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Saros",
+      "full": "Juuse Saros",
+      "cap": 7.74,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jsaros",
+      "note": "projected starter"
+     },
+     {
+      "n": "Annunen",
+      "full": "Justus Annunen",
+      "cap": 1.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jannunen",
+      "note": "backup"
+     }
+    ],
+    "total": 8.99
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Niederreiter",
+    "status": "Day-to-day",
+    "cap": 4.0
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
+  "_starter": "Saros",
+  "_starter_status": null,
+  "_dressed": {
+   "sstamkos": [
+    "Stamkos",
+    8.0
+   ],
+   "roreilly": [
+    "O'Reilly",
+    4.5
+   ],
+   "mbourque": [
+    "Bourque",
+    5.5
+   ],
+   "fforsberg": [
+    "Forsberg",
+    8.5
+   ],
+   "swright": [
+    "Wright",
+    0.887
+   ],
+   "nhoglander": [
+    "Hoglander",
+    3.0
+   ],
+   "rschaefer": [
+    "Schaefer",
+    0.887
+   ],
+   "akerfoot": [
+    "Kerfoot",
+    3.5
+   ],
+   "jmarchessault": [
+    "Marchessault",
+    5.5
+   ],
+   "rcolton": [
+    "Colton",
+    4.0
+   ],
+   "jdrury": [
+    "Drury",
+    4.5
+   ],
+   "aedstrom": [
+    "Edstrom",
+    0.975
+   ],
+   "rjosi": [
+    "Josi",
+    9.059
+   ],
+   "awilsby": [
+    "Wilsby",
+    0.85
+   ],
+   "bskjei": [
+    "Skjei",
+    7.0
+   ],
+   "nperbix": [
+    "Perbix",
+    2.75
+   ],
+   "nhague": [
+    "Hague",
+    5.5
+   ],
+   "jstruble": [
+    "Struble",
+    1.413
+   ],
+   "jsaros": [
+    "Saros",
+    7.74
+   ],
+   "jannunen": [
+    "Annunen",
+    1.25
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 17.17,
+   "home": 18.0,
+   "take": "Predators' top line costs $0.83M more; Kraken need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 9.4,
+   "home": 9.91,
+   "take": "Predators' top pair costs $0.51M more; Kraken need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 5.9,
+   "home": 7.74,
+   "take": "Grubauer ($5.90M, projected starter) vs Saros ($7.74M, projected starter): Saros costs $1.84M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Josi (NSH) at $9.06M.",
+  "Bargain in a top spot: Wilsby (NSH) plays D1 for $0.85M.",
+  "Contracts ending this season: Wood (SEA, $0.95M, RFA), Dunn (SEA, $7.35M, UFA), Evans (SEA, $2.05M, RFA), Mahura (SEA, $0.91M, UFA), Grubauer (SEA, $5.90M, UFA).",
+  "SEA has $9.80M of cap hit not dressed (McCann, Catton, Samoskevich).",
+  "NSH has $4.00M of cap hit not dressed (Niederreiter)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Seattle Kraken lines",
+   "url": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Nashville Predators lines",
+   "url": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-15"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020543"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Tue Dec 15, 6:58 AM ET",
+ "lineup_checked": "2026-12-15T06:58-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "next_check": {
+  "at": "2026-12-15T08:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
