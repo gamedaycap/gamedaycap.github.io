@@ -42,4 +42,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data docs
-          if git diff --cached --quiet; then echo "No changes"; else git commit -m "Update reports" && git push; fi
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update reports"
+          # someone (or a settings change) may have pushed meanwhile: rebase and retry
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
+          exit 1
