@@ -141,8 +141,8 @@ html,body{overflow-x:clip}
 <main>
 <section class="band" id="msband"><div class="wrap"><h2>Matchup stats</h2><div class="ms" id="ms"></div></div></section>
 <section class="band"><div class="wrap"><h2>Where the money is dressed</h2><div class="cmp" id="cmp"></div></div></section>
-<section class="band" style="background:var(--ice)"><div class="wrap"><h2>Cap snapshot</h2><div class="scroll"><table class="stack" id="cap"></table></div></div></section>
-<section class="band"><div class="wrap"><h2>Lineups with cap hits</h2><div class="lines" id="lines"></div></div></section>
+<section class="band" id="chgband" hidden><div class="wrap"><div class="chg" id="chg" style="margin-top:0"></div></div></section>
+<section class="band"><div class="wrap"><h2>Lineups with cap hits</h2><div class="note" id="lnote" style="margin:0 0 14px"></div><div class="lines" id="lines"></div></div></section>
 <section class="band" style="background:var(--ice)"><div class="wrap"><h2>Notable matchups</h2><div class="mu" id="mu"></div></div></section>
 <section class="band"><div class="wrap two"><div><h2>Injuries and scratches</h2><div id="inj"></div></div><div><h2>Value notes</h2><ul id="notes"></ul></div></div></section>
 </main>
@@ -259,7 +259,7 @@ document.getElementById('top').innerHTML=`
 <h1>${e(D.headline)}</h1>
 <p class="meta">${e(A.name)} at ${e(H.name)} · ${e(D.date)}${D.time?' · '+e(D.time):''}${D.venue?' · '+e(D.venue):''}</p>
 ${upd(D)}
-${D.status_note?`<div class="note">${e(D.status_note)}</div>`:''}${(D.lineup_changes||[]).length?`<div class="chg"><p class="chg-h"><span class="dot"></span>Lineup changes since the first report</p><ul>${D.lineup_changes.map(c=>`<li>${e(c)}</li>`).join('')}</ul></div>`:''}
+
 <div class="split">
 <div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="big">${m(A.dressed_total)}</div><div class="lbl">dressed tonight · ${m(A.cap_total)} total cap hit</div></div>
 <div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="big">${m(H.dressed_total)}</div><div class="lbl">dressed tonight · ${m(H.cap_total)} total cap hit</div></div>
@@ -273,7 +273,8 @@ document.getElementById('cmp').innerHTML=rows.map(([l,k])=>`<div class="row">
 <span>${l}</span>
 <div style="display:flex;align-items:center;gap:8px"><b style="width:${(Number(H[k])||0)/mx*80}%;background:${e(hc)}"></b><span class="v">${m(H[k])}</span></div></div>`).join('')+
 `<div class="row"><div class="l v">${e(A.top_paid)}</div><span>Highest paid</span><div class="v">${e(H.top_paid)}</div></div>`;
-document.getElementById('cap').innerHTML=`<thead><tr><th>Team</th><th class="n">Total cap hit</th><th class="n">Cap space</th><th class="n">LTIR</th><th>Roster</th><th>Source</th></tr></thead><tbody>${[A,H].map(t=>`<tr><td>${e(t.name)}</td><td class="n">${m(t.cap_total)}</td><td class="n">${m(t.cap_space)}</td><td class="n">${m(t.ltir)}</td><td>${e(t.roster)}</td><td>${e(t.cap_source)}</td></tr>`).join('')}</tbody>`;
+{const c=(D.lineup_changes||[]),cb=document.getElementById('chgband');cb.hidden=!c.length;document.getElementById('chg').innerHTML=c.length?`<p class="chg-h"><span class="dot"></span>Lineup changes since the first report</p><ul>${c.map(x=>`<li>${e(x)}</li>`).join('')}</ul>`:''}
+{const n=document.getElementById('lnote');n.textContent=D.status_note||'';n.hidden=!D.status_note}
 document.getElementById('lines').innerHTML=[[A,ac],[H,hc]].map(([t,c])=>`<div class="ln"><h3 style="background:${e(c)}">${e(t.name)}</h3><p class="src">${e(t.lineup_status)} · ${e(t.lineup_source)}</p><div class="scroll"><table><thead><tr><th>Unit</th><th>Players (cap hit, years left)</th><th class="n">Total</th></tr></thead><tbody>${(t.lines||[]).map(u=>`<tr><td>${e(u.label)}</td><td>${(u.players||[]).map(p=>`<span class="pl">${e(p.n)} <em>${m(p.cap)}${p.yrs!=null&&p.yrs!==''?' · '+e(p.yrs):''}${p.note?' · '+e(p.note):''}</em></span>`).join('')}</td><td class="n">${m(u.total)}</td></tr>`).join('')}</tbody></table></div></div>`).join('');
 document.getElementById('mu').innerHTML=(D.matchups||[]).map(x=>`<div class="card"><h3>${e(x.label)}</h3><div class="vs"><span style="color:${e(ac)}">${m(x.away)}</span><span style="color:${e(hc)}">${m(x.home)}</span></div><p style="margin:0">${e(x.take)}</p></div>`).join('');
 document.getElementById('inj').innerHTML=[A,H].map(t=>`<h3>${e(t.name)}</h3><ul>${(t.injuries||[]).length?t.injuries.map(i=>`<li>${e(i.n)} (${e(i.status)}) · ${m(i.cap)}</li>`).join(''):'<li>None reported</li>'}</ul>`).join('');
