@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$1.35M vs $0.85M",
-   "sub": "Cooley vs Ellis"
+   "value": "$7.50M vs $4.75M",
+   "sub": "Wolf vs Luukkonen"
   },
   {
    "label": "Not dressed, CGY",
@@ -258,16 +258,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Cooley",
-      "full": "Devin Cooley",
-      "cap": 1.35,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "dcooley",
-      "note": "projected starter"
-     },
-     {
       "n": "Wolf",
       "full": "Dustin Wolf",
       "cap": 7.5,
@@ -275,6 +265,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "dwolf",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Cooley",
+      "full": "Devin Cooley",
+      "cap": 1.35,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dcooley",
       "note": "backup"
      }
     ],
@@ -304,8 +304,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
-  "_starter": "Cooley",
-  "_starter_status": null,
+  "_starter": "Wolf",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jfarabee": [
     "Farabee",
@@ -379,13 +379,13 @@
     "Parekh",
     0.954
    ],
-   "dcooley": [
-    "Cooley",
-    1.35
-   ],
    "dwolf": [
     "Wolf",
     7.5
+   ],
+   "dcooley": [
+    "Cooley",
+    1.35
    ]
   }
  },
@@ -405,7 +405,7 @@
   "avg_skater": 4.44,
   "top_paid": "Dahlin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 1:40 PM ET (via Rachel Lenzi)",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 10:04 AM ET (via Last Game (2026-12-14))",
   "lines": [
    {
     "label": "L1",
@@ -615,16 +615,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Ellis",
-      "full": "Colten Ellis",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "cellis",
-      "note": "projected starter"
-     },
-     {
       "n": "Luukkonen",
       "full": "Ukko-Pekka Luukkonen",
       "cap": 4.75,
@@ -632,6 +622,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "uluukkonen",
+      "note": "likely starter"
+     },
+     {
+      "n": "Ellis",
+      "full": "Colten Ellis",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "cellis",
       "note": "backup"
      }
     ],
@@ -656,8 +656,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
-  "_starter": "Ellis",
-  "_starter_status": null,
+  "_starter": "Luukkonen",
+  "_starter_status": "Likely",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -731,13 +731,13 @@
     "Crevier",
     0.9
    ],
-   "cellis": [
-    "Ellis",
-    0.85
-   ],
    "uluukkonen": [
     "Luukkonen",
     4.75
+   ],
+   "cellis": [
+    "Ellis",
+    0.85
    ]
   }
  },
@@ -756,9 +756,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 1.35,
-   "home": 0.85,
-   "take": "Cooley ($1.35M, projected starter) vs Ellis ($0.85M, projected starter): Cooley costs $0.50M more in the crease."
+   "away": 7.5,
+   "home": 4.75,
+   "take": "Wolf ($7.50M, confirmed starter) vs Luukkonen ($4.75M, likely starter): Wolf costs $2.75M more in the crease."
   }
  ],
  "notes": [
@@ -787,13 +787,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t360",
+  "t720"
+ ],
+ "lineup_changes": [
+  "CGY: Wolf now in net (was Cooley)",
+  "BUF: Luukkonen now in net (was Ellis)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

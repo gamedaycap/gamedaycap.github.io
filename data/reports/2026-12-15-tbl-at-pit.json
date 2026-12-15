@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$9.50M vs $0.94M",
-   "sub": "Vasilevskiy vs Murashov"
+   "value": "$9.50M vs $2.80M",
+   "sub": "Vasilevskiy vs Silovs"
   },
   {
    "label": "Not dressed, TBL",
@@ -629,16 +629,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Murashov",
-      "full": "Sergei Murashov",
-      "cap": 0.936,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "smurashov",
-      "note": "projected starter"
-     },
-     {
       "n": "Silovs",
       "full": "Arturs Silovs",
       "cap": 2.8,
@@ -646,6 +636,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "asilovs",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Murashov",
+      "full": "Sergei Murashov",
+      "cap": 0.936,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "smurashov",
       "note": "backup"
      }
     ],
@@ -675,8 +675,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
-  "_starter": "Murashov",
-  "_starter_status": null,
+  "_starter": "Silovs",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "rrakell": [
     "Rakell",
@@ -750,13 +750,13 @@
     "Letang",
     6.1
    ],
-   "smurashov": [
-    "Murashov",
-    0.936
-   ],
    "asilovs": [
     "Silovs",
     2.8
+   ],
+   "smurashov": [
+    "Murashov",
+    0.936
    ]
   }
  },
@@ -776,8 +776,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 9.5,
-   "home": 0.936,
-   "take": "Vasilevskiy ($9.50M, projected starter) vs Murashov ($0.94M, projected starter): Vasilevskiy costs $8.56M more in the crease."
+   "home": 2.8,
+   "take": "Vasilevskiy ($9.50M, projected starter) vs Silovs ($2.80M, confirmed starter): Vasilevskiy costs $6.70M more in the crease."
   }
  ],
  "notes": [
@@ -806,13 +806,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t360",
+  "t720"
+ ],
+ "lineup_changes": [
+  "PIT: Silovs now in net (was Murashov)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

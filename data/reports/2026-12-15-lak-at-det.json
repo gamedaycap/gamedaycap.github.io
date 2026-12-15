@@ -4,7 +4,7 @@
  "nhl_id": 2026020538,
  "away_nick": "Kings",
  "home_nick": "Red Wings",
- "headline": "Kings dress $16.22M more than the Red Wings tonight",
+ "headline": "Kings dress $21.58M more than the Red Wings tonight",
  "date": "Tue, Dec 15, 2026",
  "time": "7:30 PM ET",
  "venue": "Little Caesars Arena",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$2.25M vs unconfirmed",
-   "sub": "Forsberg vs Tarasov"
+   "value": "$5.25M vs $0.97M",
+   "sub": "Kuemper vs Postava"
   },
   {
    "label": "Not dressed, LAK",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 90.01,
-  "fwd": 51.14,
+  "dressed_total": 95.37,
+  "fwd": 56.5,
   "def": 31.37,
   "goalies": 7.5,
-  "avg_skater": 4.58,
+  "avg_skater": 4.88,
   "top_paid": "Panarin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 9:42 PM ET (via Zach Dooley)",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 7:36 AM ET (via Zach Dooley)",
   "lines": [
    {
     "label": "L1",
@@ -95,13 +95,14 @@
       "key": "kfiala"
      },
      {
-      "n": "Laughton",
-      "full": "Scott Laughton",
-      "cap": 3.5,
+      "n": "Byfield",
+      "full": "Quinton Byfield",
+      "cap": 6.25,
       "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "slaughton"
+      "key": "qbyfield",
+      "note": "game-time decision"
      },
      {
       "n": "Zuccarello",
@@ -113,7 +114,7 @@
       "key": "mzuccarello"
      }
     ],
-    "total": 12.38
+    "total": 15.12
    },
    {
     "label": "L3",
@@ -161,13 +162,13 @@
       "key": "alee"
      },
      {
-      "n": "Helenius",
-      "full": "Samuel Helenius",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
+      "n": "Laughton",
+      "full": "Scott Laughton",
+      "cap": 3.5,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "shelenius"
+      "kind": "UFA",
+      "key": "slaughton"
      },
      {
       "n": "Perry",
@@ -179,7 +180,7 @@
       "key": "cperry"
      }
     ],
-    "total": 2.73
+    "total": 5.35
    },
    {
     "label": "D1",
@@ -209,13 +210,13 @@
     "label": "D2",
     "players": [
      {
-      "n": "Dumoulin",
-      "full": "Brian Dumoulin",
-      "cap": 4.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Gustafsson",
+      "full": "Erik Gustafsson",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "bdumoulin"
+      "key": "egustafsson"
      },
      {
       "n": "Clarke",
@@ -227,7 +228,7 @@
       "key": "bclarke"
      }
     ],
-    "total": 11.4
+    "total": 8.4
    },
    {
     "label": "D3",
@@ -242,30 +243,20 @@
       "key": "jedmundson"
      },
      {
-      "n": "Gustafsson",
-      "full": "Erik Gustafsson",
-      "cap": 1.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Dumoulin",
+      "full": "Brian Dumoulin",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "egustafsson"
+      "key": "bdumoulin"
      }
     ],
-    "total": 4.85
+    "total": 7.85
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Forsberg",
-      "full": "Anton Forsberg",
-      "cap": 2.25,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "aforsberg",
-      "note": "projected starter"
-     },
      {
       "n": "Kuemper",
       "full": "Darcy Kuemper",
@@ -274,6 +265,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "dkuemper",
+      "note": "likely starter"
+     },
+     {
+      "n": "Forsberg",
+      "full": "Anton Forsberg",
+      "cap": 2.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "aforsberg",
       "note": "backup"
      }
     ],
@@ -288,8 +289,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
-  "_starter": "Forsberg",
-  "_starter_status": null,
+  "_starter": "Kuemper",
+  "_starter_status": "Likely",
   "_dressed": {
    "apanarin": [
     "Panarin",
@@ -307,9 +308,9 @@
     "Fiala",
     7.875
    ],
-   "slaughton": [
-    "Laughton",
-    3.5
+   "qbyfield": [
+    "Byfield",
+    6.25
    ],
    "mzuccarello": [
     "Zuccarello",
@@ -331,9 +332,9 @@
     "Lee",
     0.85
    ],
-   "shelenius": [
-    "Helenius",
-    0.875
+   "slaughton": [
+    "Laughton",
+    3.5
    ],
    "cperry": [
     "Perry",
@@ -347,9 +348,9 @@
     "Doughty",
     11.0
    ],
-   "bdumoulin": [
-    "Dumoulin",
-    4.0
+   "egustafsson": [
+    "Gustafsson",
+    1.0
    ],
    "bclarke": [
     "Clarke",
@@ -359,17 +360,17 @@
     "Edmundson",
     3.85
    ],
-   "egustafsson": [
-    "Gustafsson",
-    1.0
-   ],
-   "aforsberg": [
-    "Forsberg",
-    2.25
+   "bdumoulin": [
+    "Dumoulin",
+    4.0
    ],
    "dkuemper": [
     "Kuemper",
     5.25
+   ],
+   "aforsberg": [
+    "Forsberg",
+    2.25
    ]
   }
  },
@@ -599,16 +600,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Tarasov",
-      "full": "Daniil Tarasov",
-      "cap": null,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": null,
-      "key": "dtarasov",
-      "note": "projected starter"
-     },
-     {
       "n": "Postava",
       "full": "Michal Postava",
       "cap": 0.975,
@@ -616,6 +607,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "mpostava",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Tarasov",
+      "full": "Daniil Tarasov",
+      "cap": null,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": null,
+      "key": "dtarasov",
       "note": "backup"
      }
     ],
@@ -645,8 +646,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
-  "_starter": "Tarasov",
-  "_starter_status": null,
+  "_starter": "Postava",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "adebrincat": [
     "DeBrincat",
@@ -716,13 +717,13 @@
     "Chiarot",
     3.85
    ],
-   "dtarasov": [
-    "Tarasov",
-    null
-   ],
    "mpostava": [
     "Postava",
     0.975
+   ],
+   "dtarasov": [
+    "Tarasov",
+    null
    ]
   }
  },
@@ -741,9 +742,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 2.25,
-   "home": null,
-   "take": "Forsberg ($2.25M, projected starter) vs Tarasov (unconfirmed, projected starter): Forsberg costs $2.25M more in the crease."
+   "away": 5.25,
+   "home": 0.975,
+   "take": "Kuemper ($5.25M, likely starter) vs Postava ($0.97M, confirmed starter): Kuemper costs $4.28M more in the crease."
   }
  ],
  "notes": [
@@ -772,13 +773,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t360",
+  "t720"
+ ],
+ "lineup_changes": [
+  "LAK: Byfield ($6.25M) in; Helenius ($0.88M) out",
+  "LAK: Kuemper now in net (was Forsberg)",
+  "DET: Postava now in net (was Tarasov)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T07:30:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T16:30:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

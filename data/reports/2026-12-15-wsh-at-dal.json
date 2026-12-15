@@ -394,7 +394,7 @@
   "avg_skater": 4.77,
   "top_paid": "Rantanen $12.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 13, 4:01 PM ET (projected)",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 12:17 PM ET (via Robert Tiffin)",
   "lines": [
    {
     "label": "L1",
@@ -580,15 +580,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Burroughs",
-      "full": "Kyle Burroughs",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "kburroughs"
-     },
-     {
       "n": "Capobianco",
       "full": "Kyle Capobianco",
       "cap": 0.875,
@@ -596,6 +587,15 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "kcapobianco"
+     },
+     {
+      "n": "Burroughs",
+      "full": "Kyle Burroughs",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "kburroughs"
      }
     ],
     "total": 1.73
@@ -611,7 +611,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "joettinger",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "DeSmith",
@@ -651,7 +651,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
   "_starter": "Oettinger",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jhryckowian": [
     "Hryckowian",
@@ -717,13 +717,13 @@
     "Lundkvist",
     1.75
    ],
-   "kburroughs": [
-    "Burroughs",
-    0.85
-   ],
    "kcapobianco": [
     "Capobianco",
     0.875
+   ],
+   "kburroughs": [
+    "Burroughs",
+    0.85
    ],
    "joettinger": [
     "Oettinger",
@@ -752,7 +752,7 @@
    "label": "Goalie vs goalie",
    "away": 5.85,
    "home": 8.25,
-   "take": "Thompson ($5.85M, projected starter) vs Oettinger ($8.25M, projected starter): Oettinger costs $2.40M more in the crease."
+   "take": "Thompson ($5.85M, projected starter) vs Oettinger ($8.25M, confirmed starter): Oettinger costs $2.40M more in the crease."
   }
  ],
  "notes": [
@@ -781,13 +781,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "DAL: Oettinger confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T09:30:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T15:30:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pkochetkov",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Bussi",
@@ -283,7 +283,7 @@
   "injuries": [],
   "_src": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
   "_starter": "Kochetkov",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "wcarrier": [
     "Carrier",
@@ -600,7 +600,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jgreaves",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Talbot",
@@ -625,7 +625,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
   "_starter": "Greaves",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "mknies": [
     "Knies",
@@ -726,7 +726,7 @@
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 5.0,
-   "take": "Kochetkov ($2.00M, projected starter) vs Greaves ($5.00M, projected starter): Greaves costs $3.00M more in the crease."
+   "take": "Kochetkov ($2.00M, likely starter) vs Greaves ($5.00M, confirmed starter): Greaves costs $3.00M more in the crease."
   }
  ],
  "notes": [
@@ -754,13 +754,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t360",
+  "t720"
+ ],
+ "lineup_changes": [
+  "CBJ: Greaves confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

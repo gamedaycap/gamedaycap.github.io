@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.88M vs $8.10M",
-   "sub": "Garand vs Hellebuyck"
+   "value": "$4.00M vs $8.10M",
+   "sub": "Korpisalo vs Hellebuyck"
   },
   {
    "label": "Not dressed, NYR",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, NJD",
-   "value": "$22.95M",
-   "sub": "Kovacevic, Bratt, Pesce, Glass"
+   "value": "$12.00M",
+   "sub": "Kovacevic, Pesce, Glass"
   }
  ],
  "away": {
@@ -47,19 +47,19 @@
   "avg_skater": 3.99,
   "top_paid": "Fox $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 10:01 AM ET (via Last Game (2026-12-13))",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 12:15 PM ET (via Peter Baugh)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Lafreni\u00e8re",
-      "full": "Alexis Lafreni\u00e8re",
-      "cap": 7.45,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Tarasenko",
+      "full": "Vladimir Tarasenko",
+      "cap": 2.689,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "alafreniere"
+      "key": "vtarasenko"
      },
      {
       "n": "Zibanejad",
@@ -71,13 +71,13 @@
       "key": "mzibanejad"
      },
      {
-      "n": "Tarasenko",
-      "full": "Vladimir Tarasenko",
-      "cap": 2.689,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Lafreni\u00e8re",
+      "full": "Alexis Lafreni\u00e8re",
+      "cap": 7.45,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "vtarasenko"
+      "key": "alafreniere"
      }
     ],
     "total": 18.64
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Garand",
-      "full": "Dylan Garand",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dgarand",
-      "note": "projected starter"
-     },
-     {
       "n": "Korpisalo",
       "full": "Joonas Korpisalo",
       "cap": 4.0,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jkorpisalo",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Garand",
+      "full": "Dylan Garand",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dgarand",
       "note": "backup"
      }
     ],
@@ -318,20 +318,20 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
-  "_starter": "Garand",
-  "_starter_status": null,
+  "_starter": "Korpisalo",
+  "_starter_status": "Confirmed",
   "_dressed": {
-   "alafreniere": [
-    "Lafreni\u00e8re",
-    7.45
+   "vtarasenko": [
+    "Tarasenko",
+    2.689
    ],
    "mzibanejad": [
     "Zibanejad",
     8.5
    ],
-   "vtarasenko": [
-    "Tarasenko",
-    2.689
+   "alafreniere": [
+    "Lafreni\u00e8re",
+    7.45
    ],
    "tkartye": [
     "Kartye",
@@ -393,13 +393,13 @@
     "Morrow",
     0.85
    ],
-   "dgarand": [
-    "Garand",
-    0.875
-   ],
    "jkorpisalo": [
     "Korpisalo",
     4.0
+   ],
+   "dgarand": [
+    "Garand",
+    0.875
    ]
   }
  },
@@ -419,7 +419,7 @@
   "avg_skater": 4.46,
   "top_paid": "L. Hughes $9.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 12:40 PM ET (via Amanda Stein)",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 12:13 PM ET (via Amanda Stein)",
   "lines": [
    {
     "label": "L1",
@@ -506,8 +506,7 @@
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "erodrigues",
-      "note": "game-time decision"
+      "key": "erodrigues"
      },
      {
       "n": "Bratt",
@@ -516,8 +515,7 @@
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jbratt",
-      "note": "game-time decision"
+      "key": "jbratt"
      }
     ],
     "total": 15.7
@@ -638,7 +636,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "chellebuyck",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Allen",
@@ -661,29 +659,19 @@
     "cap": 4.0
    },
    {
-    "n": "Bratt",
-    "status": "IR",
-    "cap": 7.875
-   },
-   {
     "n": "Pesce",
     "status": "IR",
     "cap": 5.5
    },
    {
     "n": "Glass",
-    "status": "Out",
+    "status": "IR",
     "cap": 2.5
-   },
-   {
-    "n": "Rodrigues",
-    "status": "Day-to-day",
-    "cap": 3.075
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Hellebuyck",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -782,9 +770,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.875,
+   "away": 4.0,
    "home": 8.098,
-   "take": "Garand ($0.88M, projected starter) vs Hellebuyck ($8.10M, projected starter): Hellebuyck costs $7.22M more in the crease."
+   "take": "Korpisalo ($4.00M, confirmed starter) vs Hellebuyck ($8.10M, likely starter): Hellebuyck costs $4.10M more in the crease."
   }
  ],
  "notes": [
@@ -792,7 +780,7 @@
   "Bargain in a top spot: Kartye (NYR) plays L2 for $1.25M.",
   "Contracts ending this season: Tarasenko (NYR, $2.69M, UFA), Kartye (NYR, $1.25M, RFA), Cuylle (NYR, $3.90M, RFA), Chmelar (NYR, $0.94M, RFA), Raddysh (NYR, $1.50M, UFA).",
   "NYR has $31.79M of cap hit not dressed (Shesterkin, Veleno, Tolvanen, Perreault, Smits).",
-  "NJD has $22.95M of cap hit not dressed (Kovacevic, Bratt, Pesce, Glass, Rodrigues)."
+  "NJD has $12.00M of cap hit not dressed (Kovacevic, Pesce, Glass)."
  ],
  "sources": [
   {
@@ -813,13 +801,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t360",
+  "t720"
+ ],
+ "lineup_changes": [
+  "NYR: Korpisalo now in net (was Garand)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

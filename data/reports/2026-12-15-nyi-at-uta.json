@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$8.25M vs $4.75M",
-   "sub": "Sorokin vs Vejmelka"
+   "value": "$8.25M vs $2.00M",
+   "sub": "Sorokin vs Cossa"
   },
   {
    "label": "Not dressed, NYI",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "isorokin",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Varlamov",
@@ -304,7 +304,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
   "_starter": "Sorokin",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "sholmstrom": [
     "Holmstrom",
@@ -404,7 +404,7 @@
   "avg_skater": 4.4,
   "top_paid": "Cooley $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 6:38 PM ET (via Utah Mammoth)",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 10:11 AM ET (via Last Game (2026-12-14))",
   "lines": [
    {
     "label": "L1",
@@ -614,16 +614,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Vejmelka",
-      "full": "Karel Vejmelka",
-      "cap": 4.75,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "kvejmelka",
-      "note": "projected starter"
-     },
-     {
       "n": "Cossa",
       "full": "Sebastian Cossa",
       "cap": 2.0,
@@ -631,6 +621,16 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "scossa",
+      "note": "projected starter"
+     },
+     {
+      "n": "Vejmelka",
+      "full": "Karel Vejmelka",
+      "cap": 4.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kvejmelka",
       "note": "backup"
      }
     ],
@@ -650,7 +650,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
-  "_starter": "Vejmelka",
+  "_starter": "Cossa",
   "_starter_status": null,
   "_dressed": {
    "ckeller": [
@@ -725,13 +725,13 @@
     "Peeke",
     1.0
    ],
-   "kvejmelka": [
-    "Vejmelka",
-    4.75
-   ],
    "scossa": [
     "Cossa",
     2.0
+   ],
+   "kvejmelka": [
+    "Vejmelka",
+    4.75
    ]
   }
  },
@@ -751,8 +751,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 8.25,
-   "home": 4.75,
-   "take": "Sorokin ($8.25M, projected starter) vs Vejmelka ($4.75M, projected starter): Sorokin costs $3.50M more in the crease."
+   "home": 2.0,
+   "take": "Sorokin ($8.25M, confirmed starter) vs Cossa ($2.00M, projected starter): Sorokin costs $6.25M more in the crease."
   }
  ],
  "notes": [
@@ -781,13 +781,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "NYI: Sorokin confirmed as starter",
+  "UTA: Cossa now in net (was Vejmelka)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T09:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T15:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

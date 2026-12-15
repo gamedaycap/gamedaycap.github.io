@@ -4,7 +4,7 @@
  "nhl_id": 2026020542,
  "away_nick": "Jets",
  "home_nick": "Blues",
- "headline": "Blues dress $8.66M more than the Jets tonight",
+ "headline": "Jets dress $1.42M more than the Blues tonight",
  "date": "Tue, Dec 15, 2026",
  "time": "8:00 PM ET",
  "venue": "Enterprise Center",
@@ -12,13 +12,13 @@
  "figures": [
   {
    "label": "Top-line gap",
-   "value": "$8.75M",
-   "sub": "WPG $21.57M vs STL $12.82M"
+   "value": "$8.87M",
+   "sub": "WPG $21.57M vs STL $12.70M"
   },
   {
    "label": "In net",
-   "value": "$1.10M vs $3.40M",
-   "sub": "Daws vs Hofer"
+   "value": "$3.75M vs $3.40M",
+   "sub": "Skinner vs Hofer"
   },
   {
    "label": "Not dressed, WPG",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, STL",
-   "value": "$0.85M",
-   "sub": "Dube"
+   "value": "$8.97M",
+   "sub": "Dube, Thomas"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.75,
-  "fwd": 52.18,
-  "def": 24.72,
+  "dressed_total": 84.65,
+  "fwd": 54.98,
+  "def": 24.82,
   "goalies": 4.85,
-  "avg_skater": 4.27,
+  "avg_skater": 4.43,
   "top_paid": "Connor $12.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 11, 1:12 PM ET (via Mitchell Clinton)",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 1:40 PM ET (via Mike McIntyre)",
   "lines": [
    {
     "label": "L1",
@@ -104,28 +104,28 @@
       "key": "mbarron"
      },
      {
-      "n": "Mercer",
-      "full": "Dawson Mercer",
-      "cap": 4.0,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "dmercer"
+      "n": "Vilardi",
+      "full": "Gabriel Vilardi",
+      "cap": 7.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "gvilardi"
      }
     ],
-    "total": 11.85
+    "total": 15.35
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "Rosen",
-      "full": "Isak Rosen",
-      "cap": 0.925,
-      "yrs": "2 yrs, RFA",
+      "n": "Iafallo",
+      "full": "Alex Iafallo",
+      "cap": 3.667,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "irosen"
+      "kind": "UFA",
+      "key": "aiafallo"
      },
      {
       "n": "Lowry",
@@ -137,16 +137,16 @@
       "key": "alowry"
      },
      {
-      "n": "Vilardi",
-      "full": "Gabriel Vilardi",
-      "cap": 7.5,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "gvilardi"
+      "n": "Mercer",
+      "full": "Dawson Mercer",
+      "cap": 4.0,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dmercer"
      }
     ],
-    "total": 13.43
+    "total": 12.67
    },
    {
     "label": "L4",
@@ -161,6 +161,15 @@
       "key": "ckoepke"
      },
      {
+      "n": "Yager",
+      "full": "Brayden Yager",
+      "cap": 0.941,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "byager"
+     },
+     {
       "n": "Namestnikov",
       "full": "Vladislav Namestnikov",
       "cap": 3.0,
@@ -168,18 +177,9 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "vnamestnikov"
-     },
-     {
-      "n": "Bauer",
-      "full": "Tyrel Bauer",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "tbauer"
      }
     ],
-    "total": 5.33
+    "total": 5.39
    },
    {
     "label": "D1",
@@ -233,6 +233,15 @@
     "label": "D3",
     "players": [
      {
+      "n": "Fleury",
+      "full": "Haydn Fleury",
+      "cap": 0.95,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "hfleury"
+     },
+     {
       "n": "Ferraro",
       "full": "Mario Ferraro",
       "cap": 4.0,
@@ -240,32 +249,13 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "mferraro"
-     },
-     {
-      "n": "Thrun",
-      "full": "Henry Thrun",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "hthrun"
      }
     ],
-    "total": 4.85
+    "total": 4.95
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Daws",
-      "full": "Nico Daws",
-      "cap": 1.1,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ndaws",
-      "note": "projected starter"
-     },
      {
       "n": "Skinner",
       "full": "Stuart Skinner",
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
+      "note": "likely starter"
+     },
+     {
+      "n": "Daws",
+      "full": "Nico Daws",
+      "cap": 1.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ndaws",
       "note": "backup"
      }
     ],
@@ -298,8 +298,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
-  "_starter": "Daws",
-  "_starter_status": null,
+  "_starter": "Skinner",
+  "_starter_status": "Likely",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -321,33 +321,33 @@
     "Barron",
     1.85
    ],
-   "dmercer": [
-    "Mercer",
-    4.0
+   "gvilardi": [
+    "Vilardi",
+    7.5
    ],
-   "irosen": [
-    "Rosen",
-    0.925
+   "aiafallo": [
+    "Iafallo",
+    3.667
    ],
    "alowry": [
     "Lowry",
     5.0
    ],
-   "gvilardi": [
-    "Vilardi",
-    7.5
+   "dmercer": [
+    "Mercer",
+    4.0
    ],
    "ckoepke": [
     "Koepke",
     1.45
    ],
+   "byager": [
+    "Yager",
+    0.941
+   ],
    "vnamestnikov": [
     "Namestnikov",
     3.0
-   ],
-   "tbauer": [
-    "Bauer",
-    0.875
    ],
    "jmorrissey": [
     "Morrissey",
@@ -365,21 +365,21 @@
     "Pionk",
     7.0
    ],
+   "hfleury": [
+    "Fleury",
+    0.95
+   ],
    "mferraro": [
     "Ferraro",
     4.0
    ],
-   "hthrun": [
-    "Thrun",
-    0.85
+   "sskinner": [
+    "Skinner",
+    3.75
    ],
    "ndaws": [
     "Daws",
     1.1
-   ],
-   "sskinner": [
-    "Skinner",
-    3.75
    ]
   }
  },
@@ -392,14 +392,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 90.41,
-  "fwd": 53.89,
+  "dressed_total": 83.23,
+  "fwd": 46.71,
   "def": 27.12,
   "goalies": 9.4,
-  "avg_skater": 4.5,
-  "top_paid": "Thomas $8.12M",
+  "avg_skater": 4.1,
+  "top_paid": "Buchnevich $8.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 10:06 AM ET (via Last Game (2026-12-13))",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 12:25 PM ET (via Matthew DeFranks)",
   "lines": [
    {
     "label": "L1",
@@ -414,13 +414,13 @@
       "key": "jneighbours"
      },
      {
-      "n": "Thomas",
-      "full": "Robert Thomas",
-      "cap": 8.125,
+      "n": "Buchnevich",
+      "full": "Pavel Buchnevich",
+      "cap": 8.0,
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "rthomas"
+      "key": "pbuchnevich"
      },
      {
       "n": "Snuggerud",
@@ -432,19 +432,19 @@
       "key": "jsnuggerud"
      }
     ],
-    "total": 12.82
+    "total": 12.7
    },
    {
     "label": "L2",
     "players": [
      {
-      "n": "Holloway",
-      "full": "Dylan Holloway",
-      "cap": 7.75,
-      "yrs": "5 yrs, UFA",
+      "n": "McMichael",
+      "full": "Connor McMichael",
+      "cap": 6.75,
+      "yrs": "6 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "dholloway"
+      "key": "cmcmichael"
      },
      {
       "n": "McTavish",
@@ -456,16 +456,16 @@
       "key": "mmctavish"
      },
      {
-      "n": "McMichael",
-      "full": "Connor McMichael",
-      "cap": 6.75,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "cmcmichael"
+      "n": "Berggren",
+      "full": "Jonatan Berggren",
+      "cap": 2.0,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jberggren"
      }
     ],
-    "total": 21.5
+    "total": 15.75
    },
    {
     "label": "L3",
@@ -480,25 +480,25 @@
       "key": "akaskimaki"
      },
      {
-      "n": "Buchnevich",
-      "full": "Pavel Buchnevich",
-      "cap": 8.0,
+      "n": "Holloway",
+      "full": "Dylan Holloway",
+      "cap": 7.75,
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "pbuchnevich"
+      "key": "dholloway"
      },
      {
-      "n": "Berggren",
-      "full": "Jonatan Berggren",
-      "cap": 2.0,
+      "n": "Stenberg",
+      "full": "Otto Stenberg",
+      "cap": 0.941,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "jberggren"
+      "key": "ostenberg"
      }
     ],
-    "total": 10.95
+    "total": 9.64
    },
    {
     "label": "L4",
@@ -546,30 +546,6 @@
       "key": "pbroberg"
      },
      {
-      "n": "Mailloux",
-      "full": "Logan Mailloux",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "lmailloux"
-     }
-    ],
-    "total": 8.85
-   },
-   {
-    "label": "D2",
-    "players": [
-     {
-      "n": "Barron",
-      "full": "Justin Barron",
-      "cap": 1.575,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "jbarron"
-     },
-     {
       "n": "Parayko",
       "full": "Colton Parayko",
       "cap": 6.5,
@@ -579,10 +555,10 @@
       "key": "cparayko"
      }
     ],
-    "total": 8.07
+    "total": 14.5
    },
    {
-    "label": "D3",
+    "label": "D2",
     "players": [
      {
       "n": "Fowler",
@@ -606,6 +582,30 @@
     "total": 10.2
    },
    {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Barron",
+      "full": "Justin Barron",
+      "cap": 1.575,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jbarron"
+     },
+     {
+      "n": "Mailloux",
+      "full": "Logan Mailloux",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "lmailloux"
+     }
+    ],
+    "total": 2.42
+   },
+   {
     "label": "G",
     "players": [
      {
@@ -616,7 +616,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "jhofer",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Binnington",
@@ -637,47 +637,52 @@
     "n": "Dube",
     "status": "IR",
     "cap": 0.85
+   },
+   {
+    "n": "Thomas",
+    "status": "Day-to-day",
+    "cap": 8.125
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
   "_starter": "Hofer",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jneighbours": [
     "Neighbours",
     3.75
    ],
-   "rthomas": [
-    "Thomas",
-    8.125
+   "pbuchnevich": [
+    "Buchnevich",
+    8.0
    ],
    "jsnuggerud": [
     "Snuggerud",
     0.95
    ],
-   "dholloway": [
-    "Holloway",
-    7.75
+   "cmcmichael": [
+    "McMichael",
+    6.75
    ],
    "mmctavish": [
     "McTavish",
     7.0
    ],
-   "cmcmichael": [
-    "McMichael",
-    6.75
+   "jberggren": [
+    "Berggren",
+    2.0
    ],
    "akaskimaki": [
     "Kaskimaki",
     0.945
    ],
-   "pbuchnevich": [
-    "Buchnevich",
-    8.0
+   "dholloway": [
+    "Holloway",
+    7.75
    ],
-   "jberggren": [
-    "Berggren",
-    2.0
+   "ostenberg": [
+    "Stenberg",
+    0.941
    ],
    "atoropchenko": [
     "Toropchenko",
@@ -695,14 +700,6 @@
     "Broberg",
     8.0
    ],
-   "lmailloux": [
-    "Mailloux",
-    0.85
-   ],
-   "jbarron": [
-    "Barron",
-    1.575
-   ],
    "cparayko": [
     "Parayko",
     6.5
@@ -714,6 +711,14 @@
    "bcarlo": [
     "Carlo",
     4.1
+   ],
+   "jbarron": [
+    "Barron",
+    1.575
+   ],
+   "lmailloux": [
+    "Mailloux",
+    0.85
    ],
    "jhofer": [
     "Hofer",
@@ -729,28 +734,28 @@
   {
    "label": "Top line vs top line",
    "away": 21.57,
-   "home": 12.82,
-   "take": "Jets' top line costs $8.75M more; Blues need theirs to outplay the price tag."
+   "home": 12.7,
+   "take": "Jets' top line costs $8.87M more; Blues need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 7.12,
-   "home": 8.85,
-   "take": "Blues' top pair costs $1.73M more; Jets need theirs to outplay the price tag."
+   "home": 14.5,
+   "take": "Blues' top pair costs $7.38M more; Jets need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 1.1,
+   "away": 3.75,
    "home": 3.4,
-   "take": "Daws ($1.10M, projected starter) vs Hofer ($3.40M, projected starter): Hofer costs $2.30M more in the crease."
+   "take": "Skinner ($3.75M, likely starter) vs Hofer ($3.40M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Connor (WPG) at $12.00M.",
-  "Bargain in a top spot: Mailloux (STL) plays D1 for $0.85M.",
-  "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Namestnikov (WPG, $3.00M, UFA), Thrun (WPG, $0.85M, RFA), Neighbours (STL, $3.75M, RFA).",
+  "Bargain in a top spot: Salomonsson (WPG) plays D1 for $0.86M.",
+  "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Yager (WPG, $0.94M, RFA), Namestnikov (WPG, $3.00M, UFA), Fleury (WPG, $0.95M, UFA).",
   "WPG has $10.32M of cap hit not dressed (Bjugstad, DeMelo, Iafallo).",
-  "Skinner is a $3.75M backup for WPG."
+  "STL has $8.97M of cap hit not dressed (Dube, Thomas)."
  ],
  "sources": [
   {
@@ -771,13 +776,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "WPG: Iafallo ($3.67M), Yager ($0.94M), Fleury ($0.95M) in; Rosen ($0.93M), Bauer ($0.88M), Thrun ($0.85M) out",
+  "WPG: Skinner now in net (was Daws)",
+  "STL: Stenberg ($0.94M) in; Thomas ($8.12M) out",
+  "STL: Hofer confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T08:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T14:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

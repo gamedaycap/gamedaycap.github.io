@@ -4,7 +4,7 @@
  "nhl_id": 2026020543,
  "away_nick": "Kraken",
  "home_nick": "Predators",
- "headline": "Predators dress $10.52M more than the Kraken tonight",
+ "headline": "Predators dress $13.63M more than the Kraken tonight",
  "date": "Tue, Dec 15, 2026",
  "time": "8:00 PM ET",
  "venue": "Bridgestone Arena",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, NSH",
-   "value": "$4.00M",
-   "sub": "Niederreiter"
+   "value": "$0.00M",
+   "sub": "Nobody listed"
   }
  ],
  "away": {
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pgrubauer",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Daccord",
@@ -299,7 +299,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
   "_starter": "Grubauer",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "kkakko": [
     "Kakko",
@@ -392,14 +392,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 85.31,
-  "fwd": 49.75,
+  "dressed_total": 88.42,
+  "fwd": 52.86,
   "def": 26.57,
   "goalies": 8.99,
-  "avg_skater": 4.24,
+  "avg_skater": 4.41,
   "top_paid": "Josi $9.06M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 12, 9:36 PM ET (via Brooks Bratten)",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 8:10 AM ET (via Brooks Bratten)",
   "lines": [
    {
     "label": "L1",
@@ -471,13 +471,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Schaefer",
-      "full": "Reid Schaefer",
-      "cap": 0.887,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "rschaefer"
+      "n": "Niederreiter",
+      "full": "Nino Niederreiter",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nniederreiter"
      },
      {
       "n": "Kerfoot",
@@ -498,7 +498,7 @@
       "key": "jmarchessault"
      }
     ],
-    "total": 9.89
+    "total": 13.0
    },
    {
     "label": "L4",
@@ -616,7 +616,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jsaros",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Annunen",
@@ -632,16 +632,10 @@
     "total": 8.99
    }
   ],
-  "injuries": [
-   {
-    "n": "Niederreiter",
-    "status": "Day-to-day",
-    "cap": 4.0
-   }
-  ],
+  "injuries": [],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
   "_starter": "Saros",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "sstamkos": [
     "Stamkos",
@@ -667,9 +661,9 @@
     "Hoglander",
     3.0
    ],
-   "rschaefer": [
-    "Schaefer",
-    0.887
+   "nniederreiter": [
+    "Niederreiter",
+    4.0
    ],
    "akerfoot": [
     "Kerfoot",
@@ -742,7 +736,7 @@
    "label": "Goalie vs goalie",
    "away": 5.9,
    "home": 7.74,
-   "take": "Grubauer ($5.90M, projected starter) vs Saros ($7.74M, projected starter): Saros costs $1.84M more in the crease."
+   "take": "Grubauer ($5.90M, likely starter) vs Saros ($7.74M, confirmed starter): Saros costs $1.84M more in the crease."
   }
  ],
  "notes": [
@@ -750,7 +744,7 @@
   "Bargain in a top spot: Wilsby (NSH) plays D1 for $0.85M.",
   "Contracts ending this season: Wood (SEA, $0.95M, RFA), Dunn (SEA, $7.35M, UFA), Evans (SEA, $2.05M, RFA), Mahura (SEA, $0.91M, UFA), Grubauer (SEA, $5.90M, UFA).",
   "SEA has $9.80M of cap hit not dressed (McCann, Catton, Samoskevich).",
-  "NSH has $4.00M of cap hit not dressed (Niederreiter)."
+  "Daccord is a $5.00M backup for SEA."
  ],
  "sources": [
   {
@@ -771,13 +765,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "NSH: Niederreiter ($4.00M) in; Schaefer ($0.89M) out",
+  "NSH: Saros confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T08:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T14:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

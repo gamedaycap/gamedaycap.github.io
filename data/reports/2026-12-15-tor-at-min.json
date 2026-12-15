@@ -4,7 +4,7 @@
  "nhl_id": 2026020544,
  "away_nick": "Maple Leafs",
  "home_nick": "Wild",
- "headline": "Maple Leafs dress $7.85M more than the Wild tonight",
+ "headline": "Maple Leafs dress $10.54M more than the Wild tonight",
  "date": "Tue, Dec 15, 2026",
  "time": "8:00 PM ET",
  "venue": "Grand Casino Arena",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.08,
+  "dressed_total": 91.77,
   "fwd": 54.72,
-  "def": 23.61,
+  "def": 26.3,
   "goalies": 10.75,
-  "avg_skater": 4.35,
+  "avg_skater": 4.5,
   "top_paid": "Matthews $13.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 10:03 AM ET (via Last Game (2026-12-13))",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 12:21 PM ET (via David Alter)",
   "lines": [
    {
     "label": "L1",
@@ -233,13 +233,14 @@
     "label": "D3",
     "players": [
      {
-      "n": "Mermis",
-      "full": "Dakota Mermis",
-      "cap": 0.812,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Ekman-Larsson",
+      "full": "Oliver Ekman-Larsson",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "dmermis"
+      "key": "oekmanlarsson",
+      "note": "game-time decision"
      },
      {
       "n": "Danford",
@@ -251,7 +252,7 @@
       "key": "bdanford"
      }
     ],
-    "total": 1.75
+    "total": 4.44
    },
    {
     "label": "G",
@@ -264,7 +265,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "astolarz",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Bobrovsky",
@@ -314,7 +315,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
   "_starter": "Stolarz",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ecowan": [
     "Cowan",
@@ -380,9 +381,9 @@
     "Stecher",
     1.35
    ],
-   "dmermis": [
-    "Mermis",
-    0.812
+   "oekmanlarsson": [
+    "Ekman-Larsson",
+    3.5
    ],
    "bdanford": [
     "Danford",
@@ -762,13 +763,13 @@
    "label": "Goalie vs goalie",
    "away": 3.75,
    "home": 2.2,
-   "take": "Stolarz ($3.75M, projected starter) vs Wallstedt ($2.20M, confirmed starter): Stolarz costs $1.55M more in the crease."
+   "take": "Stolarz ($3.75M, confirmed starter) vs Wallstedt ($2.20M, confirmed starter): Stolarz costs $1.55M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Matthews (TOR) at $13.25M.",
   "Bargain in a top spot: Cowan (TOR) plays L1 for $0.90M.",
-  "Contracts ending this season: Marchenko (TOR, $3.85M, RFA), Mermis (TOR, $0.81M, UFA), Danford (TOR, $0.94M, RFA), Coleman (MIN, $4.90M, UFA), Shabanov (MIN, $1.60M, RFA).",
+  "Contracts ending this season: Marchenko (TOR, $3.85M, RFA), Danford (TOR, $0.94M, RFA), Coleman (MIN, $4.90M, UFA), Shabanov (MIN, $1.60M, RFA), Hartman (MIN, $4.00M, UFA).",
   "TOR has $20.50M of cap hit not dressed (Merzlikins, Domi, Tanev, Rifai, Wood).",
   "MIN has $20.50M of cap hit not dressed (Kaprizov, Trenin)."
  ],
@@ -791,13 +792,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "TOR: Ekman-Larsson ($3.50M) in; Mermis ($0.81M) out",
+  "TOR: Stolarz confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T08:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T14:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

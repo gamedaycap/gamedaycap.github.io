@@ -4,7 +4,7 @@
  "nhl_id": 2026020536,
  "away_nick": "Panthers",
  "home_nick": "Bruins",
- "headline": "Panthers dress $31.61M more than the Bruins tonight",
+ "headline": "Panthers dress $30.86M more than the Bruins tonight",
  "date": "Tue, Dec 15, 2026",
  "time": "7:00 PM ET",
  "venue": "TD Garden",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top-line gap",
-   "value": "$15.59M",
-   "sub": "FLA $26.83M vs BOS $11.24M"
+   "value": "$14.19M",
+   "sub": "FLA $25.62M vs BOS $11.43M"
   },
   {
    "label": "In net",
@@ -47,19 +47,19 @@
   "avg_skater": 4.92,
   "top_paid": "Barkov $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 1:24 PM ET (via Rob Darragh)",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 10:06 AM ET (via Last Game (2026-12-14))",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "B. Tkachuk",
-      "full": "Brady Tkachuk",
-      "cap": 8.206,
-      "yrs": "2 yrs, UFA",
+      "n": "Verhaeghe",
+      "full": "Carter Verhaeghe",
+      "cap": 7.0,
+      "yrs": "7 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "btkachuk"
+      "key": "cverhaeghe"
      },
      {
       "n": "Barkov",
@@ -80,19 +80,19 @@
       "key": "sreinhart"
      }
     ],
-    "total": 26.83
+    "total": 25.62
    },
    {
     "label": "L2",
     "players": [
      {
-      "n": "Verhaeghe",
-      "full": "Carter Verhaeghe",
-      "cap": 7.0,
-      "yrs": "7 yrs, UFA",
+      "n": "B. Tkachuk",
+      "full": "Brady Tkachuk",
+      "cap": 8.206,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "cverhaeghe"
+      "key": "btkachuk"
      },
      {
       "n": "Bennett",
@@ -113,7 +113,7 @@
       "key": "svilmanis"
      }
     ],
-    "total": 15.93
+    "total": 17.14
    },
    {
     "label": "L3",
@@ -296,9 +296,9 @@
   "_starter": "Markstrom",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "btkachuk": [
-    "B. Tkachuk",
-    8.206
+   "cverhaeghe": [
+    "Verhaeghe",
+    7.0
    ],
    "abarkov": [
     "Barkov",
@@ -308,9 +308,9 @@
     "Reinhart",
     8.625
    ],
-   "cverhaeghe": [
-    "Verhaeghe",
-    7.0
+   "btkachuk": [
+    "B. Tkachuk",
+    8.206
    ],
    "sbennett": [
     "Bennett",
@@ -387,26 +387,26 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 64.9,
-  "fwd": 35.02,
-  "def": 20.82,
+  "dressed_total": 65.65,
+  "fwd": 35.78,
+  "def": 20.81,
   "goalies": 9.06,
-  "avg_skater": 3.1,
+  "avg_skater": 3.14,
   "top_paid": "McAvoy $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 9:58 AM ET (via Last Game (2026-12-13))",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 10:42 AM ET (via Jack Studley)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Hagens",
-      "full": "James Hagens",
-      "cap": 0.986,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jhagens"
+      "n": "Mittelstadt",
+      "full": "Casey Mittelstadt",
+      "cap": 5.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "cmittelstadt"
      },
      {
       "n": "Zacha",
@@ -418,16 +418,16 @@
       "key": "pzacha"
      },
      {
-      "n": "Geekie",
-      "full": "Morgan Geekie",
-      "cap": 5.5,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mgeekie"
+      "n": "Khusnutdinov",
+      "full": "Marat Khusnutdinov",
+      "cap": 0.925,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mkhusnutdinov"
      }
     ],
-    "total": 11.24
+    "total": 11.43
    },
    {
     "label": "L2",
@@ -442,15 +442,6 @@
       "key": "jpeterka"
      },
      {
-      "n": "Minten",
-      "full": "Fraser Minten",
-      "cap": 0.879,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "fminten"
-     },
-     {
       "n": "Poitras",
       "full": "Matthew Poitras",
       "cap": 0.85,
@@ -458,45 +449,21 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "mpoitras"
+     },
+     {
+      "n": "Geekie",
+      "full": "Morgan Geekie",
+      "cap": 5.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mgeekie"
      }
     ],
-    "total": 9.43
+    "total": 14.05
    },
    {
     "label": "L3",
-    "players": [
-     {
-      "n": "Mittelstadt",
-      "full": "Casey Mittelstadt",
-      "cap": 5.75,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "cmittelstadt"
-     },
-     {
-      "n": "Ivan",
-      "full": "Ivan Ivan",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "iivan"
-     },
-     {
-      "n": "Khusnutdinov",
-      "full": "Marat Khusnutdinov",
-      "cap": 0.925,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mkhusnutdinov"
-     }
-    ],
-    "total": 7.53
-   },
-   {
-    "label": "L4",
     "players": [
      {
       "n": "Jeannot",
@@ -506,6 +473,39 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "tjeannot"
+     },
+     {
+      "n": "Minten",
+      "full": "Fraser Minten",
+      "cap": 0.879,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "fminten"
+     },
+     {
+      "n": "Hagens",
+      "full": "James Hagens",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jhagens"
+     }
+    ],
+    "total": 5.26
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Steeves",
+      "full": "Alexander Steeves",
+      "cap": 1.625,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "asteeves"
      },
      {
       "n": "Kuraly",
@@ -526,34 +526,10 @@
       "key": "mkastelic"
      }
     ],
-    "total": 6.82
+    "total": 5.04
    },
    {
     "label": "D1",
-    "players": [
-     {
-      "n": "Brunet",
-      "full": "Frederic Brunet",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "fbrunet"
-     },
-     {
-      "n": "McAvoy",
-      "full": "Charlie McAvoy",
-      "cap": 9.5,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "cmcavoy"
-     }
-    ],
-    "total": 10.38
-   },
-   {
-    "label": "D2",
     "players": [
      {
       "n": "Aspirot",
@@ -565,19 +541,19 @@
       "key": "jaspirot"
      },
      {
-      "n": "Borgen",
-      "full": "Will Borgen",
-      "cap": 4.1,
+      "n": "McAvoy",
+      "full": "Charlie McAvoy",
+      "cap": 9.5,
       "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "wborgen"
+      "key": "cmcavoy"
      }
     ],
-    "total": 4.99
+    "total": 10.39
    },
    {
-    "label": "D3",
+    "label": "D2",
     "players": [
      {
       "n": "Lohrei",
@@ -589,6 +565,30 @@
       "key": "mlohrei"
      },
      {
+      "n": "Borgen",
+      "full": "Will Borgen",
+      "cap": 4.1,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "wborgen"
+     }
+    ],
+    "total": 7.3
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Brunet",
+      "full": "Frederic Brunet",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "fbrunet"
+     },
+     {
       "n": "Clifton",
       "full": "Connor Clifton",
       "cap": 2.25,
@@ -598,7 +598,7 @@
       "key": "cclifton"
      }
     ],
-    "total": 5.45
+    "total": 3.12
    },
    {
     "label": "G",
@@ -611,7 +611,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jswayman",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "DiPietro",
@@ -651,47 +651,47 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
   "_starter": "Swayman",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
-   "jhagens": [
-    "Hagens",
-    0.986
+   "cmittelstadt": [
+    "Mittelstadt",
+    5.75
    ],
    "pzacha": [
     "Zacha",
     4.75
    ],
-   "mgeekie": [
-    "Geekie",
-    5.5
+   "mkhusnutdinov": [
+    "Khusnutdinov",
+    0.925
    ],
    "jpeterka": [
     "Peterka",
     7.7
    ],
-   "fminten": [
-    "Minten",
-    0.879
-   ],
    "mpoitras": [
     "Poitras",
     0.85
    ],
-   "cmittelstadt": [
-    "Mittelstadt",
-    5.75
-   ],
-   "iivan": [
-    "Ivan",
-    0.85
-   ],
-   "mkhusnutdinov": [
-    "Khusnutdinov",
-    0.925
+   "mgeekie": [
+    "Geekie",
+    5.5
    ],
    "tjeannot": [
     "Jeannot",
     3.4
+   ],
+   "fminten": [
+    "Minten",
+    0.879
+   ],
+   "jhagens": [
+    "Hagens",
+    0.986
+   ],
+   "asteeves": [
+    "Steeves",
+    1.625
    ],
    "skuraly": [
     "Kuraly",
@@ -701,25 +701,25 @@
     "Kastelic",
     1.567
    ],
-   "fbrunet": [
-    "Brunet",
-    0.875
+   "jaspirot": [
+    "Aspirot",
+    0.887
    ],
    "cmcavoy": [
     "McAvoy",
     9.5
    ],
-   "jaspirot": [
-    "Aspirot",
-    0.887
+   "mlohrei": [
+    "Lohrei",
+    3.2
    ],
    "wborgen": [
     "Borgen",
     4.1
    ],
-   "mlohrei": [
-    "Lohrei",
-    3.2
+   "fbrunet": [
+    "Brunet",
+    0.875
    ],
    "cclifton": [
     "Clifton",
@@ -738,21 +738,21 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 26.83,
-   "home": 11.24,
-   "take": "Panthers' top line costs $15.59M more; Bruins need theirs to outplay the price tag."
+   "away": 25.62,
+   "home": 11.43,
+   "take": "Panthers' top line costs $14.19M more; Bruins need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.85,
-   "home": 10.38,
-   "take": "Panthers' top pair costs $1.47M more; Bruins need theirs to outplay the price tag."
+   "home": 10.39,
+   "take": "Panthers' top pair costs $1.46M more; Bruins need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 6.0,
    "home": 8.25,
-   "take": "Markstrom ($6.00M, confirmed starter) vs Swayman ($8.25M, projected starter): Swayman costs $2.25M more in the crease."
+   "take": "Markstrom ($6.00M, confirmed starter) vs Swayman ($8.25M, confirmed starter): Swayman costs $2.25M more in the crease."
   }
  ],
  "notes": [
@@ -781,13 +781,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:58 AM ET",
- "lineup_checked": "2026-12-15T06:58-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 15, 1:42 PM ET",
+ "lineup_checked": "2026-12-15T13:42-05:00",
+ "lineup_checks": [
+  "t360",
+  "t720"
+ ],
+ "lineup_changes": [
+  "BOS: Steeves ($1.62M) in; Ivan ($0.85M) out",
+  "BOS: Swayman confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-15T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
