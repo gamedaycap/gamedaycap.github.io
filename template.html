@@ -152,6 +152,10 @@ html,body{overflow-x:clip}
 .ms .hd .tb{width:calc(11.8em + 8px);font-size:15px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
 .ms .hd .tb b{font-family:"Barlow Condensed",sans-serif;font-size:24px;line-height:1}.ms .hd .rec{font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
 @media(max-width:600px){.ms .hd .tb{width:calc(9em + 5px)}.ms .hd .ha{padding-right:8px}.ms .hd .hh{padding-left:8px}}
+.ms{--mid:#1f3f78}
+.ms .r .m,.ms .hd>div:nth-child(2){color:#fff}
+.ms .r .m .tip{border-bottom-color:rgba(255,255,255,.6)}
+.ms .r.sr .sec{font-family:"Barlow Condensed",sans-serif;font-size:21px;font-weight:700;letter-spacing:.04em;color:var(--ink);padding:22px 0 8px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
