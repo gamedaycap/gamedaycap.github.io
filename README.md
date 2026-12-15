@@ -29,6 +29,16 @@ Optional: a repository variable `GEMINI_MODEL` picks a specific Gemini model. Wi
 
 Each push (or manual \"Run workflow\") also runs a quick Gemini check and prints whether Gemini is working in the run's log.
 
+## Backup trigger
+
+GitHub's own timer often skips runs, so an outside free scheduler (cron-job.org) also starts the workflow every 15 minutes:
+
+- `POST https://api.github.com/repos/gamedaycap/gamedaycap.github.io/actions/workflows/update.yml/dispatches`
+- headers `Accept: application/vnd.github+json`, `Authorization: Bearer <fine-grained token>`, `X-GitHub-Api-Version: 2022-11-28`
+- body `{"ref":"main"}` (GitHub answers 204)
+
+The token is a fine-grained personal access token limited to this one repository with only **Actions: Read and write**.
+
 ## Run locally
 
 ```bash
