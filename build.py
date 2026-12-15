@@ -549,6 +549,7 @@ def build_report(g, prev):
 # ---------------------------------------------------------------- matchup stats (refreshed every 6 hours)
 STATS_FILE = ROOT / "data" / "stats.json"
 STATS_MAX_AGE = dt.timedelta(hours=6)
+STATS_VERSION = 3  # bump when gathering changes, to refresh right away
 
 
 def season_ids():
@@ -575,11 +576,24 @@ def _rank(values, key, reverse=True):
         v[key + "_rank"] = i
 
 
-def gather_stats(abbrs):
+def gather_stats(abbrs, opp=None):
+    opp = opp or {}
     """Team, player, goalie and news numbers for the teams on the page. Free sources only."""
     nhl_season, mp_season = season_ids()
     teams = {}
     standings = fetch("https://api-web.nhle.com/v1/standings/now").get("standings", [])
+    nick = {s["teamAbbrev"]["default"]: (s.get("teamCommonName") or {}).get("default") or s["teamName"]["default"].split()[-1] for s in standings}
+    place = {s["teamAbbrev"]["default"]: (s.get("placeName") or {}).get("default", "") for s in standings}
+    def others(ab):  # names of teams that aren't this team or tonight's opponent
+        keep = {ab, opp.get(ab)}
+        out = []
+        for a in nick:
+            if a in keep:
+                continue
+            out.append(nick[a])
+            if place.get(a) and not any(place.get(k) == place.get(a) for k in keep if k):  # e.g. "Tampa Bay", not "New York" vs Rangers/Islanders
+                out.append(place[a])
+        return out
     name_to_abbr = {}
     for s in standings:
         ab = s["teamAbbrev"]["default"]
@@ -727,13 +741,29 @@ def gather_stats(abbrs):
                 if re.search(r"(?i)\bodds\b|\bpicks?\b|\bprediction|\bbet(ting|s)?\b|\bparlay", tt):
                     continue  # skip betting spam
                 if is_recap(tt):
-                    continue  # no recaps of games already played
+                    continue  # no recaps of games already played, no pages that just list lines
+                if PREVIEWISH.search(tt) and any(re.search(r"(?i)\b" + re.escape(n) + r"\b", tt) for n in others(ab)):
+                    continue  # a preview of some other game
                 items.append({"t": tt, "u": link.group(1).strip(), "s": so, "score": story_score(tt)})
             items.sort(key=lambda x: -x["score"])  # previews, opinion and storylines first (stable: newest first within a tier)
-            news[ab] = [{k: v for k, v in x.items() if k != "score"} for x in items[:2]]
+            picked, seen, previews = [], set(), 0
+            for x in items:
+                norm = re.sub(r"[^a-z0-9 ]", "", x["t"].lower())
+                norm = re.sub(r"\s+", " ", norm).strip()
+                if norm in seen:
+                    continue
+                if PREVIEWISH.search(x["t"]):
+                    if previews:
+                        continue  # one preview per team is plenty
+                    previews += 1
+                seen.add(norm)
+                picked.append({k: v for k, v in x.items() if k != "score"})
+                if len(picked) == 2:
+                    break
+            news[ab] = picked
         except Exception as err:
             log(f"news {ab}:", err)
-    return {"fetched": NOW.isoformat(timespec="minutes"), "season": nhl_season, "teams": teams,
+    return {"version": STATS_VERSION, "fetched": NOW.isoformat(timespec="minutes"), "season": nhl_season, "teams": teams,
             "players": players, "goalies": goalies, "news": news, "lines": mp_lines}
 
 
@@ -748,7 +778,10 @@ PREVIEW = re.compile(r"(?i)\bpreview\b|need to know|what to watch|keys to|storyl
                      r"\bmorning skate\b|\blines?\b|\binjur|\breturn")
 
 
-NOT_STORY = re.compile(r"(?i)line combinations|lines and pairings|depth chart|roster \| |schedule|tickets|standings")
+NOT_STORY = re.compile(r"(?i)line combinations?|line combos?\b|lines?,? (and )?(defensive |defense |d )?pairings|defensive pairings|"
+                       r"projected lineups?|lineups? for|starting goalies|"
+                       r"depth chart|roster \| |schedule|tickets|standings")
+PREVIEWISH = re.compile(r"(?i)\bpreview\b|\bvs\.?\b|\bversus\b| @ |\bgm \d+|game day|need to know|what to watch")
 
 
 def is_recap(title):
@@ -759,13 +792,13 @@ def story_score(title):
     return 2 if PREVIEW.search(title) else 1
 
 
-def load_stats(abbrs):
+def load_stats(abbrs, opp=None):
     old = json.loads(STATS_FILE.read_text()) if STATS_FILE.exists() else {}
     fresh = old.get("fetched") and NOW - dt.datetime.fromisoformat(old["fetched"]) < STATS_MAX_AGE
-    if fresh and "lines" in old and set(abbrs) <= set(old.get("players", {})):
+    if fresh and old.get("version") == STATS_VERSION and set(abbrs) <= set(old.get("players", {})):
         return old
     try:
-        new = gather_stats(abbrs)
+        new = gather_stats(abbrs, opp)
     except Exception as err:
         log("stats:", err)
         return old
@@ -850,7 +883,11 @@ def main():
             page_games.append({"id": rid, "date": r["puck_drop"][:10], "puck_drop": r["puck_drop"], "away": r["away"]["name"],
                                "home": r["home"]["name"], "away_abbr": r["away"]["abbr"], "home_abbr": r["home"]["abbr"], "venue": r["venue"]})
     abbrs = {r[side]["abbr"] for r in reports.values() for side in ("away", "home")}
-    stats = load_stats(abbrs) if abbrs else {}
+    opp = {}
+    for r in sorted(reports.values(), key=lambda r: r["puck_drop"]):  # each team's next game on the page
+        opp.setdefault(r["away"]["abbr"], r["home"]["abbr"])
+        opp.setdefault(r["home"]["abbr"], r["away"]["abbr"])
+    stats = load_stats(abbrs, opp) if abbrs else {}
     data = {"games": sorted(page_games, key=lambda g: g["puck_drop"]), "reports": reports, "stats": stats}
     site = os.environ.get("SITE_URL", "")
     cname = (ROOT / "CNAME").read_text().strip() if (ROOT / "CNAME").exists() else ""
