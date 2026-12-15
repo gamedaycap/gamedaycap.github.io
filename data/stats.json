@@ -1,0 +1,1949 @@
+{
+ "fetched": "2026-12-15T19:21+00:00",
+ "season": "20262027",
+ "teams": {
+  "CAR": {
+   "record": "25-4-3",
+   "points": 53,
+   "l10": "9-1-0",
+   "streak": "W4",
+   "pp": 0.256637,
+   "pk": 0.83871,
+   "fo": 0.498691,
+   "pp_rank": 6,
+   "pk_rank": 4,
+   "fo_rank": 14,
+   "cf": 0.5862658011615989,
+   "xgf": 0.603092068774265,
+   "pdo": 1.0254987499362214,
+   "cf_rank": 1,
+   "xgf_rank": 1
+  },
+  "EDM": {
+   "record": "24-8-4",
+   "points": 52,
+   "l10": "7-3-0",
+   "streak": "L1",
+   "pp": 0.293103,
+   "pk": 0.789474,
+   "fo": 0.490825,
+   "pp_rank": 2,
+   "pk_rank": 16,
+   "fo_rank": 18,
+   "cf": 0.48936170212765956,
+   "xgf": 0.4763202179661832,
+   "pdo": 1.0192705625179068,
+   "cf_rank": 20,
+   "xgf_rank": 22
+  },
+  "NJD": {
+   "record": "25-8-0",
+   "points": 50,
+   "l10": "10-0-0",
+   "streak": "W10",
+   "pp": 0.2233,
+   "pk": 0.721519,
+   "fo": 0.486899,
+   "pp_rank": 14,
+   "pk_rank": 28,
+   "fo_rank": 22,
+   "cf": 0.5411340544083907,
+   "xgf": 0.5502603413364189,
+   "pdo": 1.0189334418317528,
+   "cf_rank": 3,
+   "xgf_rank": 6
+  },
+  "MIN": {
+   "record": "22-7-6",
+   "points": 50,
+   "l10": "5-4-1",
+   "streak": "W1",
+   "pp": 0.223214,
+   "pk": 0.760417,
+   "fo": 0.47986,
+   "pp_rank": 15,
+   "pk_rank": 23,
+   "fo_rank": 25,
+   "cf": 0.5049159530605772,
+   "xgf": 0.5354353696810452,
+   "pdo": 1.0350238629176012,
+   "cf_rank": 15,
+   "xgf_rank": 8
+  },
+  "OTT": {
+   "record": "22-9-5",
+   "points": 49,
+   "l10": "6-2-2",
+   "streak": "OT2",
+   "pp": 0.114754,
+   "pk": 0.808696,
+   "fo": 0.54201,
+   "pp_rank": 32,
+   "pk_rank": 10,
+   "fo_rank": 4,
+   "cf": 0.5110016420361247,
+   "xgf": 0.5486137060010462,
+   "pdo": 1.0371020078733673,
+   "cf_rank": 12,
+   "xgf_rank": 7
+  },
+  "VGK": {
+   "record": "19-8-7",
+   "points": 45,
+   "l10": "6-2-2",
+   "streak": "OT1",
+   "pp": 0.283185,
+   "pk": 0.818182,
+   "fo": 0.506217,
+   "pp_rank": 3,
+   "pk_rank": 8,
+   "fo_rank": 11,
+   "cf": 0.509830056647784,
+   "xgf": 0.5209892851900778,
+   "pdo": 0.983721744142957,
+   "cf_rank": 13,
+   "xgf_rank": 10
+  },
+  "COL": {
+   "record": "20-9-4",
+   "points": 44,
+   "l10": "7-2-1",
+   "streak": "OT1",
+   "pp": 0.230769,
+   "pk": 0.824743,
+   "fo": 0.469293,
+   "pp_rank": 12,
+   "pk_rank": 7,
+   "fo_rank": 28,
+   "cf": 0.5377090564846955,
+   "xgf": 0.5516731919923173,
+   "pdo": 1.018580370292447,
+   "cf_rank": 4,
+   "xgf_rank": 4
+  },
+  "FLA": {
+   "record": "20-10-4",
+   "points": 44,
+   "l10": "7-2-1",
+   "streak": "OT1",
+   "pp": 0.22314,
+   "pk": 0.84,
+   "fo": 0.489436,
+   "pp_rank": 16,
+   "pk_rank": 3,
+   "fo_rank": 20,
+   "cf": 0.5259528130671506,
+   "xgf": 0.496174689193497,
+   "pdo": 0.9989700120397242,
+   "cf_rank": 6,
+   "xgf_rank": 17
+  },
+  "DAL": {
+   "record": "20-9-2",
+   "points": 42,
+   "l10": "7-3-0",
+   "streak": "W3",
+   "pp": 0.234567,
+   "pk": 0.871288,
+   "fo": 0.557347,
+   "pp_rank": 11,
+   "pk_rank": 2,
+   "fo_rank": 1,
+   "cf": 0.5079617834394905,
+   "xgf": 0.5058521999145664,
+   "pdo": 1.0040461447607687,
+   "cf_rank": 14,
+   "xgf_rank": 13
+  },
+  "NSH": {
+   "record": "17-9-7",
+   "points": 41,
+   "l10": "5-3-2",
+   "streak": "W2",
+   "pp": 0.242718,
+   "pk": 0.891567,
+   "fo": 0.516853,
+   "pp_rank": 8,
+   "pk_rank": 1,
+   "fo_rank": 10,
+   "cf": 0.4733974358974359,
+   "xgf": 0.48709253235518024,
+   "pdo": 1.0089532789371398,
+   "cf_rank": 27,
+   "xgf_rank": 20
+  },
+  "UTA": {
+   "record": "19-13-3",
+   "points": 41,
+   "l10": "7-3-0",
+   "streak": "W3",
+   "pp": 0.279279,
+   "pk": 0.752137,
+   "fo": 0.551591,
+   "pp_rank": 4,
+   "pk_rank": 25,
+   "fo_rank": 2,
+   "cf": 0.5298956026573869,
+   "xgf": 0.5524947294448348,
+   "pdo": 0.9789551140544517,
+   "cf_rank": 5,
+   "xgf_rank": 3
+  },
+  "TBL": {
+   "record": "18-10-4",
+   "points": 40,
+   "l10": "3-5-2",
+   "streak": "W1",
+   "pp": 0.19,
+   "pk": 0.780488,
+   "fo": 0.489851,
+   "pp_rank": 26,
+   "pk_rank": 18,
+   "fo_rank": 19,
+   "cf": 0.5539492242595204,
+   "xgf": 0.5504635561920554,
+   "pdo": 0.999920347659041,
+   "cf_rank": 2,
+   "xgf_rank": 5
+  },
+  "MTL": {
+   "record": "17-12-6",
+   "points": 40,
+   "l10": "3-5-2",
+   "streak": "W2",
+   "pp": 0.174757,
+   "pk": 0.796748,
+   "fo": 0.531048,
+   "pp_rank": 29,
+   "pk_rank": 14,
+   "fo_rank": 7,
+   "cf": 0.519510582010582,
+   "xgf": 0.5186409679234665,
+   "pdo": 1.0014022704977754,
+   "cf_rank": 8,
+   "xgf_rank": 11
+  },
+  "BOS": {
+   "record": "18-13-1",
+   "points": 37,
+   "l10": "4-6-0",
+   "streak": "L2",
+   "pp": 0.22549,
+   "pk": 0.803572,
+   "fo": 0.544303,
+   "pp_rank": 13,
+   "pk_rank": 12,
+   "fo_rank": 3,
+   "cf": 0.4893540238181162,
+   "xgf": 0.5030711167024348,
+   "pdo": 1.0181939338745682,
+   "cf_rank": 21,
+   "xgf_rank": 14
+  },
+  "STL": {
+   "record": "17-14-3",
+   "points": 37,
+   "l10": "4-5-1",
+   "streak": "L3",
+   "pp": 0.213483,
+   "pk": 0.763441,
+   "fo": 0.483505,
+   "pp_rank": 20,
+   "pk_rank": 22,
+   "fo_rank": 24,
+   "cf": 0.4789356984478936,
+   "xgf": 0.4926052332195677,
+   "pdo": 1.0088055047844318,
+   "cf_rank": 26,
+   "xgf_rank": 19
+  },
+  "WPG": {
+   "record": "16-14-5",
+   "points": 37,
+   "l10": "4-5-1",
+   "streak": "L1",
+   "pp": 0.21875,
+   "pk": 0.765307,
+   "fo": 0.478171,
+   "pp_rank": 18,
+   "pk_rank": 20,
+   "fo_rank": 26,
+   "cf": 0.4619062798852407,
+   "xgf": 0.4719601328903655,
+   "pdo": 1.0169896658047433,
+   "cf_rank": 30,
+   "xgf_rank": 25
+  },
+  "NYR": {
+   "record": "17-14-2",
+   "points": 36,
+   "l10": "4-5-1",
+   "streak": "W2",
+   "pp": 0.236559,
+   "pk": 0.826924,
+   "fo": 0.529108,
+   "pp_rank": 10,
+   "pk_rank": 6,
+   "fo_rank": 8,
+   "cf": 0.48273504273504275,
+   "xgf": 0.5088547815820543,
+   "pdo": 0.9927735978685255,
+   "cf_rank": 25,
+   "xgf_rank": 12
+  },
+  "NYI": {
+   "record": "14-11-7",
+   "points": 35,
+   "l10": "3-5-2",
+   "streak": "OT1",
+   "pp": 0.152941,
+   "pk": 0.835165,
+   "fo": 0.536726,
+   "pp_rank": 30,
+   "pk_rank": 5,
+   "fo_rank": 6,
+   "cf": 0.4996637525218561,
+   "xgf": 0.4853427065026362,
+   "pdo": 1.0099938105394293,
+   "cf_rank": 17,
+   "xgf_rank": 21
+  },
+  "BUF": {
+   "record": "15-13-5",
+   "points": 35,
+   "l10": "6-3-1",
+   "streak": "W2",
+   "pp": 0.14423,
+   "pk": 0.737865,
+   "fo": 0.468051,
+   "pp_rank": 31,
+   "pk_rank": 26,
+   "fo_rank": 29,
+   "cf": 0.5001762425096934,
+   "xgf": 0.4993847267462903,
+   "pdo": 1.0072662818947005,
+   "cf_rank": 16,
+   "xgf_rank": 16
+  },
+  "ANA": {
+   "record": "16-16-3",
+   "points": 35,
+   "l10": "5-3-2",
+   "streak": "W1",
+   "pp": 0.327102,
+   "pk": 0.758621,
+   "fo": 0.464539,
+   "pp_rank": 1,
+   "pk_rank": 24,
+   "fo_rank": 31,
+   "cf": 0.5147427854454203,
+   "xgf": 0.45933014354066987,
+   "pdo": 0.9803851536105956,
+   "cf_rank": 10,
+   "xgf_rank": 29
+  },
+  "SJS": {
+   "record": "16-18-3",
+   "points": 35,
+   "l10": "5-4-1",
+   "streak": "W2",
+   "pp": 0.223076,
+   "pk": 0.700788,
+   "fo": 0.467609,
+   "pp_rank": 17,
+   "pk_rank": 31,
+   "fo_rank": 30,
+   "cf": 0.48346982104943886,
+   "xgf": 0.4666800616167705,
+   "pdo": 0.9754410125254115,
+   "cf_rank": 24,
+   "xgf_rank": 26
+  },
+  "WSH": {
+   "record": "17-13-0",
+   "points": 34,
+   "l10": "7-3-0",
+   "streak": "W4",
+   "pp": 0.261904,
+   "pk": 0.793815,
+   "fo": 0.492146,
+   "pp_rank": 5,
+   "pk_rank": 15,
+   "fo_rank": 16,
+   "cf": 0.5218365061590146,
+   "xgf": 0.5601802352222391,
+   "pdo": 0.9944388297183134,
+   "cf_rank": 7,
+   "xgf_rank": 2
+  },
+  "SEA": {
+   "record": "14-13-4",
+   "points": 32,
+   "l10": "3-4-3",
+   "streak": "OT1",
+   "pp": 0.2,
+   "pk": 0.703297,
+   "fo": 0.505958,
+   "pp_rank": 24,
+   "pk_rank": 30,
+   "fo_rank": 12,
+   "cf": 0.417601683029453,
+   "xgf": 0.4402446675031368,
+   "pdo": 1.0288370310477144,
+   "cf_rank": 32,
+   "xgf_rank": 30
+  },
+  "CGY": {
+   "record": "14-18-2",
+   "points": 30,
+   "l10": "4-6-0",
+   "streak": "L1",
+   "pp": 0.20238,
+   "pk": 0.807693,
+   "fo": 0.474559,
+   "pp_rank": 22,
+   "pk_rank": 11,
+   "fo_rank": 27,
+   "cf": 0.49635701275045535,
+   "xgf": 0.4594612704368801,
+   "pdo": 0.9672608667570883,
+   "cf_rank": 18,
+   "xgf_rank": 28
+  },
+  "PHI": {
+   "record": "12-17-6",
+   "points": 30,
+   "l10": "4-6-0",
+   "streak": "W2",
+   "pp": 0.19266,
+   "pk": 0.777778,
+   "fo": 0.504668,
+   "pp_rank": 25,
+   "pk_rank": 19,
+   "fo_rank": 13,
+   "cf": 0.4691881317248125,
+   "xgf": 0.46306937631394535,
+   "pdo": 0.9851189415802661,
+   "cf_rank": 28,
+   "xgf_rank": 27
+  },
+  "CBJ": {
+   "record": "14-16-1",
+   "points": 29,
+   "l10": "5-4-1",
+   "streak": "L2",
+   "pp": 0.189189,
+   "pk": 0.764706,
+   "fo": 0.516959,
+   "pp_rank": 27,
+   "pk_rank": 21,
+   "fo_rank": 9,
+   "cf": 0.4913335691545808,
+   "xgf": 0.47296599542671686,
+   "pdo": 0.9943816731510597,
+   "cf_rank": 19,
+   "xgf_rank": 24
+  },
+  "TOR": {
+   "record": "12-17-5",
+   "points": 29,
+   "l10": "4-4-2",
+   "streak": "L1",
+   "pp": 0.252747,
+   "pk": 0.798077,
+   "fo": 0.539313,
+   "pp_rank": 7,
+   "pk_rank": 13,
+   "fo_rank": 5,
+   "cf": 0.48397863818424564,
+   "xgf": 0.4737617238973723,
+   "pdo": 0.9909787849021667,
+   "cf_rank": 23,
+   "xgf_rank": 23
+  },
+  "LAK": {
+   "record": "13-15-2",
+   "points": 28,
+   "l10": "6-4-0",
+   "streak": "L2",
+   "pp": 0.23913,
+   "pk": 0.723405,
+   "fo": 0.498275,
+   "pp_rank": 9,
+   "pk_rank": 27,
+   "fo_rank": 15,
+   "cf": 0.48636859323882226,
+   "xgf": 0.5027526194281655,
+   "pdo": 1.0068246078303131,
+   "cf_rank": 22,
+   "xgf_rank": 15
+  },
+  "PIT": {
+   "record": "13-18-2",
+   "points": 28,
+   "l10": "6-4-0",
+   "streak": "W1",
+   "pp": 0.181818,
+   "pk": 0.783133,
+   "fo": 0.487304,
+   "pp_rank": 28,
+   "pk_rank": 17,
+   "fo_rank": 21,
+   "cf": 0.5157650182542317,
+   "xgf": 0.5244324473975637,
+   "pdo": 0.9751496823069404,
+   "cf_rank": 9,
+   "xgf_rank": 9
+  },
+  "CHI": {
+   "record": "12-20-2",
+   "points": 26,
+   "l10": "4-6-0",
+   "streak": "L6",
+   "pp": 0.215053,
+   "pk": 0.811321,
+   "fo": 0.435075,
+   "pp_rank": 19,
+   "pk_rank": 9,
+   "fo_rank": 32,
+   "cf": 0.44245963586396425,
+   "xgf": 0.42991661874640597,
+   "pdo": 0.9779864636209815,
+   "cf_rank": 31,
+   "xgf_rank": 31
+  },
+  "DET": {
+   "record": "10-17-5",
+   "points": 25,
+   "l10": "2-6-2",
+   "streak": "OT2",
+   "pp": 0.204819,
+   "pk": 0.703704,
+   "fo": 0.491534,
+   "pp_rank": 21,
+   "pk_rank": 29,
+   "fo_rank": 17,
+   "cf": 0.5134297520661157,
+   "xgf": 0.49371755323151,
+   "pdo": 0.9681341105933808,
+   "cf_rank": 11,
+   "xgf_rank": 18
+  },
+  "VAN": {
+   "record": "7-27-2",
+   "points": 16,
+   "l10": "1-8-1",
+   "streak": "L1",
+   "pp": 0.201754,
+   "pk": 0.577982,
+   "fo": 0.484334,
+   "pp_rank": 23,
+   "pk_rank": 32,
+   "fo_rank": 23,
+   "cf": 0.4632619439868204,
+   "xgf": 0.40857879733948693,
+   "pdo": 0.9763762445279511,
+   "cf_rank": 29,
+   "xgf_rank": 32
+  }
+ },
+ "players": {
+  "BOS": {
+   "top": [
+    {
+     "n": "Pastrnak",
+     "pts": 33,
+     "g": 11
+    },
+    {
+     "n": "Geekie",
+     "pts": 31,
+     "g": 11
+    },
+    {
+     "n": "Peterka",
+     "pts": 25,
+     "g": 9
+    }
+   ],
+   "d": [
+    {
+     "n": "McAvoy",
+     "pts": 18,
+     "toi": "24:26"
+    }
+   ]
+  },
+  "BUF": {
+   "top": [
+    {
+     "n": "Thompson",
+     "pts": 35,
+     "g": 19
+    },
+    {
+     "n": "Benson",
+     "pts": 33,
+     "g": 9
+    },
+    {
+     "n": "Quinn",
+     "pts": 31,
+     "g": 17
+    }
+   ],
+   "d": [
+    {
+     "n": "Dahlin",
+     "pts": 25,
+     "toi": "25:05"
+    }
+   ]
+  },
+  "CAR": {
+   "top": [
+    {
+     "n": "Aho",
+     "pts": 44,
+     "g": 17
+    },
+    {
+     "n": "Blake",
+     "pts": 32,
+     "g": 12
+    },
+    {
+     "n": "Svechnikov",
+     "pts": 27,
+     "g": 15
+    }
+   ],
+   "d": [
+    {
+     "n": "Gostisbehere",
+     "pts": 26,
+     "toi": "17:49"
+    }
+   ]
+  },
+  "CBJ": {
+   "top": [
+    {
+     "n": "Werenski",
+     "pts": 28,
+     "g": 8
+    },
+    {
+     "n": "Johnson",
+     "pts": 27,
+     "g": 10
+    },
+    {
+     "n": "Coyle",
+     "pts": 22,
+     "g": 9
+    }
+   ],
+   "d": [
+    {
+     "n": "Werenski",
+     "pts": 28,
+     "toi": "27:46"
+    }
+   ]
+  },
+  "CGY": {
+   "top": [
+    {
+     "n": "Farabee",
+     "pts": 27,
+     "g": 11
+    },
+    {
+     "n": "Coronato",
+     "pts": 21,
+     "g": 8
+    },
+    {
+     "n": "Gridin",
+     "pts": 17,
+     "g": 6
+    }
+   ],
+   "d": [
+    {
+     "n": "Nemec",
+     "pts": 16,
+     "toi": "20:43"
+    }
+   ]
+  },
+  "DAL": {
+   "top": [
+    {
+     "n": "Rantanen",
+     "pts": 41,
+     "g": 16
+    },
+    {
+     "n": "Robertson",
+     "pts": 40,
+     "g": 17
+    },
+    {
+     "n": "Johnston",
+     "pts": 34,
+     "g": 13
+    }
+   ],
+   "d": [
+    {
+     "n": "Heiskanen",
+     "pts": 20,
+     "toi": "25:27"
+    }
+   ]
+  },
+  "DET": {
+   "top": [
+    {
+     "n": "Raymond",
+     "pts": 30,
+     "g": 12
+    },
+    {
+     "n": "DeBrincat",
+     "pts": 22,
+     "g": 11
+    },
+    {
+     "n": "Arvidsson",
+     "pts": 22,
+     "g": 9
+    }
+   ],
+   "d": [
+    {
+     "n": "Seider",
+     "pts": 20,
+     "toi": "25:55"
+    }
+   ]
+  },
+  "FLA": {
+   "top": [
+    {
+     "n": "M. Tkachuk",
+     "pts": 40,
+     "g": 8
+    },
+    {
+     "n": "Jones",
+     "pts": 33,
+     "g": 6
+    },
+    {
+     "n": "B. Tkachuk",
+     "pts": 32,
+     "g": 16
+    }
+   ],
+   "d": [
+    {
+     "n": "Jones",
+     "pts": 33,
+     "toi": "24:25"
+    }
+   ]
+  },
+  "LAK": {
+   "top": [
+    {
+     "n": "Panarin",
+     "pts": 33,
+     "g": 13
+    },
+    {
+     "n": "Laferriere",
+     "pts": 28,
+     "g": 11
+    },
+    {
+     "n": "Kempe",
+     "pts": 24,
+     "g": 9
+    }
+   ],
+   "d": [
+    {
+     "n": "Clarke",
+     "pts": 17,
+     "toi": "20:17"
+    }
+   ]
+  },
+  "MIN": {
+   "top": [
+    {
+     "n": "Kaprizov",
+     "pts": 52,
+     "g": 21
+    },
+    {
+     "n": "Boldy",
+     "pts": 38,
+     "g": 16
+    },
+    {
+     "n": "Hughes",
+     "pts": 37,
+     "g": 8
+    }
+   ],
+   "d": [
+    {
+     "n": "Hughes",
+     "pts": 37,
+     "toi": "27:55"
+    }
+   ]
+  },
+  "NJD": {
+   "top": [
+    {
+     "n": "J. Hughes",
+     "pts": 48,
+     "g": 16
+    },
+    {
+     "n": "Hischier",
+     "pts": 33,
+     "g": 17
+    },
+    {
+     "n": "Gritsyuk",
+     "pts": 30,
+     "g": 13
+    }
+   ],
+   "d": [
+    {
+     "n": "L. Hughes",
+     "pts": 26,
+     "toi": "24:33"
+    }
+   ]
+  },
+  "NSH": {
+   "top": [
+    {
+     "n": "Stamkos",
+     "pts": 38,
+     "g": 18
+    },
+    {
+     "n": "Forsberg",
+     "pts": 37,
+     "g": 12
+    },
+    {
+     "n": "Josi",
+     "pts": 35,
+     "g": 8
+    }
+   ],
+   "d": [
+    {
+     "n": "Josi",
+     "pts": 35,
+     "toi": "25:08"
+    }
+   ]
+  },
+  "NYI": {
+   "top": [
+    {
+     "n": "Horvat",
+     "pts": 27,
+     "g": 11
+    },
+    {
+     "n": "Schaefer",
+     "pts": 26,
+     "g": 9
+    },
+    {
+     "n": "Holmstrom",
+     "pts": 22,
+     "g": 11
+    }
+   ],
+   "d": [
+    {
+     "n": "Schaefer",
+     "pts": 26,
+     "toi": "27:02"
+    }
+   ]
+  },
+  "NYR": {
+   "top": [
+    {
+     "n": "Fox",
+     "pts": 33,
+     "g": 3
+    },
+    {
+     "n": "Miller",
+     "pts": 31,
+     "g": 9
+    },
+    {
+     "n": "Lafreni\u00e8re",
+     "pts": 30,
+     "g": 11
+    }
+   ],
+   "d": [
+    {
+     "n": "Fox",
+     "pts": 33,
+     "toi": "22:44"
+    }
+   ]
+  },
+  "PIT": {
+   "top": [
+    {
+     "n": "Malkin",
+     "pts": 29,
+     "g": 11
+    },
+    {
+     "n": "Karlsson",
+     "pts": 27,
+     "g": 3
+    },
+    {
+     "n": "Crosby",
+     "pts": 22,
+     "g": 10
+    }
+   ],
+   "d": [
+    {
+     "n": "Karlsson",
+     "pts": 27,
+     "toi": "23:02"
+    }
+   ]
+  },
+  "SEA": {
+   "top": [
+    {
+     "n": "Montour",
+     "pts": 25,
+     "g": 8
+    },
+    {
+     "n": "Eberle",
+     "pts": 21,
+     "g": 10
+    },
+    {
+     "n": "Beniers",
+     "pts": 20,
+     "g": 9
+    }
+   ],
+   "d": [
+    {
+     "n": "Montour",
+     "pts": 25,
+     "toi": "24:27"
+    }
+   ]
+  },
+  "STL": {
+   "top": [
+    {
+     "n": "Thomas",
+     "pts": 36,
+     "g": 6
+    },
+    {
+     "n": "Snuggerud",
+     "pts": 30,
+     "g": 20
+    },
+    {
+     "n": "Holloway",
+     "pts": 25,
+     "g": 11
+    }
+   ],
+   "d": [
+    {
+     "n": "Broberg",
+     "pts": 24,
+     "toi": "25:04"
+    }
+   ]
+  },
+  "TBL": {
+   "top": [
+    {
+     "n": "Guentzel",
+     "pts": 36,
+     "g": 16
+    },
+    {
+     "n": "Kucherov",
+     "pts": 33,
+     "g": 10
+    },
+    {
+     "n": "Hagel",
+     "pts": 25,
+     "g": 13
+    }
+   ],
+   "d": [
+    {
+     "n": "Carlson",
+     "pts": 25,
+     "toi": "19:44"
+    }
+   ]
+  },
+  "TOR": {
+   "top": [
+    {
+     "n": "Matthews",
+     "pts": 38,
+     "g": 16
+    },
+    {
+     "n": "Nylander",
+     "pts": 26,
+     "g": 12
+    },
+    {
+     "n": "Roslovic",
+     "pts": 25,
+     "g": 11
+    }
+   ],
+   "d": [
+    {
+     "n": "Raddysh",
+     "pts": 23,
+     "toi": "23:54"
+    }
+   ]
+  },
+  "UTA": {
+   "top": [
+    {
+     "n": "Cooley",
+     "pts": 37,
+     "g": 17
+    },
+    {
+     "n": "Keller",
+     "pts": 37,
+     "g": 8
+    },
+    {
+     "n": "Sergachev",
+     "pts": 26,
+     "g": 7
+    }
+   ],
+   "d": [
+    {
+     "n": "Sergachev",
+     "pts": 26,
+     "toi": "24:14"
+    }
+   ]
+  },
+  "WPG": {
+   "top": [
+    {
+     "n": "Connor",
+     "pts": 44,
+     "g": 25
+    },
+    {
+     "n": "Scheifele",
+     "pts": 41,
+     "g": 13
+    },
+    {
+     "n": "Perfetti",
+     "pts": 27,
+     "g": 11
+    }
+   ],
+   "d": [
+    {
+     "n": "Pionk",
+     "pts": 18,
+     "toi": "23:40"
+    }
+   ]
+  },
+  "WSH": {
+   "top": [
+    {
+     "n": "Hutson",
+     "pts": 31,
+     "g": 13
+    },
+    {
+     "n": "Leonard",
+     "pts": 28,
+     "g": 12
+    },
+    {
+     "n": "Tuch",
+     "pts": 25,
+     "g": 16
+    }
+   ],
+   "d": [
+    {
+     "n": "Hutson",
+     "pts": 31,
+     "toi": "19:44"
+    }
+   ]
+  }
+ },
+ "goalies": {
+  "BOS": [
+   {
+    "n": "DiPietro",
+    "full": "Michael DiPietro",
+    "gp": 10,
+    "sv": 0.92029,
+    "gaa": 2.303598,
+    "gsax": 7.9,
+    "xga": 29.9
+   },
+   {
+    "n": "Swayman",
+    "full": "Jeremy Swayman",
+    "gp": 23,
+    "sv": 0.889952,
+    "gaa": 3.072508,
+    "gsax": 2.0,
+    "xga": 71.0
+   }
+  ],
+  "BUF": [
+   {
+    "n": "Lyon",
+    "full": "Alex Lyon",
+    "gp": 5,
+    "sv": 0.897059,
+    "gaa": 3.099631,
+    "gsax": -1.5,
+    "xga": 12.5
+   },
+   {
+    "n": "Luukkonen",
+    "full": "Ukko-Pekka Luukkonen",
+    "gp": 19,
+    "sv": 0.88501,
+    "gaa": 3.152118,
+    "gsax": 0.0,
+    "xga": 56.0
+   },
+   {
+    "n": "Ellis",
+    "full": "Colten Ellis",
+    "gp": 12,
+    "sv": 0.875445,
+    "gaa": 3.226302,
+    "gsax": 0.3,
+    "xga": 35.3
+   }
+  ],
+  "CAR": [
+   {
+    "n": "Kochetkov",
+    "full": "Pyotr Kochetkov",
+    "gp": 19,
+    "sv": 0.914286,
+    "gaa": 1.740022,
+    "gsax": 11.0,
+    "xga": 44.0
+   },
+   {
+    "n": "Bussi",
+    "full": "Brandon Bussi",
+    "gp": 13,
+    "sv": 0.904762,
+    "gaa": 2.432381,
+    "gsax": 3.2,
+    "xga": 35.2
+   }
+  ],
+  "CBJ": [
+   {
+    "n": "Talbot",
+    "full": "Cam Talbot",
+    "gp": 17,
+    "sv": 0.903803,
+    "gaa": 2.625999,
+    "gsax": 8.0,
+    "xga": 51.0
+   },
+   {
+    "n": "Greaves",
+    "full": "Jet Greaves",
+    "gp": 16,
+    "sv": 0.896074,
+    "gaa": 3.070508,
+    "gsax": 1.4,
+    "xga": 46.4
+   }
+  ],
+  "CGY": [
+   {
+    "n": "Wolf",
+    "full": "Dustin Wolf",
+    "gp": 19,
+    "sv": 0.878846,
+    "gaa": 3.434646,
+    "gsax": -4.1,
+    "xga": 58.9
+   },
+   {
+    "n": "Cooley",
+    "full": "Devin Cooley",
+    "gp": 16,
+    "sv": 0.897603,
+    "gaa": 3.239704,
+    "gsax": 1.6,
+    "xga": 48.6
+   },
+   {
+    "n": "Sergeev",
+    "full": "Arsenii Sergeev",
+    "gp": 1,
+    "sv": 0.852941,
+    "gaa": 5.0,
+    "gsax": -0.9,
+    "xga": 4.1
+   }
+  ],
+  "DAL": [
+   {
+    "n": "DeSmith",
+    "full": "Casey DeSmith",
+    "gp": 8,
+    "sv": 0.875,
+    "gaa": 3.050971,
+    "gsax": -4.3,
+    "xga": 16.7
+   },
+   {
+    "n": "Oettinger",
+    "full": "Jake Oettinger",
+    "gp": 25,
+    "sv": 0.909894,
+    "gaa": 2.094265,
+    "gsax": 15.3,
+    "xga": 66.3
+   }
+  ],
+  "DET": [
+   {
+    "n": "Gibson",
+    "full": "John Gibson",
+    "gp": 18,
+    "sv": 0.861183,
+    "gaa": 3.398899,
+    "gsax": -8.6,
+    "xga": 45.4
+   },
+   {
+    "n": "Tarasov",
+    "full": "Daniil Tarasov",
+    "gp": 16,
+    "sv": 0.893733,
+    "gaa": 2.739566,
+    "gsax": 3.3,
+    "xga": 42.3
+   },
+   {
+    "n": "Postava",
+    "full": "Michal Postava",
+    "gp": 3,
+    "sv": 0.897436,
+    "gaa": 2.330097,
+    "gsax": 0.2,
+    "xga": 4.2
+   }
+  ],
+  "FLA": [
+   {
+    "n": "Markstrom",
+    "full": "Jacob Markstrom",
+    "gp": 20,
+    "sv": 0.903808,
+    "gaa": 2.473023,
+    "gsax": 7.9,
+    "xga": 55.9
+   },
+   {
+    "n": "Schmid",
+    "full": "Akira Schmid",
+    "gp": 14,
+    "sv": 0.885057,
+    "gaa": 2.915157,
+    "gsax": 1.3,
+    "xga": 41.3
+   },
+   {
+    "n": "Black",
+    "full": "Cooper Black",
+    "gp": 1,
+    "sv": 0.857143,
+    "gaa": 3.153285,
+    "gsax": -1.0,
+    "xga": 2.0
+   }
+  ],
+  "LAK": [
+   {
+    "n": "Kuemper",
+    "full": "Darcy Kuemper",
+    "gp": 19,
+    "sv": 0.889524,
+    "gaa": 3.141787,
+    "gsax": -7.0,
+    "xga": 51.0
+   },
+   {
+    "n": "Forsberg",
+    "full": "Anton Forsberg",
+    "gp": 12,
+    "sv": 0.904459,
+    "gaa": 2.621996,
+    "gsax": -1.3,
+    "xga": 28.7
+   }
+  ],
+  "MIN": [
+   {
+    "n": "Pickard",
+    "full": "Calvin Pickard",
+    "gp": 3,
+    "sv": 0.855263,
+    "gaa": 3.60131,
+    "gsax": -2.2,
+    "xga": 8.8
+   },
+   {
+    "n": "Gustavsson",
+    "full": "Filip Gustavsson",
+    "gp": 4,
+    "sv": 0.864865,
+    "gaa": 3.028519,
+    "gsax": -3.3,
+    "xga": 6.7
+   },
+   {
+    "n": "Wallstedt",
+    "full": "Jesper Wallstedt",
+    "gp": 29,
+    "sv": 0.911171,
+    "gaa": 2.285472,
+    "gsax": 13.2,
+    "xga": 79.2
+   }
+  ],
+  "NJD": [
+   {
+    "n": "Allen",
+    "full": "Jake Allen",
+    "gp": 13,
+    "sv": 0.875723,
+    "gaa": 3.341031,
+    "gsax": -10.2,
+    "xga": 32.8
+   },
+   {
+    "n": "Hellebuyck",
+    "full": "Connor Hellebuyck",
+    "gp": 17,
+    "sv": 0.911271,
+    "gaa": 2.269977,
+    "gsax": 6.1,
+    "xga": 43.1
+   },
+   {
+    "n": "Daws",
+    "full": "Nico Daws",
+    "gp": 4,
+    "sv": 0.872093,
+    "gaa": 2.776999,
+    "gsax": null,
+    "xga": null
+   }
+  ],
+  "NSH": [
+   {
+    "n": "Saros",
+    "full": "Juuse Saros",
+    "gp": 25,
+    "sv": 0.912921,
+    "gaa": 2.493966,
+    "gsax": 9.2,
+    "xga": 71.2
+   },
+   {
+    "n": "Annunen",
+    "full": "Justus Annunen",
+    "gp": 9,
+    "sv": 0.870536,
+    "gaa": 3.846579,
+    "gsax": -2.4,
+    "xga": 26.6
+   },
+   {
+    "n": "Murray",
+    "full": "Matt Murray",
+    "gp": 1,
+    "sv": 0.9,
+    "gaa": 1.847575,
+    "gsax": 0.8,
+    "xga": 2.8
+   }
+  ],
+  "NYI": [
+   {
+    "n": "Varlamov",
+    "full": "Semyon Varlamov",
+    "gp": 11,
+    "sv": 0.89547,
+    "gaa": 2.87341,
+    "gsax": 7.6,
+    "xga": 37.6
+   },
+   {
+    "n": "Sorokin",
+    "full": "Ilya Sorokin",
+    "gp": 22,
+    "sv": 0.916667,
+    "gaa": 2.43206,
+    "gsax": 13.9,
+    "xga": 66.9
+   }
+  ],
+  "NYR": [
+   {
+    "n": "Reimer",
+    "full": "James Reimer",
+    "gp": 1,
+    "sv": 0.625,
+    "gaa": 9.0,
+    "gsax": -2.0,
+    "xga": 1.0
+   },
+   {
+    "n": "Korpisalo",
+    "full": "Joonas Korpisalo",
+    "gp": 9,
+    "sv": 0.891697,
+    "gaa": 3.435115,
+    "gsax": -0.6,
+    "xga": 29.4
+   },
+   {
+    "n": "Martin",
+    "full": "Spencer Martin",
+    "gp": 1,
+    "sv": 0.833333,
+    "gaa": 5.091938,
+    "gsax": -1.1,
+    "xga": 1.9
+   },
+   {
+    "n": "Shesterkin",
+    "full": "Igor Shesterkin",
+    "gp": 5,
+    "sv": 0.926606,
+    "gaa": 1.793164,
+    "gsax": 5.0,
+    "xga": 13.0
+   },
+   {
+    "n": "Garand",
+    "full": "Dylan Garand",
+    "gp": 21,
+    "sv": 0.903162,
+    "gaa": 2.664969,
+    "gsax": 3.4,
+    "xga": 53.4
+   }
+  ],
+  "PIT": [
+   {
+    "n": "Silovs",
+    "full": "Arturs Silovs",
+    "gp": 19,
+    "sv": 0.878543,
+    "gaa": 3.193377,
+    "gsax": -5.1,
+    "xga": 54.9
+   },
+   {
+    "n": "Murashov",
+    "full": "Sergei Murashov",
+    "gp": 14,
+    "sv": 0.893035,
+    "gaa": 3.056812,
+    "gsax": -1.2,
+    "xga": 41.8
+   }
+  ],
+  "SEA": [
+   {
+    "n": "Grubauer",
+    "full": "Philipp Grubauer",
+    "gp": 16,
+    "sv": 0.895,
+    "gaa": 3.010393,
+    "gsax": -0.3,
+    "xga": 41.7
+   },
+   {
+    "n": "Daccord",
+    "full": "Joey Daccord",
+    "gp": 18,
+    "sv": 0.873832,
+    "gaa": 3.888156,
+    "gsax": -5.5,
+    "xga": 48.5
+   },
+   {
+    "n": "Kokko",
+    "full": "Nikke Kokko",
+    "gp": 4,
+    "sv": 0.886792,
+    "gaa": 3.754563,
+    "gsax": -1.5,
+    "xga": 10.5
+   }
+  ],
+  "STL": [
+   {
+    "n": "Binnington",
+    "full": "Jordan Binnington",
+    "gp": 11,
+    "sv": 0.847619,
+    "gaa": 4.853354,
+    "gsax": -15.0,
+    "xga": 34.0
+   },
+   {
+    "n": "Hofer",
+    "full": "Joel Hofer",
+    "gp": 24,
+    "sv": 0.915835,
+    "gaa": 2.468906,
+    "gsax": 12.7,
+    "xga": 71.7
+   }
+  ],
+  "TBL": [
+   {
+    "n": "Vasilevskiy",
+    "full": "Andrei Vasilevskiy",
+    "gp": 24,
+    "sv": 0.89913,
+    "gaa": 2.408944,
+    "gsax": 5.3,
+    "xga": 63.3
+   },
+   {
+    "n": "Hildeby",
+    "full": "Dennis Hildeby",
+    "gp": 8,
+    "sv": 0.866667,
+    "gaa": 3.227252,
+    "gsax": -4.0,
+    "xga": 22.0
+   }
+  ],
+  "TOR": [
+   {
+    "n": "Bobrovsky",
+    "full": "Sergei Bobrovsky",
+    "gp": 18,
+    "sv": 0.881453,
+    "gaa": 3.507687,
+    "gsax": -5.5,
+    "xga": 57.5
+   },
+   {
+    "n": "Stolarz",
+    "full": "Anthony Stolarz",
+    "gp": 16,
+    "sv": 0.906926,
+    "gaa": 2.682377,
+    "gsax": 2.6,
+    "xga": 45.6
+   }
+  ],
+  "UTA": [
+   {
+    "n": "Vejmelka",
+    "full": "Karel Vejmelka",
+    "gp": 24,
+    "sv": 0.88296,
+    "gaa": 2.937559,
+    "gsax": -4.5,
+    "xga": 64.5
+   },
+   {
+    "n": "Cossa",
+    "full": "Sebastian Cossa",
+    "gp": 13,
+    "sv": 0.868167,
+    "gaa": 3.51278,
+    "gsax": -10.0,
+    "xga": 31.0
+   }
+  ],
+  "WPG": [
+   {
+    "n": "Skinner",
+    "full": "Stuart Skinner",
+    "gp": 22,
+    "sv": 0.886248,
+    "gaa": 3.237714,
+    "gsax": -0.3,
+    "xga": 66.7
+   },
+   {
+    "n": "Daws",
+    "full": "Nico Daws",
+    "gp": 11,
+    "sv": 0.915541,
+    "gaa": 2.513335,
+    "gsax": 5.2,
+    "xga": 41.2
+   },
+   {
+    "n": "Stevenson",
+    "full": "Clay Stevenson",
+    "gp": 5,
+    "sv": 0.869919,
+    "gaa": 3.609249,
+    "gsax": null,
+    "xga": null
+   }
+  ],
+  "WSH": [
+   {
+    "n": "Lindgren",
+    "full": "Charlie Lindgren",
+    "gp": 8,
+    "sv": 0.848649,
+    "gaa": 3.835179,
+    "gsax": -6.3,
+    "xga": 21.7
+   },
+   {
+    "n": "Thompson",
+    "full": "Logan Thompson",
+    "gp": 23,
+    "sv": 0.8879,
+    "gaa": 2.944499,
+    "gsax": -1.6,
+    "xga": 61.4
+   },
+   {
+    "n": "Stevenson",
+    "full": "Clay Stevenson",
+    "gp": 1,
+    "sv": 0.9375,
+    "gaa": 1.0,
+    "gsax": -1.5,
+    "xga": 15.5
+   }
+  ]
+ },
+ "news": {
+  "BOS": [
+   {
+    "t": "Need to Know: Bruins vs. Panthers | Boston Bruins",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RVjcwMHZDR2VBZUxFSEVpanluSF9NRFRvdFYyUkp6WFE4VzJDSEoyV0M0VXRQYUVTVERCX0VPT01BWG1LaUVzb1BTdmtnUTlfdjNHQ3UwVmVBcEdHVGdlYmNwZnBRWTI4UWFRaWp4RXJYWHppSFVHZQ?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Bruins Announce Bad Hampus Lindholm News Before Panthers Game",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZU9ZTjdrdVNwQUlzLXRIQmlUSjM2ZFRmTTBmT29ESTd5VzVsUGhnaXR1NUltdnpBd0Ytc0ZrU1JzeWk5Tmstajhmb2t5b0VZVjJudnJFaGZFVHI3dl92Vnk2NFNDUXhJLWNacDczTmVIaXJRTUg1QzdlS2lIRnc5WUdXOFpVVDE1UDlwSXFLMmxNdw?oc=5",
+    "s": "Yahoo Sports"
+   }
+  ],
+  "BUF": [
+   {
+    "t": "Sabres, Reimer Home Services partner to introduce \u2018Stick to Reading\u2019 program",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTdNZFpPQ2ZHQmlVVVpiaHRoQndFc1A1TFlUa3ExeFpUaTBiZzkxcWtocVFxaHhyNkFsUXozZkVsWjIwRExMdUx4ajFRLUtiMHNzYTd1Z2VVcXJpcDJKTVIyRDhzRjJyLVBHQnduQmx3emhQTWQySDZFTm1iYXhhTy1IbE54dTdfeElF?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Sabres vs. Flames | How to watch, lineup notes, and storylines",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRjX1Z3ZmtsMVhWdzE2ejljSUNwTFpSaTU2b1lUWUdyeVI0OWVLVlpUSHJ5TzB3UGNXUXNRSndOWEhLSVNraWlZdDdURHdCNF8wYnc0WFFHb3dWdmI4eWlMcjU2S1hhRTdJYjIwRVB0UWdRNm1HN3JNUGp0eXZvaVl4SThZYTd1MkthTXhUbEs0UFRhbjZlUWh3?oc=5",
+    "s": "NHL.com"
+   }
+  ],
+  "CAR": [
+   {
+    "t": "Carolina Hurricanes - Utah Mammoth - Dec 17, 2026",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vNzNBRHpaVVhfTjNISDV5UE5JSHBTU2pPVE4yMU5QSFRDblJoS2pkTzZ2TkFmT1Y1VUhOVTlSWDZZSXF4eWk0UmxxN3pITUpHdUlhSzdUWEhOS3k5emFBUWZ2M0o0Ni1hVmN0cEpyenM?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Why K\u2019Andre Miller\u2019s stick checks made him a perfect fit for the Hurricanes",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2NaczVlVXc5cXBoalR1eGhLSlZnbXBrTEtKVnVzcEJiblVyZG5LTGFTbXlqNU1RdVlHOVZHcXdBYmJkemc0b3lwNjNuQ1pvYW9SVW1uZFZNQk4zajFycElaa3hiWGlMbXpEeDVycW02NG90YUJkTGFGR09lci1VOE9OQWh0c2tmd3JlOUc3NXpjWkxO?oc=5",
+    "s": "The New York Times"
+   }
+  ],
+  "CBJ": [
+   {
+    "t": "Facing off with the Hurricanes",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlV1U3RzTnk1b2pzRHU2ZUlZQ0FDT1RZMzNYN25WRUNwa0JDRmVRMUJIYnVBNTExem5oR2tVbXFIeklpWHVDeW9JQVBBSXhyVFRaZUNBeVVjUW9wck9ySWcwNV8yWGJnaS1YcHU5UDhmSVR4T1pMR2pSZFdaVVhJWmx4Ui1nNDZzOHc?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Blue Jackets look to snap two-game skid Tuesday against Carolina",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWkyVjRlMjNfMUwxanJkTnhweGVHMnVjTDBCMWNRYy1tMFduTkNlU1BMYllJMUdjRjV4Z05lYk1MVU5CYVhjd05CaWRCYVJ0bnZHb0lBbFdkc1Zpa0VwdkVSQTVYYk5PbllzZTJ1SXk4ekc1S2hQbm12cVRmRVFUYVIwalBnNlo2T3NHa3dGTFhtSkxPVnZhQlNXUVozNEJPVkkyaHdZeWJPek4yQ1FDa19DMjhONmc0ZEZRbA?oc=5",
+    "s": "WSYX"
+   }
+  ],
+  "CGY": [
+   {
+    "t": "5 Things - Flames @ Sabres | Calgary Flames",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9heENlTjBWenQzVGM1cGJ3UERrcU0tSHVaS29TMlpGanI3SThFQzlPMFZvdnZzTmFyOEZ5c2sxX0xzMHM4a2xoT2czSnhIUHgtWFdhaWFWVGZ6V09xUFNHOUdDMDZyTnc4VEZ1eEhRQ3M?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Calgary Flames @ Buffalo Sabres: Live game updates, stats, play-by-play",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EWlZkU2JxU09UYmtjdXlieWxlRHNnVmxFYm1wSHlKdlJtX3Q5dGExbE1DYWtTTjNKcHlSMnh2Y0EyQllaazlwZXhIdEswOWJlenl1RHFHOVo2N1FLT2FpYUJITko2TjlRcFFENkY1akJhQm1sQThVRFln?oc=5",
+    "s": "Yahoo Sports"
+   }
+  ],
+  "DAL": [
+   {
+    "t": "Washington Capitals - Dallas Stars - Dec 15, 2026",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BcjhKckVtX3hHM2JGQldhSENIcEJrTm8wZXVsUERpcWNBdVJNZHVEQ1M5bjZ0TFNLWlNYX1pOUFgtbnY5TDNBVC1aMl8yYWliN2JTRy11YlJObWJydTBOUnBzcEtXQ2tzRkhnUUpMdUc?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Washington Capitals @ Dallas Stars: Live game updates, stats, play-by-play",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qVnJWajZ3dXpxWUFna2pZNGNYSmJodG1NQWdWX2hQYXlkNkhCR2hjVGJ0bmhrNkI2VmhhMzhiUVlMQ1l1WXNOQnBwMkdUdzlqenZvUTYwQWxCNEhqTGFSMGFBTlNtMUR2eWttVTdtSC1OYnJtTzdSR0tUVFFuUQ?oc=5",
+    "s": "Yahoo Sports"
+   }
+  ],
+  "DET": [
+   {
+    "t": "Todd McLellan Morning Skate",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWXgwWEtlRHZqTFNxUDdxTWduWTNhSlhjVEZQNDREa2hJc2RGVGpITkVZNXZpbTA0VEhxam9ObDQwR1MzSjIxYjZUMzE5LWQxbHFKWjV0dTduZTFSTUhTdnFQUWhESlFhUE1TRkk5TndJX05QelBVM1I4ZTNVSE5vcEJn?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Red Wings Not Feeling Hockeytown Advantage",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uZWZ6M3dWZUJyWVljWTY5eG4zNUNLTy1sdjQxN2l4cklVU0JXZnFLWmJ0dlM2REE5d3ljTFVrd0xuWVJ5OWg4azlKMTdYbHlCeDhVa1NXMHlYSjM1eUhHMHR6Yk5lNDdvOTdtcTUxNWJoLUNidHFtTHotaEQ?oc=5",
+    "s": "Detroit Hockey Now"
+   }
+  ],
+  "FLA": [
+   {
+    "t": "Florida Panthers - Boston Bruins - Dec 15, 2026",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXLWtOYzRLSms1VHI4d1RVdW5NdFZnWVVVdVNEblA0SWFJNFhZRG1wX1pOX2pXR3NZY0U3ZFozMDJqMFZVREViSXBBRDMxaEViQlVKT3I3T0V5dlFScU5CT2lRcmVjakhuVlg4TEY5aVM?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "PREVIEW: Panthers close out road trip with Bruins",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQODBPbmNyblZwT1g3N1BHUHJFbk12ZTZKVWxpX2hYU014RDlYbjBsNmZCVlRvcFNVaHBETGlETUpUSVYtQ0RDUHB1MXBOYVFjZVZpUUZlTGl4ZVhoMk95VEVOcFU5c0tPUjhOa3N6aHctaWwxQkVtaEgtNUtUMUpoMEJoZ0FRcnc2dUE?oc=5",
+    "s": "NHL.com"
+   }
+  ],
+  "LAK": [
+   {
+    "t": "Game Preview - LAK @ DET",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WU1ItYTM3UXpjdXFkMmJGcXdqVk1Na1lwNDBMSzNVc3BpR2lseHNSMHg0eHZEZUFCTTNSODc0bjJobTROTFZRNG9lOS10NXZabkVCZDcyNXo5V0p1RW9LTUw3R3BEVWV3TUNsTmk5OGViYVUtV3NQTEVPTQ?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Los Angeles Kings NHL Line Combinations",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fRm1rMnhwLWY1VUxSZG9FS0hhVVl3QktPVXBSWFRXcnl2V1VSZERYRHA2V3d6MGs0SkNWLWFhLWltUjh6eEowVDYtdHFnYTRoa1JoRDU5Qm5TY2c2WXF4Ylp0WC0ybFNjaGstdVJiLTlzRnpLTjdZc1I5MA?oc=5",
+    "s": "Daily Faceoff"
+   }
+  ],
+  "MIN": [
+   {
+    "t": "Minnesota Wild Signs Forward Arthur Kaliyev to a Two-Way Contract",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlVkVjM1WjdXX2JmNndEMG5fMFNYSk1IcEszdVlUdV9sXzdjOWpaX0RObTB4SFBERWFZXy04anJROHBiNlZ0NHlZUkI5aUVCamhtUXN4NXZVcGpvWTU0WU9Zc3Jkd2pSdl9RTzdGclRvNHlCYndGQ2pBZElRVHlVaVNKMjJDdm9WU2o0VGUtX3hCOUJTYjZtcG9HaG1XSS1wWHMteQ?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "The Minnesota Wild's Slump Is Fixable",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0RiYWRPQVBQZ1Z0MEU0TzI3YkJUdkd4aE1sajJPV20zZmJnUGt6SzYyT04wcXFfcWE3aC04ZkpKU1U5NnFSRUJxQXZQYXRjTGF5VHlQTFNVdVVJUUpjR2dZc0pnSVprYXEwSGNSUDdIZFYyUkR1QTRZbzJXMlFuS1l2RjlOZTM2Y1gwa2hSaU5oZmhLX1RLTlNlNlZ3UjhUdmc?oc=5",
+    "s": "Hockey Wilderness"
+   }
+  ],
+  "NJD": [
+   {
+    "t": "Bratt Is Back | DEVILS DOWNLOAD",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNTlIcERMbWpCNHpFMHU3bGtGX1RqMlJqdXJNZGJuYllibDZ1QmFNUlhkOXFQd0Fpb1B6VTAtdExyQVJoMTdXRTdyVjdNMWV1ZzQ3bFI2SUo5bkI5UDhvRWhjZVhLQmhya2tpeG1qZHFJTG02OExxTjd6NjNaYVo1dzN3?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Jesper Bratt Returns: Devils Get Star Back vs. Rangers",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoVnQ2T3FOM2pLQ2Q5bzlOaDl4ZTExQ09nemgtQVVHakN4bThtbnRrNUxMdkxQY1EwbHA0c2JONTdVY0JtcXgwVGF6WWJOTmRnanlPcjhXNENPc1Ztd3NHd01YYzNWTkJuM2lwSjRHNmZ0T0VCSXc?oc=5",
+    "s": "New Jersey Hockey Now"
+   }
+  ],
+  "NSH": [
+   {
+    "t": "Nashville Predators to Kick Off Wayne D\u2019s 12 Days of Hockey Holidays on Dec. 15",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMHlrVTNjMXlXS3B5dkhMZFlwSy1WOHUyWERDMmpTVU1DSTc4M0JmenhjWW1TOF91bllfeUUxY1dyd0F6LXFDSzdyWm1lYXBWNVNuY285R1lkbTc5eXMwYTAtdTloRWRGYVNVLXZWU0NjRWFxNVJfRmx4SWJManRublhwM1JmVHRibF9kMEdlYWQ4UXpFQ1NwdEpyblJ4Q3MxdGNXZGFURVgtaU10MmozWVZ5SmdYbzNKUUVUNXhvZDdmdw?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Nashville Predators vs Seattle Kraken, live updates, lineup, how to watch",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2tYQmZERGVJalZiWVd4Y2lvTjlpZlB3UWdBLTBTZGJSWjVMUGFfR3ZPYXdtY0VDWHZHd1NfNFozZEh2TWs2V1FzU05IQzNSODhWN2hhb2d6MEtFUVNuZDZydWQxcWNKMmVmWEhvX2hCVzNkc0Y1MTdoNzhRdENxbE81a3pPN19RWlRhNTZDX1Q4T0x2?oc=5",
+    "s": "Yahoo Sports"
+   }
+  ],
+  "NYI": [
+   {
+    "t": "New York Islanders - Colorado Avalanche - Dec 16, 2026",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaZ0Y3NjhhaDllWk1mSkZMTmlGMV9NTkVOa2ZPdHFwMURqa1RDTEhrUDBPVmtLb1FRNTZrblRaSXFZdWJHTndZckNfdTB3YllfQkE3MHVVRFNiWnRiNnNSNTRtd0JvU1VnQXhrTHpER0E?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "\u201cOne Bite at a Time\u201d - Slapshot Game Preview: New York Islanders vs. Utah Mammoth",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVBxcXZrcndkeXZwcmZKOUxrakdPbGduWkF5V25hRjJsYXkyejBlelF4RnFKNmtTanY1U19ySkJId2owYzFsSTJoOGNGaUowMjBuUmtBd3B3ZnVTcEpuSFBCS1REMzNsMklEcVFLQXlyYVhKRWxDQmJDd0tHSF9GQVlIdE15QXQ3aDZNaHJCakNpeHlrVElTek1Yd0FfSW9iQ29md3AzZTlIMWtOOG1BMFJn?oc=5",
+    "s": "Eyes On Isles"
+   }
+  ],
+  "NYR": [
+   {
+    "t": "Rangers Daily: Best Blueshirt lineup when fully healthy; Avalanche eye contract with star",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjViQ3M2cWdxUGtxTlgwUmxxRjZFWVhNUmhub0tQMlBXdEo1T3MtMFdKMXlGVmdXUVk5LUk2TFd6QmoxZkFxRF9tdXRfdDRKTFpnVzNBdkNnTk5tdWUyOHJjeGtsYzNiTGxzWGVGUHJFSmhheUVZUHE0MXozRXdBcGlVaWR4RmFwbXAzelhlejdqTDhsa0Vrd1J5WQ?oc=5",
+    "s": "Forever Blueshirts"
+   },
+   {
+    "t": "Rangers at Devils: Pregame Notes",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sdG04cmF4d0NfRVFWX0N4bGZPVUg2YnVKa2p4RkFMaDQ3ajBLUWdINTZGcEt4RWJTY0JNQlNBTkdwLUpuMVV1YkxUa1JrOWZ3RVJPcFpYS2xOczlrMlJPSnNyUERRZWpmam8tVUZSemp5bkVHYzFmVnFfUW0xZw?oc=5",
+    "s": "NHL.com"
+   }
+  ],
+  "PIT": [
+   {
+    "t": "Game Day: Muse (12.15.26)",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jMXpGVXBXXy1QWEtuN3VhWXRUMTJJZXFfN1doNE9WYTZST3g5dGVzQ1BzSloxWTE0cGw4NGN0Q0huNFRZSDQ2RUVROVF3QzdoRkVBc3plRDR3QTJVZ3h3Tl8xM0pxUkJmSS1kNWFlZFN4VU93TFFuQjk3dw?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "5 Young Potential Penguins Trade Targets to Watch",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmdOZVllMnBWS2FVQzF0Sy13UlpweHNSbWFKdU1ObFN2N1ByRkRjSUxiWmRNLXI3QXB5Y01qd0VFUDVTcjBDbXk0S0NKbkstNjctdFdsZTUwOEFPUVhQb2FmOUEybkMzSjh0TU82X2hKZ3JGbmx3TzE2bWFCUEZ0dU4zX0RzZ1pNSEZ2Ng?oc=5",
+    "s": "Pittsburgh Hockey Now"
+   }
+  ],
+  "SEA": [
+   {
+    "t": "Seattle Kraken - Columbus Blue Jackets - Dec 17, 2026",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DYXVQbnltZDdXd2JhMXNfbHFJT3NIOGxsc0dqcG14QlBTX1ZZSFQ2eHg0S3lFejBxdVFYUC1vcXhGckItdzA4UVVHU2NTSjN1OGtmdDEwOVV1SGdqMTNMeUxKUHVsekV5Nl9SZzNwUk8?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Nashville Predators vs Seattle Kraken, live updates, lineup, how to watch",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2tYQmZERGVJalZiWVd4Y2lvTjlpZlB3UWdBLTBTZGJSWjVMUGFfR3ZPYXdtY0VDWHZHd1NfNFozZEh2TWs2V1FzU05IQzNSODhWN2hhb2d6MEtFUVNuZDZydWQxcWNKMmVmWEhvX2hCVzNkc0Y1MTdoNzhRdENxbE81a3pPN19RWlRhNTZDX1Q4T0x2?oc=5",
+    "s": "Yahoo Sports"
+   }
+  ],
+  "STL": [
+   {
+    "t": "St. Louis Blues - Boston Bruins - Dec 17, 2026",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBId0V3N014VkNsSXRHclJneGRJZkdyR1NCU29KN3FySHRaWWpTbTZ2WUdGazIxYS15bklqWURSSkhKUk54T1BNRW1VX2dmS0NWQmNMdzRoVlFBZXVhV0dwNC1oSm5NcVdma1dnNVNnRVM?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Walker assigned to Springfield",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zdTNqS2pQN25sTHB5T1QzcWt5aUhkbmJhOHNKYmpQTGVSVVMzb2R1VEJZSEpiaWZoTkxZMDZ0dzB2M0I2aGhYZEQ4UDEySGZpS3NjaWM0NmNfZlh4T2VTUXk1N3E1VE0yNi1oYjNXY3JhZGZNOHc?oc=5",
+    "s": "NHL.com"
+   }
+  ],
+  "TBL": [
+   {
+    "t": "Calgary Flames - Tampa Bay Lightning - Dec 17, 2026",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oQXhreEdGMXlWVVc0MV9YalVGdUdOUG1jOGZRUk1lVUpCTEhHeWVhMlpuaTZKbElHT3JnWi1QbzduWllIUzlDZ1A4d1hNOVl6cHRrTV9pYk5yVHlqTWdzSWdjenVXY191eEk5Z0EwaE8?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Tampa Bay Lightning Recall Forward Nick Abruzzese From Syracuse Crunch",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmd1WjNVd2FmWVVJcmJFekZoUWw3bVNlVTZTdEZRSzJjT18taW1wbk5zLTFzbUJOSDd6MURfNjhsQkFac09wVHlyZEhWUGRxT1pfZE9HN2NJdHlGMzdwdThoLVF4aFF4Z0ExTFRuN1VSemxLby1QSTBsZW9HU291ak1kR1kyRVFtbV9RWlpfV2RSZEp6UmJtVDZibkZ5bWhxRFBoc1hQMWtDR0FXOTBqemlKZndERjBocUE?oc=5",
+    "s": "Syracuse Crunch"
+   }
+  ],
+  "TOR": [
+   {
+    "t": "GAME DAY @ Wild | Dec. 15, 2026",
+    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tMXBBY1MyaEppeG9mOXFwb2RCakZIWTBOX3FuVlZYREl0ZXlaeGdzSW43Rjc3ZElIZl9YTjdfRmc4SUZtVUxNTUhpV3J0YU9YZVZkOTJyLXVoem1Va0FiN3hxVzFPQmp1MzZGOEt3?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Better process, same results, and more head-scratching decisions behind the bench \u2014 Maple Leafs Notebook",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44RkdlNUhvbzRTN1RHdWVfNXhZX1lRSGNURHZvaU10Zml0RUltNGFMdmFKYms3cUF6UVhaMFNFekgzcEhON01zSklVUTVFalpndUlwUnNxd0tzUDVBRGFEamxhNnZTYTIzRnpJTEJjcVIxZmhPNmptYnVB?oc=5",
+    "s": "Maple Leaf Hot Stove"
+   }
+  ],
+  "UTA": [
+   {
+    "t": "Utah Returns Home, Hosts Islanders",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlVFd29UajRzNnZVbXFEZE9HVnYtVTBGRkJxbU5VVWtPdEdFM2UzdFpXNUhVVUY5Q1BMb0hsdHFUMm4zRzhTSG8yNXdYQVE0UndDNXFPZEJydS1vc2JqMkpHWGpPN2NselpRR3RiU3FMRnVWMDI1Q1FLRnRRREptYW43RXBodFU2dWoxTnRn?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Utah Mammoth top Avalanche in final Winter Classic preview as Simashev, Guenther shine",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQblNCc0VfWWdLSW9QVHp4WFZjOVNTRTBVb2J1bTdzNzZveXlKaF9KVkxJdVdteGQtSVVSeXluYzVNRVp1RDR2dFVTSzJHTDRQM2VFRktsM3pkZUhXazFVS21ZNkZrak5KRmlOUTNpOC1kajZtTGNUWDJtTFlQdW8tOFJHN3FaQ3ktVjhzLTZKTjUyUDg?oc=5",
+    "s": "KSL Sports"
+   }
+  ],
+  "WPG": [
+   {
+    "t": "Game Information: December 15 Winnipeg Jets at St. Louis Blues",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc080UWZEMVZRU0R6Uk9lbkVwVGpzcV85cl9MeGZLdm51RlRfeXc4QV85bk0yMVk4SmdqTXp4Q3dWbC1ySWxYR1JOTDAyZmVaZHkwMkp0VElNalNQYno0bzhXcmppbUZ6R3J2RU1qdlJ2ZlNJS2RNMTRhcFI2dHkwU2FqZlhGLTNhT2lFenFPdE5wb0ZU?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Winnipeg Jets NHL Line Combinations",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvWS1SaUVVT2dLdlp1ZnlSTHJGakEtencxWGwtcy1LTHlvdVl0b0ViMUJjUFgxYV9CbWlqNmNXcjNNT3pBZmwyWkVsY1UxOW1rdW1WQnlYSExQekV6QksxZTJNbTh4Q045dGpudlctWjVXUS0yZXc?oc=5",
+    "s": "Daily Faceoff"
+   }
+  ],
+  "WSH": [
+   {
+    "t": "Caps Aim to Outshine Stars in Texas | Washington Capitals",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LQ09SZGhtQ1J2MmN0ZllNcTc3VXdTN3JvYWZjNVc3VmVWNC1FWGNZLWFuTlhmYTB2WnNoaVpEN3NkcE9GdU1MNXdkRVd6M1pHYms5RVFfVGljWmk5bHAxVWJta1AtR0RMRkpCZHhYOGxaMVlxV1lFXw?oc=5",
+    "s": "NHL.com"
+   },
+   {
+    "t": "Washington Capitals @ Dallas Stars: Live game updates, stats, play-by-play",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qVnJWajZ3dXpxWUFna2pZNGNYSmJodG1NQWdWX2hQYXlkNkhCR2hjVGJ0bmhrNkI2VmhhMzhiUVlMQ1l1WXNOQnBwMkdUdzlqenZvUTYwQWxCNEhqTGFSMGFBTlNtMUR2eWttVTdtSC1OYnJtTzdSR0tUVFFuUQ?oc=5",
+    "s": "Yahoo Sports"
+   }
+  ]
+ }
+}
