@@ -748,8 +748,11 @@ PREVIEW = re.compile(r"(?i)\bpreview\b|need to know|what to watch|keys to|storyl
                      r"\bmorning skate\b|\blines?\b|\binjur|\breturn")
 
 
+NOT_STORY = re.compile(r"(?i)line combinations|lines and pairings|depth chart|roster \| |schedule|tickets|standings")
+
+
 def is_recap(title):
-    return bool(RECAP.search(title))
+    return bool(RECAP.search(title) or NOT_STORY.search(title))
 
 
 def story_score(title):
