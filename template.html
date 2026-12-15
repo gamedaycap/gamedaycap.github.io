@@ -207,7 +207,6 @@ const el=document.getElementById('ms'),band=document.getElementById('msband');
 if(!S.teams||(!T[a]&&!T[h])){band.hidden=true;return}band.hidden=false;
 const DEF={
 'Points %':'Share of possible standings points. Rank is within the conference.',
-'Playoff spot':'Top 3 in each division plus 2 wild cards per conference make it.',
 'Shot attempts share':'Above 50% means taking more shot attempts than the opposition.',
 'Expected goals %':'Above 50% means creating better scoring chances than the opposition.',
 'PDO':'Shooting % plus save %. Far above 1.000 often means luck that cools off.',
@@ -238,7 +237,6 @@ el.innerHTML=`<div class="hd"><div style="text-align:right;padding-right:12px"><
 sec('Standings')+
 row('Points %',pp(A.ptspct)+rk(A.conf_rank,A.conf),pp(H.ptspct)+rk(H.conf_rank,H.conf),A.ptspct,H.ptspct,1)+
 row('Goal differential',A.gd==null?'–':(A.gd>0?'+':'')+A.gd+rk(A.gd_rank),H.gd==null?'–':(H.gd>0?'+':'')+H.gd+rk(H.gd_rank),A.gd,H.gd,1)+
-row('Playoff spot',po(A),po(H))+
 row('Last 10 · streak',`${e(A.l10||'–')} · ${e(A.streak||'')}`,`${e(H.l10||'–')} · ${e(H.streak||'')}`)+
 sec('5-on-5 play')+
 row('Shot attempts share',pct(A.cf)+rk(A.cf_rank),pct(H.cf)+rk(H.cf_rank),A.cf,H.cf,1)+
