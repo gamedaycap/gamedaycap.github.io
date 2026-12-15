@@ -129,6 +129,9 @@ html,body{overflow-x:clip}
 .ln .fn{margin:0;padding:8px 14px 12px;font-size:12px;color:var(--mute);border-top:1px solid var(--line)}
 @media(max-width:600px){.ms .pt{grid-template-columns:6em 3.6em 4.6em;column-gap:5px}}
 .ms .nw a.more{margin-top:6px;font-size:13px;font-weight:600;text-decoration:none;color:var(--blue)}
+.pick .uinfo{position:relative;font-size:13px;color:#b8c6d6;border-bottom:1px dotted currentColor;cursor:help;outline:none;white-space:nowrap}
+.pick .uinfo:hover::after,.pick .uinfo:focus::after{content:attr(data-tip);position:absolute;right:0;top:calc(100% + 8px);width:260px;background:#0b1830;color:#fff;font-size:12px;line-height:1.4;padding:8px 10px;border-radius:6px;z-index:20;white-space:normal;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.upd{margin-top:14px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -137,7 +140,7 @@ html,body{overflow-x:clip}
 <img class="emb" src="logo.webp" alt="" width="1024" height="1024">
 <div><span class="kick">Game Day</span><h1><b>Head to Head</b> <i>Cap Analysis</i></h1><p>Every dollar on the ice tonight, line by line.</p></div>
 </div></header>
-<nav class="pick"><div class="wrap"><label for="game">Game</label><select id="game"></select><small>Each game's report posts 24 hours before puck drop, gets lineup checks about 12, 6 and 3 hours and 90 and 20 minutes out, and stays up until 12 hours after puck drop.</small></div></nav>
+<nav class="pick"><div class="wrap"><label for="game">Game</label><select id="game"></select><span class="uinfo" tabindex="0" data-tip="Each game's report posts 24 hours before puck drop, gets lineup checks about 12, 6 and 3 hours and 90 and 20 minutes out, and stays up until 12 hours after puck drop.">Update info</span></div></nav>
 <section class="empty" id="empty" hidden><h1>No games in the window right now</h1><p>Games show up here 24 hours before puck drop.</p></section>
 <section class="empty" id="pending" hidden></section>
 <div id="report">
@@ -269,14 +272,14 @@ const at=Number(A.dressed_total)||0,ht=Number(H.dressed_total)||0,tot=at+ht||1;
 document.getElementById('top').innerHTML=`
 <h1>${e(D.headline)}</h1>
 <p class="meta">${e(A.name)} at ${e(H.name)} · ${e(D.date)}${D.time?' · '+e(D.time):''}${D.venue?' · '+e(D.venue):''}</p>
-${upd(D)}
 
 <div class="split">
 <div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="big">${m(A.dressed_total)}</div><div class="lbl">dressed tonight · ${m(A.cap_total)} total cap hit</div></div>
 <div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="big">${m(H.dressed_total)}</div><div class="lbl">dressed tonight · ${m(H.cap_total)} total cap hit</div></div>
 </div>
 <div class="bar"><div style="width:${at/tot*100}%;background:${e(ac)}">${e(A.abbr)}</div><div style="width:${ht/tot*100}%;background:${e(hc)}">${e(H.abbr)}</div></div>
-<div class="figs">${(D.figures||[]).map(f=>`<div class="fig"><small>${e(f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>`;
+<div class="figs">${(D.figures||[]).map(f=>`<div class="fig"><small>${e(f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>
+${upd(D)}`;
 const rows=[['Forwards','fwd'],['Defense','def'],['Goalies','goalies'],['Total dressed','dressed_total'],['Avg per skater','avg_skater']];
 const mx=Math.max(...rows.flatMap(([,k])=>[Number(A[k])||0,Number(H[k])||0]),1);
 document.getElementById('cmp').innerHTML=rows.map(([l,k])=>`<div class="row">
