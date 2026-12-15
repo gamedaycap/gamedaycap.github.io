@@ -133,6 +133,7 @@ html,body{overflow-x:clip}
 .pick .uinfo:hover::after,.pick .uinfo:focus::after{content:attr(data-tip);position:absolute;right:0;top:calc(100% + 8px);width:260px;background:#0b1830;color:#fff;font-size:12px;line-height:1.4;padding:8px 10px;border-radius:6px;z-index:20;white-space:normal;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 .upd{margin-top:14px}
 @media(max-width:600px){.bar{gap:12px}.bar div{font-size:16px;padding:0 10px}}
+.team .lbl.dt{margin-top:8px;font-weight:600}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -275,8 +276,8 @@ document.getElementById('top').innerHTML=`
 <p class="meta">${e(A.name)} at ${e(H.name)} · ${e(D.date)}${D.time?' · '+e(D.time):''}${D.venue?' · '+e(D.venue):''}</p>
 
 <div class="split">
-<div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="big">${m(A.dressed_total)}</div><div class="lbl">dressed tonight · ${m(A.cap_total)} total cap hit</div></div>
-<div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="big">${m(H.dressed_total)}</div><div class="lbl">dressed tonight · ${m(H.cap_total)} total cap hit</div></div>
+<div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(A.dressed_total)}</div><div class="lbl">${m(A.cap_total)} full roster cap hit</div></div>
+<div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(H.dressed_total)}</div><div class="lbl">${m(H.cap_total)} full roster cap hit</div></div>
 </div>
 <div class="bar"><div style="flex:${at||1} 1 0;background:${e(ac)}">${e(A.name)}</div><div style="flex:${ht||1} 1 0;background:${e(hc)}">${e(H.name)}</div></div>
 <div class="figs">${(D.figures||[]).map(f=>`<div class="fig"><small>${e(f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>
