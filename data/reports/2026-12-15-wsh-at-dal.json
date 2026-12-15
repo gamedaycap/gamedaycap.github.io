@@ -11,7 +11,7 @@
  "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
-   "label": "Top-line gap",
+   "label": "Top lines gap comparison",
    "value": "$1.03M",
    "sub": "WSH $22.38M vs DAL $21.35M"
   },
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lthompson",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lindgren",
@@ -294,7 +294,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Thompson",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -752,7 +752,7 @@
    "label": "Goalie vs goalie",
    "away": 5.85,
    "home": 8.25,
-   "take": "Thompson ($5.85M, projected starter) vs Oettinger ($8.25M, confirmed starter): Oettinger costs $2.40M more in the crease."
+   "take": "Thompson ($5.85M, confirmed starter) vs Oettinger ($8.25M, confirmed starter): Oettinger costs $2.40M more in the crease."
   }
  ],
  "notes": [
@@ -781,18 +781,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 4:57 PM ET",
- "lineup_checked": "2026-12-15T16:57-05:00",
+ "generated": "Updated Tue Dec 15, 6:30 PM ET",
+ "lineup_checked": "2026-12-15T18:30-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
  "lineup_changes": [
-  "DAL: Oettinger confirmed as starter"
+  "DAL: Oettinger confirmed as starter",
+  "WSH: Thompson confirmed as starter"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T18:30:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-15T20:00:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }

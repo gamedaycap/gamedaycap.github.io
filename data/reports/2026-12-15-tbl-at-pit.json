@@ -11,7 +11,7 @@
  "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
-   "label": "Top-line gap",
+   "label": "Top lines gap comparison",
    "value": "$0.88M",
    "sub": "TBL $19.70M vs PIT $18.82M"
   },
@@ -806,10 +806,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 5:21 PM ET",
- "lineup_checked": "2026-12-15T17:21-05:00",
+ "generated": "Updated Tue Dec 15, 6:30 PM ET",
+ "lineup_checked": "2026-12-15T18:30-05:00",
  "lineup_checks": [
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
@@ -819,7 +820,7 @@
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T18:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2026-12-15T19:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
