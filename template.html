@@ -104,6 +104,7 @@ html,body{overflow-x:clip}
 .upd{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:15px}
 .upd span{display:inline-flex;align-items:center;gap:6px}.upd b{font-weight:600}
 .upd .live{width:9px;height:9px;border-radius:50%;background:var(--red);flex:none}
+.legal{padding:18px max(5vw,16px) 28px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);text-align:center}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -134,6 +135,7 @@ html,body{overflow-x:clip}
 </main>
 <footer class="band"><div class="wrap"><h3>Sources</h3><ul id="src"></ul><p id="caveats"></p><p id="gen"></p></div></footer>
 </div>
+<footer class="legal"><div class="wrap">Not affiliated with or endorsed by the NHL or any team. Team names and marks belong to their owners. Cap figures via Daily Faceoff (PuckPedia data); rosters via the NHL's public feed.</div></footer>
 <script type="application/json" id="data">__DATA__</script>
 <script>
 {

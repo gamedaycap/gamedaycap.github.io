@@ -623,6 +623,10 @@ def main():
                                "home": r["home"]["name"], "away_abbr": r["away"]["abbr"], "home_abbr": r["home"]["abbr"], "venue": r["venue"]})
     data = {"games": sorted(page_games, key=lambda g: g["puck_drop"]), "reports": reports}
     site = os.environ.get("SITE_URL", "")
+    cname = (ROOT / "CNAME").read_text().strip() if (ROOT / "CNAME").exists() else ""
+    if cname:  # custom domain: GitHub Pages reads docs/CNAME
+        (DOCS / "CNAME").write_text(cname + "\n")
+        site = site or f"https://{cname}/"
     repo = os.environ.get("GITHUB_REPOSITORY", "")  # set by GitHub Actions, e.g. gamedaycap/gamedaycap.github.io
     if not site and "/" in repo:
         owner, name = repo.split("/", 1)

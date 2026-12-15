@@ -23,7 +23,7 @@ Runs that change nothing commit nothing.
 2. **Settings → Pages:** Source "Deploy from a branch", branch `main`, folder `/docs`. Save.
 3. **Settings → Secrets and variables → Actions → New repository secret:** name `GEMINI_API_KEY` (or `FREE_GEMINI_KEY`), value your key from Google AI Studio. (Optional. Without it the page uses template text.)
 4. **Actions** tab: enable workflows if asked, open "Update reports", click **Run workflow** once.
-5. Your page: `https://<owner>.github.io/<repo-name>/`, or `https://<owner>.github.io/` when the repository is named `<owner>.github.io` (this one: https://gamedaycap.github.io/).
+5. Your page: `https://<owner>.github.io/<repo-name>/`, or `https://<owner>.github.io/` when the repository is named `<owner>.github.io` (this one: https://gamedaycap.github.io/). The custom domain in the top-level `CNAME` file (gamedaycapclash.com) takes over when present: `build.py` copies it to `docs/CNAME` and builds the page for that address.
 
 Optional: a repository variable `GEMINI_MODEL` picks a specific Gemini model. Without it, the script asks Google for the newest Flash model each run, so retired model names don't break it.
 
