@@ -549,7 +549,7 @@ def build_report(g, prev):
 # ---------------------------------------------------------------- matchup stats (refreshed every 6 hours)
 STATS_FILE = ROOT / "data" / "stats.json"
 STATS_MAX_AGE = dt.timedelta(hours=6)
-STATS_VERSION = 3  # bump when gathering changes, to refresh right away
+STATS_VERSION = 6  # bump when gathering changes, to refresh right away
 
 
 def season_ids():
@@ -673,7 +673,7 @@ def gather_stats(abbrs, opp=None):
                 "toi": int(_f(r.get("icetime")) or 0)}
     except Exception as err:
         log("MoneyPuck lines:", err)
-    players, goalies, news = {}, {}, {}
+    players, goalies, news, more = {}, {}, {}, {}
     league, league_g = [], []
     for ab in sorted(teams):
         try:
@@ -744,6 +744,10 @@ def gather_stats(abbrs, opp=None):
                     continue  # no recaps of games already played, no pages that just list lines
                 if PREVIEWISH.search(tt) and any(re.search(r"(?i)\b" + re.escape(n) + r"\b", tt) for n in others(ab)):
                     continue  # a preview of some other game
+                o = opp.get(ab)
+                says = lambda names: any(n and re.search(r"(?i)\b" + re.escape(n) + r"\b", tt) for n in names)
+                if o and says([nick.get(o), place.get(o)]) and not says([nick.get(ab), place.get(ab)]) and not PREVIEWISH.search(tt):
+                    continue  # a story about tonight's opponent, not this team
                 items.append({"t": tt, "u": link.group(1).strip(), "s": so, "score": story_score(tt)})
             items.sort(key=lambda x: -x["score"])  # previews, opinion and storylines first (stable: newest first within a tier)
             picked, seen, previews = [], set(), 0
@@ -758,13 +762,14 @@ def gather_stats(abbrs, opp=None):
                     previews += 1
                 seen.add(norm)
                 picked.append({k: v for k, v in x.items() if k != "score"})
-                if len(picked) == 2:
+                if len(picked) == 4:
                     break
             news[ab] = picked
+            more[ab] = AGGR.get(ab) or "https://news.google.com/search?q=" + urllib.request.quote(f'"{team_name}"') + "&hl=en-US&gl=US&ceid=US:en"
         except Exception as err:
             log(f"news {ab}:", err)
     return {"version": STATS_VERSION, "fetched": NOW.isoformat(timespec="minutes"), "season": nhl_season, "teams": teams,
-            "players": players, "goalies": goalies, "news": news, "lines": mp_lines}
+            "players": players, "goalies": goalies, "news": news, "more": more, "lines": mp_lines}
 
 
 RECAP = re.compile(r"(?i)\brecap\b|\bpostgame\b|\bpost-game\b|\bhighlights?\b|\btakeaways\b|\bobservations\b|\bgrades?\b|player ratings"
@@ -781,7 +786,13 @@ PREVIEW = re.compile(r"(?i)\bpreview\b|need to know|what to watch|keys to|storyl
 NOT_STORY = re.compile(r"(?i)line combinations?|line combos?\b|lines?,? (and )?(defensive |defense |d )?pairings|defensive pairings|"
                        r"projected lineups?|lineups? for|starting goalies|"
                        r"depth chart|roster \| |schedule|tickets|standings")
-PREVIEWISH = re.compile(r"(?i)\bpreview\b|\bvs\.?\b|\bversus\b| @ |\bgm \d+|game day|need to know|what to watch")
+PREVIEWISH = re.compile(r"(?i)\bpreview\b|\bvs\.?\b|\bversus\b| @ |\bgm \d+|\bgame ?day\b|need to know|what to watch|\bat\b.*\|")
+
+
+# team news aggregators (sportsaggr.com network): only the Canadian teams have one
+AGGR = {"MTL": "https://canadiensaggr.com", "TOR": "https://mapleleafsaggr.com", "WPG": "https://jetsaggr.com",
+        "EDM": "https://oilersaggr.com", "CGY": "https://flamesaggr.com", "VAN": "https://canucksaggr.com",
+        "OTT": "https://senatorsaggr.com"}
 
 
 def is_recap(title):

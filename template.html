@@ -128,6 +128,7 @@ html,body{overflow-x:clip}
 @media(max-width:600px){.lt .pg{grid-template-columns:6.4em 4.9em;column-gap:6px}}
 .ln .fn{margin:0;padding:8px 14px 12px;font-size:12px;color:var(--mute);border-top:1px solid var(--line)}
 @media(max-width:600px){.ms .pt{grid-template-columns:6em 3.6em 4.6em;column-gap:5px}}
+.ms .nw a.more{margin-top:6px;font-size:13px;font-weight:600;text-decoration:none;color:var(--blue)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -234,7 +235,8 @@ const P=S.players||{},Pa=P[a]||{},Ph=P[h]||{};
 const top=x=>(x.top||[]).length?`<div class="pt">${x.top.map(p=>`<span>${e(p.n)}</span><span class="p">${p.pts} pts</span>${rk(p.rk,'NHL')||'<span></span>'}`).join('')}</div>`:'–';
 const dm=x=>(x.d||[]).length?`<div class="pt">${x.d.map(p=>`<span>${e(p.n)}</span><span class="p">${p.pts} pts</span>${rk(p.rk,'D')||'<span></span>'}`).join('')}</div>`:'–';
 const po=X=>X.playoff?`<span class="${X.in?'win':''}">${X.in?'In':'Out'}</span><span class="k">${e(X.in?X.playoff:X.playoff.replace(/^out,?\s*/,''))}</span>`:'–';
-const N=S.news||{},nw=ab=>(N[ab]||[]).map(n=>`<a href="${e(n.u)}" rel="noopener" target="_blank">${e(n.t)}${n.s?` <span class="k">${e(n.s)}</span>`:''}</a>`).join('')||'<span class="k">No preview or storyline pieces right now</span>';
+const N=S.news||{},MO=S.more||{},tn=ab=>ab===a?(D.away_nick||D.away.name.split(' ').pop()):(D.home_nick||D.home.name.split(' ').pop());
+const nw=ab=>((N[ab]||[]).map(n=>`<a href="${e(n.u)}" rel="noopener" target="_blank">${e(n.t)}${n.s?` <span class="k">${e(n.s)}</span>`:''}</a>`).join('')||'<span class="k">No preview or storyline pieces right now</span>')+(MO[ab]?`<a class="more" href="${e(MO[ab])}" rel="noopener" target="_blank">More ${e(tn(ab))} news →</a>`:'');
 el.innerHTML=`<div class="hd"><div style="text-align:right;padding-right:12px"><b style="color:${e(ac)}">${e(a)}</b> <span class="k">${e(A.record||'')}</span></div><div style="text-align:center;font-size:13px;color:var(--mute)">Record</div><div style="padding-left:12px"><b style="color:${e(hc)}">${e(h)}</b> <span class="k">${e(H.record||'')}</span></div></div>`+
 sec('Standings')+
 row('Points %',pp(A.ptspct)+rk(A.conf_rank,A.conf),pp(H.ptspct)+rk(H.conf_rank,H.conf),A.ptspct,H.ptspct,1)+
