@@ -622,7 +622,12 @@ def main():
             page_games.append({"id": rid, "date": r["puck_drop"][:10], "puck_drop": r["puck_drop"], "away": r["away"]["name"],
                                "home": r["home"]["name"], "away_abbr": r["away"]["abbr"], "home_abbr": r["home"]["abbr"], "venue": r["venue"]})
     data = {"games": sorted(page_games, key=lambda g: g["puck_drop"]), "reports": reports}
-    site = os.environ.get("SITE_URL", "").rstrip("/") + "/"
+    site = os.environ.get("SITE_URL", "")
+    repo = os.environ.get("GITHUB_REPOSITORY", "")  # set by GitHub Actions, e.g. gamedaycap/gamedaycap.github.io
+    if not site and "/" in repo:
+        owner, name = repo.split("/", 1)
+        site = f"https://{name}/" if name.lower() == f"{owner.lower()}.github.io" else f"https://{owner.lower()}.github.io/{name}/"
+    site = site.rstrip("/") + "/"
     html = ((ROOT / "template.html").read_text()
             .replace("__SITE_URL__", site if site != "/" else "")
             .replace("__DATA__", json.dumps(data).replace("</", "<\\/")))
