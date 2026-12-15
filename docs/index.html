@@ -281,7 +281,7 @@ document.getElementById('top').innerHTML=`
 <div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(H.dressed_total)}</div><div class="lbl">${m(H.cap_total)} full roster cap hit</div></div>
 </div>
 
-<div class="figs">${(D.figures||[]).map(f=>`<div class="fig"><small>${e(f.label==='Top-line gap'?'Top lines comparison':f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>
+<div class="figs">${(D.figures||[]).map(f=>`<div class="fig"><small>${e(['Top-line gap','Top lines comparison'].includes(f.label)?'Top lines gap comparison':f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>
 ${upd(D)}`;
 const rows=[['Forwards','fwd'],['Defense','def'],['Goalies','goalies'],['Total dressed','dressed_total'],['Avg per skater','avg_skater']];
 const mx=Math.max(...rows.flatMap(([,k])=>[Number(A[k])||0,Number(H[k])||0]),1);
