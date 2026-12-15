@@ -107,13 +107,14 @@ html,body{overflow-x:clip}
 .legal{padding:18px max(5vw,16px) 28px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);text-align:center}
 .ms{max-width:760px;margin:0 auto}
 .ms .sec{font:700 13px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px}
-.ms .r{display:grid;grid-template-columns:minmax(0,1fr) 132px minmax(0,1fr);align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
-.ms .r .a{text-align:right;padding-right:12px}.ms .r .h{padding-left:12px}.ms .r .m{text-align:center;font-size:13px;color:var(--mute)}
+.ms .r{display:grid;grid-template-columns:minmax(0,1fr) 200px minmax(0,1fr);align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.ms .r .a{text-align:right;padding-right:24px}.ms .r .h{padding-left:24px}.ms .r .m{text-align:center;font-size:15px;color:var(--ink)}
 .ms .k{font-size:12px;color:var(--mute);margin-left:4px}.ms .win{color:#2e8b57;font-weight:700}
-.ms .hd{display:grid;grid-template-columns:minmax(0,1fr) 132px minmax(0,1fr);align-items:end}.ms .hd b{font-family:"Barlow Condensed",sans-serif;font-size:22px}
+.ms .hd{display:grid;grid-template-columns:minmax(0,1fr) 200px minmax(0,1fr);align-items:end}.ms .hd b{font-family:"Barlow Condensed",sans-serif;font-size:22px}
 .ms a{color:inherit}.ms .nw{font-size:14px;line-height:1.35}.ms .nw a{display:block;margin:2px 0}
 .ms .cr{font-size:12px;color:var(--mute);text-align:center;margin-top:12px}
-@media(max-width:600px){.ms .r,.ms .hd{grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr)}.ms .r{font-size:14px}.ms .r .m{font-size:12px}}
+.ms .cv{display:inline-grid;grid-template-columns:5.2em 6.6em;column-gap:8px;align-items:baseline;text-align:left;font-variant-numeric:tabular-nums}.ms .cv .v{text-align:right;justify-self:end;white-space:nowrap}.ms .cv .rk{font-size:13px;color:var(--mute);font-weight:400}
+@media(max-width:600px){.ms .r,.ms .hd{grid-template-columns:minmax(0,1fr) 112px minmax(0,1fr)}.ms .r{font-size:14px}.ms .r .m{font-size:13px}.ms .r .a{padding-right:8px}.ms .r .h{padding-left:8px}.ms .cv{grid-template-columns:4.1em 4.9em;column-gap:5px}.ms .cv .rk{font-size:11px}}
 .ms .tip{position:relative;cursor:help;border-bottom:1px dotted currentColor;outline:none}
 .ms .tip:hover::after,.ms .tip:focus::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);width:max-content;max-width:220px;background:#0b1830;color:#fff;font-size:12px;line-height:1.35;padding:6px 9px;border-radius:6px;z-index:9;text-align:left;white-space:normal}
 .ms .pl{display:block;line-height:1.5}
@@ -228,13 +229,15 @@ const lab=m=>DEF[m]?`<span class="tip" tabindex="0" data-tip="${e(DEF[m])}">${e(
 const pct=v=>v==null?'–':(v*100).toFixed(1)+'%';
 const ord=n=>{if(!n)return'';const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
 const rk=(n,x)=>n?`<span class="k">${ord(n)}${x?' '+x:''}</span>`:'';
+const rc=(n,x)=>`<span class="rk">${n?ord(n)+(x?' '+x:''):''}</span>`;
+const cv=s=>{s=String(s);const i=s.indexOf('<span class="rk"');return i<0?s:`<span class="cv"><span class="v">${s.slice(0,i)}</span>${s.slice(i)}</span>`};
 const row=(m,av,hv,an,hn,hi)=>{let aw='',hw='';if(hi!=null&&an!=null&&hn!=null&&an!==hn){const ab=hi?an>hn:an<hn;aw=ab?' win':'';hw=ab?'':' win'}
- return `<div class="r"><div class="a${aw}">${av}</div><div class="m">${lab(m)}</div><div class="h${hw}">${hv}</div></div>`};
+ return `<div class="r"><div class="a${aw}">${cv(av)}</div><div class="m">${lab(m)}</div><div class="h${hw}">${cv(hv)}</div></div>`};
 const sec=s=>`<div class="sec">${s}</div>`;
 const G=t=>{const g=(t.lines||[]).find(l=>l.label==='G');return g&&g.players[0]?g.players[0]:null};
 const gl=(ab,p)=>{if(!p)return null;const last=String(p.n).replace(/^[A-Z]\.\s*/,'').toLowerCase();return ((S.goalies||{})[ab]||[]).find(x=>x.n.toLowerCase()===last)||null};
 const ga=G(D.away),gh=G(D.home),Ga=gl(a,ga)||{},Gh=gl(h,gh)||{};
-const st=p=>p&&p.note?`<span class="k">${e(String(p.note).replace(' starter',''))}</span>`:'';
+const st=p=>`<span class="rk">${p&&p.note?e(String(p.note).replace(' starter','')):''}</span>`;
 const num=(v,d)=>v==null?'–':(v>0&&d===1?'+':'')+Number(v).toFixed(d);
 const pp=v=>v==null?'–':v.toFixed(3).replace(/^0/,'');
 const P=S.players||{},Pa=P[a]||{},Ph=P[h]||{};
@@ -245,21 +248,21 @@ const N=S.news||{},MO=S.more||{},tn=ab=>ab===a?(D.away_nick||D.away.name.split('
 const nw=ab=>((N[ab]||[]).map(n=>`<a href="${e(n.u)}" rel="noopener" target="_blank">${e(n.t)}${n.s?` <span class="k">${e(n.s)}</span>`:''}</a>`).join('')||'<span class="k">No preview or storyline pieces right now</span>')+(MO[ab]?`<a class="more" href="${e(MO[ab])}" rel="noopener" target="_blank">More ${e(tn(ab))} news →</a>`:'');
 el.innerHTML=`<div class="hd"><div style="text-align:right;padding-right:12px"><b style="color:${e(ac)}">${e(a)}</b> <span class="k">${e(A.record||'')}</span></div><div style="text-align:center;font-size:13px;color:var(--mute)">Record</div><div style="padding-left:12px"><b style="color:${e(hc)}">${e(h)}</b> <span class="k">${e(H.record||'')}</span></div></div>`+
 sec('Standings')+
-row('Points %',pp(A.ptspct)+rk(A.conf_rank,A.conf),pp(H.ptspct)+rk(H.conf_rank,H.conf),A.ptspct,H.ptspct,1)+
-row('Goal differential',A.gd==null?'–':(A.gd>0?'+':'')+A.gd+rk(A.gd_rank),H.gd==null?'–':(H.gd>0?'+':'')+H.gd+rk(H.gd_rank),A.gd,H.gd,1)+
-row('Last 10 · streak',`${e(A.l10||'–')} · ${e(A.streak||'')}`,`${e(H.l10||'–')} · ${e(H.streak||'')}`)+
+row('Points %',pp(A.ptspct)+rc(A.conf_rank,A.conf),pp(H.ptspct)+rc(H.conf_rank,H.conf),A.ptspct,H.ptspct,1)+
+row('Goal differential',A.gd==null?'–':(A.gd>0?'+':'')+A.gd+rc(A.gd_rank),H.gd==null?'–':(H.gd>0?'+':'')+H.gd+rc(H.gd_rank),A.gd,H.gd,1)+
+row('Last 10 · streak',`${e(A.l10||'–')}<span class="rk">${e(A.streak||'')}</span>`,`${e(H.l10||'–')}<span class="rk">${e(H.streak||'')}</span>`)+
 sec('5-on-5 play')+
-row('Shot attempts share',pct(A.cf)+rk(A.cf_rank),pct(H.cf)+rk(H.cf_rank),A.cf,H.cf,1)+
-row('Expected goals %',pct(A.xgf)+rk(A.xgf_rank),pct(H.xgf)+rk(H.xgf_rank),A.xgf,H.xgf,1)+
-row('PDO',(A.pdo==null?'–':A.pdo.toFixed(3))+rk(A.pdo_rank),(H.pdo==null?'–':H.pdo.toFixed(3))+rk(H.pdo_rank))+
-row('Faceoffs',pct(A.fo)+rk(A.fo_rank),pct(H.fo)+rk(H.fo_rank),A.fo,H.fo,1)+
+row('Shot attempts share',pct(A.cf)+rc(A.cf_rank),pct(H.cf)+rc(H.cf_rank),A.cf,H.cf,1)+
+row('Expected goals %',pct(A.xgf)+rc(A.xgf_rank),pct(H.xgf)+rc(H.xgf_rank),A.xgf,H.xgf,1)+
+row('PDO',(A.pdo==null?'–':A.pdo.toFixed(3))+rc(A.pdo_rank),(H.pdo==null?'–':H.pdo.toFixed(3))+rc(H.pdo_rank))+
+row('Faceoffs',pct(A.fo)+rc(A.fo_rank),pct(H.fo)+rc(H.fo_rank),A.fo,H.fo,1)+
 sec('Special teams')+
-row('Power play',pct(A.pp)+rk(A.pp_rank),pct(H.pp)+rk(H.pp_rank),A.pp,H.pp,1)+
-row('Penalty kill',pct(A.pk)+rk(A.pk_rank),pct(H.pk)+rk(H.pk_rank),A.pk,H.pk,1)+
+row('Power play',pct(A.pp)+rc(A.pp_rank),pct(H.pp)+rc(H.pp_rank),A.pp,H.pp,1)+
+row('Penalty kill',pct(A.pk)+rc(A.pk_rank),pct(H.pk)+rc(H.pk_rank),A.pk,H.pk,1)+
 sec('In goal tonight')+
 row('Starter',ga?e(ga.n)+st(ga):'–',gh?e(gh.n)+st(gh):'–')+
-row('GSAx',num(Ga.gsax,1)+rk(Ga.gsax_rk),num(Gh.gsax,1)+rk(Gh.gsax_rk),Ga.gsax,Gh.gsax,1)+
-row('Save %',Ga.sv==null?'–':pp(Ga.sv)+rk(Ga.sv_rk),Gh.sv==null?'–':pp(Gh.sv)+rk(Gh.sv_rk),Ga.sv,Gh.sv,1)+
+row('GSAx',num(Ga.gsax,1)+rc(Ga.gsax_rk),num(Gh.gsax,1)+rc(Gh.gsax_rk),Ga.gsax,Gh.gsax,1)+
+row('Save %',Ga.sv==null?'–':pp(Ga.sv)+rc(Ga.sv_rk),Gh.sv==null?'–':pp(Gh.sv)+rc(Gh.sv_rk),Ga.sv,Gh.sv,1)+
 sec('Top players')+
 `<div class="r" style="align-items:start"><div class="a">${top(Pa)}</div><div class="m">Top 3 scorers</div><div class="h">${top(Ph)}</div></div>`+
 `<div class="r" style="align-items:start"><div class="a">${dm(Pa)}</div><div class="m">Top defenseman</div><div class="h">${dm(Ph)}</div></div>`+
