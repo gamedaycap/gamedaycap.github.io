@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, LAK",
-   "value": "$6.25M",
-   "sub": "Byfield"
+   "value": "$0.00M",
+   "sub": "Nobody listed"
   },
   {
    "label": "Not dressed, DET",
@@ -47,7 +47,7 @@
   "avg_skater": 4.88,
   "top_paid": "Panarin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 7:36 AM ET (via Zach Dooley)",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 1:47 PM ET (via Zach Dooley)",
   "lines": [
    {
     "label": "L1",
@@ -101,8 +101,7 @@
       "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "qbyfield",
-      "note": "game-time decision"
+      "key": "qbyfield"
      },
      {
       "n": "Zuccarello",
@@ -281,13 +280,7 @@
     "total": 7.5
    }
   ],
-  "injuries": [
-   {
-    "n": "Byfield",
-    "status": "Day-to-day",
-    "cap": 6.25
-   }
-  ],
+  "injuries": [],
   "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
   "_starter": "Kuemper",
   "_starter_status": "Likely",
@@ -773,9 +766,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 1:42 PM ET",
- "lineup_checked": "2026-12-15T13:42-05:00",
+ "generated": "Updated Tue Dec 15, 4:57 PM ET",
+ "lineup_checked": "2026-12-15T16:57-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
@@ -786,7 +780,7 @@
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-15T16:30:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-15T18:00:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }

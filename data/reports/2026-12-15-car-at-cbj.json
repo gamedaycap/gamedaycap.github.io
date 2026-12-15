@@ -4,7 +4,7 @@
  "nhl_id": 2026020541,
  "away_nick": "Hurricanes",
  "home_nick": "Blue Jackets",
- "headline": "Blue Jackets dress $3.15M more than the Hurricanes tonight",
+ "headline": "Columbus dresses $2.33M more cap hit than Carolina tonight.",
  "date": "Tue, Dec 15, 2026",
  "time": "7:00 PM ET",
  "venue": "Nationwide Arena",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.36,
-  "fwd": 58.67,
+  "dressed_total": 90.18,
+  "fwd": 59.49,
   "def": 26.79,
   "goalies": 3.9,
-  "avg_skater": 4.75,
+  "avg_skater": 4.79,
   "top_paid": "Aho $9.75M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 9:59 AM ET (via Last Game (2026-12-13))",
+  "lineup_source": "Daily Faceoff, updated Dec 15, 1:46 PM ET (via Walt Ruff)",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Martinook",
-      "full": "Jordan Martinook",
-      "cap": 3.125,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Robinson",
+      "full": "Eric Robinson",
+      "cap": 1.7,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "jmartinook"
+      "key": "erobinson"
      },
      {
       "n": "Jankowski",
@@ -170,16 +170,16 @@
       "key": "mjankowski"
      },
      {
-      "n": "Deslauriers",
-      "full": "Nicolas Deslauriers",
-      "cap": 0.875,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Martinook",
+      "full": "Jordan Martinook",
+      "cap": 3.125,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "ndeslauriers"
+      "key": "jmartinook"
      }
     ],
-    "total": 5.85
+    "total": 6.67
    },
    {
     "label": "D1",
@@ -321,17 +321,17 @@
     "Jarvis",
     7.42
    ],
-   "jmartinook": [
-    "Martinook",
-    3.125
+   "erobinson": [
+    "Robinson",
+    1.7
    ],
    "mjankowski": [
     "Jankowski",
     1.85
    ],
-   "ndeslauriers": [
-    "Deslauriers",
-    0.875
+   "jmartinook": [
+    "Martinook",
+    3.125
    ],
    "jslavin": [
     "Slavin",
@@ -714,26 +714,26 @@
    "label": "Top line vs top line",
    "away": 19.65,
    "home": 10.41,
-   "take": "Hurricanes' top line costs $9.24M more; Blue Jackets need theirs to outplay the price tag."
+   "take": "Carolina's top line commands $19.65M in cap hit, outspending Columbus's first line by $9.24M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.47,
    "home": 15.83,
-   "take": "Blue Jackets' top pair costs $6.36M more; Hurricanes need theirs to outplay the price tag."
+   "take": "Columbus counters on the back end, dressing a $15.83M top pairing that costs $6.36M more than Carolina's top duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 5.0,
-   "take": "Kochetkov ($2.00M, likely starter) vs Greaves ($5.00M, confirmed starter): Greaves costs $3.00M more in the crease."
+   "take": "Between the pipes, confirmed starter Greaves carries a $5.00M cap hit against Kochetkov at $2.00M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
-  "Bargain in a top spot: Del Bel Belluz (CBJ) plays L1 for $0.86M.",
-  "Contracts ending this season: Staal (CAR, $2.98M, UFA), Martinook (CAR, $3.12M, UFA), Chatfield (CAR, $3.08M, UFA), Gostisbehere (CAR, $3.20M, UFA), Nikishin (CAR, $3.00M, RFA).",
-  "CBJ has $3.00M of cap hit not dressed (Olivier)."
+  "Fantilli leads all players tonight with a massive $13.75M cap hit on the second line.",
+  "Columbus has $3.00M in cap hit sidelined with Olivier on injured reserve.",
+  "Columbus gets low-cost depth in net with backup Talbot carrying a $0.95M cap hit on an expiring one-year deal.",
+  "Del Bel Belluz anchors Columbus's top line at a bargain $0.86M cap hit."
  ],
  "sources": [
   {
@@ -753,19 +753,21 @@
    "url": "https://www.nhl.com/gamecenter/2026020541"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 1:42 PM ET",
- "lineup_checked": "2026-12-15T13:42-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Tue Dec 15, 4:57 PM ET",
+ "lineup_checked": "2026-12-15T16:57-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
  "lineup_changes": [
-  "CBJ: Greaves confirmed as starter"
+  "CBJ: Greaves confirmed as starter",
+  "CAR: Robinson ($1.70M) in; Deslauriers ($0.88M) out"
  ],
- "_ai": false,
+ "_ai": true,
  "next_check": {
-  "at": "2026-12-15T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-15T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
