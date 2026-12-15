@@ -147,6 +147,11 @@ html,body{overflow-x:clip}
 .ms .hd>div{padding-bottom:8px}
 .ms .r>div{min-width:0}
 .ms .r .a>.pt{margin-left:auto;padding-right:24px}.ms .r .h>.pt{padding-left:24px}
+.ms .win{color:inherit!important;font-weight:inherit!important}
+.ms .hd .ha,.ms .hd .hh{display:flex;align-items:flex-end}.ms .hd .ha{justify-content:flex-end;padding-right:24px}.ms .hd .hh{padding-left:24px}
+.ms .hd .tb{width:calc(11.8em + 8px);font-size:15px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.ms .hd .tb b{font-family:"Barlow Condensed",sans-serif;font-size:24px;line-height:1}.ms .hd .rec{font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.ms .hd .tb{width:calc(9em + 5px)}.ms .hd .ha{padding-right:8px}.ms .hd .hh{padding-left:8px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -257,7 +262,7 @@ const dm=x=>(x.d||[]).length?`<div class="pt">${x.d.map(p=>`<span>${e(p.n)}</spa
 const po=X=>X.playoff?`<span class="${X.in?'win':''}">${X.in?'In':'Out'}</span><span class="k">${e(X.in?X.playoff:X.playoff.replace(/^out,?\s*/,''))}</span>`:'–';
 const N=S.news||{},MO=S.more||{},tn=ab=>ab===a?(D.away_nick||D.away.name.split(' ').pop()):(D.home_nick||D.home.name.split(' ').pop());
 const nw=ab=>((N[ab]||[]).map(n=>`<a href="${e(n.u)}" rel="noopener" target="_blank">${e(n.t)}${n.s?` <span class="k">${e(n.s)}</span>`:''}</a>`).join('')||'<span class="k">No preview or storyline pieces right now</span>')+(MO[ab]?`<a class="more" href="${e(MO[ab])}" rel="noopener" target="_blank">More ${e(tn(ab))} news →</a>`:'');
-el.innerHTML=`<div class="hd"><div style="text-align:right;padding-right:12px"><b style="color:${e(ac)}">${e(a)}</b> <span class="k">${e(A.record||'')}</span></div><div style="text-align:center;font-size:13px;color:var(--mute)">Record</div><div style="padding-left:12px"><b style="color:${e(hc)}">${e(h)}</b> <span class="k">${e(H.record||'')}</span></div></div>`+
+el.innerHTML=`<div class="hd"><div class="ha"><div class="tb"><b style="color:${e(ac)}">${e(a)}</b><span class="rec">${e(A.record||'')}</span></div></div><div>Record</div><div class="hh"><div class="tb"><b style="color:${e(hc)}">${e(h)}</b><span class="rec">${e(H.record||'')}</span></div></div></div>`+
 sec('Standings')+
 row('Points %',pp(A.ptspct)+rc(A.conf_rank,A.conf),pp(H.ptspct)+rc(H.conf_rank,H.conf),A.ptspct,H.ptspct,1)+
 row('Goal differential',A.gd==null?'–':(A.gd>0?'+':'')+A.gd+rc(A.gd_rank),H.gd==null?'–':(H.gd>0?'+':'')+H.gd+rc(H.gd_rank),A.gd,H.gd,1)+
@@ -279,7 +284,7 @@ sec('Top players')+
 `<div class="r tp"><div class="a">${dm(Pa)}</div><div class="m">Top defenseman</div><div class="h">${dm(Ph)}</div></div>`+
 sec('Latest news')+
 `<div class="r tp"><div class="a nw">${nw(a)}</div><div class="m">Previews and storylines</div><div class="h nw">${nw(h)}</div></div>`+
-`<p class="cr">Green marks the better side · Ranks are league-wide unless marked · Hover or tap a dotted stat for its meaning<br>5-on-5 and GSAx: <a href="https://moneypuck.com" rel="noopener" target="_blank">MoneyPuck.com</a> · Stats: NHL.com · Headlines via Google News${S.fetched?' · Stats updated '+e(new Date(S.fetched).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})):''}</p>`;
+`<p class="cr">Ranks are league-wide unless marked · Hover or tap a dotted stat for its meaning<br>5-on-5 and GSAx: <a href="https://moneypuck.com" rel="noopener" target="_blank">MoneyPuck.com</a> · Stats: NHL.com · Headlines via Google News${S.fetched?' · Stats updated '+e(new Date(S.fetched).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})):''}</p>`;
 }
 function render(D){
 const _=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
