@@ -118,12 +118,13 @@ html,body{overflow-x:clip}
 .ms .tip:hover::after,.ms .tip:focus::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);width:max-content;max-width:220px;background:#0b1830;color:#fff;font-size:12px;line-height:1.35;padding:6px 9px;border-radius:6px;z-index:9;text-align:left;white-space:normal}
 .ms .pl{display:block;line-height:1.5}
 .lt td:nth-child(2){width:auto}.lt td:nth-child(3),.lt th:nth-child(3){padding-right:6px;width:5.5em}.lt td.adv{color:var(--mute);font-size:14px;width:9.5em}
-.lt td{vertical-align:top}.lt .pg{display:inline-grid;grid-template-columns:auto auto;column-gap:14px;row-gap:2px}
+.lt td{vertical-align:top}.lt .pg{display:grid;grid-template-columns:7.6em 5.4em;column-gap:10px;row-gap:2px}.lt .pg span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .lt .pg em{color:var(--mute);font-style:normal;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
 .lt td.tot{width:6em;font-variant-numeric:tabular-nums}.lt .av{display:inline-grid;grid-template-columns:auto auto;column-gap:10px;row-gap:2px;text-align:left;font-size:14px}
 .lt .av span{color:var(--mute)}.lt .av b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
 .ms .pt{display:inline-grid;grid-template-columns:auto auto auto;column-gap:8px;row-gap:3px;text-align:left;font-variant-numeric:tabular-nums}
 .ms .pt .p{text-align:right}.ms .pt .k{margin-left:0}
+@media(max-width:600px){.lt .pg{grid-template-columns:6.4em 4.9em;column-gap:6px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
