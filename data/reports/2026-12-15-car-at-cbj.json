@@ -4,16 +4,16 @@
  "nhl_id": 2026020541,
  "away_nick": "Hurricanes",
  "home_nick": "Blue Jackets",
- "headline": "Columbus dresses $2.33M more cap hit than Carolina tonight.",
+ "headline": "Blue Jackets dress $2.48M more than the Hurricanes tonight",
  "date": "Tue, Dec 15, 2026",
  "time": "7:00 PM ET",
  "venue": "Nationwide Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$9.24M",
-   "sub": "CAR $19.65M vs CBJ $10.41M"
+   "value": "$4.40M",
+   "sub": "CAR $19.65M vs CBJ $24.05M"
   },
   {
    "label": "In net",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, CAR",
    "value": "$0.00M",
-   "sub": "Nobody listed"
+   "sub": "Deslauriers, Kotkaniemi, V\u00e4lim\u00e4ki"
   },
   {
    "label": "Not dressed, CBJ",
    "value": "$3.00M",
-   "sub": "Olivier"
+   "sub": "Lomberg, Pyyhtia, Fabbro, Olivier"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 3.9,
   "avg_skater": 4.79,
   "top_paid": "Aho $9.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 1:46 PM ET (via Walt Ruff)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pkochetkov",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Bussi",
@@ -280,10 +280,26 @@
     "total": 3.9
    }
   ],
-  "injuries": [],
+  "injuries": [
+   {
+    "n": "Deslauriers",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Kotkaniemi",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "V\u00e4lim\u00e4ki",
+    "status": "Scratched or injured",
+    "cap": null
+   }
+  ],
   "_src": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
   "_starter": "Kochetkov",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "wcarrier": [
     "Carrier",
@@ -376,17 +392,50 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 92.51,
-  "fwd": 55.46,
-  "def": 31.1,
+  "dressed_total": 92.66,
+  "fwd": 58.76,
+  "def": 27.95,
   "goalies": 5.95,
-  "avg_skater": 4.81,
+  "avg_skater": 4.82,
   "top_paid": "Fantilli $13.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 10:00 AM ET (via Last Game (2026-12-13))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
+    "players": [
+     {
+      "n": "Voronkov",
+      "full": "Dmitri Voronkov",
+      "cap": 4.175,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dvoronkov"
+     },
+     {
+      "n": "Fantilli",
+      "full": "Adam Fantilli",
+      "cap": 13.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "afantilli"
+     },
+     {
+      "n": "Nichushkin",
+      "full": "Valeri Nichushkin",
+      "cap": 6.125,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vnichushkin"
+     }
+    ],
+    "total": 24.05
+   },
+   {
+    "label": "L2",
     "players": [
      {
       "n": "Knies",
@@ -419,39 +468,6 @@
     "total": 10.41
    },
    {
-    "label": "L2",
-    "players": [
-     {
-      "n": "Sillinger",
-      "full": "Cole Sillinger",
-      "cap": 4.625,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "csillinger"
-     },
-     {
-      "n": "Fantilli",
-      "full": "Adam Fantilli",
-      "cap": 13.75,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "afantilli"
-     },
-     {
-      "n": "Garland",
-      "full": "Conor Garland",
-      "cap": 6.0,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "cgarland"
-     }
-    ],
-    "total": 24.38
-   },
-   {
     "label": "L3",
     "players": [
      {
@@ -473,29 +489,20 @@
       "key": "ccoyle"
      },
      {
-      "n": "Nichushkin",
-      "full": "Valeri Nichushkin",
-      "cap": 6.125,
-      "yrs": "4 yrs, UFA",
+      "n": "Sillinger",
+      "full": "Cole Sillinger",
+      "cap": 4.625,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "vnichushkin"
+      "key": "csillinger"
      }
     ],
-    "total": 17.62
+    "total": 16.12
    },
    {
     "label": "L4",
     "players": [
-     {
-      "n": "Pyyhtia",
-      "full": "Mikael Pyyhtia",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "mpyyhtia"
-     },
      {
       "n": "Lundestrom",
       "full": "Isac Lundestrom",
@@ -513,9 +520,18 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "jwilliams"
+     },
+     {
+      "n": "Garland",
+      "full": "Conor Garland",
+      "cap": 6.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cgarland"
      }
     ],
-    "total": 3.05
+    "total": 8.18
    },
    {
     "label": "D1",
@@ -569,6 +585,15 @@
     "label": "D3",
     "players": [
      {
+      "n": "Christiansen",
+      "full": "Jake Christiansen",
+      "cap": 0.975,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jchristiansen"
+     },
+     {
       "n": "Gudbranson",
       "full": "Erik Gudbranson",
       "cap": 1.75,
@@ -576,18 +601,9 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "egudbranson"
-     },
-     {
-      "n": "Fabbro",
-      "full": "Dante Fabbro",
-      "cap": 4.125,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "dfabbro"
      }
     ],
-    "total": 5.88
+    "total": 2.73
    },
    {
     "label": "G",
@@ -618,6 +634,21 @@
   ],
   "injuries": [
    {
+    "n": "Lomberg",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Pyyhtia",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Fabbro",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Olivier",
     "status": "IR",
     "cap": 3.0
@@ -627,6 +658,18 @@
   "_starter": "Greaves",
   "_starter_status": "Confirmed",
   "_dressed": {
+   "dvoronkov": [
+    "Voronkov",
+    4.175
+   ],
+   "afantilli": [
+    "Fantilli",
+    13.75
+   ],
+   "vnichushkin": [
+    "Nichushkin",
+    6.125
+   ],
    "mknies": [
     "Knies",
     7.75
@@ -639,18 +682,6 @@
     "Johnson",
     1.8
    ],
-   "csillinger": [
-    "Sillinger",
-    4.625
-   ],
-   "afantilli": [
-    "Fantilli",
-    13.75
-   ],
-   "cgarland": [
-    "Garland",
-    6.0
-   ],
    "smonahan": [
     "Monahan",
     5.5
@@ -659,13 +690,9 @@
     "Coyle",
     6.0
    ],
-   "vnichushkin": [
-    "Nichushkin",
-    6.125
-   ],
-   "mpyyhtia": [
-    "Pyyhtia",
-    0.875
+   "csillinger": [
+    "Sillinger",
+    4.625
    ],
    "ilundestrom": [
     "Lundestrom",
@@ -674,6 +701,10 @@
    "jwilliams": [
     "Williams",
     0.875
+   ],
+   "cgarland": [
+    "Garland",
+    6.0
    ],
    "zwerenski": [
     "Werenski",
@@ -691,13 +722,13 @@
     "Mateychuk",
     0.887
    ],
+   "jchristiansen": [
+    "Christiansen",
+    0.975
+   ],
    "egudbranson": [
     "Gudbranson",
     1.75
-   ],
-   "dfabbro": [
-    "Fabbro",
-    4.125
    ],
    "jgreaves": [
     "Greaves",
@@ -713,27 +744,27 @@
   {
    "label": "Top line vs top line",
    "away": 19.65,
-   "home": 10.41,
-   "take": "Carolina's top line commands $19.65M in cap hit, outspending Columbus's first line by $9.24M."
+   "home": 24.05,
+   "take": "Blue Jackets' top line costs $4.40M more; Hurricanes need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.47,
    "home": 15.83,
-   "take": "Columbus counters on the back end, dressing a $15.83M top pairing that costs $6.36M more than Carolina's top duo."
+   "take": "Blue Jackets' top pair costs $6.36M more; Hurricanes need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 5.0,
-   "take": "Between the pipes, confirmed starter Greaves carries a $5.00M cap hit against Kochetkov at $2.00M."
+   "take": "Kochetkov ($2.00M, confirmed starter) vs Greaves ($5.00M, confirmed starter): Greaves costs $3.00M more in the crease."
   }
  ],
  "notes": [
-  "Fantilli leads all players tonight with a massive $13.75M cap hit on the second line.",
-  "Columbus has $3.00M in cap hit sidelined with Olivier on injured reserve.",
-  "Columbus gets low-cost depth in net with backup Talbot carrying a $0.95M cap hit on an expiring one-year deal.",
-  "Del Bel Belluz anchors Columbus's top line at a bargain $0.86M cap hit."
+  "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
+  "Bargain in a top spot: Del Bel Belluz (CBJ) plays L2 for $0.86M.",
+  "Contracts ending this season: Staal (CAR, $2.98M, UFA), Martinook (CAR, $3.12M, UFA), Chatfield (CAR, $3.08M, UFA), Gostisbehere (CAR, $3.20M, UFA), Nikishin (CAR, $3.00M, RFA).",
+  "CBJ has $3.00M of cap hit not dressed (Lomberg, Pyyhtia, Fabbro, Olivier)."
  ],
  "sources": [
   {
@@ -753,10 +784,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020541"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 15, 6:30 PM ET",
- "lineup_checked": "2026-12-15T18:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Tue Dec 15, 7:15 PM ET",
+ "lineup_checked": "2026-12-15T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -765,11 +797,10 @@
  ],
  "lineup_changes": [
   "CBJ: Greaves confirmed as starter",
-  "CAR: Robinson ($1.70M) in; Deslauriers ($0.88M) out"
+  "CAR: Robinson ($1.70M) in; Deslauriers ($0.88M) out",
+  "CAR: Kochetkov confirmed as starter",
+  "CBJ: Voronkov ($4.17M), Christiansen ($0.97M) in; Pyyhtia ($0.88M), Fabbro ($4.12M) out"
  ],
- "_ai": true,
- "next_check": {
-  "at": "2026-12-15T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": false,
+ "next_check": null
 }
