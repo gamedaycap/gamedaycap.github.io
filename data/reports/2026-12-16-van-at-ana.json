@@ -4,7 +4,7 @@
  "nhl_id": 2026020549,
  "away_nick": "Canucks",
  "home_nick": "Ducks",
- "headline": "Ducks dress $23.38M more than the Canucks tonight",
+ "headline": "Anaheim dresses $23.38M more in cap hit than Vancouver tonight.",
  "date": "Wed, Dec 16, 2026",
  "time": "9:00 PM ET",
  "venue": "Honda Center",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "lmerilainen",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Lankinen",
@@ -304,7 +304,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
   "_starter": "Merilainen",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "pcotter": [
     "Cotter",
@@ -621,7 +621,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "vhusso",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Dostal",
@@ -651,7 +651,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
   "_starter": "Husso",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "awahlberg": [
     "Wahlberg",
@@ -740,27 +740,26 @@
    "label": "Top line vs top line",
    "away": 21.0,
    "home": 32.39,
-   "take": "Ducks' top line costs $11.39M more; Canucks need theirs to outplay the price tag."
+   "take": "Anaheim's top line carries a staggering $32.39M cap hit led by Carlsson's $18.00M, easily topping Vancouver's $21.00M trio."
   },
   {
    "label": "Top pair vs top pair",
    "away": 8.16,
    "home": 10.15,
-   "take": "Ducks' top pair costs $1.99M more; Canucks need theirs to outplay the price tag."
+   "take": "On the blue line, Anaheim's top pair dresses $10.15M compared to $8.16M for Vancouver's top unit."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.1,
    "home": 2.2,
-   "take": "Merilainen ($1.10M, projected starter) vs Husso ($2.20M, projected starter): Husso costs $1.10M more in the crease."
+   "take": "Between the pipes, Anaheim dresses $8.70M in total goaltending cap hit against $5.60M for Vancouver."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Carlsson (ANA) at $18.00M.",
-  "Bargain in a top spot: Ohgren (VAN) plays L2 for $0.89M.",
-  "Contracts ending this season: Cotter (VAN, $2.15M, UFA), O'Connor (VAN, $2.50M, UFA), Mueller (VAN, $0.94M, RFA), Quillan (VAN, $0.85M, RFA), Wouters (VAN, $0.85M, UFA).",
-  "VAN has $19.41M of cap hit not dressed (Demko, Chytil, Buium, DeBrusk).",
-  "ANA has $7.81M of cap hit not dressed (Washe, Terry)."
+  "Vancouver has major money sitting out with Demko ($8.50M) and DeBrusk ($5.50M) both on injured reserve.",
+  "Anaheim is without Terry and his $7.00M cap hit tonight.",
+  "Vancouver is dressing Gallagher and his $6.50M cap hit on the fourth line in the final year of his contract.",
+  "Carlsson stands as the highest-paid skater on the ice tonight at an $18.00M cap hit."
  ],
  "sources": [
   {
@@ -780,18 +779,20 @@
    "url": "https://www.nhl.com/gamecenter/2026020549"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 16, 9:00 AM ET",
- "lineup_checked": "2026-12-16T09:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Wed Dec 16, 3:00 PM ET",
+ "lineup_checked": "2026-12-16T15:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "VAN: Merilainen now in net (was Lankinen)"
+  "VAN: Merilainen now in net (was Lankinen)",
+  "ANA: Husso confirmed as starter"
  ],
- "_ai": false,
+ "_ai": true,
  "next_check": {
-  "at": "2026-12-16T15:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-16T18:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

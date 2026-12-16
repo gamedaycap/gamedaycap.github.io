@@ -4,7 +4,7 @@
  "nhl_id": 2026020548,
  "away_nick": "Islanders",
  "home_nick": "Avalanche",
- "headline": "Avalanche dress $6.30M more than the Islanders tonight",
+ "headline": "Colorado dresses $4.77M more in cap hit than the Islanders tonight.",
  "date": "Wed, Dec 16, 2026",
  "time": "9:00 PM ET",
  "venue": "Ball Arena",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$2.75M vs $2.50M",
-   "sub": "Varlamov vs Wedgewood"
+   "value": "$2.75M vs $0.97M",
+   "sub": "Varlamov vs Nabokov"
   },
   {
    "label": "Not dressed, NYI",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, COL",
-   "value": "$21.80M",
-   "sub": "Manson, MacKinnon, Blackwood"
+   "value": "$24.30M",
+   "sub": "Manson, MacKinnon, Blackwood, O'Connor"
   }
  ],
  "away": {
@@ -47,7 +47,7 @@
   "avg_skater": 3.58,
   "top_paid": "Barzal $9.15M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 13, 7:13 PM ET (via Stefen Rosner)",
+  "lineup_source": "Daily Faceoff, updated Dec 16, 11:39 AM ET (via Last Game (2026-12-15))",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "svarlamov",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Sorokin",
@@ -304,7 +304,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
   "_starter": "Varlamov",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "sholmstrom": [
     "Holmstrom",
@@ -397,14 +397,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.71,
-  "fwd": 51.03,
+  "dressed_total": 80.18,
+  "fwd": 49.5,
   "def": 27.2,
   "goalies": 3.48,
-  "avg_skater": 4.35,
+  "avg_skater": 4.26,
   "top_paid": "Necas $11.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 10:11 AM ET (via Last Game (2026-12-14))",
+  "lineup_source": "Daily Faceoff, updated Dec 16, 2:18 PM ET (via Aarif Deen)",
   "lines": [
    {
     "label": "L1",
@@ -461,16 +461,16 @@
       "key": "nkadri"
      },
      {
-      "n": "Roy",
-      "full": "Nicolas Roy",
-      "cap": 3.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Necas",
+      "full": "Martin Necas",
+      "cap": 11.5,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "nroy"
+      "key": "mnecas"
      }
     ],
-    "total": 17.0
+    "total": 25.5
    },
    {
     "label": "L3",
@@ -494,16 +494,16 @@
       "key": "fsvechkov"
      },
      {
-      "n": "Necas",
-      "full": "Martin Necas",
-      "cap": 11.5,
-      "yrs": "8 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Roy",
+      "full": "Nicolas Roy",
+      "cap": 3.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "mnecas"
+      "key": "nroy"
      }
     ],
-    "total": 16.0
+    "total": 7.5
    },
    {
     "label": "L4",
@@ -527,16 +527,16 @@
       "key": "pkelly"
      },
      {
-      "n": "O'Connor",
-      "full": "Logan O'Connor",
-      "cap": 2.5,
-      "yrs": "5 yrs, UFA",
+      "n": "DiMarsico",
+      "full": "Matthew DiMarsico",
+      "cap": 0.98,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "loconnor"
+      "kind": "RFA",
+      "key": "mdimarsico"
      }
     ],
-    "total": 5.08
+    "total": 3.55
    },
    {
     "label": "D1",
@@ -614,16 +614,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Wedgewood",
-      "full": "Scott Wedgewood",
-      "cap": 2.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "swedgewood",
-      "note": "projected starter"
-     },
-     {
       "n": "Nabokov",
       "full": "Ilya Nabokov",
       "cap": 0.975,
@@ -631,6 +621,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "inabokov",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Wedgewood",
+      "full": "Scott Wedgewood",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "swedgewood",
       "note": "backup"
      }
     ],
@@ -652,11 +652,16 @@
     "n": "Blackwood",
     "status": "Out",
     "cap": 5.25
+   },
+   {
+    "n": "O'Connor",
+    "status": "Out",
+    "cap": 2.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
-  "_starter": "Wedgewood",
-  "_starter_status": null,
+  "_starter": "Nabokov",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "alehkonen": [
     "Lehkonen",
@@ -678,9 +683,9 @@
     "Kadri",
     7.0
    ],
-   "nroy": [
-    "Roy",
-    3.0
+   "mnecas": [
+    "Necas",
+    11.5
    ],
    "jschwartz": [
     "Schwartz",
@@ -690,9 +695,9 @@
     "Svechkov",
     1.25
    ],
-   "mnecas": [
-    "Necas",
-    11.5
+   "nroy": [
+    "Roy",
+    3.0
    ],
    "zlheureux": [
     "L'Heureux",
@@ -702,9 +707,9 @@
     "Kelly",
     1.7
    ],
-   "loconnor": [
-    "O'Connor",
-    2.5
+   "mdimarsico": [
+    "DiMarsico",
+    0.98
    ],
    "bkulak": [
     "Kulak",
@@ -730,13 +735,13 @@
     "Burns",
     0.85
    ],
-   "swedgewood": [
-    "Wedgewood",
-    2.5
-   ],
    "inabokov": [
     "Nabokov",
     0.975
+   ],
+   "swedgewood": [
+    "Wedgewood",
+    2.5
    ]
   }
  },
@@ -745,27 +750,26 @@
    "label": "Top line vs top line",
    "away": 21.27,
    "home": 12.95,
-   "take": "Islanders' top line costs $8.32M more; Avalanche need theirs to outplay the price tag."
+   "take": "The Islanders dress an $8.32M cap hit advantage on the top forward line over Colorado."
   },
   {
    "label": "Top pair vs top pair",
    "away": 2.49,
    "home": 13.5,
-   "take": "Avalanche' top pair costs $11.01M more; Islanders need theirs to outplay the price tag."
+   "take": "Colorado's top defense pairing dresses $11.01M more in cap hit than New York's top duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.75,
-   "home": 2.5,
-   "take": "Varlamov ($2.75M, projected starter) vs Wedgewood ($2.50M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "home": 0.975,
+   "take": "In net, New York dresses $7.52M more in cap hit than Colorado's tandem."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Necas (COL) at $11.50M.",
-  "Bargain in a top spot: Hughes (COL) plays L1 for $0.95M.",
-  "Contracts ending this season: Holmstrom (NYI, $3.62M, RFA), Heineman (NYI, $1.10M, RFA), Palat (NYI, $6.00M, UFA), Maccelli (NYI, $2.25M, RFA), Cizikas (NYI, $2.50M, UFA).",
-  "NYI has $20.65M of cap hit not dressed (Romanov, Palmieri, Pulock, Duclair).",
-  "COL has $21.80M of cap hit not dressed (Manson, MacKinnon, Blackwood)."
+  "Makar carries a $9.00M cap hit on an expiring contract on Colorado's top pairing.",
+  "The Islanders have $6.25M Romanov on injured reserve and $6.15M Pulock sitting out.",
+  "Colorado's second line boasts major spending with $7.00M Landeskog, $7.00M Kadri, and $11.50M Necas.",
+  "New York has $8.25M Sorokin serving as backup while $2.75M Varlamov is the likely starter."
  ],
  "sources": [
   {
@@ -785,18 +789,21 @@
    "url": "https://www.nhl.com/gamecenter/2026020548"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 16, 9:00 AM ET",
- "lineup_checked": "2026-12-16T09:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Wed Dec 16, 3:00 PM ET",
+ "lineup_checked": "2026-12-16T15:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "NYI: Varlamov now in net (was Sorokin)"
+  "NYI: Varlamov now in net (was Sorokin)",
+  "COL: DiMarsico ($0.98M) in; O'Connor ($2.50M) out",
+  "COL: Nabokov now in net (was Wedgewood)"
  ],
- "_ai": false,
+ "_ai": true,
  "next_check": {
-  "at": "2026-12-16T15:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-16T18:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
