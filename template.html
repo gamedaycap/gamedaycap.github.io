@@ -164,6 +164,18 @@ html,body{overflow-x:clip}
 #top .figs.two{grid-template-columns:1fr 1fr;gap:24px}
 .ln h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.ln h3 .dt{white-space:nowrap}.ln h3 .dt small{font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;opacity:.85}
 #report>header{border-bottom:0}
+.band{padding-block:clamp(14px,2vw,26px)}
+#report>header.band{padding-block:clamp(14px,2vw,24px) clamp(10px,1.4vw,16px)}
+#top h1{font-size:clamp(26px,4.2vw,40px)}
+#top .meta{font-size:14px}
+#top .split{margin-top:14px}
+.team .big{font-size:clamp(36px,6vw,64px)}
+.team .lbl.dt{margin-top:4px}
+#top .figs{margin-top:12px}.fig{padding:9px 12px}.fig .big{font-size:24px}
+#top .upd{margin-top:10px;font-size:14px}
+.hero .emb{width:clamp(104px,17vw,168px)}
+.hero .in{padding:clamp(10px,1.8vw,16px) max(4vw,16px)}
+.band h2{margin-bottom:10px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
