@@ -8,7 +8,7 @@
  "date": "Tue, Dec 15, 2026",
  "time": "7:00 PM ET",
  "venue": "TD Garden",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, FLA",
    "value": "$10.40M",
-   "sub": "Gadjovich, M. Tkachuk"
+   "sub": "Gudas, Gadjovich, M. Tkachuk"
   },
   {
    "label": "Not dressed, BOS",
    "value": "$30.50M",
-   "sub": "E. Lindholm, Pastrnak, Zadorov, H. Lindholm"
+   "sub": "Ivan, Harris, E. Lindholm, Pastrnak"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 8.0,
   "avg_skater": 4.92,
   "top_paid": "Barkov $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 10:06 AM ET (via Last Game (2026-12-14))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,11 @@
   ],
   "injuries": [
    {
+    "n": "Gudas",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Gadjovich",
     "status": "IR",
     "cap": 0.905
@@ -393,8 +398,8 @@
   "goalies": 9.06,
   "avg_skater": 3.14,
   "top_paid": "McAvoy $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 10:42 AM ET (via Jack Studley)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -629,6 +634,16 @@
   ],
   "injuries": [
    {
+    "n": "Ivan",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Harris",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "E. Lindholm",
     "status": "IR",
     "cap": 7.75
@@ -781,9 +796,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:30 PM ET",
- "lineup_checked": "2026-12-15T18:30-05:00",
+ "generated": "Updated Tue Dec 15, 7:09 PM ET",
+ "lineup_checked": "2026-12-15T19:09-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -795,8 +811,5 @@
   "BOS: Swayman confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-15T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

@@ -4,11 +4,11 @@
  "nhl_id": 2026020540,
  "away_nick": "Lightning",
  "home_nick": "Penguins",
- "headline": "Lightning dress $2.01M more than the Penguins tonight",
+ "headline": "Lightning dress $7.47M more than the Penguins tonight",
  "date": "Tue, Dec 15, 2026",
  "time": "7:00 PM ET",
  "venue": "PPG Paints Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, TBL",
-   "value": "$26.47M",
-   "sub": "Hagel, Lilleberg, Holmberg, Geekie"
+   "value": "$19.29M",
+   "sub": "Abruzzese, Pelletier, Hagel, Lilleberg"
   },
   {
    "label": "Not dressed, PIT",
    "value": "$15.88M",
-   "sub": "Graves, Chinakhov, Soderblom, van Riemsdyk"
+   "sub": "Brazeau, Calvert, Solovyov, Graves"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 77.44,
-  "fwd": 40.8,
+  "dressed_total": 82.9,
+  "fwd": 46.26,
   "def": 26.3,
   "goalies": 10.34,
-  "avg_skater": 3.73,
+  "avg_skater": 4.03,
   "top_paid": "Point $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 10:05 AM ET (via Last Game (2026-12-13))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -86,6 +86,39 @@
     "label": "L2",
     "players": [
      {
+      "n": "Cirelli",
+      "full": "Anthony Cirelli",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "acirelli"
+     },
+     {
+      "n": "O'Reilly",
+      "full": "Sam O'Reilly",
+      "cap": 0.936,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "soreilly"
+     },
+     {
+      "n": "Gourde",
+      "full": "Yanni Gourde",
+      "cap": 2.333,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ygourde"
+     }
+    ],
+    "total": 9.52
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
       "n": "Mikheyev",
       "full": "Ilya Mikheyev",
       "cap": 3.85,
@@ -116,7 +149,7 @@
     "total": 12.78
    },
    {
-    "label": "L3",
+    "label": "L4",
     "players": [
      {
       "n": "Viel",
@@ -126,39 +159,6 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jviel"
-     },
-     {
-      "n": "Gourde",
-      "full": "Yanni Gourde",
-      "cap": 2.333,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ygourde"
-     },
-     {
-      "n": "Pelletier",
-      "full": "Jakob Pelletier",
-      "cap": 0.875,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jpelletier"
-     }
-    ],
-    "total": 5.71
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
-      "n": "Harkins",
-      "full": "Jansen Harkins",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jharkins"
      },
      {
       "n": "Mercuri",
@@ -179,7 +179,7 @@
       "key": "ssabourin"
      }
     ],
-    "total": 2.61
+    "total": 4.26
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "avasilevskiy",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Hildeby",
@@ -281,6 +281,16 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Abruzzese",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Pelletier",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Hagel",
     "status": "IR",
@@ -305,21 +315,11 @@
     "n": "Kucherov",
     "status": "Day-to-day",
     "cap": 9.5
-   },
-   {
-    "n": "Cirelli",
-    "status": "Day-to-day",
-    "cap": 6.25
-   },
-   {
-    "n": "O'Reilly",
-    "status": "Day-to-day",
-    "cap": 0.936
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Vasilevskiy",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jguentzel": [
     "Guentzel",
@@ -332,6 +332,18 @@
    "ggoncalves": [
     "Goncalves",
     1.2
+   ],
+   "acirelli": [
+    "Cirelli",
+    6.25
+   ],
+   "soreilly": [
+    "O'Reilly",
+    0.936
+   ],
+   "ygourde": [
+    "Gourde",
+    2.333
    ],
    "imikheyev": [
     "Mikheyev",
@@ -348,18 +360,6 @@
    "jviel": [
     "Viel",
     2.5
-   ],
-   "ygourde": [
-    "Gourde",
-    2.333
-   ],
-   "jpelletier": [
-    "Pelletier",
-    0.875
-   ],
-   "jharkins": [
-    "Harkins",
-    0.85
    ],
    "lmercuri": [
     "Mercuri",
@@ -418,8 +418,8 @@
   "goalies": 3.74,
   "avg_skater": 3.98,
   "top_paid": "Karlsson $11.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 12:15 PM ET (via @PensInsideScoop)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -654,6 +654,21 @@
   ],
   "injuries": [
    {
+    "n": "Brazeau",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Calvert",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Solovyov",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Graves",
     "status": "IR",
     "cap": 4.5
@@ -777,15 +792,15 @@
    "label": "Goalie vs goalie",
    "away": 9.5,
    "home": 2.8,
-   "take": "Vasilevskiy ($9.50M, projected starter) vs Silovs ($2.80M, confirmed starter): Vasilevskiy costs $6.70M more in the crease."
+   "take": "Vasilevskiy ($9.50M, confirmed starter) vs Silovs ($2.80M, confirmed starter): Vasilevskiy costs $6.70M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Karlsson (PIT) at $11.50M.",
   "Bargain in a top spot: D'Astous (TBL) plays D1 for $0.88M.",
-  "Contracts ending this season: Goncalves (TBL, $1.20M, RFA), Girgensons (TBL, $0.93M, UFA), Harkins (TBL, $0.85M, UFA), Mercuri (TBL, $0.91M, RFA), Sabourin (TBL, $0.85M, UFA).",
-  "TBL has $26.47M of cap hit not dressed (Hagel, Lilleberg, Holmberg, Geekie, Kucherov).",
-  "PIT has $15.88M of cap hit not dressed (Graves, Chinakhov, Soderblom, van Riemsdyk)."
+  "Contracts ending this season: Goncalves (TBL, $1.20M, RFA), O'Reilly (TBL, $0.94M, RFA), Girgensons (TBL, $0.93M, UFA), Mercuri (TBL, $0.91M, RFA), Sabourin (TBL, $0.85M, UFA).",
+  "TBL has $19.29M of cap hit not dressed (Abruzzese, Pelletier, Hagel, Lilleberg, Holmberg).",
+  "PIT has $15.88M of cap hit not dressed (Brazeau, Calvert, Solovyov, Graves, Chinakhov)."
  ],
  "sources": [
   {
@@ -806,9 +821,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:30 PM ET",
- "lineup_checked": "2026-12-15T18:30-05:00",
+ "generated": "Updated Tue Dec 15, 7:09 PM ET",
+ "lineup_checked": "2026-12-15T19:09-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -816,11 +832,10 @@
   "t90"
  ],
  "lineup_changes": [
-  "PIT: Silovs now in net (was Murashov)"
+  "PIT: Silovs now in net (was Murashov)",
+  "TBL: Cirelli ($6.25M), O'Reilly ($0.94M) in; Pelletier ($0.88M), Harkins ($0.85M) out",
+  "TBL: Vasilevskiy confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-15T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

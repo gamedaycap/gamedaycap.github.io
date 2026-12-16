@@ -8,7 +8,7 @@
  "date": "Tue, Dec 15, 2026",
  "time": "7:00 PM ET",
  "venue": "Prudential Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, NYR",
    "value": "$31.79M",
-   "sub": "Shesterkin, Veleno, Tolvanen, Perreault"
+   "sub": "Blidh, Gawdin, Sykora, Del Gaizo"
   },
   {
    "label": "Not dressed, NJD",
    "value": "$12.00M",
-   "sub": "Kovacevic, Pesce, Glass"
+   "sub": "Hameenaho, Noesen, Edwards, Kovacevic"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 4.88,
   "avg_skater": 3.99,
   "top_paid": "Fox $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 12:15 PM ET (via Peter Baugh)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,26 @@
   ],
   "injuries": [
    {
+    "n": "Blidh",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Gawdin",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Sykora",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Del Gaizo",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Shesterkin",
     "status": "IR",
     "cap": 11.568
@@ -418,8 +438,8 @@
   "goalies": 9.9,
   "avg_skater": 4.46,
   "top_paid": "L. Hughes $9.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 12:13 PM ET (via Amanda Stein)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -636,7 +656,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "chellebuyck",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Allen",
@@ -653,6 +673,21 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Hameenaho",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Noesen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Edwards",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Kovacevic",
     "status": "IR",
@@ -671,7 +706,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Hellebuyck",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -772,15 +807,15 @@
    "label": "Goalie vs goalie",
    "away": 4.0,
    "home": 8.098,
-   "take": "Korpisalo ($4.00M, confirmed starter) vs Hellebuyck ($8.10M, likely starter): Hellebuyck costs $4.10M more in the crease."
+   "take": "Korpisalo ($4.00M, confirmed starter) vs Hellebuyck ($8.10M, confirmed starter): Hellebuyck costs $4.10M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Fox (NYR) at $9.50M.",
   "Bargain in a top spot: Kartye (NYR) plays L2 for $1.25M.",
   "Contracts ending this season: Tarasenko (NYR, $2.69M, UFA), Kartye (NYR, $1.25M, RFA), Cuylle (NYR, $3.90M, RFA), Chmelar (NYR, $0.94M, RFA), Raddysh (NYR, $1.50M, UFA).",
-  "NYR has $31.79M of cap hit not dressed (Shesterkin, Veleno, Tolvanen, Perreault, Smits).",
-  "NJD has $12.00M of cap hit not dressed (Kovacevic, Pesce, Glass)."
+  "NYR has $31.79M of cap hit not dressed (Blidh, Gawdin, Sykora, Del Gaizo, Shesterkin).",
+  "NJD has $12.00M of cap hit not dressed (Hameenaho, Noesen, Edwards, Kovacevic, Pesce)."
  ],
  "sources": [
   {
@@ -801,9 +836,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 6:30 PM ET",
- "lineup_checked": "2026-12-15T18:30-05:00",
+ "generated": "Updated Tue Dec 15, 7:09 PM ET",
+ "lineup_checked": "2026-12-15T19:09-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -811,11 +847,9 @@
   "t90"
  ],
  "lineup_changes": [
-  "NYR: Korpisalo now in net (was Garand)"
+  "NYR: Korpisalo now in net (was Garand)",
+  "NJD: Hellebuyck confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-15T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
