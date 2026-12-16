@@ -8,7 +8,7 @@
  "date": "Tue, Dec 15, 2026",
  "time": "9:00 PM ET",
  "venue": "Delta Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, NYI",
    "value": "$20.65M",
-   "sub": "Romanov, Palmieri, Pulock, Duclair"
+   "sub": "Engvall, Kessel, Romanov, Palmieri"
   },
   {
    "label": "Not dressed, UTA",
    "value": "$10.25M",
-   "sub": "Carcone, Sergachev"
+   "sub": "O'Brien, DeSimone, Lamoureux, Carcone"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 11.0,
   "avg_skater": 3.58,
   "top_paid": "Barzal $9.15M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 13, 7:13 PM ET (via Stefen Rosner)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,16 @@
   ],
   "injuries": [
    {
+    "n": "Engvall",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Kessel",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Romanov",
     "status": "IR",
     "cap": 6.25
@@ -403,8 +413,8 @@
   "goalies": 6.75,
   "avg_skater": 4.4,
   "top_paid": "Cooley $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 10:11 AM ET (via Last Game (2026-12-14))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -621,7 +631,7 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "scossa",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Vejmelka",
@@ -639,6 +649,21 @@
   ],
   "injuries": [
    {
+    "n": "O'Brien",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "DeSimone",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Lamoureux",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Carcone",
     "status": "Out",
     "cap": 1.75
@@ -651,7 +676,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
   "_starter": "Cossa",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ckeller": [
     "Keller",
@@ -752,15 +777,15 @@
    "label": "Goalie vs goalie",
    "away": 8.25,
    "home": 2.0,
-   "take": "Sorokin ($8.25M, confirmed starter) vs Cossa ($2.00M, projected starter): Sorokin costs $6.25M more in the crease."
+   "take": "Sorokin ($8.25M, confirmed starter) vs Cossa ($2.00M, confirmed starter): Sorokin costs $6.25M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Cooley (UTA) at $10.00M.",
   "Bargain in a top spot: Simashev (UTA) plays D1 for $0.97M.",
   "Contracts ending this season: Holmstrom (NYI, $3.62M, RFA), Heineman (NYI, $1.10M, RFA), Palat (NYI, $6.00M, UFA), Maccelli (NYI, $2.25M, RFA), Cizikas (NYI, $2.50M, UFA).",
-  "NYI has $20.65M of cap hit not dressed (Romanov, Palmieri, Pulock, Duclair).",
-  "UTA has $10.25M of cap hit not dressed (Carcone, Sergachev)."
+  "NYI has $20.65M of cap hit not dressed (Engvall, Kessel, Romanov, Palmieri, Pulock).",
+  "UTA has $10.25M of cap hit not dressed (O'Brien, DeSimone, Lamoureux, Carcone, Sergachev)."
  ],
  "sources": [
   {
@@ -781,9 +806,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 7:20 PM ET",
- "lineup_checked": "2026-12-15T19:20-05:00",
+ "generated": "Updated Tue Dec 15, 9:15 PM ET",
+ "lineup_checked": "2026-12-15T21:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -792,11 +818,9 @@
  ],
  "lineup_changes": [
   "NYI: Sorokin confirmed as starter",
-  "UTA: Cossa now in net (was Vejmelka)"
+  "UTA: Cossa now in net (was Vejmelka)",
+  "UTA: Cossa confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-15T20:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
- }
+ "next_check": null
 }
