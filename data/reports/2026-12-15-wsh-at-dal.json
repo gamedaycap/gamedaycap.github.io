@@ -8,7 +8,7 @@
  "date": "Tue, Dec 15, 2026",
  "time": "9:30 PM ET",
  "venue": "American Airlines Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, WSH",
    "value": "$17.12M",
-   "sub": "Chychrun, Kyrou"
+   "sub": "Miroshnichenko, Chesley, St. Ivany, Stevenson"
   },
   {
    "label": "Not dressed, DAL",
    "value": "$10.42M",
-   "sub": "Duchene, Bichsel, Faksa, Myers"
+   "sub": "Blackwell, Duchene, Bichsel, Faksa"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 8.85,
   "avg_skater": 4.23,
   "top_paid": "Tuch $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 2:02 PM ET (via John Walton)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,26 @@
   ],
   "injuries": [
    {
+    "n": "Miroshnichenko",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Chesley",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "St. Ivany",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Stevenson",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Chychrun",
     "status": "IR",
     "cap": 9.0
@@ -393,8 +413,8 @@
   "goalies": 9.3,
   "avg_skater": 4.77,
   "top_paid": "Rantanen $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 12:17 PM ET (via Robert Tiffin)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -629,6 +649,11 @@
   ],
   "injuries": [
    {
+    "n": "Blackwell",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Duchene",
     "status": "IR",
     "cap": 4.5
@@ -781,9 +806,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 9:00 PM ET",
- "lineup_checked": "2026-12-15T21:00-05:00",
+ "generated": "Updated Tue Dec 15, 10:00 PM ET",
+ "lineup_checked": "2026-12-15T22:00-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -795,8 +821,5 @@
   "WSH: Thompson confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-15T21:30:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
