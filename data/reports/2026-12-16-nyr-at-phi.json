@@ -4,7 +4,7 @@
  "nhl_id": 2026020547,
  "away_nick": "Rangers",
  "home_nick": "Flyers",
- "headline": "Philadelphia dresses $4.64M more cap hit than the Rangers tonight.",
+ "headline": "Philadelphia dresses $4.64M more cap hit than New York tonight.",
  "date": "Wed, Dec 16, 2026",
  "time": "7:30 PM ET",
  "venue": "Xfinity Mobile Arena",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$4.00M vs $3.67M",
-   "sub": "Korpisalo vs Woll"
+   "value": "$0.88M vs $3.67M",
+   "sub": "Garand vs Woll"
   },
   {
    "label": "Not dressed, NYR",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Korpisalo",
-      "full": "Joonas Korpisalo",
-      "cap": 4.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jkorpisalo",
-      "note": "projected starter"
-     },
-     {
       "n": "Garand",
       "full": "Dylan Garand",
       "cap": 0.875,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "dgarand",
+      "note": "projected starter"
+     },
+     {
+      "n": "Korpisalo",
+      "full": "Joonas Korpisalo",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jkorpisalo",
       "note": "backup"
      }
     ],
@@ -318,7 +318,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
-  "_starter": "Korpisalo",
+  "_starter": "Garand",
   "_starter_status": null,
   "_dressed": {
    "vtarasenko": [
@@ -393,13 +393,13 @@
     "Morrow",
     0.85
    ],
-   "jkorpisalo": [
-    "Korpisalo",
-    4.0
-   ],
    "dgarand": [
     "Garand",
     0.875
+   ],
+   "jkorpisalo": [
+    "Korpisalo",
+    4.0
    ]
   }
  },
@@ -407,8 +407,8 @@
   "name": "Philadelphia Flyers",
   "abbr": "PHI",
   "color": "#c36133",
-  "cap_total": 92.16,
-  "cap_space": 19.47,
+  "cap_total": 92.17,
+  "cap_space": 19.62,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -760,26 +760,26 @@
    "label": "Top line vs top line",
    "away": 18.64,
    "home": 13.7,
-   "take": "New York's top line carries an $18.64M cap hit, dressing $4.94M more than Philadelphia's $13.70M unit."
+   "take": "New York's top line carries an $18.64M cap hit, topping Philadelphia's $13.70M unit by $4.94M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 16.5,
    "home": 11.35,
-   "take": "The Rangers' top defensive pair costs $16.50M, outpacing the Flyers' $11.35M duo by $5.15M."
+   "take": "On defense, the Rangers' top pair boasts a $16.50M cap hit versus $11.35M for the Flyers."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 4.0,
+   "away": 0.875,
    "home": 3.667,
-   "take": "In net, New York dresses a $4.88M goalie tandem, edging Philadelphia's $4.50M pair by $0.38M."
+   "take": "In net, New York dresses $4.88M in total goaltending cap hit compared to Philadelphia's $4.50M."
   }
  ],
  "notes": [
-  "Philadelphia has $11.77M invested in its fourth line, anchored by Couturier's $7.75M cap hit.",
-  "Flyers top-line winger Michkov provides elite value at a cap hit of just $0.95M on an expiring RFA deal.",
-  "Dorofeyev ($11.00M) and Bjorkstrand ($4.50M) are among the heavy money sitting out on injured reserve for New York.",
-  "Fox carries the highest cap hit in either dressed lineup at $9.50M on New York's blue line."
+  "New York has massive money sitting out on injured reserve, led by Shesterkin at $11.57M and Dorofeyev at $11.00M.",
+  "Flyers forward Michkov delivers bargain value on the first line with a cap hit of just $0.95M.",
+  "Philadelphia dresses an expensive fourth line totaling an $11.77M cap hit, anchored by Couturier at $7.75M.",
+  "Flyers defenseman Ristolainen enters the contest on an expiring contract carrying a $5.10M cap hit."
  ],
  "sources": [
   {
@@ -800,13 +800,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 15, 7:30 PM ET",
- "lineup_checked": "2026-12-15T19:30-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Wed Dec 16, 7:30 AM ET",
+ "lineup_checked": "2026-12-16T07:30-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "NYR: Garand now in net (was Korpisalo)"
+ ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-16T07:30:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-16T13:30:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
