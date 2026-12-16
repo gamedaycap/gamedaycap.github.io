@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$8.25M vs $2.50M",
-   "sub": "Sorokin vs Wedgewood"
+   "value": "$2.75M vs $2.50M",
+   "sub": "Varlamov vs Wedgewood"
   },
   {
    "label": "Not dressed, NYI",
@@ -36,7 +36,7 @@
   "abbr": "NYI",
   "color": "#00529B",
   "cap_total": 102.93,
-  "cap_space": 1.75,
+  "cap_space": 1.77,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Sorokin",
-      "full": "Ilya Sorokin",
-      "cap": 8.25,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "isorokin",
-      "note": "projected starter"
-     },
-     {
       "n": "Varlamov",
       "full": "Semyon Varlamov",
       "cap": 2.75,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "svarlamov",
+      "note": "projected starter"
+     },
+     {
+      "n": "Sorokin",
+      "full": "Ilya Sorokin",
+      "cap": 8.25,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "isorokin",
       "note": "backup"
      }
     ],
@@ -303,7 +303,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
-  "_starter": "Sorokin",
+  "_starter": "Varlamov",
   "_starter_status": null,
   "_dressed": {
    "sholmstrom": [
@@ -378,13 +378,13 @@
     "Mayfield",
     3.5
    ],
-   "isorokin": [
-    "Sorokin",
-    8.25
-   ],
    "svarlamov": [
     "Varlamov",
     2.75
+   ],
+   "isorokin": [
+    "Sorokin",
+    8.25
    ]
   }
  },
@@ -755,9 +755,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 8.25,
+   "away": 2.75,
    "home": 2.5,
-   "take": "Sorokin ($8.25M, projected starter) vs Wedgewood ($2.50M, projected starter): Sorokin costs $5.75M more in the crease."
+   "take": "Varlamov ($2.75M, projected starter) vs Wedgewood ($2.50M, projected starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -786,13 +786,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 9:00 PM ET",
- "lineup_checked": "2026-12-15T21:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Wed Dec 16, 9:00 AM ET",
+ "lineup_checked": "2026-12-16T09:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "NYI: Varlamov now in net (was Sorokin)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-16T09:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-16T15:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

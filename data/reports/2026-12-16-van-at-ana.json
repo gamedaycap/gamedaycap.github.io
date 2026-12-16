@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$4.50M vs $2.20M",
-   "sub": "Lankinen vs Husso"
+   "value": "$1.10M vs $2.20M",
+   "sub": "Merilainen vs Husso"
   },
   {
    "label": "Not dressed, VAN",
@@ -36,7 +36,7 @@
   "abbr": "VAN",
   "color": "#07346F",
   "cap_total": 89.61,
-  "cap_space": 23.66,
+  "cap_space": 23.86,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Lankinen",
-      "full": "Kevin Lankinen",
-      "cap": 4.5,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "klankinen",
-      "note": "projected starter"
-     },
-     {
       "n": "Merilainen",
       "full": "Leevi Merilainen",
       "cap": 1.1,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "lmerilainen",
+      "note": "projected starter"
+     },
+     {
+      "n": "Lankinen",
+      "full": "Kevin Lankinen",
+      "cap": 4.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "klankinen",
       "note": "backup"
      }
     ],
@@ -303,7 +303,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
-  "_starter": "Lankinen",
+  "_starter": "Merilainen",
   "_starter_status": null,
   "_dressed": {
    "pcotter": [
@@ -378,13 +378,13 @@
     "Schenn",
     2.25
    ],
-   "klankinen": [
-    "Lankinen",
-    4.5
-   ],
    "lmerilainen": [
     "Merilainen",
     1.1
+   ],
+   "klankinen": [
+    "Lankinen",
+    4.5
    ]
   }
  },
@@ -393,7 +393,7 @@
   "abbr": "ANA",
   "color": "#000000",
   "cap_total": 103.01,
-  "cap_space": 1.63,
+  "cap_space": 1.65,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -750,9 +750,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 4.5,
+   "away": 1.1,
    "home": 2.2,
-   "take": "Lankinen ($4.50M, projected starter) vs Husso ($2.20M, projected starter): Lankinen costs $2.30M more in the crease."
+   "take": "Merilainen ($1.10M, projected starter) vs Husso ($2.20M, projected starter): Husso costs $1.10M more in the crease."
   }
  ],
  "notes": [
@@ -781,13 +781,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 9:00 PM ET",
- "lineup_checked": "2026-12-15T21:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Wed Dec 16, 9:00 AM ET",
+ "lineup_checked": "2026-12-16T09:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "VAN: Merilainen now in net (was Lankinen)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-16T09:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-16T15:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
