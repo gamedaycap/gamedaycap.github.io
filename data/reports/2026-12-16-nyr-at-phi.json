@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "dgarand",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Korpisalo",
@@ -319,7 +319,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
   "_starter": "Garand",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "vtarasenko": [
     "Tarasenko",
@@ -773,7 +773,7 @@
    "label": "Goalie vs goalie",
    "away": 0.875,
    "home": 3.667,
-   "take": "Garand ($0.88M, likely starter) vs Woll ($3.67M, confirmed starter): Woll costs $2.79M more in the crease."
+   "take": "Garand ($0.88M, confirmed starter) vs Woll ($3.67M, confirmed starter): Woll costs $2.79M more in the crease."
   }
  ],
  "notes": [
@@ -802,21 +802,23 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 16, 4:30 PM ET",
- "lineup_checked": "2026-12-16T16:30-05:00",
+ "generated": "Updated Wed Dec 16, 6:00 PM ET",
+ "lineup_checked": "2026-12-16T18:00-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "NYR: Garand now in net (was Korpisalo)",
   "PHI: Martone ($0.98M), Seeler ($2.70M), Kolosov ($0.85M) in; Acciari ($2.80M), Bonk ($0.91M), Portillo ($0.83M) out",
-  "PHI: Woll confirmed as starter"
+  "PHI: Woll confirmed as starter",
+  "NYR: Garand confirmed as starter"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-16T18:00:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-16T19:10:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
