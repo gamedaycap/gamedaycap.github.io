@@ -4,14 +4,14 @@
  "nhl_id": 2026020538,
  "away_nick": "Kings",
  "home_nick": "Red Wings",
- "headline": "Kings dress $21.58M more than the Red Wings tonight",
+ "headline": "Kings dress $21.68M more than the Red Wings tonight",
  "date": "Tue, Dec 15, 2026",
  "time": "7:30 PM ET",
  "venue": "Little Caesars Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
-   "label": "Top-line gap",
+   "label": "Top lines gap comparison",
    "value": "$15.98M",
    "sub": "LAK $25.73M vs DET $9.75M"
   },
@@ -23,7 +23,7 @@
   {
    "label": "Not dressed, LAK",
    "value": "$0.00M",
-   "sub": "Nobody listed"
+   "sub": "Helenius, Turcotte, Ceci"
   },
   {
    "label": "Not dressed, DET",
@@ -46,8 +46,8 @@
   "goalies": 7.5,
   "avg_skater": 4.88,
   "top_paid": "Panarin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 1:47 PM ET (via Zach Dooley)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "dkuemper",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Forsberg",
@@ -280,10 +280,26 @@
     "total": 7.5
    }
   ],
-  "injuries": [],
+  "injuries": [
+   {
+    "n": "Helenius",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Turcotte",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Ceci",
+    "status": "Scratched or injured",
+    "cap": null
+   }
+  ],
   "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
   "_starter": "Kuemper",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "apanarin": [
     "Panarin",
@@ -376,14 +392,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.79,
+  "dressed_total": 73.69,
   "fwd": 42.32,
-  "def": 30.5,
+  "def": 30.4,
   "goalies": 0.97,
-  "avg_skater": 4.05,
+  "avg_skater": 4.04,
   "top_paid": "Edvinsson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 12:13 PM ET (via Ansar Khan)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -578,16 +594,16 @@
       "key": "bchiarot"
      },
      {
-      "n": "Johansson",
-      "full": "Anton Johansson",
-      "cap": 0.97,
+      "n": "Wallinder",
+      "full": "William Wallinder",
+      "cap": 0.875,
       "yrs": "2 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "ajohansson"
+      "key": "wwallinder"
      }
     ],
-    "total": 4.82
+    "total": 4.72
    },
    {
     "label": "G",
@@ -692,7 +708,7 @@
    ],
    "ajohansson": [
     "Johansson",
-    0.97
+    1.125
    ],
    "mseider": [
     "Seider",
@@ -709,6 +725,10 @@
    "bchiarot": [
     "Chiarot",
     3.85
+   ],
+   "wwallinder": [
+    "Wallinder",
+    0.875
    ],
    "mpostava": [
     "Postava",
@@ -737,14 +757,13 @@
    "label": "Goalie vs goalie",
    "away": 5.25,
    "home": 0.975,
-   "take": "Kuemper ($5.25M, likely starter) vs Postava ($0.97M, confirmed starter): Kuemper costs $4.28M more in the crease."
+   "take": "Kuemper ($5.25M, confirmed starter) vs Postava ($0.97M, confirmed starter): Kuemper costs $4.28M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Panarin (LAK) at $11.00M.",
   "Bargain in a top spot: Finnie (DET) plays L1 for $0.92M.",
   "Contracts ending this season: Zuccarello (LAK, $1.00M, UFA), Armia (LAK, $2.50M, UFA), Lee (LAK, $0.85M, RFA), Perry (LAK, $1.00M, UFA), Doughty (LAK, $11.00M, UFA).",
-  "LAK has $6.25M of cap hit not dressed (Byfield).",
   "DET has $15.65M of cap hit not dressed (Montembeault, Appleton, Rasmussen, Gibson)."
  ],
  "sources": [
@@ -766,9 +785,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 5:54 PM ET",
- "lineup_checked": "2026-12-15T17:54-05:00",
+ "generated": "Updated Tue Dec 15, 7:45 PM ET",
+ "lineup_checked": "2026-12-15T19:45-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -778,11 +798,10 @@
  "lineup_changes": [
   "LAK: Byfield ($6.25M) in; Helenius ($0.88M) out",
   "LAK: Kuemper now in net (was Forsberg)",
-  "DET: Postava now in net (was Tarasov)"
+  "DET: Postava now in net (was Tarasov)",
+  "LAK: Kuemper confirmed as starter",
+  "DET: Wallinder ($0.88M) in"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-15T19:10:00-05:00",
-  "label": "about 20 minutes before puck drop"
- }
+ "next_check": null
 }
