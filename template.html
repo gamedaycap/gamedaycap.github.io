@@ -184,8 +184,6 @@ html,body{overflow-x:clip}
 </header>
 <main>
 <section class="band" id="msband"><div class="wrap"><h2>Matchup stats</h2><div class="ms" id="ms"></div></div></section>
-<section class="band"><div class="wrap"><h2>Where the money is dressed</h2><div class="cmp" id="cmp"></div></div></section>
-<section class="band" id="chgband" hidden><div class="wrap"><div class="chg" id="chg" style="margin-top:0"></div></div></section>
 <section class="band"><div class="wrap"><h2>Lineups with cap hits</h2><div class="note" id="lnote" style="margin:0 0 14px"></div><div class="lines" id="lines"></div></div></section>
 <section class="band" style="background:var(--ice)"><div class="wrap"><h2>Notable matchups</h2><div class="mu" id="mu"></div></div></section>
 <section class="band" id="newsband"><div class="wrap"><h2>Latest news</h2><p class="nsub">Previews, columns and storylines</p><div class="news2" id="news"></div><p class="nsub" style="margin-top:12px">Headlines via Google News</p></div></section>
@@ -314,12 +312,11 @@ document.getElementById('top').innerHTML=`
 ${upd(D)}`;
 const rows=[['Forwards','fwd'],['Defense','def'],['Goalies','goalies'],['Total dressed','dressed_total'],['Avg per skater','avg_skater']];
 const mx=Math.max(...rows.flatMap(([,k])=>[Number(A[k])||0,Number(H[k])||0]),1);
-document.getElementById('cmp').innerHTML=rows.map(([l,k])=>`<div class="row">
+(document.getElementById('cmp')||{}).innerHTML=rows.map(([l,k])=>`<div class="row">
 <div class="l"><div style="width:100%;display:flex;align-items:center;gap:8px;justify-content:flex-end"><span class="v">${m(A[k])}</span><b style="width:${(Number(A[k])||0)/mx*80}%;background:${e(ac)}"></b></div></div>
 <span>${l}</span>
 <div style="display:flex;align-items:center;gap:8px"><b style="width:${(Number(H[k])||0)/mx*80}%;background:${e(hc)}"></b><span class="v">${m(H[k])}</span></div></div>`).join('')+
 `<div class="row"><div class="l v">${e(A.top_paid)}</div><span>Highest paid</span><div class="v">${e(H.top_paid)}</div></div>`;
-{const c=(D.lineup_changes||[]),cb=document.getElementById('chgband');cb.hidden=!c.length;document.getElementById('chg').innerHTML=c.length?`<p class="chg-h"><span class="dot"></span>Lineup changes since the first report</p><ul>${c.map(x=>`<li>${e(x)}</li>`).join('')}</ul>`:''}
 {const n=document.getElementById('lnote');n.textContent=D.status_note||'';n.hidden=!D.status_note}
 {const LS=(DATA.stats||{}).lines||{};
 const nkA=s=>String(s).replace(/^[A-Z]\.\s*/,'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().split('-');
