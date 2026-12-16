@@ -8,7 +8,7 @@
  "date": "Tue, Dec 15, 2026",
  "time": "8:00 PM ET",
  "venue": "Enterprise Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, WPG",
-   "value": "$10.32M",
-   "sub": "Bjugstad, DeMelo, Iafallo"
+   "value": "$6.65M",
+   "sub": "Rosen, Bauer, Thrun, Bjugstad"
   },
   {
    "label": "Not dressed, STL",
    "value": "$8.97M",
-   "sub": "Dube, Thomas"
+   "sub": "Rosen, Tucker, Dube, Thomas"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 4.85,
   "avg_skater": 4.43,
   "top_paid": "Connor $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 1:40 PM ET (via Mike McIntyre)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Daws",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Rosen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Bauer",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Thrun",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Bjugstad",
     "status": "IR",
     "cap": 1.75
@@ -290,16 +305,11 @@
     "n": "DeMelo",
     "status": "IR",
     "cap": 4.9
-   },
-   {
-    "n": "Iafallo",
-    "status": "Day-to-day",
-    "cap": 3.667
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Skinner",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -398,8 +408,8 @@
   "goalies": 9.4,
   "avg_skater": 4.1,
   "top_paid": "Buchnevich $8.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 12:25 PM ET (via Matthew DeFranks)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -634,6 +644,16 @@
   ],
   "injuries": [
    {
+    "n": "Rosen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Tucker",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Dube",
     "status": "IR",
     "cap": 0.85
@@ -747,15 +767,15 @@
    "label": "Goalie vs goalie",
    "away": 3.75,
    "home": 3.4,
-   "take": "Skinner ($3.75M, likely starter) vs Hofer ($3.40M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Skinner ($3.75M, confirmed starter) vs Hofer ($3.40M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Connor (WPG) at $12.00M.",
   "Bargain in a top spot: Salomonsson (WPG) plays D1 for $0.86M.",
   "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Yager (WPG, $0.94M, RFA), Namestnikov (WPG, $3.00M, UFA), Fleury (WPG, $0.95M, UFA).",
-  "WPG has $10.32M of cap hit not dressed (Bjugstad, DeMelo, Iafallo).",
-  "STL has $8.97M of cap hit not dressed (Dube, Thomas)."
+  "WPG has $6.65M of cap hit not dressed (Rosen, Bauer, Thrun, Bjugstad, DeMelo).",
+  "STL has $8.97M of cap hit not dressed (Rosen, Tucker, Dube, Thomas)."
  ],
  "sources": [
   {
@@ -776,9 +796,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 7:30 PM ET",
- "lineup_checked": "2026-12-15T19:30-05:00",
+ "generated": "Updated Tue Dec 15, 8:15 PM ET",
+ "lineup_checked": "2026-12-15T20:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -789,11 +810,9 @@
   "WPG: Iafallo ($3.67M), Yager ($0.94M), Fleury ($0.95M) in; Rosen ($0.93M), Bauer ($0.88M), Thrun ($0.85M) out",
   "WPG: Skinner now in net (was Daws)",
   "STL: Stenberg ($0.94M) in; Thomas ($8.12M) out",
-  "STL: Hofer confirmed as starter"
+  "STL: Hofer confirmed as starter",
+  "WPG: Skinner confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-15T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

@@ -8,7 +8,7 @@
  "date": "Tue, Dec 15, 2026",
  "time": "8:00 PM ET",
  "venue": "Grand Casino Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, TOR",
    "value": "$17.00M",
-   "sub": "Merzlikins, Domi, Tanev, Rifai"
+   "sub": "MacEwen, Blankenburg, Mermis, Merzlikins"
   },
   {
    "label": "Not dressed, MIN",
    "value": "$20.50M",
-   "sub": "Kaprizov, Trenin"
+   "sub": "Kaliyev, Kiersted, Spacek, Kaprizov"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 10.75,
   "avg_skater": 4.5,
   "top_paid": "Matthews $13.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 1:48 PM ET (via David Alter)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "MacEwen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Blankenburg",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Mermis",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Merzlikins",
     "status": "IR",
     "cap": 5.4
@@ -408,8 +423,8 @@
   "goalies": 9.0,
   "avg_skater": 4.01,
   "top_paid": "Faber $8.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 14, 1:54 PM ET (via Michael Russo)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -644,6 +659,21 @@
   ],
   "injuries": [
    {
+    "n": "Kaliyev",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Kiersted",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Spacek",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Kaprizov",
     "status": "IR",
     "cap": 17.0
@@ -786,9 +816,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 15, 7:30 PM ET",
- "lineup_checked": "2026-12-15T19:30-05:00",
+ "generated": "Updated Tue Dec 15, 8:15 PM ET",
+ "lineup_checked": "2026-12-15T20:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -800,8 +831,5 @@
   "TOR: Stolarz confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-15T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
