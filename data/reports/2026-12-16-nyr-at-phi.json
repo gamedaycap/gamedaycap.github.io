@@ -4,7 +4,7 @@
  "nhl_id": 2026020547,
  "away_nick": "Rangers",
  "home_nick": "Flyers",
- "headline": "Philadelphia dresses $4.64M more cap hit than New York tonight.",
+ "headline": "Flyers dress $4.62M more than the Rangers tonight",
  "date": "Wed, Dec 16, 2026",
  "time": "7:30 PM ET",
  "venue": "Xfinity Mobile Arena",
@@ -47,7 +47,7 @@
   "avg_skater": 3.99,
   "top_paid": "Fox $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 12:15 PM ET (via Peter Baugh)",
+  "lineup_source": "Daily Faceoff, updated Dec 16, 11:23 AM ET (via Last Game (2026-12-15))",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "dgarand",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Korpisalo",
@@ -319,7 +319,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
   "_starter": "Garand",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "vtarasenko": [
     "Tarasenko",
@@ -412,14 +412,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.37,
-  "fwd": 51.61,
-  "def": 25.26,
-  "goalies": 4.5,
+  "dressed_total": 81.35,
+  "fwd": 49.78,
+  "def": 27.05,
+  "goalies": 4.52,
   "avg_skater": 4.27,
   "top_paid": "Zegras $9.12M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 10:08 AM ET (via Last Game (2026-12-14))",
+  "lineup_source": "Daily Faceoff, updated Dec 16, 10:40 AM ET (via Jackie Spiegel)",
   "lines": [
    {
     "label": "L1",
@@ -542,16 +542,17 @@
       "key": "scouturier"
      },
      {
-      "n": "Acciari",
-      "full": "Noel Acciari",
-      "cap": 2.8,
-      "yrs": "2 yrs, UFA",
+      "n": "Martone",
+      "full": "Porter Martone",
+      "cap": 0.978,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "nacciari"
+      "kind": "RFA",
+      "key": "pmartone",
+      "note": "game-time decision"
      }
     ],
-    "total": 11.77
+    "total": 9.94
    },
    {
     "label": "D1",
@@ -614,16 +615,16 @@
       "key": "cyork"
      },
      {
-      "n": "Bonk",
-      "full": "Oliver Bonk",
-      "cap": 0.909,
-      "yrs": null,
+      "n": "Seeler",
+      "full": "Nick Seeler",
+      "cap": 2.7,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "obonk"
+      "kind": "UFA",
+      "key": "nseeler"
      }
     ],
-    "total": 6.06
+    "total": 7.85
    },
    {
     "label": "G",
@@ -636,20 +637,20 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jwoll",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
-      "n": "Portillo",
-      "full": "Erik Portillo",
-      "cap": 0.833,
+      "n": "Kolosov",
+      "full": "Aleksei Kolosov",
+      "cap": 0.85,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "eportillo",
+      "key": "akolosov",
       "note": "backup"
      }
     ],
-    "total": 4.5
+    "total": 4.52
    }
   ],
   "injuries": [
@@ -671,7 +672,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Woll",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "tkonecny": [
     "Konecny",
@@ -717,9 +718,9 @@
     "Couturier",
     7.75
    ],
-   "nacciari": [
-    "Acciari",
-    2.8
+   "pmartone": [
+    "Martone",
+    0.978
    ],
    "tsanheim": [
     "Sanheim",
@@ -741,17 +742,17 @@
     "York",
     5.15
    ],
-   "obonk": [
-    "Bonk",
-    0.909
+   "nseeler": [
+    "Seeler",
+    2.7
    ],
    "jwoll": [
     "Woll",
     3.667
    ],
-   "eportillo": [
-    "Portillo",
-    0.833
+   "akolosov": [
+    "Kolosov",
+    0.85
    ]
   }
  },
@@ -760,26 +761,27 @@
    "label": "Top line vs top line",
    "away": 18.64,
    "home": 13.7,
-   "take": "New York's top line carries an $18.64M cap hit, topping Philadelphia's $13.70M unit by $4.94M."
+   "take": "Rangers' top line costs $4.94M more; Flyers need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 16.5,
    "home": 11.35,
-   "take": "On defense, the Rangers' top pair boasts a $16.50M cap hit versus $11.35M for the Flyers."
+   "take": "Rangers' top pair costs $5.15M more; Flyers need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.875,
    "home": 3.667,
-   "take": "In net, New York dresses $4.88M in total goaltending cap hit compared to Philadelphia's $4.50M."
+   "take": "Garand ($0.88M, likely starter) vs Woll ($3.67M, confirmed starter): Woll costs $2.79M more in the crease."
   }
  ],
  "notes": [
-  "New York has massive money sitting out on injured reserve, led by Shesterkin at $11.57M and Dorofeyev at $11.00M.",
-  "Flyers forward Michkov delivers bargain value on the first line with a cap hit of just $0.95M.",
-  "Philadelphia dresses an expensive fourth line totaling an $11.77M cap hit, anchored by Couturier at $7.75M.",
-  "Flyers defenseman Ristolainen enters the contest on an expiring contract carrying a $5.10M cap hit."
+  "Biggest cap hit in the game: Fox (NYR) at $9.50M.",
+  "Bargain in a top spot: Michkov (PHI) plays L1 for $0.95M.",
+  "Contracts ending this season: Tarasenko (NYR, $2.69M, UFA), Kartye (NYR, $1.25M, RFA), Cuylle (NYR, $3.90M, RFA), Chmelar (NYR, $0.94M, RFA), Raddysh (NYR, $1.50M, UFA).",
+  "NYR has $31.79M of cap hit not dressed (Shesterkin, Veleno, Tolvanen, Perreault, Smits).",
+  "PHI has $5.43M of cap hit not dressed (Grebenkin, Vladar, Martone)."
  ],
  "sources": [
   {
@@ -799,18 +801,21 @@
    "url": "https://www.nhl.com/gamecenter/2026020547"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Wed Dec 16, 7:30 AM ET",
- "lineup_checked": "2026-12-16T07:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Wed Dec 16, 1:30 PM ET",
+ "lineup_checked": "2026-12-16T13:30-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "NYR: Garand now in net (was Korpisalo)"
+  "NYR: Garand now in net (was Korpisalo)",
+  "PHI: Martone ($0.98M), Seeler ($2.70M), Kolosov ($0.85M) in; Acciari ($2.80M), Bonk ($0.91M), Portillo ($0.83M) out",
+  "PHI: Woll confirmed as starter"
  ],
- "_ai": true,
+ "_ai": false,
  "next_check": {
-  "at": "2026-12-16T13:30:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-16T16:30:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
