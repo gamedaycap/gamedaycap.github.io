@@ -4,7 +4,7 @@
  "nhl_id": 2026020554,
  "away_nick": "Kings",
  "home_nick": "Penguins",
- "headline": "The Kings dress $21.26M more in cap hit than the Penguins.",
+ "headline": "Kings dress $21.11M more than the Penguins tonight",
  "date": "Thu, Dec 17, 2026",
  "time": "7:00 PM ET",
  "venue": "PPG Paints Arena",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 95.37,
-  "fwd": 56.5,
+  "dressed_total": 95.22,
+  "fwd": 56.35,
   "def": 31.37,
   "goalies": 7.5,
-  "avg_skater": 4.88,
+  "avg_skater": 4.87,
   "top_paid": "Panarin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:21 AM ET (via Last Game (2026-12-15))",
+  "lineup_source": "Daily Faceoff, updated Dec 17, 1:38 PM ET (via Zach Dooley)",
   "lines": [
    {
     "label": "L1",
@@ -170,43 +170,19 @@
       "key": "slaughton"
      },
      {
-      "n": "Perry",
-      "full": "Corey Perry",
-      "cap": 1.0,
-      "yrs": "1 yr, UFA",
+      "n": "Turcotte",
+      "full": "Alex Turcotte",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "cperry"
+      "kind": "RFA",
+      "key": "aturcotte"
      }
     ],
-    "total": 5.35
+    "total": 5.2
    },
    {
     "label": "D1",
-    "players": [
-     {
-      "n": "Anderson",
-      "full": "Mikey Anderson",
-      "cap": 4.125,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "manderson"
-     },
-     {
-      "n": "Doughty",
-      "full": "Drew Doughty",
-      "cap": 11.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "ddoughty"
-     }
-    ],
-    "total": 15.12
-   },
-   {
-    "label": "D2",
     "players": [
      {
       "n": "Gustafsson",
@@ -230,7 +206,7 @@
     "total": 8.4
    },
    {
-    "label": "D3",
+    "label": "D2",
     "players": [
      {
       "n": "Edmundson",
@@ -242,6 +218,30 @@
       "key": "jedmundson"
      },
      {
+      "n": "Doughty",
+      "full": "Drew Doughty",
+      "cap": 11.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ddoughty"
+     }
+    ],
+    "total": 14.85
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Anderson",
+      "full": "Mikey Anderson",
+      "cap": 4.125,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "manderson"
+     },
+     {
       "n": "Dumoulin",
       "full": "Brian Dumoulin",
       "cap": 4.0,
@@ -251,7 +251,7 @@
       "key": "bdumoulin"
      }
     ],
-    "total": 7.85
+    "total": 8.12
    },
    {
     "label": "G",
@@ -329,17 +329,9 @@
     "Laughton",
     3.5
    ],
-   "cperry": [
-    "Perry",
-    1.0
-   ],
-   "manderson": [
-    "Anderson",
-    4.125
-   ],
-   "ddoughty": [
-    "Doughty",
-    11.0
+   "aturcotte": [
+    "Turcotte",
+    0.85
    ],
    "egustafsson": [
     "Gustafsson",
@@ -352,6 +344,14 @@
    "jedmundson": [
     "Edmundson",
     3.85
+   ],
+   "ddoughty": [
+    "Doughty",
+    11.0
+   ],
+   "manderson": [
+    "Anderson",
+    4.125
    ],
    "bdumoulin": [
     "Dumoulin",
@@ -734,26 +734,26 @@
    "label": "Top line vs top line",
    "away": 25.73,
    "home": 18.82,
-   "take": "Los Angeles' top line features a $25.73M cap hit, outspending Pittsburgh's top trio at $18.82M."
+   "take": "Kings' top line costs $6.91M more; Penguins need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 15.12,
+   "away": 8.4,
    "home": 13.03,
-   "take": "On defense, the Kings' top pairing dresses $15.12M compared to $13.03M for the Penguins' top unit."
+   "take": "Penguins' top pair costs $4.63M more; Kings need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 5.25,
    "home": 0.936,
-   "take": "In net, the Kings dress a $7.50M goalie tandem while Pittsburgh counters with $3.74M."
+   "take": "Kuemper ($5.25M, likely starter) vs Murashov ($0.94M, confirmed starter): Kuemper costs $4.31M more in the crease."
   }
  ],
  "notes": [
-  "Pittsburgh has significant money sitting out on injured reserve, including Chinakhov at $6.25M and Graves at $4.50M.",
-  "Both top blueliners are on expiring contracts, with Karlsson at an $11.50M cap hit and Doughty at $11.00M.",
-  "Crosby is playing on an expiring contract carrying an $8.70M cap hit for the Penguins.",
-  "Los Angeles gets cheap forward depth with Zuccarello carrying a cap hit of just $1.00M."
+  "Biggest cap hit in the game: Karlsson (PIT) at $11.50M.",
+  "Bargain in a top spot: Kindel (PIT) plays L2 for $0.99M.",
+  "Contracts ending this season: Zuccarello (LAK, $1.00M, UFA), Armia (LAK, $2.50M, UFA), Lee (LAK, $0.85M, RFA), Turcotte (LAK, $0.85M, RFA), Gustafsson (LAK, $1.00M, UFA).",
+  "PIT has $18.12M of cap hit not dressed (Graves, Chinakhov, Soderblom, van Riemsdyk, Lizotte)."
  ],
  "sources": [
   {
@@ -773,20 +773,22 @@
    "url": "https://www.nhl.com/gamecenter/2026020554"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 17, 1:00 PM ET",
- "lineup_checked": "2026-12-17T13:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Thu Dec 17, 4:00 PM ET",
+ "lineup_checked": "2026-12-17T16:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
  "lineup_changes": [
   "PIT: Calvert ($0.93M) in; Lizotte ($2.25M) out",
-  "PIT: Murashov now in net (was Silovs)"
+  "PIT: Murashov now in net (was Silovs)",
+  "LAK: Turcotte ($0.85M) in; Perry ($1.00M) out"
  ],
- "_ai": true,
+ "_ai": false,
  "next_check": {
-  "at": "2026-12-17T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-17T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }

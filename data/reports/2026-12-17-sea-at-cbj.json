@@ -4,7 +4,7 @@
  "nhl_id": 2026020556,
  "away_nick": "Kraken",
  "home_nick": "Blue Jackets",
- "headline": "Blue Jackets dress $17.87M more than the Kraken tonight",
+ "headline": "Blue Jackets dress $15.11M more than the Kraken tonight",
  "date": "Thu, Dec 17, 2026",
  "time": "7:00 PM ET",
  "venue": "Nationwide Arena",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$6.88M",
-   "sub": "SEA $17.17M vs CBJ $24.05M"
+   "value": "$6.76M",
+   "sub": "SEA $17.17M vs CBJ $10.41M"
   },
   {
    "label": "In net",
@@ -392,50 +392,17 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 92.66,
-  "fwd": 58.76,
-  "def": 27.95,
+  "dressed_total": 89.9,
+  "fwd": 53.63,
+  "def": 30.32,
   "goalies": 5.95,
-  "avg_skater": 4.82,
+  "avg_skater": 4.66,
   "top_paid": "Fantilli $13.75M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:31 AM ET (via Last Game (2026-12-15))",
+  "lineup_source": "Daily Faceoff, updated Dec 17, 1:37 PM ET (via Columbus Blue Jackets)",
   "lines": [
    {
     "label": "L1",
-    "players": [
-     {
-      "n": "Voronkov",
-      "full": "Dmitri Voronkov",
-      "cap": 4.175,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "dvoronkov"
-     },
-     {
-      "n": "Fantilli",
-      "full": "Adam Fantilli",
-      "cap": 13.75,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "afantilli"
-     },
-     {
-      "n": "Nichushkin",
-      "full": "Valeri Nichushkin",
-      "cap": 6.125,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "vnichushkin"
-     }
-    ],
-    "total": 24.05
-   },
-   {
-    "label": "L2",
     "players": [
      {
       "n": "Knies",
@@ -468,6 +435,39 @@
     "total": 10.41
    },
    {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Sillinger",
+      "full": "Cole Sillinger",
+      "cap": 4.625,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "csillinger"
+     },
+     {
+      "n": "Fantilli",
+      "full": "Adam Fantilli",
+      "cap": 13.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "afantilli"
+     },
+     {
+      "n": "Voronkov",
+      "full": "Dmitri Voronkov",
+      "cap": 4.175,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dvoronkov"
+     }
+    ],
+    "total": 22.55
+   },
+   {
     "label": "L3",
     "players": [
      {
@@ -489,20 +489,29 @@
       "key": "ccoyle"
      },
      {
-      "n": "Garland",
-      "full": "Conor Garland",
-      "cap": 6.0,
-      "yrs": "6 yrs, UFA",
+      "n": "Nichushkin",
+      "full": "Valeri Nichushkin",
+      "cap": 6.125,
+      "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "cgarland"
+      "key": "vnichushkin"
      }
     ],
-    "total": 17.5
+    "total": 17.62
    },
    {
     "label": "L4",
     "players": [
+     {
+      "n": "Pyyhtia",
+      "full": "Mikael Pyyhtia",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mpyyhtia"
+     },
      {
       "n": "Lundestrom",
       "full": "Isac Lundestrom",
@@ -520,18 +529,9 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "jwilliams"
-     },
-     {
-      "n": "Sillinger",
-      "full": "Cole Sillinger",
-      "cap": 4.625,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "csillinger"
      }
     ],
-    "total": 6.8
+    "total": 3.05
    },
    {
     "label": "D1",
@@ -594,16 +594,16 @@
       "key": "jchristiansen"
      },
      {
-      "n": "Gudbranson",
-      "full": "Erik Gudbranson",
-      "cap": 1.75,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Fabbro",
+      "full": "Dante Fabbro",
+      "cap": 4.125,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "egudbranson"
+      "key": "dfabbro"
      }
     ],
-    "total": 2.73
+    "total": 5.1
    },
    {
     "label": "G",
@@ -643,18 +643,6 @@
   "_starter": "Talbot",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "dvoronkov": [
-    "Voronkov",
-    4.175
-   ],
-   "afantilli": [
-    "Fantilli",
-    13.75
-   ],
-   "vnichushkin": [
-    "Nichushkin",
-    6.125
-   ],
    "mknies": [
     "Knies",
     7.75
@@ -667,6 +655,18 @@
     "Johnson",
     1.8
    ],
+   "csillinger": [
+    "Sillinger",
+    4.625
+   ],
+   "afantilli": [
+    "Fantilli",
+    13.75
+   ],
+   "dvoronkov": [
+    "Voronkov",
+    4.175
+   ],
    "smonahan": [
     "Monahan",
     5.5
@@ -675,9 +675,13 @@
     "Coyle",
     6.0
    ],
-   "cgarland": [
-    "Garland",
-    6.0
+   "vnichushkin": [
+    "Nichushkin",
+    6.125
+   ],
+   "mpyyhtia": [
+    "Pyyhtia",
+    0.875
    ],
    "ilundestrom": [
     "Lundestrom",
@@ -686,10 +690,6 @@
    "jwilliams": [
     "Williams",
     0.875
-   ],
-   "csillinger": [
-    "Sillinger",
-    4.625
    ],
    "zwerenski": [
     "Werenski",
@@ -711,9 +711,9 @@
     "Christiansen",
     0.975
    ],
-   "egudbranson": [
-    "Gudbranson",
-    1.75
+   "dfabbro": [
+    "Fabbro",
+    4.125
    ],
    "ctalbot": [
     "Talbot",
@@ -729,8 +729,8 @@
   {
    "label": "Top line vs top line",
    "away": 17.17,
-   "home": 24.05,
-   "take": "Blue Jackets' top line costs $6.88M more; Kraken need theirs to outplay the price tag."
+   "home": 10.41,
+   "take": "Kraken' top line costs $6.76M more; Blue Jackets need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -747,7 +747,7 @@
  ],
  "notes": [
   "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
-  "Bargain in a top spot: Del Bel Belluz (CBJ) plays L2 for $0.86M.",
+  "Bargain in a top spot: Del Bel Belluz (CBJ) plays L1 for $0.86M.",
   "Contracts ending this season: Wood (SEA, $0.95M, RFA), Dunn (SEA, $7.35M, UFA), Evans (SEA, $2.05M, RFA), Mahura (SEA, $0.91M, UFA), Grubauer (SEA, $5.90M, UFA).",
   "SEA has $9.80M of cap hit not dressed (McCann, Catton, Samoskevich).",
   "CBJ has $3.00M of cap hit not dressed (Olivier)."
@@ -771,18 +771,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 1:00 PM ET",
- "lineup_checked": "2026-12-17T13:00-05:00",
+ "generated": "Updated Thu Dec 17, 4:00 PM ET",
+ "lineup_checked": "2026-12-17T16:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
  "lineup_changes": [
-  "CBJ: Talbot now in net (was Greaves)"
+  "CBJ: Talbot now in net (was Greaves)",
+  "CBJ: Pyyhtia ($0.88M), Fabbro ($4.12M) in; Garland ($6.00M), Gudbranson ($1.75M) out"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-17T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-17T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
