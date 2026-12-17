@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$8.25M vs $0.81M",
-   "sub": "Oettinger vs Levi"
+   "value": "$1.05M vs $0.81M",
+   "sub": "DeSmith vs Levi"
   },
   {
    "label": "Not dressed, DAL",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Oettinger",
-      "full": "Jake Oettinger",
-      "cap": 8.25,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "joettinger",
-      "note": "projected starter"
-     },
-     {
       "n": "DeSmith",
       "full": "Casey DeSmith",
       "cap": 1.05,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "cdesmith",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Oettinger",
+      "full": "Jake Oettinger",
+      "cap": 8.25,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "joettinger",
       "note": "backup"
      }
     ],
@@ -303,8 +303,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
-  "_starter": "Oettinger",
-  "_starter_status": null,
+  "_starter": "DeSmith",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jhryckowian": [
     "Hryckowian",
@@ -378,13 +378,13 @@
     "Burroughs",
     0.85
    ],
-   "joettinger": [
-    "Oettinger",
-    8.25
-   ],
    "cdesmith": [
     "DeSmith",
     1.05
+   ],
+   "joettinger": [
+    "Oettinger",
+    8.25
    ]
   }
  },
@@ -622,7 +622,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "dlevi",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Jarry",
@@ -662,7 +662,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
   "_starter": "Levi",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "vpodkolzin": [
     "Podkolzin",
@@ -751,26 +751,26 @@
    "label": "Top line vs top line",
    "away": 21.35,
    "home": 29.45,
-   "take": "Edmonton's top line costs $29.45M behind McDavid and Draisaitl, beating Dallas's top trio of $21.35M by $8.10M."
+   "take": "Edmonton's top trio of Draisaitl, McDavid, and Podkolzin checks in at $29.45M, easily outpacing Dallas's $21.35M first line."
   },
   {
    "label": "Top pair vs top pair",
    "away": 19.04,
    "home": 14.5,
-   "take": "On defense, Dallas's top pairing dresses $19.04M compared to Edmonton's $14.50M duo, an advantage of $4.54M."
+   "take": "The Stars counter with heavy spending on the blue line, dressing a $19.04M top pair of Harley and Heiskanen against Edmonton's $14.50M duo of Bouchard and Ekholm."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 8.25,
+   "away": 1.05,
    "home": 0.812,
-   "take": "In net, Dallas dresses $9.30M in cap hit across its goaltenders compared to $6.19M for Edmonton's tandem, a difference of $3.11M."
+   "take": "In net, confirmed starters Casey DeSmith ($1.05M) and Devon Levi ($0.81M) both get the nod while their higher-paid backups watch from the bench."
   }
  ],
  "notes": [
-  "Dallas has $4.50M sitting out on injured reserve with Duchene.",
-  "Edmonton has $5.50M sidelined with Hyman marked as day-to-day.",
-  "Robertson represents a massive expiring contract for Dallas with a $12.00M cap hit on a one-year deal.",
-  "Benn gives Dallas depth on an expiring contract at a bargain $0.85M cap hit."
+  "Dallas has $10.42M in cap hit sidelined tonight, including Matt Duchene ($4.50M) and Colin Myers ($3.00M).",
+  "Edmonton is missing forward Zach Hyman and his $5.50M cap hit due to a day-to-day injury.",
+  "Jason Robertson ($12.00M) and Tyler Seguin ($9.85M) both carry huge hits into the final season of their contracts for Dallas.",
+  "Edmonton gets a bargain in goal tonight with rookie Devon Levi starting at an $0.81M cap hit while $5.38M Tristan Jarry backs up."
  ],
  "sources": [
   {
@@ -791,15 +791,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 17, 8:00 AM ET",
- "lineup_checked": "2026-12-17T08:00-05:00",
+ "generated": "Updated Thu Dec 17, 2:00 PM ET",
+ "lineup_checked": "2026-12-17T14:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "DAL: DeSmith now in net (was Oettinger)",
+  "EDM: Levi confirmed as starter"
+ ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-17T14:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-17T17:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
