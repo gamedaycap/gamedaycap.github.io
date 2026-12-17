@@ -4,11 +4,11 @@
  "nhl_id": 2026020550,
  "away_nick": "Sharks",
  "home_nick": "Golden Knights",
- "headline": "Vegas dresses $26.93M more in cap hit than San Jose tonight.",
+ "headline": "Golden Knights dress $26.93M more than the Sharks tonight",
  "date": "Wed, Dec 16, 2026",
  "time": "10:00 PM ET",
  "venue": "T-Mobile Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, SJS",
    "value": "$1.85M",
-   "sub": "Chernyshov, Musty"
+   "sub": "Gaudette, Lund, Allan, Chernyshov"
   },
   {
    "label": "Not dressed, VGK",
    "value": "$4.14M",
-   "sub": "Howden, Olofsson"
+   "sub": "Coghlan, Howden, Olofsson"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 5.0,
   "avg_skater": 3.88,
   "top_paid": "Nurse $9.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 1:07 PM ET (via Sheng Peng)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Gaudette",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Lund",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Allan",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Chernyshov",
     "status": "IR",
     "cap": 0.945
@@ -393,8 +408,8 @@
   "goalies": 8.25,
   "avg_skater": 5.19,
   "top_paid": "Eichel $13.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 2:37 PM ET (via SinBin Vegas)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -466,13 +481,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Bowman",
-      "full": "Braeden Bowman",
-      "cap": 0.912,
+      "n": "Lavoie",
+      "full": "Raphael Lavoie",
+      "cap": 0.9,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "bbowman"
+      "key": "rlavoie"
      },
      {
       "n": "Hertl",
@@ -484,13 +499,13 @@
       "key": "thertl"
      },
      {
-      "n": "Lavoie",
-      "full": "Raphael Lavoie",
-      "cap": 0.9,
+      "n": "Bowman",
+      "full": "Braeden Bowman",
+      "cap": 0.912,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "rlavoie"
+      "key": "bbowman"
      }
     ],
     "total": 9.95
@@ -611,7 +626,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ahill",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Hart",
@@ -629,6 +644,11 @@
   ],
   "injuries": [
    {
+    "n": "Coghlan",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Howden",
     "status": "IR",
     "cap": 2.5
@@ -641,7 +661,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
   "_starter": "Hill",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ibarbashev": [
     "Barbashev",
@@ -667,17 +687,17 @@
     "Marner",
     12.0
    ],
-   "bbowman": [
-    "Bowman",
-    0.912
+   "rlavoie": [
+    "Lavoie",
+    0.9
    ],
    "thertl": [
     "Hertl",
     8.137
    ],
-   "rlavoie": [
-    "Lavoie",
-    0.9
+   "bbowman": [
+    "Bowman",
+    0.912
    ],
    "jrondbjerg": [
     "Rondbjerg",
@@ -730,26 +750,27 @@
    "label": "Top line vs top line",
    "away": 2.05,
    "home": 28.0,
-   "take": "Vegas's top line carries a $28.00M cap hit, heavily outspending San Jose's top trio at $2.05M."
+   "take": "Golden Knights' top line costs $25.95M more; Sharks need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 13.75,
    "home": 11.07,
-   "take": "San Jose dresses $13.75M on its top defensive pair compared to $11.07M for Vegas."
+   "take": "Sharks' top pair costs $2.68M more; Golden Knights need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 6.25,
-   "take": "In goal, Vegas projected starter Hill commands a $6.25M cap hit against San Jose confirmed starter Askarov at $2.00M."
+   "take": "Askarov ($2.00M, confirmed starter) vs Hill ($6.25M, confirmed starter): Hill costs $4.25M more in the crease."
   }
  ],
  "notes": [
-  "Vegas forward Stone is on an expiring deal carrying a $9.50M cap hit.",
-  "San Jose defenseman Orlov enters the final year of his contract with a $6.50M cap hit.",
-  "Injured forward Howden accounts for $2.50M in cap hit sitting out on IR for Vegas.",
-  "Eichel tops all dressed skaters with a $13.50M cap hit on the Vegas top line."
+  "Biggest cap hit in the game: Eichel (VGK) at $13.50M.",
+  "Bargain in a top spot: Connelly (VGK) plays L2 for $0.97M.",
+  "Contracts ending this season: Celebrini (SJS, $0.97M, RFA), Goodrow (SJS, $3.64M, UFA), Dickinson (SJS, $0.95M, RFA), Orlov (SJS, $6.50M, UFA), Cagnoni (SJS, $0.92M, RFA).",
+  "SJS has $1.85M of cap hit not dressed (Gaudette, Lund, Allan, Chernyshov, Musty).",
+  "VGK has $4.14M of cap hit not dressed (Coghlan, Howden, Olofsson)."
  ],
  "sources": [
   {
@@ -769,10 +790,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020550"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Wed Dec 16, 9:30 PM ET",
- "lineup_checked": "2026-12-16T21:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Wed Dec 16, 10:30 PM ET",
+ "lineup_checked": "2026-12-16T22:30-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -783,11 +805,9 @@
   "SJS: Toffoli ($6.00M), Dellandrea ($1.62M) in; Lund ($0.94M), Gaudette ($2.00M) out",
   "SJS: Askarov confirmed as starter",
   "VGK: Rondbjerg ($0.85M) in; Olofsson ($1.64M) out",
-  "VGK: Hill now in net (was Hart)"
+  "VGK: Hill now in net (was Hart)",
+  "VGK: Hill confirmed as starter"
  ],
- "_ai": true,
- "next_check": {
-  "at": "2026-12-16T22:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": false,
+ "next_check": null
 }
