@@ -47,7 +47,7 @@
   "avg_skater": 4.77,
   "top_paid": "Rantanen $12.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:41 AM ET (via Last Game (2026-12-15))",
+  "lineup_source": "Daily Faceoff, updated Dec 17, 2:20 PM ET (via Mike Heika)",
   "lines": [
    {
     "label": "L1",
@@ -170,13 +170,13 @@
       "key": "oback"
      },
      {
-      "n": "Perron",
-      "full": "David Perron",
+      "n": "Blackwell",
+      "full": "Colin Blackwell",
       "cap": 0.85,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "dperron"
+      "key": "cblackwell"
      }
     ],
     "total": 2.67
@@ -350,8 +350,8 @@
     "Back",
     0.825
    ],
-   "dperron": [
-    "Perron",
+   "cblackwell": [
+    "Blackwell",
     0.85
    ],
    "tharley": [
@@ -751,26 +751,26 @@
    "label": "Top line vs top line",
    "away": 21.35,
    "home": 29.45,
-   "take": "Edmonton's top trio of Draisaitl, McDavid, and Podkolzin checks in at $29.45M, easily outpacing Dallas's $21.35M first line."
+   "take": "Edmonton's top line carries a massive $29.45M cap hit, comfortably topping the $21.35M unit for Dallas."
   },
   {
    "label": "Top pair vs top pair",
    "away": 19.04,
    "home": 14.5,
-   "take": "The Stars counter with heavy spending on the blue line, dressing a $19.04M top pair of Harley and Heiskanen against Edmonton's $14.50M duo of Bouchard and Ekholm."
+   "take": "Dallas answers on the blue line, dressing a $19.04M top defense pair compared to Edmonton's $14.50M duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.05,
    "home": 0.812,
-   "take": "In net, confirmed starters Casey DeSmith ($1.05M) and Devon Levi ($0.81M) both get the nod while their higher-paid backups watch from the bench."
+   "take": "Between the pipes, Dallas dresses a $9.30M goaltending tandem while Edmonton commits $6.19M."
   }
  ],
  "notes": [
-  "Dallas has $10.42M in cap hit sidelined tonight, including Matt Duchene ($4.50M) and Colin Myers ($3.00M).",
-  "Edmonton is missing forward Zach Hyman and his $5.50M cap hit due to a day-to-day injury.",
-  "Jason Robertson ($12.00M) and Tyler Seguin ($9.85M) both carry huge hits into the final season of their contracts for Dallas.",
-  "Edmonton gets a bargain in goal tonight with rookie Devon Levi starting at an $0.81M cap hit while $5.38M Tristan Jarry backs up."
+  "Edmonton has $5.50M on the sidelines with Hyman listed as day-to-day.",
+  "Dallas is missing Duchene and his $4.50M cap hit due to injured reserve.",
+  "Robertson is playing on an expiring contract carrying a $12.00M cap hit for Dallas.",
+  "Walman represents a pricey depth piece for Edmonton, carrying a $7.00M cap hit on the third pair."
  ],
  "sources": [
   {
@@ -791,20 +791,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 17, 2:00 PM ET",
- "lineup_checked": "2026-12-17T14:00-05:00",
+ "generated": "Updated Thu Dec 17, 6:30 PM ET",
+ "lineup_checked": "2026-12-17T18:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "DAL: DeSmith now in net (was Oettinger)",
-  "EDM: Levi confirmed as starter"
+  "EDM: Levi confirmed as starter",
+  "DAL: Blackwell ($0.85M) in; Perron ($0.85M) out"
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-17T17:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-17T19:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
