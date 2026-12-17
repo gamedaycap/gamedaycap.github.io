@@ -4,16 +4,16 @@
  "nhl_id": 2026020547,
  "away_nick": "Rangers",
  "home_nick": "Flyers",
- "headline": "Flyers dress $4.62M more than the Rangers tonight",
+ "headline": "Flyers dress $5.61M more than the Rangers tonight",
  "date": "Wed, Dec 16, 2026",
  "time": "7:30 PM ET",
  "venue": "Xfinity Mobile Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for A. Blidh (NYR), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$4.94M",
-   "sub": "NYR $18.64M vs PHI $13.70M"
+   "value": "$12.47M",
+   "sub": "NYR $18.64M vs PHI $6.17M"
   },
   {
    "label": "In net",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, NYR",
-   "value": "$31.79M",
-   "sub": "Shesterkin, Veleno, Tolvanen, Perreault"
+   "value": "$32.76M",
+   "sub": "Rempe, Gawdin, Sykora, Del Gaizo"
   },
   {
    "label": "Not dressed, PHI",
-   "value": "$5.43M",
-   "sub": "Grebenkin, Vladar, Martone"
+   "value": "$4.45M",
+   "sub": "Acciari, Bonk, Jiricek, Grebenkin"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 76.73,
-  "fwd": 42.15,
+  "dressed_total": 75.75,
+  "fwd": 41.17,
   "def": 29.7,
   "goalies": 4.88,
-  "avg_skater": 3.99,
+  "avg_skater": 3.94,
   "top_paid": "Fox $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:23 AM ET (via Last Game (2026-12-15))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -168,18 +168,23 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "nlaba"
-     },
-     {
-      "n": "Rempe",
-      "full": "Matt Rempe",
-      "cap": 0.975,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mrempe"
      }
     ],
-    "total": 3.42
+    "total": 2.44
+   },
+   {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "A. Blidh",
+      "full": "A. Blidh",
+      "cap": null,
+      "yrs": null,
+      "key": "ablidh",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
    },
    {
     "label": "D1",
@@ -282,6 +287,26 @@
   ],
   "injuries": [
    {
+    "n": "Rempe",
+    "status": "Not dressed",
+    "cap": 0.975
+   },
+   {
+    "n": "Gawdin",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Sykora",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Del Gaizo",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Shesterkin",
     "status": "IR",
     "cap": 11.568
@@ -365,9 +390,9 @@
     "Laba",
     0.945
    ],
-   "mrempe": [
-    "Rempe",
-    0.975
+   "ablidh": [
+    "A. Blidh",
+    null
    ],
    "vgavrikov": [
     "Gavrikov",
@@ -412,26 +437,26 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.35,
-  "fwd": 49.78,
+  "dressed_total": 81.36,
+  "fwd": 49.79,
   "def": 27.05,
   "goalies": 4.52,
   "avg_skater": 4.27,
   "top_paid": "Zegras $9.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 10:40 AM ET (via Jackie Spiegel)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Konecny",
-      "full": "Travis Konecny",
-      "cap": 8.75,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Bunting",
+      "full": "Michael Bunting",
+      "cap": 1.215,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "tkonecny"
+      "key": "mbunting"
      },
      {
       "n": "Cates",
@@ -452,7 +477,7 @@
       "key": "mmichkov"
      }
     ],
-    "total": 13.7
+    "total": 6.17
    },
    {
     "label": "L2",
@@ -491,13 +516,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Knuble",
-      "full": "Cole Knuble",
-      "cap": 0.98,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
+      "n": "Foerster",
+      "full": "Tyson Foerster",
+      "cap": 3.75,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
       "kind": "RFA",
-      "key": "cknuble"
+      "key": "tfoerster"
      },
      {
       "n": "Barkey",
@@ -509,13 +534,13 @@
       "key": "dbarkey"
      },
      {
-      "n": "Foerster",
-      "full": "Tyson Foerster",
-      "cap": 3.75,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
+      "n": "Knuble",
+      "full": "Cole Knuble",
+      "cap": 0.98,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
       "kind": "RFA",
-      "key": "tfoerster"
+      "key": "cknuble"
      }
     ],
     "total": 5.66
@@ -524,13 +549,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Bunting",
-      "full": "Michael Bunting",
-      "cap": 1.215,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Konecny",
+      "full": "Travis Konecny",
+      "cap": 8.75,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "mbunting"
+      "key": "tkonecny"
      },
      {
       "n": "Couturier",
@@ -548,11 +573,10 @@
       "yrs": "2 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "pmartone",
-      "note": "game-time decision"
+      "key": "pmartone"
      }
     ],
-    "total": 9.94
+    "total": 17.48
    },
    {
     "label": "D1",
@@ -655,6 +679,21 @@
   ],
   "injuries": [
    {
+    "n": "Acciari",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Bonk",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Jiricek",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Grebenkin",
     "status": "IR",
     "cap": 1.1
@@ -663,20 +702,15 @@
     "n": "Vladar",
     "status": "IR",
     "cap": 3.35
-   },
-   {
-    "n": "Martone",
-    "status": "Day-to-day",
-    "cap": 0.978
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Woll",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "tkonecny": [
-    "Konecny",
-    8.75
+   "mbunting": [
+    "Bunting",
+    1.215
    ],
    "ncates": [
     "Cates",
@@ -698,21 +732,21 @@
     "Tippett",
     6.2
    ],
-   "cknuble": [
-    "Knuble",
-    0.98
+   "tfoerster": [
+    "Foerster",
+    3.75
    ],
    "dbarkey": [
     "Barkey",
     0.926
    ],
-   "tfoerster": [
-    "Foerster",
-    3.75
+   "cknuble": [
+    "Knuble",
+    0.98
    ],
-   "mbunting": [
-    "Bunting",
-    1.215
+   "tkonecny": [
+    "Konecny",
+    8.75
    ],
    "scouturier": [
     "Couturier",
@@ -760,8 +794,8 @@
   {
    "label": "Top line vs top line",
    "away": 18.64,
-   "home": 13.7,
-   "take": "Rangers' top line costs $4.94M more; Flyers need theirs to outplay the price tag."
+   "home": 6.17,
+   "take": "Rangers' top line costs $12.47M more; Flyers need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -780,8 +814,8 @@
   "Biggest cap hit in the game: Fox (NYR) at $9.50M.",
   "Bargain in a top spot: Michkov (PHI) plays L1 for $0.95M.",
   "Contracts ending this season: Tarasenko (NYR, $2.69M, UFA), Kartye (NYR, $1.25M, RFA), Cuylle (NYR, $3.90M, RFA), Chmelar (NYR, $0.94M, RFA), Raddysh (NYR, $1.50M, UFA).",
-  "NYR has $31.79M of cap hit not dressed (Shesterkin, Veleno, Tolvanen, Perreault, Smits).",
-  "PHI has $5.43M of cap hit not dressed (Grebenkin, Vladar, Martone)."
+  "NYR has $32.76M of cap hit not dressed (Rempe, Gawdin, Sykora, Del Gaizo, Shesterkin).",
+  "PHI has $4.45M of cap hit not dressed (Acciari, Bonk, Jiricek, Grebenkin, Vladar)."
  ],
  "sources": [
   {
@@ -802,9 +836,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 16, 7:00 PM ET",
- "lineup_checked": "2026-12-16T19:00-05:00",
+ "generated": "Updated Wed Dec 16, 7:45 PM ET",
+ "lineup_checked": "2026-12-16T19:45-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -815,11 +850,9 @@
   "NYR: Garand now in net (was Korpisalo)",
   "PHI: Martone ($0.98M), Seeler ($2.70M), Kolosov ($0.85M) in; Acciari ($2.80M), Bonk ($0.91M), Portillo ($0.83M) out",
   "PHI: Woll confirmed as starter",
-  "NYR: Garand confirmed as starter"
+  "NYR: Garand confirmed as starter",
+  "NYR: A. Blidh (unconfirmed) in; Rempe ($0.97M) out"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-16T19:30:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
