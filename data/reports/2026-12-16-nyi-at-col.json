@@ -4,11 +4,11 @@
  "nhl_id": 2026020548,
  "away_nick": "Islanders",
  "home_nick": "Avalanche",
- "headline": "Colorado dresses $4.77M more in cap hit than the Islanders tonight.",
+ "headline": "Colorado dresses $8.68M more cap hit than the Islanders tonight.",
  "date": "Wed, Dec 16, 2026",
  "time": "9:00 PM ET",
  "venue": "Ball Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, NYI",
-   "value": "$20.65M",
-   "sub": "Romanov, Palmieri, Pulock, Duclair"
+   "value": "$25.15M",
+   "sub": "Engvall, Romanov, Palmieri, Pulock"
   },
   {
    "label": "Not dressed, COL",
    "value": "$24.30M",
-   "sub": "Manson, MacKinnon, Blackwood, O'Connor"
+   "sub": "Reilly, Manson, MacKinnon, Blackwood"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 75.41,
+  "dressed_total": 71.76,
   "fwd": 47.27,
-  "def": 17.14,
+  "def": 13.49,
   "goalies": 11.0,
-  "avg_skater": 3.58,
+  "avg_skater": 3.38,
   "top_paid": "Barzal $9.15M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:39 AM ET (via Last Game (2026-12-15))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -137,21 +137,6 @@
       "key": "jpageau"
      },
      {
-      "n": "Maccelli",
-      "full": "Matias Maccelli",
-      "cap": 2.25,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mmaccelli"
-     }
-    ],
-    "total": 13.1
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
       "n": "Finley",
       "full": "Quinn Finley",
       "cap": 0.98,
@@ -159,6 +144,21 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "qfinley"
+     }
+    ],
+    "total": 11.83
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Maccelli",
+      "full": "Matias Maccelli",
+      "cap": 2.25,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mmaccelli"
      },
      {
       "n": "Cizikas",
@@ -179,7 +179,7 @@
       "key": "mchaffee"
      }
     ],
-    "total": 4.33
+    "total": 5.6
    },
    {
     "label": "D1",
@@ -218,16 +218,16 @@
       "key": "apelech"
      },
      {
-      "n": "DeAngelo",
-      "full": "Tony DeAngelo",
-      "cap": 4.5,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Kessel",
+      "full": "Matthew Kessel",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "tdeangelo"
+      "key": "mkessel"
      }
     ],
-    "total": 10.25
+    "total": 6.6
    },
    {
     "label": "D3",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "svarlamov",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Sorokin",
@@ -281,6 +281,11 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Engvall",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Romanov",
     "status": "IR",
@@ -300,11 +305,16 @@
     "n": "Duclair",
     "status": "Out",
     "cap": 3.5
+   },
+   {
+    "n": "DeAngelo",
+    "status": "Day-to-day",
+    "cap": 4.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
   "_starter": "Varlamov",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "sholmstrom": [
     "Holmstrom",
@@ -338,13 +348,13 @@
     "Pageau",
     4.85
    ],
-   "mmaccelli": [
-    "Maccelli",
-    2.25
-   ],
    "qfinley": [
     "Finley",
     0.98
+   ],
+   "mmaccelli": [
+    "Maccelli",
+    2.25
    ],
    "ccizikas": [
     "Cizikas",
@@ -366,9 +376,9 @@
     "Pelech",
     5.75
    ],
-   "tdeangelo": [
-    "DeAngelo",
-    4.5
+   "mkessel": [
+    "Kessel",
+    0.85
    ],
    "bhutton": [
     "Hutton",
@@ -397,14 +407,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 80.18,
-  "fwd": 49.5,
-  "def": 27.2,
+  "dressed_total": 80.44,
+  "fwd": 49.51,
+  "def": 27.45,
   "goalies": 3.48,
-  "avg_skater": 4.26,
+  "avg_skater": 4.28,
   "top_paid": "Necas $11.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 2:18 PM ET (via Aarif Deen)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -494,30 +504,6 @@
       "key": "fsvechkov"
      },
      {
-      "n": "Roy",
-      "full": "Nicolas Roy",
-      "cap": 3.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "nroy"
-     }
-    ],
-    "total": 7.5
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
-      "n": "L'Heureux",
-      "full": "Zachary L'Heureux",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "zlheureux"
-     },
-     {
       "n": "Kelly",
       "full": "Parker Kelly",
       "cap": 1.7,
@@ -525,7 +511,13 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "pkelly"
-     },
+     }
+    ],
+    "total": 6.2
+   },
+   {
+    "label": "L4",
+    "players": [
      {
       "n": "DiMarsico",
       "full": "Matthew DiMarsico",
@@ -534,9 +526,27 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "mdimarsico"
+     },
+     {
+      "n": "Roy",
+      "full": "Nicolas Roy",
+      "cap": 3.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nroy"
+     },
+     {
+      "n": "L'Heureux",
+      "full": "Zachary L'Heureux",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "zlheureux"
      }
     ],
-    "total": 3.55
+    "total": 4.86
    },
    {
     "label": "D1",
@@ -590,13 +600,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Reilly",
-      "full": "Mike Reilly",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Juulsen",
+      "full": "Noah Juulsen",
+      "cap": 1.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "mreilly"
+      "key": "njuulsen"
      },
      {
       "n": "Burns",
@@ -608,7 +618,7 @@
       "key": "bburns"
      }
     ],
-    "total": 1.7
+    "total": 1.95
    },
    {
     "label": "G",
@@ -638,6 +648,11 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Reilly",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Manson",
     "status": "IR",
@@ -695,14 +710,6 @@
     "Svechkov",
     1.25
    ],
-   "nroy": [
-    "Roy",
-    3.0
-   ],
-   "zlheureux": [
-    "L'Heureux",
-    0.875
-   ],
    "pkelly": [
     "Kelly",
     1.7
@@ -710,6 +717,14 @@
    "mdimarsico": [
     "DiMarsico",
     0.98
+   ],
+   "nroy": [
+    "Roy",
+    3.0
+   ],
+   "zlheureux": [
+    "L'Heureux",
+    0.875
    ],
    "bkulak": [
     "Kulak",
@@ -727,9 +742,9 @@
     "Malinski",
     4.75
    ],
-   "mreilly": [
-    "Reilly",
-    0.85
+   "njuulsen": [
+    "Juulsen",
+    1.1
    ],
    "bburns": [
     "Burns",
@@ -750,26 +765,26 @@
    "label": "Top line vs top line",
    "away": 21.27,
    "home": 12.95,
-   "take": "The Islanders dress an $8.32M cap hit advantage on the top forward line over Colorado."
+   "take": "New York's top line dresses $8.32M more than Colorado's, carrying a $21.27M cap hit against $12.95M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 2.49,
    "home": 13.5,
-   "take": "Colorado's top defense pairing dresses $11.01M more in cap hit than New York's top duo."
+   "take": "Colorado's top defense pairing outspends New York's by $11.01M, dressing $13.50M compared to $2.49M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.75,
    "home": 0.975,
-   "take": "In net, New York dresses $7.52M more in cap hit than Colorado's tandem."
+   "take": "The Islanders dress $7.52M more in goal, committing an $11.00M cap hit in net compared to Colorado's $3.48M."
   }
  ],
  "notes": [
-  "Makar carries a $9.00M cap hit on an expiring contract on Colorado's top pairing.",
-  "The Islanders have $6.25M Romanov on injured reserve and $6.15M Pulock sitting out.",
-  "Colorado's second line boasts major spending with $7.00M Landeskog, $7.00M Kadri, and $11.50M Necas.",
-  "New York has $8.25M Sorokin serving as backup while $2.75M Varlamov is the likely starter."
+  "Necas carries the highest cap hit in the game at $11.50M on his eight-year deal with Colorado.",
+  "Islanders backup goalie Sorokin accounts for an $8.25M cap hit on the bench behind starter Varlamov at $2.75M.",
+  "New York is missing $12.40M on defense alone between Romanov on IR at $6.25M and Pulock out at $6.15M.",
+  "Colorado has significant money sidelined with Blackwood out at $5.25M and Manson on IR at $3.95M."
  ],
  "sources": [
   {
@@ -790,9 +805,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Wed Dec 16, 8:30 PM ET",
- "lineup_checked": "2026-12-16T20:30-05:00",
+ "generated": "Updated Wed Dec 16, 9:15 PM ET",
+ "lineup_checked": "2026-12-16T21:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -802,11 +818,11 @@
  "lineup_changes": [
   "NYI: Varlamov now in net (was Sorokin)",
   "COL: DiMarsico ($0.98M) in; O'Connor ($2.50M) out",
-  "COL: Nabokov now in net (was Wedgewood)"
+  "COL: Nabokov now in net (was Wedgewood)",
+  "NYI: Kessel ($0.85M) in; DeAngelo ($4.50M) out",
+  "NYI: Varlamov confirmed as starter",
+  "COL: Juulsen ($1.10M) in; Reilly ($0.85M) out"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-16T21:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

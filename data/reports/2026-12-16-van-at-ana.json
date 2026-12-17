@@ -4,11 +4,11 @@
  "nhl_id": 2026020549,
  "away_nick": "Canucks",
  "home_nick": "Ducks",
- "headline": "Ducks dress $23.38M more than the Canucks tonight",
+ "headline": "Anaheim dresses $24.45M more cap hit than Vancouver tonight.",
  "date": "Wed, Dec 16, 2026",
  "time": "9:00 PM ET",
  "venue": "Honda Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: VAN lineup lists only 12 forwards and 5 defensemen, so its dressed total may be low. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, VAN",
-   "value": "$19.41M",
-   "sub": "Demko, Chytil, Buium, DeBrusk"
+   "value": "$20.32M",
+   "sub": "E. Nils Pettersson, Bains, Reinhardt, Brisebois"
   },
   {
    "label": "Not dressed, ANA",
    "value": "$7.81M",
-   "sub": "Washe, Terry"
+   "sub": "Vatrano, Hinds, Washe, Terry"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 64.58,
+  "dressed_total": 63.51,
   "fwd": 41.7,
-  "def": 17.28,
+  "def": 16.21,
   "goalies": 5.6,
-  "avg_skater": 3.28,
+  "avg_skater": 3.41,
   "top_paid": "E. Pettersson $11.60M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 10:14 AM ET (via Last Game (2026-12-14))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -185,15 +185,6 @@
     "label": "D1",
     "players": [
      {
-      "n": "E. Nils Pettersson",
-      "full": "Elias Nils Pettersson",
-      "cap": 0.913,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "enilspettersson"
-     },
-     {
       "n": "Hronek",
       "full": "Filip Hronek",
       "cap": 7.25,
@@ -203,7 +194,7 @@
       "key": "fhronek"
      }
     ],
-    "total": 8.16
+    "total": 7.25
    },
    {
     "label": "D2",
@@ -218,16 +209,16 @@
       "key": "joleksiak"
      },
      {
-      "n": "Willander",
-      "full": "Tom Willander",
-      "cap": 0.973,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "twillander"
+      "n": "Crotty",
+      "full": "Cameron Crotty",
+      "cap": 0.812,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ccrotty"
      }
     ],
-    "total": 5.97
+    "total": 5.81
    },
    {
     "label": "D3",
@@ -281,6 +272,31 @@
    }
   ],
   "injuries": [
+   {
+    "n": "E. Nils Pettersson",
+    "status": "Not dressed",
+    "cap": 0.913
+   },
+   {
+    "n": "Bains",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Reinhardt",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Brisebois",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Willander",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Demko",
     "status": "IR",
@@ -354,10 +370,6 @@
     "Gallagher",
     6.5
    ],
-   "enilspettersson": [
-    "E. Nils Pettersson",
-    0.913
-   ],
    "fhronek": [
     "Hronek",
     7.25
@@ -366,9 +378,9 @@
     "Oleksiak",
     5.0
    ],
-   "twillander": [
-    "Willander",
-    0.973
+   "ccrotty": [
+    "Crotty",
+    0.812
    ],
    "kkudryavtsev": [
     "Kudryavtsev",
@@ -403,8 +415,8 @@
   "goalies": 8.7,
   "avg_skater": 4.4,
   "top_paid": "Carlsson $18.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 1:47 PM ET (via Patrick Present)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -639,6 +651,16 @@
   ],
   "injuries": [
    {
+    "n": "Vatrano",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Hinds",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Washe",
     "status": "IR",
     "cap": 0.812
@@ -740,27 +762,26 @@
    "label": "Top line vs top line",
    "away": 21.0,
    "home": 32.39,
-   "take": "Ducks' top line costs $11.39M more; Canucks need theirs to outplay the price tag."
+   "take": "Anaheim's top line costs $32.39M in cap hit led by Carlsson at $18.00M, outpacing Vancouver's $21.00M unit."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 8.16,
+   "away": 7.25,
    "home": 10.15,
-   "take": "Ducks' top pair costs $1.99M more; Canucks need theirs to outplay the price tag."
+   "take": "On the blue line, Anaheim dresses a $10.15M top pairing compared to Vancouver's top defense spot featuring Hronek at $7.25M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.1,
    "home": 2.2,
-   "take": "Merilainen ($1.10M, confirmed starter) vs Husso ($2.20M, confirmed starter): Husso costs $1.10M more in the crease."
+   "take": "In goal, Anaheim starts Husso and his $2.20M cap hit against Vancouver starter Merilainen at $1.10M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Carlsson (ANA) at $18.00M.",
-  "Bargain in a top spot: Ohgren (VAN) plays L2 for $0.89M.",
-  "Contracts ending this season: Cotter (VAN, $2.15M, UFA), O'Connor (VAN, $2.50M, UFA), Mueller (VAN, $0.94M, RFA), Quillan (VAN, $0.85M, RFA), Wouters (VAN, $0.85M, UFA).",
-  "VAN has $19.41M of cap hit not dressed (Demko, Chytil, Buium, DeBrusk).",
-  "ANA has $7.81M of cap hit not dressed (Washe, Terry)."
+  "Vancouver has heavy money sitting out on injured reserve, including Demko at $8.50M and DeBrusk at $5.50M.",
+  "Anaheim forward Terry is also sitting out tonight with a $7.00M cap hit.",
+  "Vancouver fourth-liner Gallagher carries an expiring $6.50M cap hit on a one-year UFA deal.",
+  "Anaheim's top line features massive long-term commitments, including Carlsson at $18.00M and Gauthier at $13.50M."
  ],
  "sources": [
   {
@@ -780,10 +801,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020549"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 16, 8:30 PM ET",
- "lineup_checked": "2026-12-16T20:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Wed Dec 16, 9:15 PM ET",
+ "lineup_checked": "2026-12-16T21:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -793,11 +815,9 @@
  "lineup_changes": [
   "VAN: Merilainen now in net (was Lankinen)",
   "ANA: Husso confirmed as starter",
-  "VAN: Merilainen confirmed as starter"
+  "VAN: Merilainen confirmed as starter",
+  "VAN: Crotty ($0.81M) in; E. Nils Pettersson ($0.91M), Willander ($0.97M) out"
  ],
- "_ai": false,
- "next_check": {
-  "at": "2026-12-16T21:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": true,
+ "next_check": null
 }
