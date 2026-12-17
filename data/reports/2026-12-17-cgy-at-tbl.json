@@ -36,7 +36,7 @@
   "abbr": "CGY",
   "color": "#E03A3E",
   "cap_total": 90.73,
-  "cap_space": 22.01,
+  "cap_space": 22.2,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -393,10 +393,10 @@
   "name": "Tampa Bay Lightning",
   "abbr": "TBL",
   "color": "#013E7D",
-  "cap_total": 103.05,
-  "cap_space": 1.57,
+  "cap_total": 102.02,
+  "cap_space": 3.31,
   "ltir": "n/a",
-  "roster": "23/23 active",
+  "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
   "dressed_total": 82.9,
   "fwd": 46.26,
@@ -802,13 +802,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 16, 7:00 PM ET",
- "lineup_checked": "2026-12-16T19:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Thu Dec 17, 7:00 AM ET",
+ "lineup_checked": "2026-12-17T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-17T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-17T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

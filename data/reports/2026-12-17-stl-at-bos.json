@@ -35,10 +35,10 @@
   "name": "St. Louis Blues",
   "abbr": "STL",
   "color": "#0172B8",
-  "cap_total": 101.72,
-  "cap_space": 3.78,
+  "cap_total": 101.2,
+  "cap_space": 4.68,
   "ltir": "n/a",
-  "roster": "22/23 active",
+  "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
   "dressed_total": 83.23,
   "fwd": 46.71,
@@ -382,8 +382,8 @@
   "name": "Boston Bruins",
   "abbr": "BOS",
   "color": "#000000",
-  "cap_total": 99.57,
-  "cap_space": 7.34,
+  "cap_total": 99.59,
+  "cap_space": 7.38,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -781,13 +781,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 16, 7:00 PM ET",
- "lineup_checked": "2026-12-16T19:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Thu Dec 17, 7:00 AM ET",
+ "lineup_checked": "2026-12-17T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-17T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-17T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
