@@ -1,0 +1,803 @@
+{
+ "id": "2026-12-17-tor-at-njd",
+ "puck_drop": "2026-12-17T19:30:00-05:00",
+ "nhl_id": 2026020553,
+ "away_nick": "Maple Leafs",
+ "home_nick": "Devils",
+ "headline": "Maple Leafs dress $1.57M more than the Devils tonight",
+ "date": "Thu, Dec 17, 2026",
+ "time": "7:30 PM ET",
+ "venue": "Prudential Center",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$1.65M",
+   "sub": "TOR $18.15M vs NJD $19.80M"
+  },
+  {
+   "label": "In net",
+   "value": "$3.75M vs $8.10M",
+   "sub": "Stolarz vs Hellebuyck"
+  },
+  {
+   "label": "Not dressed, TOR",
+   "value": "$17.00M",
+   "sub": "Merzlikins, Domi, Tanev, Rifai"
+  },
+  {
+   "label": "Not dressed, NJD",
+   "value": "$12.00M",
+   "sub": "Kovacevic, Pesce, Glass"
+  }
+ ],
+ "away": {
+  "name": "Toronto Maple Leafs",
+  "abbr": "TOR",
+  "color": "#003777",
+  "cap_total": 111.09,
+  "cap_space": 3.24,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 91.77,
+  "fwd": 54.72,
+  "def": 26.3,
+  "goalies": 10.75,
+  "avg_skater": 4.5,
+  "top_paid": "Matthews $13.25M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 16, 11:37 AM ET (via Last Game (2026-12-15))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Cowan",
+      "full": "Easton Cowan",
+      "cap": 0.9,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "ecowan"
+     },
+     {
+      "n": "Matthews",
+      "full": "Auston Matthews",
+      "cap": 13.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "amatthews"
+     },
+     {
+      "n": "Roslovic",
+      "full": "Jack Roslovic",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jroslovic"
+     }
+    ],
+    "total": 18.15
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Paul",
+      "full": "Nick Paul",
+      "cap": 3.15,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "npaul"
+     },
+     {
+      "n": "Tavares",
+      "full": "John Tavares",
+      "cap": 4.389,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jtavares"
+     },
+     {
+      "n": "Nylander",
+      "full": "William Nylander",
+      "cap": 11.5,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "wnylander"
+     }
+    ],
+    "total": 19.04
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "McKenna",
+      "full": "Gavin McKenna",
+      "cap": 1.075,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "gmckenna"
+     },
+     {
+      "n": "Sissons",
+      "full": "Colton Sissons",
+      "cap": 4.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "csissons"
+     },
+     {
+      "n": "Marchenko",
+      "full": "Kirill Marchenko",
+      "cap": 3.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "kmarchenko"
+     }
+    ],
+    "total": 9.18
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Duhaime",
+      "full": "Brandon Duhaime",
+      "cap": 2.6,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bduhaime"
+     },
+     {
+      "n": "Blueger",
+      "full": "Teddy Blueger",
+      "cap": 2.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tblueger"
+     },
+     {
+      "n": "Joshua",
+      "full": "Dakota Joshua",
+      "cap": 3.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "djoshua"
+     }
+    ],
+    "total": 8.35
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "McCabe",
+      "full": "Jake McCabe",
+      "cap": 4.513,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmccabe"
+     },
+     {
+      "n": "Raddysh",
+      "full": "Darren Raddysh",
+      "cap": 8.5,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "draddysh"
+     }
+    ],
+    "total": 13.01
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Rielly",
+      "full": "Morgan Rielly",
+      "cap": 7.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mrielly"
+     },
+     {
+      "n": "Stecher",
+      "full": "Troy Stecher",
+      "cap": 1.35,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tstecher"
+     }
+    ],
+    "total": 8.85
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Ekman-Larsson",
+      "full": "Oliver Ekman-Larsson",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "oekmanlarsson"
+     },
+     {
+      "n": "Danford",
+      "full": "Ben Danford",
+      "cap": 0.936,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bdanford"
+     }
+    ],
+    "total": 4.44
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Stolarz",
+      "full": "Anthony Stolarz",
+      "cap": 3.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "astolarz",
+      "note": "projected starter"
+     },
+     {
+      "n": "Bobrovsky",
+      "full": "Sergei Bobrovsky",
+      "cap": 7.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sbobrovsky",
+      "note": "backup"
+     }
+    ],
+    "total": 10.75
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Merzlikins",
+    "status": "IR",
+    "cap": 5.4
+   },
+   {
+    "n": "Domi",
+    "status": "IR",
+    "cap": 3.75
+   },
+   {
+    "n": "Tanev",
+    "status": "IR",
+    "cap": 4.5
+   },
+   {
+    "n": "Rifai",
+    "status": "IR",
+    "cap": 0.85
+   },
+   {
+    "n": "Wood",
+    "status": "IR",
+    "cap": 2.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
+  "_starter": "Stolarz",
+  "_starter_status": null,
+  "_dressed": {
+   "ecowan": [
+    "Cowan",
+    0.9
+   ],
+   "amatthews": [
+    "Matthews",
+    13.25
+   ],
+   "jroslovic": [
+    "Roslovic",
+    4.0
+   ],
+   "npaul": [
+    "Paul",
+    3.15
+   ],
+   "jtavares": [
+    "Tavares",
+    4.389
+   ],
+   "wnylander": [
+    "Nylander",
+    11.5
+   ],
+   "gmckenna": [
+    "McKenna",
+    1.075
+   ],
+   "csissons": [
+    "Sissons",
+    4.25
+   ],
+   "kmarchenko": [
+    "Marchenko",
+    3.85
+   ],
+   "bduhaime": [
+    "Duhaime",
+    2.6
+   ],
+   "tblueger": [
+    "Blueger",
+    2.5
+   ],
+   "djoshua": [
+    "Joshua",
+    3.25
+   ],
+   "jmccabe": [
+    "McCabe",
+    4.513
+   ],
+   "draddysh": [
+    "Raddysh",
+    8.5
+   ],
+   "mrielly": [
+    "Rielly",
+    7.5
+   ],
+   "tstecher": [
+    "Stecher",
+    1.35
+   ],
+   "oekmanlarsson": [
+    "Ekman-Larsson",
+    3.5
+   ],
+   "bdanford": [
+    "Danford",
+    0.936
+   ],
+   "astolarz": [
+    "Stolarz",
+    3.75
+   ],
+   "sbobrovsky": [
+    "Bobrovsky",
+    7.0
+   ]
+  }
+ },
+ "home": {
+  "name": "New Jersey Devils",
+  "abbr": "NJD",
+  "color": "#E03A3E",
+  "cap_total": 106.93,
+  "cap_space": 2.82,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 90.2,
+  "fwd": 52.23,
+  "def": 28.07,
+  "goalies": 9.9,
+  "avg_skater": 4.46,
+  "top_paid": "L. Hughes $9.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 16, 11:24 AM ET (via Last Game (2026-12-15))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Meier",
+      "full": "Timo Meier",
+      "cap": 8.8,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tmeier"
+     },
+     {
+      "n": "J. Hughes",
+      "full": "Jack Hughes",
+      "cap": 8.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jhughes"
+     },
+     {
+      "n": "Brown",
+      "full": "Connor Brown",
+      "cap": 3.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cbrown"
+     }
+    ],
+    "total": 19.8
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Gritsyuk",
+      "full": "Arseny Gritsyuk",
+      "cap": 3.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "agritsyuk"
+     },
+     {
+      "n": "Hischier",
+      "full": "Nico Hischier",
+      "cap": 7.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nhischier"
+     },
+     {
+      "n": "Evangelista",
+      "full": "Luke Evangelista",
+      "cap": 3.0,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "levangelista"
+     }
+    ],
+    "total": 13.5
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Mantha",
+      "full": "Anthony Mantha",
+      "cap": 4.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "amantha"
+     },
+     {
+      "n": "Rodrigues",
+      "full": "Evan Rodrigues",
+      "cap": 3.075,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "erodrigues"
+     },
+     {
+      "n": "Bratt",
+      "full": "Jesper Bratt",
+      "cap": 7.875,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jbratt"
+     }
+    ],
+    "total": 15.7
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Steeves",
+      "full": "Ben Steeves",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bsteeves"
+     },
+     {
+      "n": "Lombardi",
+      "full": "Amadeus Lombardi",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "alombardi"
+     },
+     {
+      "n": "Boqvist",
+      "full": "Jesper Boqvist",
+      "cap": 1.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jboqvist"
+     }
+    ],
+    "total": 3.23
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Siegenthaler",
+      "full": "Jonas Siegenthaler",
+      "cap": 3.4,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jsiegenthaler"
+     },
+     {
+      "n": "L. Hughes",
+      "full": "Luke Hughes",
+      "cap": 9.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lhughes"
+     }
+    ],
+    "total": 12.4
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Silaev",
+      "full": "Anton Silaev",
+      "cap": 1.075,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "asilaev"
+     },
+     {
+      "n": "Hamilton",
+      "full": "Dougie Hamilton",
+      "cap": 9.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dhamilton"
+     }
+    ],
+    "total": 10.07
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Chisholm",
+      "full": "Declan Chisholm",
+      "cap": 1.6,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "dchisholm"
+     },
+     {
+      "n": "Dillon",
+      "full": "Brenden Dillon",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bdillon"
+     }
+    ],
+    "total": 5.6
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Hellebuyck",
+      "full": "Connor Hellebuyck",
+      "cap": 8.098,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "chellebuyck",
+      "note": "projected starter"
+     },
+     {
+      "n": "Allen",
+      "full": "Jake Allen",
+      "cap": 1.8,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jallen",
+      "note": "backup"
+     }
+    ],
+    "total": 9.9
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Kovacevic",
+    "status": "IR",
+    "cap": 4.0
+   },
+   {
+    "n": "Pesce",
+    "status": "IR",
+    "cap": 5.5
+   },
+   {
+    "n": "Glass",
+    "status": "IR",
+    "cap": 2.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
+  "_starter": "Hellebuyck",
+  "_starter_status": null,
+  "_dressed": {
+   "tmeier": [
+    "Meier",
+    8.8
+   ],
+   "jhughes": [
+    "J. Hughes",
+    8.0
+   ],
+   "cbrown": [
+    "Brown",
+    3.0
+   ],
+   "agritsyuk": [
+    "Gritsyuk",
+    3.25
+   ],
+   "nhischier": [
+    "Hischier",
+    7.25
+   ],
+   "levangelista": [
+    "Evangelista",
+    3.0
+   ],
+   "amantha": [
+    "Mantha",
+    4.75
+   ],
+   "erodrigues": [
+    "Rodrigues",
+    3.075
+   ],
+   "jbratt": [
+    "Bratt",
+    7.875
+   ],
+   "bsteeves": [
+    "Steeves",
+    0.85
+   ],
+   "alombardi": [
+    "Lombardi",
+    0.875
+   ],
+   "jboqvist": [
+    "Boqvist",
+    1.5
+   ],
+   "jsiegenthaler": [
+    "Siegenthaler",
+    3.4
+   ],
+   "lhughes": [
+    "L. Hughes",
+    9.0
+   ],
+   "asilaev": [
+    "Silaev",
+    1.075
+   ],
+   "dhamilton": [
+    "Hamilton",
+    9.0
+   ],
+   "dchisholm": [
+    "Chisholm",
+    1.6
+   ],
+   "bdillon": [
+    "Dillon",
+    4.0
+   ],
+   "chellebuyck": [
+    "Hellebuyck",
+    8.098
+   ],
+   "jallen": [
+    "Allen",
+    1.8
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 18.15,
+   "home": 19.8,
+   "take": "Devils' top line costs $1.65M more; Maple Leafs need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 13.01,
+   "home": 12.4,
+   "take": "Maple Leafs' top pair costs $0.61M more; Devils need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 3.75,
+   "home": 8.098,
+   "take": "Stolarz ($3.75M, projected starter) vs Hellebuyck ($8.10M, projected starter): Hellebuyck costs $4.35M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Matthews (TOR) at $13.25M.",
+  "Bargain in a top spot: Cowan (TOR) plays L1 for $0.90M.",
+  "Contracts ending this season: Marchenko (TOR, $3.85M, RFA), Danford (TOR, $0.94M, RFA), Hischier (NJD, $7.25M, UFA), Evangelista (NJD, $3.00M, RFA), Rodrigues (NJD, $3.08M, UFA).",
+  "TOR has $17.00M of cap hit not dressed (Merzlikins, Domi, Tanev, Rifai, Wood).",
+  "NJD has $12.00M of cap hit not dressed (Kovacevic, Pesce, Glass)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Toronto Maple Leafs lines",
+   "url": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: New Jersey Devils lines",
+   "url": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-17"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020553"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Wed Dec 16, 7:30 PM ET",
+ "lineup_checked": "2026-12-16T19:30-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "next_check": {
+  "at": "2026-12-17T07:30:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
