@@ -4,7 +4,7 @@
  "nhl_id": 2026020551,
  "away_nick": "Blues",
  "home_nick": "Bruins",
- "headline": "Blues dress $17.58M more than the Bruins tonight",
+ "headline": "Blues dress $7.95M more than the Bruins tonight",
  "date": "Thu, Dec 17, 2026",
  "time": "7:00 PM ET",
  "venue": "TD Garden",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$1.02M",
-   "sub": "STL $12.45M vs BOS $11.43M"
+   "value": "$9.30M",
+   "sub": "STL $12.45M vs BOS $21.75M"
   },
   {
    "label": "In net",
@@ -387,14 +387,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 65.65,
-  "fwd": 35.78,
+  "dressed_total": 75.28,
+  "fwd": 45.41,
   "def": 20.81,
   "goalies": 9.06,
-  "avg_skater": 3.14,
-  "top_paid": "McAvoy $9.50M",
+  "avg_skater": 3.68,
+  "top_paid": "Pastrnak $11.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:17 AM ET (via Last Game (2026-12-15))",
+  "lineup_source": "Daily Faceoff, updated Dec 17, 11:13 AM ET (via Scott McLaughlin)",
   "lines": [
    {
     "label": "L1",
@@ -418,16 +418,17 @@
       "key": "pzacha"
      },
      {
-      "n": "Khusnutdinov",
-      "full": "Marat Khusnutdinov",
-      "cap": 0.925,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mkhusnutdinov"
+      "n": "Pastrnak",
+      "full": "David Pastrnak",
+      "cap": 11.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dpastrnak",
+      "note": "game-time decision"
      }
     ],
-    "total": 11.43
+    "total": 21.75
    },
    {
     "label": "L2",
@@ -440,6 +441,39 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jpeterka"
+     },
+     {
+      "n": "Minten",
+      "full": "Fraser Minten",
+      "cap": 0.879,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "fminten"
+     },
+     {
+      "n": "Khusnutdinov",
+      "full": "Marat Khusnutdinov",
+      "cap": 0.925,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mkhusnutdinov"
+     }
+    ],
+    "total": 9.5
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Hagens",
+      "full": "James Hagens",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jhagens"
      },
      {
       "n": "Poitras",
@@ -460,10 +494,10 @@
       "key": "mgeekie"
      }
     ],
-    "total": 14.05
+    "total": 7.34
    },
    {
-    "label": "L3",
+    "label": "L4",
     "players": [
      {
       "n": "Jeannot",
@@ -473,39 +507,6 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "tjeannot"
-     },
-     {
-      "n": "Minten",
-      "full": "Fraser Minten",
-      "cap": 0.879,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "fminten"
-     },
-     {
-      "n": "Hagens",
-      "full": "James Hagens",
-      "cap": 0.986,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jhagens"
-     }
-    ],
-    "total": 5.26
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
-      "n": "Steeves",
-      "full": "Alexander Steeves",
-      "cap": 1.625,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "asteeves"
      },
      {
       "n": "Kuraly",
@@ -526,7 +527,7 @@
       "key": "mkastelic"
      }
     ],
-    "total": 5.04
+    "total": 6.82
    },
    {
     "label": "D1",
@@ -611,7 +612,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jswayman",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "DiPietro",
@@ -651,7 +652,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
   "_starter": "Swayman",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "cmittelstadt": [
     "Mittelstadt",
@@ -661,13 +662,25 @@
     "Zacha",
     4.75
    ],
-   "mkhusnutdinov": [
-    "Khusnutdinov",
-    0.925
+   "dpastrnak": [
+    "Pastrnak",
+    11.25
    ],
    "jpeterka": [
     "Peterka",
     7.7
+   ],
+   "fminten": [
+    "Minten",
+    0.879
+   ],
+   "mkhusnutdinov": [
+    "Khusnutdinov",
+    0.925
+   ],
+   "jhagens": [
+    "Hagens",
+    0.986
    ],
    "mpoitras": [
     "Poitras",
@@ -680,18 +693,6 @@
    "tjeannot": [
     "Jeannot",
     3.4
-   ],
-   "fminten": [
-    "Minten",
-    0.879
-   ],
-   "jhagens": [
-    "Hagens",
-    0.986
-   ],
-   "asteeves": [
-    "Steeves",
-    1.625
    ],
    "skuraly": [
     "Kuraly",
@@ -739,8 +740,8 @@
   {
    "label": "Top line vs top line",
    "away": 12.45,
-   "home": 11.43,
-   "take": "Blues' top line costs $1.02M more; Bruins need theirs to outplay the price tag."
+   "home": 21.75,
+   "take": "Bruins' top line costs $9.30M more; Blues need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -752,12 +753,12 @@
    "label": "Goalie vs goalie",
    "away": 3.4,
    "home": 8.25,
-   "take": "Hofer ($3.40M, projected starter) vs Swayman ($8.25M, projected starter): Swayman costs $4.85M more in the crease."
+   "take": "Hofer ($3.40M, projected starter) vs Swayman ($8.25M, confirmed starter): Swayman costs $4.85M more in the crease."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: McAvoy (BOS) at $9.50M.",
-  "Bargain in a top spot: Poitras (BOS) plays L2 for $0.85M.",
+  "Biggest cap hit in the game: Pastrnak (BOS) at $11.25M.",
+  "Bargain in a top spot: Minten (BOS) plays L2 for $0.88M.",
   "Contracts ending this season: Neighbours (STL, $3.75M, RFA), Snuggerud (STL, $0.95M, RFA), Berggren (STL, $2.00M, RFA), Kaskimaki (STL, $0.94M, RFA), Stenberg (STL, $0.94M, RFA).",
   "STL has $8.97M of cap hit not dressed (Dube, Thomas).",
   "BOS has $30.50M of cap hit not dressed (E. Lindholm, Pastrnak, Zadorov, H. Lindholm)."
@@ -781,15 +782,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 7:00 AM ET",
- "lineup_checked": "2026-12-17T07:00-05:00",
+ "generated": "Updated Thu Dec 17, 1:00 PM ET",
+ "lineup_checked": "2026-12-17T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "BOS: Pastrnak ($11.25M) in; Steeves ($1.62M) out",
+  "BOS: Swayman confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-17T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-17T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

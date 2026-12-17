@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$5.90M vs $5.00M",
-   "sub": "Grubauer vs Greaves"
+   "value": "$5.90M vs $0.95M",
+   "sub": "Grubauer vs Talbot"
   },
   {
    "label": "Not dressed, SEA",
@@ -609,16 +609,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Greaves",
-      "full": "Jet Greaves",
-      "cap": 5.0,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jgreaves",
-      "note": "projected starter"
-     },
-     {
       "n": "Talbot",
       "full": "Cam Talbot",
       "cap": 0.95,
@@ -626,6 +616,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "ctalbot",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Greaves",
+      "full": "Jet Greaves",
+      "cap": 5.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jgreaves",
       "note": "backup"
      }
     ],
@@ -640,8 +640,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
-  "_starter": "Greaves",
-  "_starter_status": null,
+  "_starter": "Talbot",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "dvoronkov": [
     "Voronkov",
@@ -715,13 +715,13 @@
     "Gudbranson",
     1.75
    ],
-   "jgreaves": [
-    "Greaves",
-    5.0
-   ],
    "ctalbot": [
     "Talbot",
     0.95
+   ],
+   "jgreaves": [
+    "Greaves",
+    5.0
    ]
   }
  },
@@ -741,8 +741,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 5.9,
-   "home": 5.0,
-   "take": "Grubauer ($5.90M, projected starter) vs Greaves ($5.00M, projected starter): Grubauer costs $0.90M more in the crease."
+   "home": 0.95,
+   "take": "Grubauer ($5.90M, projected starter) vs Talbot ($0.95M, confirmed starter): Grubauer costs $4.95M more in the crease."
   }
  ],
  "notes": [
@@ -771,15 +771,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 7:00 AM ET",
- "lineup_checked": "2026-12-17T07:00-05:00",
+ "generated": "Updated Thu Dec 17, 1:00 PM ET",
+ "lineup_checked": "2026-12-17T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "CBJ: Talbot now in net (was Greaves)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-17T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-17T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

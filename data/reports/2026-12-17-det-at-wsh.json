@@ -4,7 +4,7 @@
  "nhl_id": 2026020555,
  "away_nick": "Red Wings",
  "home_nick": "Capitals",
- "headline": "Capitals dress $11.28M more than the Red Wings tonight",
+ "headline": "Capitals dress $13.66M more than the Red Wings tonight",
  "date": "Thu, Dec 17, 2026",
  "time": "7:00 PM ET",
  "venue": "Capital One Arena",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, WSH",
-   "value": "$17.12M",
-   "sub": "Chychrun, Kyrou"
+   "value": "$14.75M",
+   "sub": "Chychrun, Jenner"
   }
  ],
  "away": {
@@ -397,14 +397,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 84.97,
-  "fwd": 51.37,
+  "dressed_total": 87.35,
+  "fwd": 53.75,
   "def": 24.75,
   "goalies": 8.85,
-  "avg_skater": 4.23,
+  "avg_skater": 4.36,
   "top_paid": "Tuch $10.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:40 AM ET (via Last Game (2026-12-15))",
+  "lineup_source": "Daily Faceoff, updated Dec 17, 11:32 AM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -518,15 +518,6 @@
       "key": "efrank"
      },
      {
-      "n": "Jenner",
-      "full": "Boone Jenner",
-      "cap": 5.75,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "bjenner"
-     },
-     {
       "n": "Sourdif",
       "full": "Justin Sourdif",
       "cap": 0.825,
@@ -534,9 +525,18 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "jsourdif"
+     },
+     {
+      "n": "Kyrou",
+      "full": "Jordan Kyrou",
+      "cap": 8.125,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jkyrou"
      }
     ],
-    "total": 8.57
+    "total": 10.95
    },
    {
     "label": "D1",
@@ -621,7 +621,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lthompson",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Lindgren",
@@ -644,14 +644,14 @@
     "cap": 9.0
    },
    {
-    "n": "Kyrou",
+    "n": "Jenner",
     "status": "Out",
-    "cap": 8.125
+    "cap": 5.75
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Thompson",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -693,13 +693,13 @@
     "Frank",
     2.0
    ],
-   "bjenner": [
-    "Jenner",
-    5.75
-   ],
    "jsourdif": [
     "Sourdif",
     0.825
+   ],
+   "jkyrou": [
+    "Kyrou",
+    8.125
    ],
    "rsandin": [
     "Sandin",
@@ -752,7 +752,7 @@
    "label": "Goalie vs goalie",
    "away": 0.975,
    "home": 5.85,
-   "take": "Postava ($0.97M, confirmed starter) vs Thompson ($5.85M, projected starter): Thompson costs $4.88M more in the crease."
+   "take": "Postava ($0.97M, confirmed starter) vs Thompson ($5.85M, likely starter): Thompson costs $4.88M more in the crease."
   }
  ],
  "notes": [
@@ -760,7 +760,7 @@
   "Bargain in a top spot: Finnie (DET) plays L1 for $0.92M.",
   "Contracts ending this season: DeBrincat (DET, $7.88M, UFA), Finnie (DET, $0.92M, RFA), Brandsegg-Nyg\u00e5rd (DET, $0.95M, RFA), Copp (DET, $5.62M, UFA), Dach (DET, $3.60M, UFA).",
   "DET has $15.65M of cap hit not dressed (Montembeault, Appleton, Rasmussen, Gibson).",
-  "WSH has $17.12M of cap hit not dressed (Chychrun, Kyrou)."
+  "WSH has $14.75M of cap hit not dressed (Chychrun, Jenner)."
  ],
  "sources": [
   {
@@ -781,15 +781,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 7:00 AM ET",
- "lineup_checked": "2026-12-17T07:00-05:00",
+ "generated": "Updated Thu Dec 17, 1:00 PM ET",
+ "lineup_checked": "2026-12-17T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "WSH: Kyrou ($8.12M) in; Jenner ($5.75M) out"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-17T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-17T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
