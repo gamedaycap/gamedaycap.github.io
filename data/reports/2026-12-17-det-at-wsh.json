@@ -781,19 +781,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 4:00 PM ET",
- "lineup_checked": "2026-12-17T16:00-05:00",
+ "generated": "Updated Thu Dec 17, 5:30 PM ET",
+ "lineup_checked": "2026-12-17T17:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "WSH: Kyrou ($8.12M) in; Jenner ($5.75M) out"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-17T17:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-17T18:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
