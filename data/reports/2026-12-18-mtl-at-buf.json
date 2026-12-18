@@ -4,7 +4,7 @@
  "nhl_id": 2026020559,
  "away_nick": "Canadiens",
  "home_nick": "Sabres",
- "headline": "Montreal dresses $4.23M more cap hit than Buffalo tonight.",
+ "headline": "Canadiens dress $4.23M more than the Sabres tonight",
  "date": "Fri, Dec 18, 2026",
  "time": "7:30 PM ET",
  "venue": "KeyBank Center",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "jdobes",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Fowler",
@@ -294,7 +294,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
   "_starter": "Dobes",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ccaufield": [
     "Caufield",
@@ -611,7 +611,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "cellis",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Luukkonen",
@@ -646,7 +646,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Ellis",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -735,26 +735,27 @@
    "label": "Top line vs top line",
    "away": 23.32,
    "home": 21.59,
-   "take": "Montreal's top line carries a $23.32M cap hit, topping Buffalo's first unit at $21.59M."
+   "take": "Canadiens' top line costs $1.73M more; Sabres need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 18.35,
    "home": 14.1,
-   "take": "On the blue line, Montreal's top pair checks in at $18.35M against Buffalo's $14.10M duo."
+   "take": "Canadiens' top pair costs $4.25M more; Sabres need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.965,
    "home": 0.85,
-   "take": "In goal, Buffalo dresses a $5.60M tandem compared to Montreal's $1.91M netminding crew."
+   "take": "Dobes ($0.96M, confirmed starter) vs Ellis ($0.85M, likely starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
-  "Buffalo projected starting goalie Ellis comes in at an ultra-low $0.85M cap hit.",
-  "Montreal has Kreider and his $2.15M cap hit sitting out on injured reserve.",
-  "Veterans Anderson and Danault both carry $5.50M cap hits on expiring one-year deals for Montreal.",
-  "Buffalo blueliner Dahlin is the highest-paid player in the game with an $11.00M cap hit."
+  "Biggest cap hit in the game: Dahlin (BUF) at $11.00M.",
+  "Bargain in a top spot: Kulich (BUF) plays L2 for $0.89M.",
+  "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Anderson (MTL, $5.50M, UFA), Danault (MTL, $5.50M, UFA), Carrier (MTL, $3.75M, UFA).",
+  "MTL has $3.09M of cap hit not dressed (Kreider, Demidov).",
+  "BUF has $6.02M of cap hit not dressed (Grzelcyk, Samuelsson, Ostlund)."
  ],
  "sources": [
   {
@@ -774,18 +775,20 @@
    "url": "https://www.nhl.com/gamecenter/2026020559"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 7:30 AM ET",
- "lineup_checked": "2026-12-18T07:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Dec 18, 1:30 PM ET",
+ "lineup_checked": "2026-12-18T13:30-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "MTL: Dobes now in net (was Fowler)"
+  "MTL: Dobes now in net (was Fowler)",
+  "MTL: Dobes confirmed as starter"
  ],
- "_ai": true,
+ "_ai": false,
  "next_check": {
-  "at": "2026-12-18T13:30:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-18T16:30:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
