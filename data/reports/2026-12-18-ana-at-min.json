@@ -771,15 +771,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 18, 8:00 AM ET",
- "lineup_checked": "2026-12-18T08:00-05:00",
+ "generated": "Updated Fri Dec 18, 2:00 PM ET",
+ "lineup_checked": "2026-12-18T14:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-18T14:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-18T17:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
