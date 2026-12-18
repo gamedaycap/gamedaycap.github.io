@@ -8,7 +8,7 @@
  "date": "Fri, Dec 18, 2026",
  "time": "1:00 PM ET",
  "venue": "PSD Bank Dome",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, CHI",
    "value": "$29.25M",
-   "sub": "Byram, Bedard, Kane"
+   "sub": "Boucher, Slaggert, Korchinski, Byram"
   },
   {
    "label": "Not dressed, OTT",
    "value": "$9.10M",
-   "sub": "Eklund, Foegele"
+   "sub": "Tomasino, Donovan, Yakemchuk, Eklund"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 6.71,
   "avg_skater": 2.78,
   "top_paid": "Nazar $6.60M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 7:49 AM ET (via Ben Pope)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "dcommesso",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Knight",
@@ -281,6 +281,21 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Boucher",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Slaggert",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Korchinski",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Byram",
     "status": "IR",
@@ -299,7 +314,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
   "_starter": "Commesso",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "afrondell": [
     "Frondell",
@@ -398,8 +413,8 @@
   "goalies": 10.45,
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 7:48 AM ET (via Graeme Nichols)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -634,6 +649,21 @@
   ],
   "injuries": [
    {
+    "n": "Tomasino",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Donovan",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Yakemchuk",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Eklund",
     "status": "IR",
     "cap": 5.6
@@ -735,26 +765,26 @@
    "label": "Top line vs top line",
    "away": 7.56,
    "home": 20.95,
-   "take": "Ottawa's top line carries a $20.95M cap hit, which is $13.39M more than Chicago's $7.56M first line."
+   "take": "Ottawa's top line carries a $20.95M cap hit, outspending Chicago's $7.56M first line by $13.39M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 5.54,
    "home": 12.65,
-   "take": "On defense, Ottawa's top pairing costs $12.65M, which is $7.11M more than Chicago's $5.54M top pair."
+   "take": "On the back end, the Senators dress a $12.65M cap hit on their top pair against $5.54M for Chicago's top duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.875,
    "home": 8.25,
-   "take": "In net, Ottawa dresses a $10.45M tandem, exceeding Chicago's $6.71M goalie duo by $3.74M."
+   "take": "In net, Ottawa dresses a $10.45M cap hit tandem while Chicago counters with $6.71M."
   }
  ],
  "notes": [
-  "Chicago has major money sitting out with Bedard ($15.00M) and Kane ($8.00M) out, plus Byram ($6.25M) on IR.",
-  "Ottawa also has talent on the sidelines with Eklund ($5.60M) on IR and Foegele ($3.50M) out.",
-  "Teravainen ($5.40M) and Cole ($4.00M) are playing on expiring one-year UFA contracts for Chicago.",
-  "Burakovsky ($5.50M) and Giroux ($2.00M) are on expiring one-year UFA deals for Ottawa."
+  "Chicago has massive money sitting out with Bedard ($15.00M) and Kane ($8.00M) both sidelined.",
+  "Blackhawks defenseman Byram is also sitting out on injured reserve with a $6.25M cap hit.",
+  "Ottawa gets depth from Giroux on an expiring contract with a $2.00M cap hit.",
+  "Sens forward St\u00fctzle represents the highest cap hit dressed in the game at $8.35M."
  ],
  "sources": [
   {
@@ -775,9 +805,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 12:30 PM ET",
- "lineup_checked": "2026-12-18T12:30-05:00",
+ "generated": "Updated Fri Dec 18, 1:15 PM ET",
+ "lineup_checked": "2026-12-18T13:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -787,11 +818,9 @@
  "lineup_changes": [
   "CHI: Teravainen ($5.40M), Del Mastro ($0.95M) in; Boucher ($0.85M), Byram ($6.25M) out",
   "CHI: Commesso now in net (was Knight)",
-  "OTT: Ullmark confirmed as starter"
+  "OTT: Ullmark confirmed as starter",
+  "CHI: Commesso confirmed as starter"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-18T13:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
