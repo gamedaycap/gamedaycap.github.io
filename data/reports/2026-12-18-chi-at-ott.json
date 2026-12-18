@@ -4,7 +4,7 @@
  "nhl_id": 2026020560,
  "away_nick": "Blackhawks",
  "home_nick": "Senators",
- "headline": "Ottawa dresses $30.12M more cap hit than Chicago tonight.",
+ "headline": "Senators dress $30.87M more than the Blackhawks today",
  "date": "Fri, Dec 18, 2026",
  "time": "1:00 PM ET",
  "venue": "PSD Bank Dome",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$5.83M vs $8.25M",
-   "sub": "Knight vs Ullmark"
+   "value": "$0.88M vs $8.25M",
+   "sub": "Commesso vs Ullmark"
   },
   {
    "label": "Not dressed, CHI",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 57.52,
-  "fwd": 32.35,
-  "def": 18.46,
+  "dressed_total": 56.77,
+  "fwd": 36.9,
+  "def": 13.16,
   "goalies": 6.71,
-  "avg_skater": 2.82,
+  "avg_skater": 2.78,
   "top_paid": "Nazar $6.60M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 10:41 AM ET (via Ben Pope)",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 7:49 AM ET (via Ben Pope)",
   "lines": [
    {
     "label": "L1",
@@ -137,16 +137,16 @@
       "key": "rgreene"
      },
      {
-      "n": "Boucher",
-      "full": "Dillon Boucher",
-      "cap": 0.85,
+      "n": "Teravainen",
+      "full": "Teuvo Teravainen",
+      "cap": 5.4,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "dboucher"
+      "key": "tteravainen"
      }
     ],
-    "total": 5.8
+    "total": 10.35
    },
    {
     "label": "L4",
@@ -209,14 +209,13 @@
     "label": "D2",
     "players": [
      {
-      "n": "Byram",
-      "full": "Bowen Byram",
-      "cap": 6.25,
-      "yrs": "1 yr, UFA",
+      "n": "Kaiser",
+      "full": "Wyatt Kaiser",
+      "cap": 1.7,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "bbyram",
-      "note": "game-time decision"
+      "kind": "RFA",
+      "key": "wkaiser"
      },
      {
       "n": "Cole",
@@ -228,19 +227,19 @@
       "key": "icole"
      }
     ],
-    "total": 10.25
+    "total": 5.7
    },
    {
     "label": "D3",
     "players": [
      {
-      "n": "Kaiser",
-      "full": "Wyatt Kaiser",
-      "cap": 1.7,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
+      "n": "Del Mastro",
+      "full": "Ethan Del Mastro",
+      "cap": 0.95,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
       "kind": "RFA",
-      "key": "wkaiser"
+      "key": "edelmastro"
      },
      {
       "n": "Levshunov",
@@ -252,21 +251,11 @@
       "key": "alevshunov"
      }
     ],
-    "total": 2.67
+    "total": 1.92
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Knight",
-      "full": "Spencer Knight",
-      "cap": 5.833,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "sknight",
-      "note": "projected starter"
-     },
      {
       "n": "Commesso",
       "full": "Drew Commesso",
@@ -275,6 +264,16 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "dcommesso",
+      "note": "likely starter"
+     },
+     {
+      "n": "Knight",
+      "full": "Spencer Knight",
+      "cap": 5.833,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sknight",
       "note": "backup"
      }
     ],
@@ -299,8 +298,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
-  "_starter": "Knight",
-  "_starter_status": null,
+  "_starter": "Commesso",
+  "_starter_status": "Likely",
   "_dressed": {
    "afrondell": [
     "Frondell",
@@ -334,9 +333,9 @@
     "Greene",
     0.95
    ],
-   "dboucher": [
-    "Boucher",
-    0.85
+   "tteravainen": [
+    "Teravainen",
+    5.4
    ],
    "csmith": [
     "Smith",
@@ -358,29 +357,29 @@
     "Rinzel",
     0.942
    ],
-   "bbyram": [
-    "Byram",
-    6.25
+   "wkaiser": [
+    "Kaiser",
+    1.7
    ],
    "icole": [
     "Cole",
     4.0
    ],
-   "wkaiser": [
-    "Kaiser",
-    1.7
+   "edelmastro": [
+    "Del Mastro",
+    0.95
    ],
    "alevshunov": [
     "Levshunov",
     0.975
    ],
-   "sknight": [
-    "Knight",
-    5.833
-   ],
    "dcommesso": [
     "Commesso",
     0.875
+   ],
+   "sknight": [
+    "Knight",
+    5.833
    ]
   }
  },
@@ -400,7 +399,7 @@
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 1:39 PM ET (via Jackson Starr)",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 7:48 AM ET (via Graeme Nichols)",
   "lines": [
    {
     "label": "L1",
@@ -617,7 +616,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lullmark",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Ersson",
@@ -647,7 +646,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations",
   "_starter": "Ullmark",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "aburakovsky": [
     "Burakovsky",
@@ -736,26 +735,27 @@
    "label": "Top line vs top line",
    "away": 7.56,
    "home": 20.95,
-   "take": "Ottawa's top forward line carries a $20.95M cap hit, overshadowing Chicago's $7.56M first line by $13.39M."
+   "take": "Senators' top line costs $13.39M more; Blackhawks need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 5.54,
    "home": 12.65,
-   "take": "On defense, Ottawa's top pairing of Sanderson and Zub costs $12.65M compared to just $5.54M for Chicago's top duo."
+   "take": "Senators' top pair costs $7.11M more; Blackhawks need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 5.833,
+   "away": 0.875,
    "home": 8.25,
-   "take": "Between the pipes, the Senators dress $10.45M in net minders while the Blackhawks dress $6.71M."
+   "take": "Commesso ($0.88M, likely starter) vs Ullmark ($8.25M, likely starter): Ullmark costs $7.38M more in the crease."
   }
  ],
  "notes": [
-  "Chicago is missing massive money with Bedard ($15.00M) and Kane ($8.00M) ruled out.",
-  "Ottawa has $5.60M sitting on injured reserve in forward Eklund.",
-  "St\u00fctzle leads all dressed skaters tonight with an $8.35M cap hit for the Senators.",
-  "Nazar is Chicago's highest-paid dressed player at a cap hit of $6.60M."
+  "Biggest cap hit in the game: St\u00fctzle (OTT) at $8.35M.",
+  "Bargain in a top spot: Moore (CHI) plays L2 for $0.94M.",
+  "Contracts ending this season: Moore (CHI, $0.94M, RFA), Greenway (CHI, $4.00M, UFA), Greene (CHI, $0.95M, RFA), Teravainen (CHI, $5.40M, UFA), Glendening (CHI, $0.85M, UFA).",
+  "CHI has $29.25M of cap hit not dressed (Byram, Bedard, Kane).",
+  "OTT has $9.10M of cap hit not dressed (Eklund, Foegele)."
  ],
  "sources": [
   {
@@ -775,17 +775,21 @@
    "url": "https://www.nhl.com/gamecenter/2026020560"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 7:00 AM ET",
- "lineup_checked": "2026-12-18T07:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Dec 18, 10:00 AM ET",
+ "lineup_checked": "2026-12-18T10:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
- "lineup_changes": [],
- "_ai": true,
+ "lineup_changes": [
+  "CHI: Teravainen ($5.40M), Del Mastro ($0.95M) in; Boucher ($0.85M), Byram ($6.25M) out",
+  "CHI: Commesso now in net (was Knight)"
+ ],
+ "_ai": false,
  "next_check": {
-  "at": "2026-12-18T10:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-18T11:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }

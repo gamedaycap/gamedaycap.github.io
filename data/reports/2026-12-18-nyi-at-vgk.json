@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$8.25M vs $6.25M",
-   "sub": "Sorokin vs Hill"
+   "value": "$8.25M vs $2.00M",
+   "sub": "Sorokin vs Hart"
   },
   {
    "label": "Not dressed, NYI",
@@ -36,7 +36,7 @@
   "abbr": "NYI",
   "color": "#00529B",
   "cap_total": 102.95,
-  "cap_space": 1.76,
+  "cap_space": 1.77,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -619,16 +619,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hill",
-      "full": "Adin Hill",
-      "cap": 6.25,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ahill",
-      "note": "projected starter"
-     },
-     {
       "n": "Hart",
       "full": "Carter Hart",
       "cap": 2.0,
@@ -636,6 +626,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "chart",
+      "note": "projected starter"
+     },
+     {
+      "n": "Hill",
+      "full": "Adin Hill",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ahill",
       "note": "backup"
      }
     ],
@@ -655,7 +655,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
-  "_starter": "Hill",
+  "_starter": "Hart",
   "_starter_status": null,
   "_dressed": {
    "ibarbashev": [
@@ -730,13 +730,13 @@
     "Hanifin",
     7.35
    ],
-   "ahill": [
-    "Hill",
-    6.25
-   ],
    "chart": [
     "Hart",
     2.0
+   ],
+   "ahill": [
+    "Hill",
+    6.25
    ]
   }
  },
@@ -756,8 +756,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 8.25,
-   "home": 6.25,
-   "take": "Sorokin ($8.25M, projected starter) vs Hill ($6.25M, projected starter): Sorokin costs $2.00M more in the crease."
+   "home": 2.0,
+   "take": "Sorokin ($8.25M, projected starter) vs Hart ($2.00M, projected starter): Sorokin costs $6.25M more in the crease."
   }
  ],
  "notes": [
@@ -786,13 +786,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 10:00 PM ET",
- "lineup_checked": "2026-12-17T22:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Fri Dec 18, 10:00 AM ET",
+ "lineup_checked": "2026-12-18T10:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "VGK: Hart now in net (was Hill)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-18T10:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-18T16:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
