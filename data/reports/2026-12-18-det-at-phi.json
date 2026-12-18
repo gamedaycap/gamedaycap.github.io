@@ -776,12 +776,13 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 18, 4:00 PM ET",
- "lineup_checked": "2026-12-18T16:00-05:00",
+ "generated": "Updated Fri Dec 18, 5:30 PM ET",
+ "lineup_checked": "2026-12-18T17:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "DET: Tarasov now in net (was Postava)",
@@ -789,7 +790,7 @@
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-18T17:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-18T18:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }

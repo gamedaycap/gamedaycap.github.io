@@ -612,7 +612,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "asilovs",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Murashov",
@@ -657,7 +657,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
   "_starter": "Silovs",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "tnovak": [
     "Novak",
@@ -746,26 +746,26 @@
    "label": "Top line vs top line",
    "away": 17.64,
    "home": 17.32,
-   "take": "Seattle's top forward line carries a $17.64M cap hit, edging Pittsburgh's top unit by $0.32M."
+   "take": "Seattle's top line narrowly edges Pittsburgh's top trio with $17.64M compared to $17.32M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.4,
    "home": 13.03,
-   "take": "Pittsburgh's top defense pairing costs $13.03M, dressing $3.63M more than Seattle's $9.40M top pair."
+   "take": "Pittsburgh holds the edge on the top blue-line pairing, dressing $13.03M against Seattle's $9.40M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 5.0,
    "home": 2.8,
-   "take": "In net, Seattle dresses a $10.90M goalie tandem compared to just $3.74M for Pittsburgh."
+   "take": "Between the pipes, Seattle features projected starter Daccord at $5.00M against Pittsburgh's confirmed starter Silovs at $2.80M."
   }
  ],
  "notes": [
-  "Karlsson represents the game's highest cap hit at $11.50M on an expiring contract.",
-  "Penguins forward Chinakhov is sitting out on IR with a $6.25M cap hit.",
-  "Crosby is playing on an expiring contract that carries an $8.70M cap hit.",
-  "Seattle's top-paid player Dunn is on an expiring deal at a $7.35M cap hit."
+  "Karlsson carries the highest cap hit in tonight's matchup at $11.50M on an expiring contract.",
+  "Seattle commits $5.90M to the backup goalie position with Grubauer.",
+  "Crosby represents an expiring one-year UFA contract for Pittsburgh at an $8.70M cap hit.",
+  "Pittsburgh leaves significant money sitting out with Chinakhov sidelined on injured reserve at $6.25M."
  ],
  "sources": [
   {
@@ -786,22 +786,24 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 4:00 PM ET",
- "lineup_checked": "2026-12-18T16:00-05:00",
+ "generated": "Updated Fri Dec 18, 5:30 PM ET",
+ "lineup_checked": "2026-12-18T17:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "SEA: Daccord now in net (was Grubauer)",
   "PIT: Silovs now in net (was Murashov)",
   "SEA: McCann ($5.00M) in; Fisker M\u00f8lgaard (unconfirmed) out",
-  "PIT: Soderblom ($1.12M) in; Rakell ($5.00M) out"
+  "PIT: Soderblom ($1.12M) in; Rakell ($5.00M) out",
+  "PIT: Silovs confirmed as starter"
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-18T17:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-18T18:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
