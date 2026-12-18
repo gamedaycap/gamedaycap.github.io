@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$7.74M vs $0.88M",
-   "sub": "Saros vs Garand"
+   "value": "$1.25M vs $4.00M",
+   "sub": "Annunen vs Korpisalo"
   },
   {
    "label": "Not dressed, NSH",
@@ -36,7 +36,7 @@
   "abbr": "NSH",
   "color": "#98701c",
   "cap_total": 93.94,
-  "cap_space": 16.83,
+  "cap_space": 16.97,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Saros",
-      "full": "Juuse Saros",
-      "cap": 7.74,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jsaros",
-      "note": "projected starter"
-     },
-     {
       "n": "Annunen",
       "full": "Justus Annunen",
       "cap": 1.25,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jannunen",
+      "note": "projected starter"
+     },
+     {
+      "n": "Saros",
+      "full": "Juuse Saros",
+      "cap": 7.74,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jsaros",
       "note": "backup"
      }
     ],
@@ -282,7 +282,7 @@
   ],
   "injuries": [],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
-  "_starter": "Saros",
+  "_starter": "Annunen",
   "_starter_status": null,
   "_dressed": {
    "sstamkos": [
@@ -357,13 +357,13 @@
     "Struble",
     1.413
    ],
-   "jsaros": [
-    "Saros",
-    7.74
-   ],
    "jannunen": [
     "Annunen",
     1.25
+   ],
+   "jsaros": [
+    "Saros",
+    7.74
    ]
   }
  },
@@ -371,8 +371,8 @@
   "name": "New York Rangers",
   "abbr": "NYR",
   "color": "#0161AB",
-  "cap_total": 109.88,
-  "cap_space": 4.6,
+  "cap_total": 109.81,
+  "cap_space": 4.71,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -593,16 +593,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Garand",
-      "full": "Dylan Garand",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dgarand",
-      "note": "projected starter"
-     },
-     {
       "n": "Korpisalo",
       "full": "Joonas Korpisalo",
       "cap": 4.0,
@@ -610,6 +600,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jkorpisalo",
+      "note": "projected starter"
+     },
+     {
+      "n": "Garand",
+      "full": "Dylan Garand",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dgarand",
       "note": "backup"
      }
     ],
@@ -654,7 +654,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
-  "_starter": "Garand",
+  "_starter": "Korpisalo",
   "_starter_status": null,
   "_dressed": {
    "vtarasenko": [
@@ -729,13 +729,13 @@
     "Morrow",
     0.85
    ],
-   "dgarand": [
-    "Garand",
-    0.875
-   ],
    "jkorpisalo": [
     "Korpisalo",
     4.0
+   ],
+   "dgarand": [
+    "Garand",
+    0.875
    ]
   }
  },
@@ -754,9 +754,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 7.74,
-   "home": 0.875,
-   "take": "Saros ($7.74M, projected starter) vs Garand ($0.88M, projected starter): Saros costs $6.87M more in the crease."
+   "away": 1.25,
+   "home": 4.0,
+   "take": "Annunen ($1.25M, projected starter) vs Korpisalo ($4.00M, projected starter): Korpisalo costs $2.75M more in the crease."
   }
  ],
  "notes": [
@@ -764,7 +764,7 @@
   "Bargain in a top spot: Wilsby (NSH) plays D1 for $0.85M.",
   "Contracts ending this season: O'Reilly (NSH, $4.50M, UFA), Niederreiter (NSH, $4.00M, UFA), Colton (NSH, $4.00M, UFA), Edstrom (NSH, $0.97M, RFA), Wilsby (NSH, $0.85M, RFA).",
   "NYR has $31.79M of cap hit not dressed (Shesterkin, Veleno, Tolvanen, Perreault, Smits).",
-  "Korpisalo is a $4.00M backup for NYR."
+  "Saros is a $7.74M backup for NSH."
  ],
  "sources": [
   {
@@ -785,13 +785,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 7:00 PM ET",
- "lineup_checked": "2026-12-17T19:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Fri Dec 18, 7:00 AM ET",
+ "lineup_checked": "2026-12-18T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "NSH: Annunen now in net (was Saros)",
+  "NYR: Korpisalo now in net (was Garand)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-18T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-18T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
