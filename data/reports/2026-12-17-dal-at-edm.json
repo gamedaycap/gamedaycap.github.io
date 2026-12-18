@@ -8,7 +8,7 @@
  "date": "Thu, Dec 17, 2026",
  "time": "8:00 PM ET",
  "venue": "Rogers Place",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, DAL",
    "value": "$10.42M",
-   "sub": "Duchene, Bichsel, Faksa, Myers"
+   "sub": "Perron, Duchene, Bichsel, Faksa"
   },
   {
    "label": "Not dressed, EDM",
    "value": "$8.20M",
-   "sub": "Regula, Andersen, Hyman, Hallander"
+   "sub": "Brazeau, Frederic, Janmark, Emberson"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 9.3,
   "avg_skater": 4.77,
   "top_paid": "Rantanen $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 2:20 PM ET (via Mike Heika)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,11 @@
   ],
   "injuries": [
    {
+    "n": "Perron",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Duchene",
     "status": "IR",
     "cap": 4.5
@@ -403,8 +408,8 @@
   "goalies": 6.19,
   "avg_skater": 4.35,
   "top_paid": "Draisaitl $14.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 12:17 PM ET (via Bob Stauffer)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -640,6 +645,26 @@
   ],
   "injuries": [
    {
+    "n": "Brazeau",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Frederic",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Janmark",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Emberson",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Regula",
     "status": "IR",
     "cap": 0.85
@@ -791,9 +816,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 17, 7:30 PM ET",
- "lineup_checked": "2026-12-17T19:30-05:00",
+ "generated": "Updated Thu Dec 17, 8:15 PM ET",
+ "lineup_checked": "2026-12-17T20:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -806,8 +832,5 @@
   "DAL: Blackwell ($0.85M) in; Perron ($0.85M) out"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-17T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
