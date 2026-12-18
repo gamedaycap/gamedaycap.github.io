@@ -1,0 +1,792 @@
+{
+ "id": "2026-12-19-bos-at-njd",
+ "puck_drop": "2026-12-19T12:00:00-05:00",
+ "nhl_id": 2026020567,
+ "away_nick": "Bruins",
+ "home_nick": "Devils",
+ "headline": "Devils dress $15.04M more cap hit than the Bruins tonight.",
+ "date": "Sat, Dec 19, 2026",
+ "time": "12:00 PM ET",
+ "venue": "Prudential Center",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$1.95M",
+   "sub": "BOS $21.75M vs NJD $19.80M"
+  },
+  {
+   "label": "In net",
+   "value": "$8.25M vs $8.10M",
+   "sub": "Swayman vs Hellebuyck"
+  },
+  {
+   "label": "Not dressed, BOS",
+   "value": "$19.25M",
+   "sub": "E. Lindholm, Zadorov, H. Lindholm"
+  },
+  {
+   "label": "Not dressed, NJD",
+   "value": "$12.00M",
+   "sub": "Kovacevic, Pesce, Glass"
+  }
+ ],
+ "away": {
+  "name": "Boston Bruins",
+  "abbr": "BOS",
+  "color": "#000000",
+  "cap_total": 99.59,
+  "cap_space": 7.45,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 75.28,
+  "fwd": 45.41,
+  "def": 20.81,
+  "goalies": 9.06,
+  "avg_skater": 3.68,
+  "top_paid": "Pastrnak $11.25M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 11:30 AM ET (via Scott McLaughlin)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Mittelstadt",
+      "full": "Casey Mittelstadt",
+      "cap": 5.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "cmittelstadt"
+     },
+     {
+      "n": "Zacha",
+      "full": "Pavel Zacha",
+      "cap": 4.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pzacha"
+     },
+     {
+      "n": "Pastrnak",
+      "full": "David Pastrnak",
+      "cap": 11.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dpastrnak"
+     }
+    ],
+    "total": 21.75
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Peterka",
+      "full": "JJ Peterka",
+      "cap": 7.7,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jpeterka"
+     },
+     {
+      "n": "Minten",
+      "full": "Fraser Minten",
+      "cap": 0.879,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "fminten"
+     },
+     {
+      "n": "Khusnutdinov",
+      "full": "Marat Khusnutdinov",
+      "cap": 0.925,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mkhusnutdinov"
+     }
+    ],
+    "total": 9.5
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Hagens",
+      "full": "James Hagens",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jhagens"
+     },
+     {
+      "n": "Poitras",
+      "full": "Matthew Poitras",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mpoitras"
+     },
+     {
+      "n": "Geekie",
+      "full": "Morgan Geekie",
+      "cap": 5.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mgeekie"
+     }
+    ],
+    "total": 7.34
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Jeannot",
+      "full": "Tanner Jeannot",
+      "cap": 3.4,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tjeannot"
+     },
+     {
+      "n": "Kuraly",
+      "full": "Sean Kuraly",
+      "cap": 1.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "skuraly"
+     },
+     {
+      "n": "Kastelic",
+      "full": "Mark Kastelic",
+      "cap": 1.567,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mkastelic"
+     }
+    ],
+    "total": 6.82
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Aspirot",
+      "full": "Jonathan Aspirot",
+      "cap": 0.887,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jaspirot"
+     },
+     {
+      "n": "McAvoy",
+      "full": "Charlie McAvoy",
+      "cap": 9.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cmcavoy"
+     }
+    ],
+    "total": 10.39
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Lohrei",
+      "full": "Mason Lohrei",
+      "cap": 3.2,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mlohrei"
+     },
+     {
+      "n": "Borgen",
+      "full": "Will Borgen",
+      "cap": 4.1,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "wborgen"
+     }
+    ],
+    "total": 7.3
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Brunet",
+      "full": "Frederic Brunet",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "fbrunet"
+     },
+     {
+      "n": "Clifton",
+      "full": "Connor Clifton",
+      "cap": 2.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cclifton"
+     }
+    ],
+    "total": 3.12
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Swayman",
+      "full": "Jeremy Swayman",
+      "cap": 8.25,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jswayman",
+      "note": "projected starter"
+     },
+     {
+      "n": "DiPietro",
+      "full": "Michael DiPietro",
+      "cap": 0.812,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mdipietro",
+      "note": "backup"
+     }
+    ],
+    "total": 9.06
+   }
+  ],
+  "injuries": [
+   {
+    "n": "E. Lindholm",
+    "status": "IR",
+    "cap": 7.75
+   },
+   {
+    "n": "Zadorov",
+    "status": "IR",
+    "cap": 5.0
+   },
+   {
+    "n": "H. Lindholm",
+    "status": "Day-to-day",
+    "cap": 6.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
+  "_starter": "Swayman",
+  "_starter_status": null,
+  "_dressed": {
+   "cmittelstadt": [
+    "Mittelstadt",
+    5.75
+   ],
+   "pzacha": [
+    "Zacha",
+    4.75
+   ],
+   "dpastrnak": [
+    "Pastrnak",
+    11.25
+   ],
+   "jpeterka": [
+    "Peterka",
+    7.7
+   ],
+   "fminten": [
+    "Minten",
+    0.879
+   ],
+   "mkhusnutdinov": [
+    "Khusnutdinov",
+    0.925
+   ],
+   "jhagens": [
+    "Hagens",
+    0.986
+   ],
+   "mpoitras": [
+    "Poitras",
+    0.85
+   ],
+   "mgeekie": [
+    "Geekie",
+    5.5
+   ],
+   "tjeannot": [
+    "Jeannot",
+    3.4
+   ],
+   "skuraly": [
+    "Kuraly",
+    1.85
+   ],
+   "mkastelic": [
+    "Kastelic",
+    1.567
+   ],
+   "jaspirot": [
+    "Aspirot",
+    0.887
+   ],
+   "cmcavoy": [
+    "McAvoy",
+    9.5
+   ],
+   "mlohrei": [
+    "Lohrei",
+    3.2
+   ],
+   "wborgen": [
+    "Borgen",
+    4.1
+   ],
+   "fbrunet": [
+    "Brunet",
+    0.875
+   ],
+   "cclifton": [
+    "Clifton",
+    2.25
+   ],
+   "jswayman": [
+    "Swayman",
+    8.25
+   ],
+   "mdipietro": [
+    "DiPietro",
+    0.812
+   ]
+  }
+ },
+ "home": {
+  "name": "New Jersey Devils",
+  "abbr": "NJD",
+  "color": "#E03A3E",
+  "cap_total": 106.37,
+  "cap_space": 4.02,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 90.32,
+  "fwd": 52.35,
+  "def": 28.07,
+  "goalies": 9.9,
+  "avg_skater": 4.47,
+  "top_paid": "L. Hughes $9.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 11:33 AM ET (via Last Game (2026-12-17))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Meier",
+      "full": "Timo Meier",
+      "cap": 8.8,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tmeier"
+     },
+     {
+      "n": "J. Hughes",
+      "full": "Jack Hughes",
+      "cap": 8.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jhughes"
+     },
+     {
+      "n": "Brown",
+      "full": "Connor Brown",
+      "cap": 3.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cbrown"
+     }
+    ],
+    "total": 19.8
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Gritsyuk",
+      "full": "Arseny Gritsyuk",
+      "cap": 3.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "agritsyuk"
+     },
+     {
+      "n": "Hischier",
+      "full": "Nico Hischier",
+      "cap": 7.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nhischier"
+     },
+     {
+      "n": "Evangelista",
+      "full": "Luke Evangelista",
+      "cap": 3.0,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "levangelista"
+     }
+    ],
+    "total": 13.5
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Mantha",
+      "full": "Anthony Mantha",
+      "cap": 4.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "amantha"
+     },
+     {
+      "n": "Rodrigues",
+      "full": "Evan Rodrigues",
+      "cap": 3.075,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "erodrigues"
+     },
+     {
+      "n": "Bratt",
+      "full": "Jesper Bratt",
+      "cap": 7.875,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jbratt"
+     }
+    ],
+    "total": 15.7
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Boqvist",
+      "full": "Jesper Boqvist",
+      "cap": 1.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jboqvist"
+     },
+     {
+      "n": "Lombardi",
+      "full": "Amadeus Lombardi",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "alombardi"
+     },
+     {
+      "n": "Hameenaho",
+      "full": "Lenni Hameenaho",
+      "cap": 0.973,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "lhameenaho"
+     }
+    ],
+    "total": 3.35
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Siegenthaler",
+      "full": "Jonas Siegenthaler",
+      "cap": 3.4,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jsiegenthaler"
+     },
+     {
+      "n": "L. Hughes",
+      "full": "Luke Hughes",
+      "cap": 9.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lhughes"
+     }
+    ],
+    "total": 12.4
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Silaev",
+      "full": "Anton Silaev",
+      "cap": 1.075,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "asilaev"
+     },
+     {
+      "n": "Hamilton",
+      "full": "Dougie Hamilton",
+      "cap": 9.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dhamilton"
+     }
+    ],
+    "total": 10.07
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Chisholm",
+      "full": "Declan Chisholm",
+      "cap": 1.6,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "dchisholm"
+     },
+     {
+      "n": "Dillon",
+      "full": "Brenden Dillon",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bdillon"
+     }
+    ],
+    "total": 5.6
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Hellebuyck",
+      "full": "Connor Hellebuyck",
+      "cap": 8.098,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "chellebuyck",
+      "note": "projected starter"
+     },
+     {
+      "n": "Allen",
+      "full": "Jake Allen",
+      "cap": 1.8,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jallen",
+      "note": "backup"
+     }
+    ],
+    "total": 9.9
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Kovacevic",
+    "status": "IR",
+    "cap": 4.0
+   },
+   {
+    "n": "Pesce",
+    "status": "IR",
+    "cap": 5.5
+   },
+   {
+    "n": "Glass",
+    "status": "IR",
+    "cap": 2.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
+  "_starter": "Hellebuyck",
+  "_starter_status": null,
+  "_dressed": {
+   "tmeier": [
+    "Meier",
+    8.8
+   ],
+   "jhughes": [
+    "J. Hughes",
+    8.0
+   ],
+   "cbrown": [
+    "Brown",
+    3.0
+   ],
+   "agritsyuk": [
+    "Gritsyuk",
+    3.25
+   ],
+   "nhischier": [
+    "Hischier",
+    7.25
+   ],
+   "levangelista": [
+    "Evangelista",
+    3.0
+   ],
+   "amantha": [
+    "Mantha",
+    4.75
+   ],
+   "erodrigues": [
+    "Rodrigues",
+    3.075
+   ],
+   "jbratt": [
+    "Bratt",
+    7.875
+   ],
+   "jboqvist": [
+    "Boqvist",
+    1.5
+   ],
+   "alombardi": [
+    "Lombardi",
+    0.875
+   ],
+   "lhameenaho": [
+    "Hameenaho",
+    0.973
+   ],
+   "jsiegenthaler": [
+    "Siegenthaler",
+    3.4
+   ],
+   "lhughes": [
+    "L. Hughes",
+    9.0
+   ],
+   "asilaev": [
+    "Silaev",
+    1.075
+   ],
+   "dhamilton": [
+    "Hamilton",
+    9.0
+   ],
+   "dchisholm": [
+    "Chisholm",
+    1.6
+   ],
+   "bdillon": [
+    "Dillon",
+    4.0
+   ],
+   "chellebuyck": [
+    "Hellebuyck",
+    8.098
+   ],
+   "jallen": [
+    "Allen",
+    1.8
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 21.75,
+   "home": 19.8,
+   "take": "Boston's top line costs $21.75M, dressing $1.95M more cap hit than New Jersey's $19.80M first unit."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 10.39,
+   "home": 12.4,
+   "take": "On defense, New Jersey's top pair carries a $12.40M cap hit, topping Boston's $10.39M first pair by $2.01M."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 8.25,
+   "home": 8.098,
+   "take": "Between the pipes, New Jersey dresses a $9.90M goaltending tandem against Boston's $9.06M duo led by starter Swayman at $8.25M."
+  }
+ ],
+ "notes": [
+  "Pastrnak carries the highest cap hit in tonight's game at $11.25M.",
+  "Boston's first line includes two players on expiring one-year UFA deals in Mittelstadt ($5.75M) and Zacha ($4.75M).",
+  "Injuries sideline high-priced talent for Boston, including E. Lindholm at $7.75M on IR and H. Lindholm at $6.50M listed as day-to-day.",
+  "Pesce represents New Jersey's most expensive inactive player, sitting on IR with a $5.50M cap hit."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Boston Bruins lines",
+   "url": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: New Jersey Devils lines",
+   "url": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-19"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020567"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Fri Dec 18, 12:00 PM ET",
+ "lineup_checked": "2026-12-18T12:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": true,
+ "next_check": {
+  "at": "2026-12-19T00:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
