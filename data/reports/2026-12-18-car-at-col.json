@@ -4,7 +4,7 @@
  "nhl_id": 2026020565,
  "away_nick": "Hurricanes",
  "home_nick": "Avalanche",
- "headline": "Hurricanes dress $9.74M more than the Avalanche tonight",
+ "headline": "Carolina dresses $10.13M more cap hit than Colorado tonight.",
  "date": "Fri, Dec 18, 2026",
  "time": "9:00 PM ET",
  "venue": "Ball Arena",
@@ -376,14 +376,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 80.44,
-  "fwd": 49.51,
-  "def": 27.45,
+  "dressed_total": 80.05,
+  "fwd": 49.37,
+  "def": 27.2,
   "goalies": 3.48,
-  "avg_skater": 4.28,
+  "avg_skater": 4.25,
   "top_paid": "Necas $11.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 10:07 AM ET (via Last Game (2026-12-16))",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 2:43 PM ET (via Aarif Deen)",
   "lines": [
    {
     "label": "L1",
@@ -473,30 +473,6 @@
       "key": "fsvechkov"
      },
      {
-      "n": "Kelly",
-      "full": "Parker Kelly",
-      "cap": 1.7,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "pkelly"
-     }
-    ],
-    "total": 6.2
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
-      "n": "DiMarsico",
-      "full": "Matthew DiMarsico",
-      "cap": 0.98,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "mdimarsico"
-     },
-     {
       "n": "Roy",
       "full": "Nicolas Roy",
       "cap": 3.0,
@@ -504,7 +480,13 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "nroy"
-     },
+     }
+    ],
+    "total": 7.5
+   },
+   {
+    "label": "L4",
+    "players": [
      {
       "n": "L'Heureux",
       "full": "Zachary L'Heureux",
@@ -513,9 +495,27 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "zlheureux"
+     },
+     {
+      "n": "Kelly",
+      "full": "Parker Kelly",
+      "cap": 1.7,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "pkelly"
+     },
+     {
+      "n": "Lysell",
+      "full": "Fabian Lysell",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "flysell"
      }
     ],
-    "total": 4.86
+    "total": 3.42
    },
    {
     "label": "D1",
@@ -569,13 +569,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Juulsen",
-      "full": "Noah Juulsen",
-      "cap": 1.1,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Reilly",
+      "full": "Mike Reilly",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "njuulsen"
+      "key": "mreilly"
      },
      {
       "n": "Burns",
@@ -587,7 +587,7 @@
       "key": "bburns"
      }
     ],
-    "total": 1.95
+    "total": 1.7
    },
    {
     "label": "G",
@@ -600,7 +600,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "swedgewood",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Nabokov",
@@ -640,7 +640,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
   "_starter": "Wedgewood",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "alehkonen": [
     "Lehkonen",
@@ -674,14 +674,6 @@
     "Svechkov",
     1.25
    ],
-   "pkelly": [
-    "Kelly",
-    1.7
-   ],
-   "mdimarsico": [
-    "DiMarsico",
-    0.98
-   ],
    "nroy": [
     "Roy",
     3.0
@@ -689,6 +681,14 @@
    "zlheureux": [
     "L'Heureux",
     0.875
+   ],
+   "pkelly": [
+    "Kelly",
+    1.7
+   ],
+   "flysell": [
+    "Lysell",
+    0.85
    ],
    "bkulak": [
     "Kulak",
@@ -706,9 +706,9 @@
     "Malinski",
     4.75
    ],
-   "njuulsen": [
-    "Juulsen",
-    1.1
+   "mreilly": [
+    "Reilly",
+    0.85
    ],
    "bburns": [
     "Burns",
@@ -729,26 +729,26 @@
    "label": "Top line vs top line",
    "away": 19.65,
    "home": 12.95,
-   "take": "Hurricanes' top line costs $6.70M more; Avalanche need theirs to outplay the price tag."
+   "take": "Carolina's top line carries a $19.65M cap hit, easily outspending Colorado's $12.95M first line."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.47,
    "home": 13.5,
-   "take": "Avalanche' top pair costs $4.03M more; Hurricanes need theirs to outplay the price tag."
+   "take": "Colorado answers on the blue line, dressing $13.50M on its top pairing compared to $9.47M for Carolina."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 2.5,
-   "take": "Kochetkov ($2.00M, projected starter) vs Wedgewood ($2.50M, projected starter): Wedgewood costs $0.50M more in the crease."
+   "take": "In net, Colorado confirmed starter Wedgewood carries a $2.50M cap hit against Kochetkov at $2.00M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Necas (COL) at $11.50M.",
-  "Bargain in a top spot: Hughes (COL) plays L1 for $0.95M.",
-  "Contracts ending this season: Staal (CAR, $2.98M, UFA), Martinook (CAR, $3.12M, UFA), Chatfield (CAR, $3.08M, UFA), Gostisbehere (CAR, $3.20M, UFA), Nikishin (CAR, $3.00M, RFA).",
-  "COL has $24.30M of cap hit not dressed (Manson, MacKinnon, Blackwood, O'Connor)."
+  "Colorado has key money sitting out tonight, including Blackwood at $5.25M and Manson at $3.95M.",
+  "Makar anchors Colorado's defense with a $9.00M cap hit on an expiring contract.",
+  "Aho stands as Carolina's highest-paid player dressed tonight with a $9.75M cap hit.",
+  "Colorado finds budget blue-line depth with Reilly and Burns each dressing at just $0.85M."
  ],
  "sources": [
   {
@@ -768,18 +768,21 @@
    "url": "https://www.nhl.com/gamecenter/2026020565"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 18, 9:00 AM ET",
- "lineup_checked": "2026-12-18T09:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Fri Dec 18, 3:15 PM ET",
+ "lineup_checked": "2026-12-18T15:15-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "CAR: Kochetkov now in net (was Bussi)"
+  "CAR: Kochetkov now in net (was Bussi)",
+  "COL: Lysell ($0.85M), Reilly ($0.85M) in; DiMarsico ($0.98M), Juulsen ($1.10M) out",
+  "COL: Wedgewood confirmed as starter"
  ],
- "_ai": false,
+ "_ai": true,
  "next_check": {
-  "at": "2026-12-18T15:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-18T18:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
