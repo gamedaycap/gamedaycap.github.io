@@ -4,11 +4,11 @@
  "nhl_id": 2026020558,
  "away_nick": "Hurricanes",
  "home_nick": "Mammoth",
- "headline": "Utah dresses $2.57M more cap hit than Carolina tonight.",
+ "headline": "Mammoth dress $3.32M more than the Hurricanes tonight",
  "date": "Thu, Dec 17, 2026",
  "time": "9:00 PM ET",
  "venue": "Delta Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, CAR",
    "value": "$0.00M",
-   "sub": "Nobody listed"
+   "sub": "Deslauriers, Kotkaniemi, V\u00e4lim\u00e4ki"
   },
   {
    "label": "Not dressed, UTA",
-   "value": "$10.25M",
-   "sub": "Carcone, Sergachev"
+   "value": "$1.75M",
+   "sub": "O'Brien, DeSimone, Jones, Lamoureux"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 3.9,
   "avg_skater": 4.79,
   "top_paid": "Aho $9.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 4:05 PM ET (via Walt Ruff)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "bbussi",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Kochetkov",
@@ -280,10 +280,26 @@
     "total": 3.9
    }
   ],
-  "injuries": [],
+  "injuries": [
+   {
+    "n": "Deslauriers",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Kotkaniemi",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "V\u00e4lim\u00e4ki",
+    "status": "Scratched or injured",
+    "cap": null
+   }
+  ],
   "_src": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
   "_starter": "Bussi",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "wcarrier": [
     "Carrier",
@@ -376,14 +392,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 92.75,
-  "fwd": 61.38,
+  "dressed_total": 93.5,
+  "fwd": 62.13,
   "def": 24.62,
   "goalies": 6.75,
-  "avg_skater": 4.78,
+  "avg_skater": 4.82,
   "top_paid": "Cooley $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 1:30 PM ET (via Cole Bagley)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -506,16 +522,16 @@
       "key": "kstenlund"
      },
      {
-      "n": "O'Brien",
-      "full": "Liam O'Brien",
-      "cap": 1.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Yamamoto",
+      "full": "Kailer Yamamoto",
+      "cap": 1.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "lobrien"
+      "key": "kyamamoto"
      }
     ],
-    "total": 4.75
+    "total": 5.5
    },
    {
     "label": "D1",
@@ -527,20 +543,19 @@
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "msergachev",
-      "note": "game-time decision"
+      "key": "msergachev"
      },
      {
-      "n": "Weegar",
-      "full": "MacKenzie Weegar",
-      "cap": 6.25,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Peeke",
+      "full": "Andrew Peeke",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "mweegar"
+      "key": "apeeke"
      }
     ],
-    "total": 14.75
+    "total": 9.5
    },
    {
     "label": "D2",
@@ -555,16 +570,16 @@
       "key": "dsimashev"
      },
      {
-      "n": "Peeke",
-      "full": "Andrew Peeke",
-      "cap": 1.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Weegar",
+      "full": "MacKenzie Weegar",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "apeeke"
+      "key": "mweegar"
      }
     ],
-    "total": 1.97
+    "total": 7.22
    },
    {
     "label": "D3",
@@ -601,7 +616,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "kvejmelka",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Cossa",
@@ -619,19 +634,34 @@
   ],
   "injuries": [
    {
+    "n": "O'Brien",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "DeSimone",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Jones",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Lamoureux",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Carcone",
     "status": "Out",
     "cap": 1.75
-   },
-   {
-    "n": "Sergachev",
-    "status": "Day-to-day",
-    "cap": 8.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
   "_starter": "Vejmelka",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ckeller": [
     "Keller",
@@ -677,25 +707,25 @@
     "Stenlund",
     2.75
    ],
-   "lobrien": [
-    "O'Brien",
-    1.0
+   "kyamamoto": [
+    "Yamamoto",
+    1.75
    ],
    "msergachev": [
     "Sergachev",
     8.5
    ],
-   "mweegar": [
-    "Weegar",
-    6.25
+   "apeeke": [
+    "Peeke",
+    1.0
    ],
    "dsimashev": [
     "Simashev",
     0.973
    ],
-   "apeeke": [
-    "Peeke",
-    1.0
+   "mweegar": [
+    "Weegar",
+    6.25
    ],
    "nschmidt": [
     "Schmidt",
@@ -720,26 +750,26 @@
    "label": "Top line vs top line",
    "away": 19.65,
    "home": 20.77,
-   "take": "Utah's top line carries a $20.77M cap hit, edging Carolina's $19.65M unit by $1.12M."
+   "take": "Mammoth' top line costs $1.12M more; Hurricanes need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.47,
-   "home": 14.75,
-   "take": "On defense, Utah dresses $14.75M on its top pairing compared to $9.47M for Carolina."
+   "home": 9.5,
+   "take": "Within $0.03M of each other: an even top pair in dollars."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.9,
    "home": 4.75,
-   "take": "Between the pipes, Utah's likely starter Vejmelka dresses at a $4.75M cap hit versus Carolina's Bussi at $1.90M."
+   "take": "Bussi ($1.90M, confirmed starter) vs Vejmelka ($4.75M, confirmed starter): Vejmelka costs $2.85M more in the crease."
   }
  ],
  "notes": [
-  "Utah has $1.75M sitting out tonight with Carcone listed as out.",
-  "Carolina features heavy third-line spending with Ehlers carrying an $8.50M cap hit.",
-  "Defenseman Marino is on an expiring 1-year contract for Utah at a $4.40M cap hit.",
-  "Gostisbehere is on an expiring 1-year contract on Carolina's third pair with a $3.20M cap hit."
+  "Biggest cap hit in the game: Cooley (UTA) at $10.00M.",
+  "Bargain in a top spot: Peeke (UTA) plays D1 for $1.00M.",
+  "Contracts ending this season: Staal (CAR, $2.98M, UFA), Martinook (CAR, $3.12M, UFA), Chatfield (CAR, $3.08M, UFA), Gostisbehere (CAR, $3.20M, UFA), Nikishin (CAR, $3.00M, RFA).",
+  "UTA has $1.75M of cap hit not dressed (O'Brien, DeSimone, Jones, Lamoureux, Carcone)."
  ],
  "sources": [
   {
@@ -759,10 +789,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020558"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 17, 8:30 PM ET",
- "lineup_checked": "2026-12-17T20:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Thu Dec 17, 9:15 PM ET",
+ "lineup_checked": "2026-12-17T21:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -770,11 +801,11 @@
   "t90"
  ],
  "lineup_changes": [
-  "UTA: O'Brien ($1.00M), Sergachev ($8.50M) in; Yamamoto ($1.75M), Jones ($0.88M) out"
+  "UTA: O'Brien ($1.00M), Sergachev ($8.50M) in; Yamamoto ($1.75M), Jones ($0.88M) out",
+  "CAR: Bussi confirmed as starter",
+  "UTA: Yamamoto ($1.75M) in; O'Brien ($1.00M) out",
+  "UTA: Vejmelka confirmed as starter"
  ],
- "_ai": true,
- "next_check": {
-  "at": "2026-12-17T21:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": false,
+ "next_check": null
 }
