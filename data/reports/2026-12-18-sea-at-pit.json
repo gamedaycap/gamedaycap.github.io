@@ -1,0 +1,803 @@
+{
+ "id": "2026-12-18-sea-at-pit",
+ "puck_drop": "2026-12-18T19:00:00-05:00",
+ "nhl_id": 2026020563,
+ "away_nick": "Kraken",
+ "home_nick": "Penguins",
+ "headline": "Kraken dress $0.68M more than the Penguins tonight",
+ "date": "Fri, Dec 18, 2026",
+ "time": "7:00 PM ET",
+ "venue": "PPG Paints Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Fisker M\u00f8lgaard (SEA), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$1.65M",
+   "sub": "SEA $17.17M vs PIT $18.82M"
+  },
+  {
+   "label": "In net",
+   "value": "$5.90M vs $0.94M",
+   "sub": "Grubauer vs Murashov"
+  },
+  {
+   "label": "Not dressed, SEA",
+   "value": "$9.80M",
+   "sub": "McCann, Catton, Samoskevich"
+  },
+  {
+   "label": "Not dressed, PIT",
+   "value": "$18.12M",
+   "sub": "Graves, Chinakhov, Soderblom, van Riemsdyk"
+  }
+ ],
+ "away": {
+  "name": "Seattle Kraken",
+  "abbr": "SEA",
+  "color": "#727272",
+  "cap_total": 88.74,
+  "cap_space": 25.52,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 74.79,
+  "fwd": 36.69,
+  "def": 27.2,
+  "goalies": 10.9,
+  "avg_skater": 3.55,
+  "top_paid": "Dunn $7.35M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 17, 6:43 PM ET (via @sound_hockey)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Kakko",
+      "full": "Kaapo Kakko",
+      "cap": 4.525,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kkakko"
+     },
+     {
+      "n": "Beniers",
+      "full": "Matty Beniers",
+      "cap": 7.143,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mbeniers"
+     },
+     {
+      "n": "Eberle",
+      "full": "Jordan Eberle",
+      "cap": 5.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jeberle"
+     }
+    ],
+    "total": 17.17
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "McMann",
+      "full": "Bobby McMann",
+      "cap": 5.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmcmann"
+     },
+     {
+      "n": "Stephenson",
+      "full": "Chandler Stephenson",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cstephenson"
+     },
+     {
+      "n": "Gaudreau",
+      "full": "Frederick Gaudreau",
+      "cap": 2.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fgaudreau"
+     }
+    ],
+    "total": 14.1
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Winterton",
+      "full": "Ryan Winterton",
+      "cap": 1.125,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "rwinterton"
+     },
+     {
+      "n": "Wood",
+      "full": "Matthew Wood",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mwood"
+     },
+     {
+      "n": "Firkus",
+      "full": "Jagger Firkus",
+      "cap": 0.892,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jfirkus"
+     }
+    ],
+    "total": 2.97
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Meyers",
+      "full": "Ben Meyers",
+      "cap": 1.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmeyers"
+     },
+     {
+      "n": "Fisker M\u00f8lgaard",
+      "full": "Oscar Fisker M\u00f8lgaard",
+      "cap": null,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": null,
+      "key": "ofiskermlgaard"
+     },
+     {
+      "n": "Melanson",
+      "full": "Jacob Melanson",
+      "cap": 1.45,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jmelanson"
+     }
+    ],
+    "total": 2.45
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Dunn",
+      "full": "Vince Dunn",
+      "cap": 7.35,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "vdunn"
+     },
+     {
+      "n": "Evans",
+      "full": "Ryker Evans",
+      "cap": 2.05,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "revans"
+     }
+    ],
+    "total": 9.4
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Mahura",
+      "full": "Joshua Mahura",
+      "cap": 0.907,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jmahura"
+     },
+     {
+      "n": "Montour",
+      "full": "Brandon Montour",
+      "cap": 7.143,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmontour"
+     }
+    ],
+    "total": 8.05
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Lindgren",
+      "full": "Ryan Lindgren",
+      "cap": 4.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rlindgren"
+     },
+     {
+      "n": "Larsson",
+      "full": "Adam Larsson",
+      "cap": 5.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "alarsson"
+     }
+    ],
+    "total": 9.75
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Grubauer",
+      "full": "Philipp Grubauer",
+      "cap": 5.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pgrubauer",
+      "note": "projected starter"
+     },
+     {
+      "n": "Daccord",
+      "full": "Joey Daccord",
+      "cap": 5.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdaccord",
+      "note": "backup"
+     }
+    ],
+    "total": 10.9
+   }
+  ],
+  "injuries": [
+   {
+    "n": "McCann",
+    "status": "IR",
+    "cap": 5.0
+   },
+   {
+    "n": "Catton",
+    "status": "IR",
+    "cap": 0.954
+   },
+   {
+    "n": "Samoskevich",
+    "status": "IR",
+    "cap": 3.85
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
+  "_starter": "Grubauer",
+  "_starter_status": null,
+  "_dressed": {
+   "kkakko": [
+    "Kakko",
+    4.525
+   ],
+   "mbeniers": [
+    "Beniers",
+    7.143
+   ],
+   "jeberle": [
+    "Eberle",
+    5.5
+   ],
+   "bmcmann": [
+    "McMann",
+    5.75
+   ],
+   "cstephenson": [
+    "Stephenson",
+    6.25
+   ],
+   "fgaudreau": [
+    "Gaudreau",
+    2.1
+   ],
+   "rwinterton": [
+    "Winterton",
+    1.125
+   ],
+   "mwood": [
+    "Wood",
+    0.95
+   ],
+   "jfirkus": [
+    "Firkus",
+    0.892
+   ],
+   "bmeyers": [
+    "Meyers",
+    1.0
+   ],
+   "ofiskermlgaard": [
+    "Fisker M\u00f8lgaard",
+    null
+   ],
+   "jmelanson": [
+    "Melanson",
+    1.45
+   ],
+   "vdunn": [
+    "Dunn",
+    7.35
+   ],
+   "revans": [
+    "Evans",
+    2.05
+   ],
+   "jmahura": [
+    "Mahura",
+    0.907
+   ],
+   "bmontour": [
+    "Montour",
+    7.143
+   ],
+   "rlindgren": [
+    "Lindgren",
+    4.5
+   ],
+   "alarsson": [
+    "Larsson",
+    5.25
+   ],
+   "pgrubauer": [
+    "Grubauer",
+    5.9
+   ],
+   "jdaccord": [
+    "Daccord",
+    5.0
+   ]
+  }
+ },
+ "home": {
+  "name": "Pittsburgh Penguins",
+  "abbr": "PIT",
+  "color": "#000000",
+  "cap_total": 96.44,
+  "cap_space": 12.65,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 74.11,
+  "fwd": 41.49,
+  "def": 28.88,
+  "goalies": 3.74,
+  "avg_skater": 3.91,
+  "top_paid": "Karlsson $11.50M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 17, 6:49 PM ET (via @penguins)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Rakell",
+      "full": "Rickard Rakell",
+      "cap": 5.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rrakell"
+     },
+     {
+      "n": "Crosby",
+      "full": "Sidney Crosby",
+      "cap": 8.7,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "scrosby"
+     },
+     {
+      "n": "Rust",
+      "full": "Bryan Rust",
+      "cap": 5.125,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "brust"
+     }
+    ],
+    "total": 18.82
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Novak",
+      "full": "Tommy Novak",
+      "cap": 3.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "tnovak"
+     },
+     {
+      "n": "Kindel",
+      "full": "Ben Kindel",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "bkindel"
+     },
+     {
+      "n": "Malkin",
+      "full": "Evgeni Malkin",
+      "cap": 5.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "emalkin"
+     }
+    ],
+    "total": 9.99
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "McGroarty",
+      "full": "Rutger McGroarty",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "rmcgroarty"
+     },
+     {
+      "n": "Lapierre",
+      "full": "Hendrix Lapierre",
+      "cap": 1.3,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "hlapierre"
+     },
+     {
+      "n": "Koivunen",
+      "full": "Ville Koivunen",
+      "cap": 4.0,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vkoivunen"
+     }
+    ],
+    "total": 6.25
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Robertson",
+      "full": "Nicholas Robertson",
+      "cap": 3.25,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "nrobertson"
+     },
+     {
+      "n": "Dewar",
+      "full": "Connor Dewar",
+      "cap": 2.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cdewar"
+     },
+     {
+      "n": "Calvert",
+      "full": "Atley Calvert",
+      "cap": 0.93,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "acalvert"
+     }
+    ],
+    "total": 6.43
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Stastney",
+      "full": "Spencer Stastney",
+      "cap": 1.525,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "sstastney"
+     },
+     {
+      "n": "Karlsson",
+      "full": "Erik Karlsson",
+      "cap": 11.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ekarlsson"
+     }
+    ],
+    "total": 13.03
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Girard",
+      "full": "Samuel Girard",
+      "cap": 5.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "sgirard"
+     },
+     {
+      "n": "Korczak",
+      "full": "Kaedan Korczak",
+      "cap": 3.25,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kkorczak"
+     }
+    ],
+    "total": 8.25
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Carlile",
+      "full": "Declan Carlile",
+      "cap": 1.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dcarlile"
+     },
+     {
+      "n": "Letang",
+      "full": "Kris Letang",
+      "cap": 6.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kletang"
+     }
+    ],
+    "total": 7.6
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Murashov",
+      "full": "Sergei Murashov",
+      "cap": 0.936,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "smurashov",
+      "note": "projected starter"
+     },
+     {
+      "n": "Silovs",
+      "full": "Arturs Silovs",
+      "cap": 2.8,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "asilovs",
+      "note": "backup"
+     }
+    ],
+    "total": 3.74
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Graves",
+    "status": "IR",
+    "cap": 4.5
+   },
+   {
+    "n": "Chinakhov",
+    "status": "IR",
+    "cap": 6.25
+   },
+   {
+    "n": "Soderblom",
+    "status": "IR",
+    "cap": 1.125
+   },
+   {
+    "n": "van Riemsdyk",
+    "status": "Day-to-day",
+    "cap": 4.0
+   },
+   {
+    "n": "Lizotte",
+    "status": "Day-to-day",
+    "cap": 2.25
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
+  "_starter": "Murashov",
+  "_starter_status": null,
+  "_dressed": {
+   "rrakell": [
+    "Rakell",
+    5.0
+   ],
+   "scrosby": [
+    "Crosby",
+    8.7
+   ],
+   "brust": [
+    "Rust",
+    5.125
+   ],
+   "tnovak": [
+    "Novak",
+    3.5
+   ],
+   "bkindel": [
+    "Kindel",
+    0.986
+   ],
+   "emalkin": [
+    "Malkin",
+    5.5
+   ],
+   "rmcgroarty": [
+    "McGroarty",
+    0.95
+   ],
+   "hlapierre": [
+    "Lapierre",
+    1.3
+   ],
+   "vkoivunen": [
+    "Koivunen",
+    4.0
+   ],
+   "nrobertson": [
+    "Robertson",
+    3.25
+   ],
+   "cdewar": [
+    "Dewar",
+    2.25
+   ],
+   "acalvert": [
+    "Calvert",
+    0.93
+   ],
+   "sstastney": [
+    "Stastney",
+    1.525
+   ],
+   "ekarlsson": [
+    "Karlsson",
+    11.5
+   ],
+   "sgirard": [
+    "Girard",
+    5.0
+   ],
+   "kkorczak": [
+    "Korczak",
+    3.25
+   ],
+   "dcarlile": [
+    "Carlile",
+    1.5
+   ],
+   "kletang": [
+    "Letang",
+    6.1
+   ],
+   "smurashov": [
+    "Murashov",
+    0.936
+   ],
+   "asilovs": [
+    "Silovs",
+    2.8
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 17.17,
+   "home": 18.82,
+   "take": "Penguins' top line costs $1.65M more; Kraken need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 9.4,
+   "home": 13.03,
+   "take": "Penguins' top pair costs $3.63M more; Kraken need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 5.9,
+   "home": 0.936,
+   "take": "Grubauer ($5.90M, projected starter) vs Murashov ($0.94M, projected starter): Grubauer costs $4.96M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Karlsson (PIT) at $11.50M.",
+  "Bargain in a top spot: Kindel (PIT) plays L2 for $0.99M.",
+  "Contracts ending this season: Wood (SEA, $0.95M, RFA), Dunn (SEA, $7.35M, UFA), Evans (SEA, $2.05M, RFA), Mahura (SEA, $0.91M, UFA), Grubauer (SEA, $5.90M, UFA).",
+  "SEA has $9.80M of cap hit not dressed (McCann, Catton, Samoskevich).",
+  "PIT has $18.12M of cap hit not dressed (Graves, Chinakhov, Soderblom, van Riemsdyk, Lizotte)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Seattle Kraken lines",
+   "url": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Pittsburgh Penguins lines",
+   "url": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-18"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020563"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Thu Dec 17, 7:00 PM ET",
+ "lineup_checked": "2026-12-17T19:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "next_check": {
+  "at": "2026-12-18T07:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
