@@ -47,7 +47,7 @@
   "avg_skater": 4.79,
   "top_paid": "Aho $9.75M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 4:05 PM ET (via Walt Ruff)",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 4:10 PM ET (via Last Game (2026-12-17))",
   "lines": [
    {
     "label": "L1",
@@ -769,9 +769,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 3:15 PM ET",
- "lineup_checked": "2026-12-18T15:15-05:00",
+ "generated": "Updated Fri Dec 18, 6:00 PM ET",
+ "lineup_checked": "2026-12-18T18:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
@@ -782,7 +783,7 @@
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-18T18:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-18T19:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
