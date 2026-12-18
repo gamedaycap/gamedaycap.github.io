@@ -383,7 +383,7 @@
   "avg_skater": 3.99,
   "top_paid": "Fox $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 12:35 PM ET (via Vince Mercogliano)",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 1:59 PM ET (via Vince Mercogliano)",
   "lines": [
    {
     "label": "L1",
@@ -784,9 +784,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 1:00 PM ET",
- "lineup_checked": "2026-12-18T13:00-05:00",
+ "generated": "Updated Fri Dec 18, 4:00 PM ET",
+ "lineup_checked": "2026-12-18T16:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
@@ -799,7 +800,7 @@
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-18T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-18T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }

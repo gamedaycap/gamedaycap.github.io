@@ -47,7 +47,7 @@
   "avg_skater": 3.38,
   "top_paid": "Barzal $9.15M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 10:06 AM ET (via Last Game (2026-12-16))",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 2:03 PM ET (via Andrew Gross)",
   "lines": [
    {
     "label": "L1",
@@ -137,21 +137,6 @@
       "key": "jpageau"
      },
      {
-      "n": "Finley",
-      "full": "Quinn Finley",
-      "cap": 0.98,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "qfinley"
-     }
-    ],
-    "total": 11.83
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
       "n": "Maccelli",
       "full": "Matias Maccelli",
       "cap": 2.25,
@@ -159,6 +144,21 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "mmaccelli"
+     }
+    ],
+    "total": 13.1
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Finley",
+      "full": "Quinn Finley",
+      "cap": 0.98,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "qfinley"
      },
      {
       "n": "Cizikas",
@@ -179,7 +179,7 @@
       "key": "mchaffee"
      }
     ],
-    "total": 5.6
+    "total": 4.33
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "isorokin",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Varlamov",
@@ -309,7 +309,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
   "_starter": "Sorokin",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "sholmstrom": [
     "Holmstrom",
@@ -343,13 +343,13 @@
     "Pageau",
     4.85
    ],
-   "qfinley": [
-    "Finley",
-    0.98
-   ],
    "mmaccelli": [
     "Maccelli",
     2.25
+   ],
+   "qfinley": [
+    "Finley",
+    0.98
    ],
    "ccizikas": [
     "Cizikas",
@@ -626,7 +626,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "chart",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Hill",
@@ -656,7 +656,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
   "_starter": "Hart",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "ibarbashev": [
     "Barbashev",
@@ -757,7 +757,7 @@
    "label": "Goalie vs goalie",
    "away": 8.25,
    "home": 2.0,
-   "take": "Sorokin ($8.25M, projected starter) vs Hart ($2.00M, projected starter): Sorokin costs $6.25M more in the crease."
+   "take": "Sorokin ($8.25M, confirmed starter) vs Hart ($2.00M, likely starter): Sorokin costs $6.25M more in the crease."
   }
  ],
  "notes": [
@@ -786,17 +786,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 18, 10:00 AM ET",
- "lineup_checked": "2026-12-18T10:00-05:00",
+ "generated": "Updated Fri Dec 18, 4:00 PM ET",
+ "lineup_checked": "2026-12-18T16:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "VGK: Hart now in net (was Hill)"
+  "VGK: Hart now in net (was Hill)",
+  "NYI: Sorokin confirmed as starter"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-18T16:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-18T19:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

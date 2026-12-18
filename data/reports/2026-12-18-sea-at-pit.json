@@ -4,16 +4,16 @@
  "nhl_id": 2026020563,
  "away_nick": "Kraken",
  "home_nick": "Penguins",
- "headline": "Seattle dresses $0.68M more cap hit than Pittsburgh tonight.",
+ "headline": "Seattle dresses $9.55M more cap hit than Pittsburgh tonight.",
  "date": "Fri, Dec 18, 2026",
  "time": "7:00 PM ET",
  "venue": "PPG Paints Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Fisker M\u00f8lgaard (SEA), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$1.65M",
-   "sub": "SEA $17.17M vs PIT $18.82M"
+   "value": "$0.32M",
+   "sub": "SEA $17.64M vs PIT $17.32M"
   },
   {
    "label": "In net",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, SEA",
-   "value": "$9.80M",
-   "sub": "McCann, Catton, Samoskevich"
+   "value": "$4.80M",
+   "sub": "Catton, Samoskevich"
   },
   {
    "label": "Not dressed, PIT",
-   "value": "$18.12M",
-   "sub": "Graves, Chinakhov, Soderblom, van Riemsdyk"
+   "value": "$22.00M",
+   "sub": "Graves, Chinakhov, Lizotte, Rakell"
   }
  ],
  "away": {
@@ -40,26 +40,27 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 74.79,
-  "fwd": 36.69,
+  "dressed_total": 79.78,
+  "fwd": 41.68,
   "def": 27.2,
   "goalies": 10.9,
-  "avg_skater": 3.55,
+  "avg_skater": 3.83,
   "top_paid": "Dunn $7.35M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 6:43 PM ET (via @sound_hockey)",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 2:59 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Kakko",
-      "full": "Kaapo Kakko",
-      "cap": 4.525,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "McCann",
+      "full": "Jared McCann",
+      "cap": 5.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "kkakko"
+      "key": "jmccann",
+      "note": "game-time decision"
      },
      {
       "n": "Beniers",
@@ -80,7 +81,7 @@
       "key": "jeberle"
      }
     ],
-    "total": 17.17
+    "total": 17.64
    },
    {
     "label": "L2",
@@ -104,16 +105,16 @@
       "key": "cstephenson"
      },
      {
-      "n": "Gaudreau",
-      "full": "Frederick Gaudreau",
-      "cap": 2.1,
+      "n": "Kakko",
+      "full": "Kaapo Kakko",
+      "cap": 4.525,
       "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "fgaudreau"
+      "key": "kkakko"
      }
     ],
-    "total": 14.1
+    "total": 16.52
    },
    {
     "label": "L3",
@@ -161,13 +162,13 @@
       "key": "bmeyers"
      },
      {
-      "n": "Fisker M\u00f8lgaard",
-      "full": "Oscar Fisker M\u00f8lgaard",
-      "cap": null,
-      "yrs": null,
+      "n": "Gaudreau",
+      "full": "Frederick Gaudreau",
+      "cap": 2.1,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
-      "kind": null,
-      "key": "ofiskermlgaard"
+      "kind": "UFA",
+      "key": "fgaudreau"
      },
      {
       "n": "Melanson",
@@ -179,7 +180,7 @@
       "key": "jmelanson"
      }
     ],
-    "total": 2.45
+    "total": 4.55
    },
    {
     "label": "D1",
@@ -282,11 +283,6 @@
   ],
   "injuries": [
    {
-    "n": "McCann",
-    "status": "IR",
-    "cap": 5.0
-   },
-   {
     "n": "Catton",
     "status": "IR",
     "cap": 0.954
@@ -301,9 +297,9 @@
   "_starter": "Daccord",
   "_starter_status": null,
   "_dressed": {
-   "kkakko": [
-    "Kakko",
-    4.525
+   "jmccann": [
+    "McCann",
+    5.0
    ],
    "mbeniers": [
     "Beniers",
@@ -321,9 +317,9 @@
     "Stephenson",
     6.25
    ],
-   "fgaudreau": [
-    "Gaudreau",
-    2.1
+   "kkakko": [
+    "Kakko",
+    4.525
    ],
    "rwinterton": [
     "Winterton",
@@ -341,9 +337,9 @@
     "Meyers",
     1.0
    ],
-   "ofiskermlgaard": [
-    "Fisker M\u00f8lgaard",
-    null
+   "fgaudreau": [
+    "Gaudreau",
+    2.1
    ],
    "jmelanson": [
     "Melanson",
@@ -392,26 +388,26 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 74.11,
-  "fwd": 41.49,
+  "dressed_total": 70.23,
+  "fwd": 37.61,
   "def": 28.88,
   "goalies": 3.74,
-  "avg_skater": 3.91,
+  "avg_skater": 3.69,
   "top_paid": "Karlsson $11.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 11:43 AM ET (via Last Game (2026-12-17))",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 3:09 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Rakell",
-      "full": "Rickard Rakell",
-      "cap": 5.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Novak",
+      "full": "Tommy Novak",
+      "cap": 3.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "rrakell"
+      "key": "tnovak"
      },
      {
       "n": "Crosby",
@@ -432,19 +428,19 @@
       "key": "brust"
      }
     ],
-    "total": 18.82
+    "total": 17.32
    },
    {
     "label": "L2",
     "players": [
      {
-      "n": "Novak",
-      "full": "Tommy Novak",
-      "cap": 3.5,
-      "yrs": "1 yr, UFA",
+      "n": "McGroarty",
+      "full": "Rutger McGroarty",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "tnovak"
+      "kind": "RFA",
+      "key": "rmcgroarty"
      },
      {
       "n": "Kindel",
@@ -465,19 +461,19 @@
       "key": "emalkin"
      }
     ],
-    "total": 9.99
+    "total": 7.44
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "McGroarty",
-      "full": "Rutger McGroarty",
-      "cap": 0.95,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
+      "n": "Robertson",
+      "full": "Nicholas Robertson",
+      "cap": 3.25,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
       "kind": "RFA",
-      "key": "rmcgroarty"
+      "key": "nrobertson"
      },
      {
       "n": "Lapierre",
@@ -498,19 +494,19 @@
       "key": "vkoivunen"
      }
     ],
-    "total": 6.25
+    "total": 8.55
    },
    {
     "label": "L4",
     "players": [
      {
-      "n": "Robertson",
-      "full": "Nicholas Robertson",
-      "cap": 3.25,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
+      "n": "Soderblom",
+      "full": "Elmer Soderblom",
+      "cap": 1.125,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
       "kind": "RFA",
-      "key": "nrobertson"
+      "key": "esoderblom"
      },
      {
       "n": "Dewar",
@@ -531,7 +527,7 @@
       "key": "acalvert"
      }
     ],
-    "total": 6.43
+    "total": 4.3
    },
    {
     "label": "D1",
@@ -644,28 +640,28 @@
     "cap": 6.25
    },
    {
-    "n": "Soderblom",
+    "n": "Lizotte",
     "status": "IR",
-    "cap": 1.125
+    "cap": 2.25
+   },
+   {
+    "n": "Rakell",
+    "status": "IR",
+    "cap": 5.0
    },
    {
     "n": "van Riemsdyk",
     "status": "Day-to-day",
     "cap": 4.0
-   },
-   {
-    "n": "Lizotte",
-    "status": "Day-to-day",
-    "cap": 2.25
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
   "_starter": "Silovs",
   "_starter_status": null,
   "_dressed": {
-   "rrakell": [
-    "Rakell",
-    5.0
+   "tnovak": [
+    "Novak",
+    3.5
    ],
    "scrosby": [
     "Crosby",
@@ -675,9 +671,9 @@
     "Rust",
     5.125
    ],
-   "tnovak": [
-    "Novak",
-    3.5
+   "rmcgroarty": [
+    "McGroarty",
+    0.95
    ],
    "bkindel": [
     "Kindel",
@@ -687,9 +683,9 @@
     "Malkin",
     5.5
    ],
-   "rmcgroarty": [
-    "McGroarty",
-    0.95
+   "nrobertson": [
+    "Robertson",
+    3.25
    ],
    "hlapierre": [
     "Lapierre",
@@ -699,9 +695,9 @@
     "Koivunen",
     4.0
    ],
-   "nrobertson": [
-    "Robertson",
-    3.25
+   "esoderblom": [
+    "Soderblom",
+    1.125
    ],
    "cdewar": [
     "Dewar",
@@ -748,28 +744,28 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 17.17,
-   "home": 18.82,
-   "take": "Pittsburgh's top line edges Seattle's $17.17M unit with an $18.82M cap hit led by Crosby."
+   "away": 17.64,
+   "home": 17.32,
+   "take": "Seattle's top forward line carries a $17.64M cap hit, edging Pittsburgh's top unit by $0.32M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.4,
    "home": 13.03,
-   "take": "On defense, Karlsson fuels Pittsburgh's $13.03M top pair against Seattle's $9.40M group."
+   "take": "Pittsburgh's top defense pairing costs $13.03M, dressing $3.63M more than Seattle's $9.40M top pair."
   },
   {
    "label": "Goalie vs goalie",
    "away": 5.0,
    "home": 2.8,
-   "take": "In goal, Seattle's starter Daccord ($5.00M) nearly doubles the cap hit of Pittsburgh's Silovs ($2.80M)."
+   "take": "In net, Seattle dresses a $10.90M goalie tandem compared to just $3.74M for Pittsburgh."
   }
  ],
  "notes": [
-  "Pittsburgh has major money sidelined with Chinakhov ($6.25M) and Graves ($4.50M) on IR.",
-  "Seattle is missing McCann ($5.00M) and Samoskevich ($3.85M) on injured reserve.",
-  "Karlsson is the highest-paid player on the ice at an $11.50M cap hit in the final year of his deal.",
-  "Seattle is carrying an expensive backup in Grubauer, who dresses a $5.90M cap hit."
+  "Karlsson represents the game's highest cap hit at $11.50M on an expiring contract.",
+  "Penguins forward Chinakhov is sitting out on IR with a $6.25M cap hit.",
+  "Crosby is playing on an expiring contract that carries an $8.70M cap hit.",
+  "Seattle's top-paid player Dunn is on an expiring deal at a $7.35M cap hit."
  ],
  "sources": [
   {
@@ -790,19 +786,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 1:00 PM ET",
- "lineup_checked": "2026-12-18T13:00-05:00",
+ "generated": "Updated Fri Dec 18, 4:00 PM ET",
+ "lineup_checked": "2026-12-18T16:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
  "lineup_changes": [
   "SEA: Daccord now in net (was Grubauer)",
-  "PIT: Silovs now in net (was Murashov)"
+  "PIT: Silovs now in net (was Murashov)",
+  "SEA: McCann ($5.00M) in; Fisker M\u00f8lgaard (unconfirmed) out",
+  "PIT: Soderblom ($1.12M) in; Rakell ($5.00M) out"
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-18T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-18T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
