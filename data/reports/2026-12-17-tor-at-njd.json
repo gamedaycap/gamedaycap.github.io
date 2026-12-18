@@ -4,16 +4,16 @@
  "nhl_id": 2026020553,
  "away_nick": "Maple Leafs",
  "home_nick": "Devils",
- "headline": "The Maple Leafs dress $1.45M more cap hit than the Devils tonight.",
+ "headline": "Toronto dresses $1.44M more cap hit than New Jersey tonight.",
  "date": "Thu, Dec 17, 2026",
  "time": "7:30 PM ET",
  "venue": "Prudential Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$1.65M",
-   "sub": "TOR $18.15M vs NJD $19.80M"
+   "value": "$1.80M",
+   "sub": "TOR $18.00M vs NJD $19.80M"
   },
   {
    "label": "In net",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, TOR",
    "value": "$17.00M",
-   "sub": "Merzlikins, Domi, Tanev, Rifai"
+   "sub": "MacEwen, Blankenburg, Mermis, Merzlikins"
   },
   {
    "label": "Not dressed, NJD",
    "value": "$12.00M",
-   "sub": "Kovacevic, Pesce, Glass"
+   "sub": "Noesen, Kovacevic, Pesce, Glass"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 91.77,
-  "fwd": 54.72,
+  "dressed_total": 91.76,
+  "fwd": 54.71,
   "def": 26.3,
   "goalies": 10.75,
   "avg_skater": 4.5,
   "top_paid": "Matthews $13.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:37 AM ET (via Last Game (2026-12-15))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -71,52 +71,19 @@
       "key": "amatthews"
      },
      {
-      "n": "Roslovic",
-      "full": "Jack Roslovic",
-      "cap": 4.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jroslovic"
+      "n": "Marchenko",
+      "full": "Kirill Marchenko",
+      "cap": 3.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "kmarchenko"
      }
     ],
-    "total": 18.15
+    "total": 18.0
    },
    {
     "label": "L2",
-    "players": [
-     {
-      "n": "Paul",
-      "full": "Nick Paul",
-      "cap": 3.15,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "npaul"
-     },
-     {
-      "n": "Tavares",
-      "full": "John Tavares",
-      "cap": 4.389,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jtavares"
-     },
-     {
-      "n": "Nylander",
-      "full": "William Nylander",
-      "cap": 11.5,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "wnylander"
-     }
-    ],
-    "total": 19.04
-   },
-   {
-    "label": "L3",
     "players": [
      {
       "n": "McKenna",
@@ -128,6 +95,39 @@
       "key": "gmckenna"
      },
      {
+      "n": "Tavares",
+      "full": "John Tavares",
+      "cap": 4.389,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jtavares"
+     },
+     {
+      "n": "Roslovic",
+      "full": "Jack Roslovic",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jroslovic"
+     }
+    ],
+    "total": 9.46
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Paul",
+      "full": "Nick Paul",
+      "cap": 3.15,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "npaul"
+     },
+     {
       "n": "Sissons",
       "full": "Colton Sissons",
       "cap": 4.25,
@@ -137,16 +137,16 @@
       "key": "csissons"
      },
      {
-      "n": "Marchenko",
-      "full": "Kirill Marchenko",
-      "cap": 3.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "kmarchenko"
+      "n": "Nylander",
+      "full": "William Nylander",
+      "cap": 11.5,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "wnylander"
      }
     ],
-    "total": 9.18
+    "total": 18.9
    },
    {
     "label": "L4",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "astolarz",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Bobrovsky",
@@ -281,6 +281,21 @@
    }
   ],
   "injuries": [
+   {
+    "n": "MacEwen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Blankenburg",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Mermis",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Merzlikins",
     "status": "IR",
@@ -309,7 +324,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
   "_starter": "Stolarz",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ecowan": [
     "Cowan",
@@ -319,6 +334,18 @@
     "Matthews",
     13.25
    ],
+   "kmarchenko": [
+    "Marchenko",
+    3.85
+   ],
+   "gmckenna": [
+    "McKenna",
+    1.075
+   ],
+   "jtavares": [
+    "Tavares",
+    4.389
+   ],
    "jroslovic": [
     "Roslovic",
     4.0
@@ -327,25 +354,13 @@
     "Paul",
     3.15
    ],
-   "jtavares": [
-    "Tavares",
-    4.389
-   ],
-   "wnylander": [
-    "Nylander",
-    11.5
-   ],
-   "gmckenna": [
-    "McKenna",
-    1.075
-   ],
    "csissons": [
     "Sissons",
     4.25
    ],
-   "kmarchenko": [
-    "Marchenko",
-    3.85
+   "wnylander": [
+    "Nylander",
+    11.5
    ],
    "bduhaime": [
     "Duhaime",
@@ -408,8 +423,8 @@
   "goalies": 9.9,
   "avg_skater": 4.47,
   "top_paid": "L. Hughes $9.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 11:16 AM ET (via Amanda Stein)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -626,7 +641,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "chellebuyck",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Allen",
@@ -643,6 +658,11 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Noesen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Kovacevic",
     "status": "IR",
@@ -661,7 +681,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Hellebuyck",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -748,28 +768,28 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 18.15,
+   "away": 18.0,
    "home": 19.8,
-   "take": "New Jersey's top line carries a $19.80M cap hit, edging out Toronto's $18.15M first unit."
+   "take": "New Jersey's top line carries a $19.80M cap hit, edging out Toronto's $18.00M first line."
   },
   {
    "label": "Top pair vs top pair",
    "away": 13.01,
    "home": 12.4,
-   "take": "Toronto's top defensive pair represents a $13.01M cap hit, beating New Jersey's top pair at $12.40M."
+   "take": "Toronto's top defensive pairing dresses $13.01M in cap hit compared to $12.40M for the Devils."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.75,
    "home": 8.098,
-   "take": "In net, the Maple Leafs dress a $10.75M goalie tandem compared to $9.90M for the Devils."
+   "take": "The Maple Leafs dress $10.75M in cap hit between the pipes, topping New Jersey's $9.90M tandem."
   }
  ],
  "notes": [
-  "Toronto backup goalie Bobrovsky carries a $7.00M cap hit on the bench.",
-  "Hischier ($7.25M) is skating on an expiring contract for New Jersey.",
-  "Cowan gives Toronto top-line value at a cap hit of just $0.90M.",
-  "New Jersey has Pesce ($5.50M), Kovacevic ($4.00M), and Glass ($2.50M) sidelined on IR."
+  "Toronto gets top-line value from Cowan, who skates on L1 with a cap hit of just $0.90M.",
+  "The Maple Leafs have $7.00M parked on the bench tonight with backup goaltender Bobrovsky.",
+  "Devils center Hischier carries a $7.25M cap hit with just one year left before reaching UFA status.",
+  "Significant money is sidelined on IR tonight, including Pesce at $5.50M for New Jersey and Merzlikins at $5.40M for Toronto."
  ],
  "sources": [
   {
@@ -790,9 +810,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 17, 7:00 PM ET",
- "lineup_checked": "2026-12-17T19:00-05:00",
+ "generated": "Updated Thu Dec 17, 7:45 PM ET",
+ "lineup_checked": "2026-12-17T19:45-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -800,11 +821,10 @@
   "t90"
  ],
  "lineup_changes": [
-  "NJD: Hameenaho ($0.97M) in; Steeves ($0.85M) out"
+  "NJD: Hameenaho ($0.97M) in; Steeves ($0.85M) out",
+  "TOR: Stolarz confirmed as starter",
+  "NJD: Hellebuyck confirmed as starter"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-17T19:30:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
