@@ -4,7 +4,7 @@
  "nhl_id": 2026020559,
  "away_nick": "Canadiens",
  "home_nick": "Sabres",
- "headline": "The Canadiens dress $4.23M more cap hit than the Sabres.",
+ "headline": "Montreal dresses $4.23M more cap hit than Buffalo tonight.",
  "date": "Fri, Dec 18, 2026",
  "time": "7:30 PM ET",
  "venue": "KeyBank Center",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.95M vs $0.85M",
-   "sub": "Fowler vs Ellis"
+   "value": "$0.96M vs $0.85M",
+   "sub": "Dobes vs Ellis"
   },
   {
    "label": "Not dressed, MTL",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Fowler",
-      "full": "Jacob Fowler",
-      "cap": 0.946,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jfowler",
-      "note": "projected starter"
-     },
-     {
       "n": "Dobes",
       "full": "Jakub Dobes",
       "cap": 0.965,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "jdobes",
+      "note": "projected starter"
+     },
+     {
+      "n": "Fowler",
+      "full": "Jacob Fowler",
+      "cap": 0.946,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jfowler",
       "note": "backup"
      }
     ],
@@ -293,7 +293,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
-  "_starter": "Fowler",
+  "_starter": "Dobes",
   "_starter_status": null,
   "_dressed": {
    "ccaufield": [
@@ -368,13 +368,13 @@
     "Engstrom",
     0.897
    ],
-   "jfowler": [
-    "Fowler",
-    0.946
-   ],
    "jdobes": [
     "Dobes",
     0.965
+   ],
+   "jfowler": [
+    "Fowler",
+    0.946
    ]
   }
  },
@@ -383,7 +383,7 @@
   "abbr": "BUF",
   "color": "#003087",
   "cap_total": 102.0,
-  "cap_space": 3.34,
+  "cap_space": 3.37,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -735,26 +735,26 @@
    "label": "Top line vs top line",
    "away": 23.32,
    "home": 21.59,
-   "take": "Montreal's top trio totals $23.32M, topping Buffalo's first line by $1.73M."
+   "take": "Montreal's top line carries a $23.32M cap hit, topping Buffalo's first unit at $21.59M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 18.35,
    "home": 14.1,
-   "take": "The Canadiens' top defense pairing checks in at $18.35M against the Sabres' $14.10M top unit."
+   "take": "On the blue line, Montreal's top pair checks in at $18.35M against Buffalo's $14.10M duo."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.946,
+   "away": 0.965,
    "home": 0.85,
-   "take": "Buffalo invests $5.60M in dressed goaltending, well above Montreal's lean $1.91M crease."
+   "take": "In goal, Buffalo dresses a $5.60M tandem compared to Montreal's $1.91M netminding crew."
   }
  ],
  "notes": [
-  "Buffalo defenseman Dahlin leads all skaters tonight with an $11.00M cap hit.",
-  "Sabres backup goaltender Luukkonen accounts for $4.75M while projected starter Ellis costs just $0.85M.",
-  "Montreal forward Anderson carries a $5.50M cap hit on an expiring contract.",
-  "Injured forward Kreider leaves $2.15M sitting on the sidelines for Montreal."
+  "Buffalo projected starting goalie Ellis comes in at an ultra-low $0.85M cap hit.",
+  "Montreal has Kreider and his $2.15M cap hit sitting out on injured reserve.",
+  "Veterans Anderson and Danault both carry $5.50M cap hits on expiring one-year deals for Montreal.",
+  "Buffalo blueliner Dahlin is the highest-paid player in the game with an $11.00M cap hit."
  ],
  "sources": [
   {
@@ -775,13 +775,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 17, 7:30 PM ET",
- "lineup_checked": "2026-12-17T19:30-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Fri Dec 18, 7:30 AM ET",
+ "lineup_checked": "2026-12-18T07:30-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "MTL: Dobes now in net (was Fowler)"
+ ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-18T07:30:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-18T13:30:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
