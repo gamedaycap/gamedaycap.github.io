@@ -4,7 +4,7 @@
  "nhl_id": 2026020562,
  "away_nick": "Red Wings",
  "home_nick": "Flyers",
- "headline": "Philadelphia dresses $7.67M more cap hit than Detroit tonight.",
+ "headline": "Flyers dress $7.67M more than the Red Wings tonight",
  "date": "Fri, Dec 18, 2026",
  "time": "7:00 PM ET",
  "venue": "Xfinity Mobile Arena",
@@ -47,7 +47,7 @@
   "avg_skater": 4.04,
   "top_paid": "Edvinsson $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:22 AM ET (via Last Game (2026-12-15))",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 12:17 PM ET (via Last Game (2026-12-17))",
   "lines": [
    {
     "label": "L1",
@@ -616,7 +616,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jwoll",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Kolosov",
@@ -646,7 +646,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Woll",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "mbunting": [
     "Bunting",
@@ -735,26 +735,27 @@
    "label": "Top line vs top line",
    "away": 9.75,
    "home": 6.17,
-   "take": "Detroit's top forward line carries a $9.75M cap hit compared to $6.17M for Philadelphia."
+   "take": "Red Wings' top line costs $3.58M more; Flyers need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.68,
    "home": 11.35,
-   "take": "The Flyers spend more on their top defensive pairing at $11.35M versus $9.68M for the Red Wings."
+   "take": "Flyers' top pair costs $1.67M more; Red Wings need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": null,
    "home": 3.667,
-   "take": "In net, Philadelphia commits a $4.52M cap hit while Detroit dresses just $0.97M."
+   "take": "Tarasov (unconfirmed, projected starter) vs Woll ($3.67M, confirmed starter): Woll costs $3.67M more in the crease."
   }
  ],
  "notes": [
-  "Detroit has $6.40M sitting out with Gibson day-to-day, alongside Rasmussen ($3.20M) and Appleton ($2.90M).",
-  "Philadelphia has $4.45M on injured reserve between Vladar ($3.35M) and Grebenkin ($1.10M).",
-  "Detroit defenseman Edvinsson is the highest-paid skater in the game with a $9.50M cap hit.",
-  "Philadelphia's fourth line includes major cap hit commitments in Konecny ($8.75M) and Couturier ($7.75M)."
+  "Biggest cap hit in the game: Edvinsson (DET) at $9.50M.",
+  "Bargain in a top spot: Finnie (DET) plays L1 for $0.92M.",
+  "Contracts ending this season: DeBrincat (DET, $7.88M, UFA), Finnie (DET, $0.92M, RFA), Brandsegg-Nyg\u00e5rd (DET, $0.95M, RFA), Copp (DET, $5.62M, UFA), Dach (DET, $3.60M, UFA).",
+  "DET has $12.50M of cap hit not dressed (Appleton, Rasmussen, Gibson).",
+  "PHI has $4.45M of cap hit not dressed (Grebenkin, Vladar)."
  ],
  "sources": [
   {
@@ -774,18 +775,20 @@
    "url": "https://www.nhl.com/gamecenter/2026020562"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 7:00 AM ET",
- "lineup_checked": "2026-12-18T07:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Dec 18, 1:00 PM ET",
+ "lineup_checked": "2026-12-18T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "DET: Tarasov now in net (was Postava)"
+  "DET: Tarasov now in net (was Postava)",
+  "PHI: Woll confirmed as starter"
  ],
- "_ai": true,
+ "_ai": false,
  "next_check": {
-  "at": "2026-12-18T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-18T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
