@@ -4,16 +4,16 @@
  "nhl_id": 2026020551,
  "away_nick": "Blues",
  "home_nick": "Bruins",
- "headline": "Blues dress $7.95M more than the Bruins tonight",
+ "headline": "Blues dress $15.13M more than the Bruins tonight",
  "date": "Thu, Dec 17, 2026",
  "time": "7:00 PM ET",
  "venue": "TD Garden",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$9.30M",
-   "sub": "STL $12.45M vs BOS $21.75M"
+   "value": "$8.93M",
+   "sub": "STL $12.82M vs BOS $21.75M"
   },
   {
    "label": "In net",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, STL",
-   "value": "$8.97M",
-   "sub": "Dube, Thomas"
+   "value": "$0.85M",
+   "sub": "Stenberg, Rosen, Tucker, Dube"
   },
   {
    "label": "Not dressed, BOS",
-   "value": "$30.50M",
-   "sub": "E. Lindholm, Pastrnak, Zadorov, H. Lindholm"
+   "value": "$19.25M",
+   "sub": "Ivan, Steeves, Harris, E. Lindholm"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 83.23,
-  "fwd": 46.71,
+  "dressed_total": 90.41,
+  "fwd": 53.89,
   "def": 27.12,
   "goalies": 9.4,
-  "avg_skater": 4.1,
-  "top_paid": "Buchnevich $8.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 4:17 PM ET (via Lou Korac)",
+  "avg_skater": 4.5,
+  "top_paid": "Thomas $8.12M",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -62,13 +62,13 @@
       "key": "jneighbours"
      },
      {
-      "n": "Holloway",
-      "full": "Dylan Holloway",
-      "cap": 7.75,
+      "n": "Thomas",
+      "full": "Robert Thomas",
+      "cap": 8.125,
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "dholloway"
+      "key": "rthomas"
      },
      {
       "n": "Snuggerud",
@@ -80,7 +80,7 @@
       "key": "jsnuggerud"
      }
     ],
-    "total": 12.45
+    "total": 12.82
    },
    {
     "label": "L2",
@@ -128,6 +128,15 @@
       "key": "akaskimaki"
      },
      {
+      "n": "Holloway",
+      "full": "Dylan Holloway",
+      "cap": 7.75,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dholloway"
+     },
+     {
       "n": "Buchnevich",
       "full": "Pavel Buchnevich",
       "cap": 8.0,
@@ -135,18 +144,9 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "pbuchnevich"
-     },
-     {
-      "n": "Stenberg",
-      "full": "Otto Stenberg",
-      "cap": 0.941,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ostenberg"
      }
     ],
-    "total": 9.89
+    "total": 16.7
    },
    {
     "label": "L4",
@@ -282,14 +282,24 @@
   ],
   "injuries": [
    {
+    "n": "Stenberg",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Rosen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Tucker",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Dube",
     "status": "IR",
     "cap": 0.85
-   },
-   {
-    "n": "Thomas",
-    "status": "Day-to-day",
-    "cap": 8.125
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
@@ -300,9 +310,9 @@
     "Neighbours",
     3.75
    ],
-   "dholloway": [
-    "Holloway",
-    7.75
+   "rthomas": [
+    "Thomas",
+    8.125
    ],
    "jsnuggerud": [
     "Snuggerud",
@@ -324,13 +334,13 @@
     "Kaskimaki",
     0.945
    ],
+   "dholloway": [
+    "Holloway",
+    7.75
+   ],
    "pbuchnevich": [
     "Buchnevich",
     8.0
-   ],
-   "ostenberg": [
-    "Stenberg",
-    0.941
    ],
    "atoropchenko": [
     "Toropchenko",
@@ -393,8 +403,8 @@
   "goalies": 9.06,
   "avg_skater": 3.68,
   "top_paid": "Pastrnak $11.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 11:13 AM ET (via Scott McLaughlin)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -630,14 +640,24 @@
   ],
   "injuries": [
    {
+    "n": "Ivan",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Steeves",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Harris",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "E. Lindholm",
     "status": "IR",
     "cap": 7.75
-   },
-   {
-    "n": "Pastrnak",
-    "status": "IR",
-    "cap": 11.25
    },
    {
     "n": "Zadorov",
@@ -739,9 +759,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 12.45,
+   "away": 12.82,
    "home": 21.75,
-   "take": "Bruins' top line costs $9.30M more; Blues need theirs to outplay the price tag."
+   "take": "Bruins' top line costs $8.93M more; Blues need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -759,9 +779,9 @@
  "notes": [
   "Biggest cap hit in the game: Pastrnak (BOS) at $11.25M.",
   "Bargain in a top spot: Minten (BOS) plays L2 for $0.88M.",
-  "Contracts ending this season: Neighbours (STL, $3.75M, RFA), Snuggerud (STL, $0.95M, RFA), Berggren (STL, $2.00M, RFA), Kaskimaki (STL, $0.94M, RFA), Stenberg (STL, $0.94M, RFA).",
-  "STL has $8.97M of cap hit not dressed (Dube, Thomas).",
-  "BOS has $30.50M of cap hit not dressed (E. Lindholm, Pastrnak, Zadorov, H. Lindholm)."
+  "Contracts ending this season: Neighbours (STL, $3.75M, RFA), Snuggerud (STL, $0.95M, RFA), Berggren (STL, $2.00M, RFA), Kaskimaki (STL, $0.94M, RFA), Suter (STL, $4.12M, UFA).",
+  "BOS has $19.25M of cap hit not dressed (Ivan, Steeves, Harris, E. Lindholm, Zadorov).",
+  "Binnington is a $6.00M backup for STL."
  ],
  "sources": [
   {
@@ -782,9 +802,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 6:30 PM ET",
- "lineup_checked": "2026-12-17T18:30-05:00",
+ "generated": "Updated Thu Dec 17, 7:15 PM ET",
+ "lineup_checked": "2026-12-17T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -794,11 +815,9 @@
  "lineup_changes": [
   "BOS: Pastrnak ($11.25M) in; Steeves ($1.62M) out",
   "BOS: Swayman confirmed as starter",
-  "STL: Hofer confirmed as starter"
+  "STL: Hofer confirmed as starter",
+  "STL: Thomas ($8.12M) in; Stenberg ($0.94M) out"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-17T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

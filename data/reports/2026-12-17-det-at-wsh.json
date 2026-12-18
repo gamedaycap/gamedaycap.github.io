@@ -8,12 +8,12 @@
  "date": "Thu, Dec 17, 2026",
  "time": "7:00 PM ET",
  "venue": "Capital One Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$12.63M",
-   "sub": "DET $9.75M vs WSH $22.38M"
+   "value": "$10.25M",
+   "sub": "DET $9.75M vs WSH $20.00M"
   },
   {
    "label": "In net",
@@ -28,7 +28,7 @@
   {
    "label": "Not dressed, WSH",
    "value": "$14.75M",
-   "sub": "Chychrun, Jenner"
+   "sub": "Miroshnichenko, Chesley, St. Ivany, Stevenson"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 0.97,
   "avg_skater": 4.04,
   "top_paid": "Edvinsson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:22 AM ET (via Last Game (2026-12-15))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -403,8 +403,8 @@
   "goalies": 8.85,
   "avg_skater": 4.36,
   "top_paid": "Tuch $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 11:32 AM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -428,16 +428,16 @@
       "key": "pdubois"
      },
      {
-      "n": "Tuch",
-      "full": "Alex Tuch",
-      "cap": 10.5,
-      "yrs": "8 yrs, UFA",
+      "n": "Kyrou",
+      "full": "Jordan Kyrou",
+      "cap": 8.125,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "atuch"
+      "key": "jkyrou"
      }
     ],
-    "total": 22.38
+    "total": 20.0
    },
    {
     "label": "L2",
@@ -461,16 +461,16 @@
       "key": "iprotas"
      },
      {
-      "n": "Wilson",
-      "full": "Tom Wilson",
-      "cap": 6.54,
-      "yrs": "5 yrs, UFA",
+      "n": "Tuch",
+      "full": "Alex Tuch",
+      "cap": 10.5,
+      "yrs": "8 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "twilson"
+      "key": "atuch"
      }
     ],
-    "total": 8.42
+    "total": 12.38
    },
    {
     "label": "L3",
@@ -527,16 +527,16 @@
       "key": "jsourdif"
      },
      {
-      "n": "Kyrou",
-      "full": "Jordan Kyrou",
-      "cap": 8.125,
+      "n": "Wilson",
+      "full": "Tom Wilson",
+      "cap": 6.54,
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jkyrou"
+      "key": "twilson"
      }
     ],
-    "total": 10.95
+    "total": 9.37
    },
    {
     "label": "D1",
@@ -621,7 +621,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lthompson",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lindgren",
@@ -639,6 +639,26 @@
   ],
   "injuries": [
    {
+    "n": "Miroshnichenko",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Chesley",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "St. Ivany",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Stevenson",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Chychrun",
     "status": "IR",
     "cap": 9.0
@@ -651,7 +671,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Thompson",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -661,9 +681,9 @@
     "Dubois",
     8.5
    ],
-   "atuch": [
-    "Tuch",
-    10.5
+   "jkyrou": [
+    "Kyrou",
+    8.125
    ],
    "rleonard": [
     "Leonard",
@@ -673,9 +693,9 @@
     "I. Protas",
     0.932
    ],
-   "twilson": [
-    "Wilson",
-    6.54
+   "atuch": [
+    "Tuch",
+    10.5
    ],
    "aovechkin": [
     "Ovechkin",
@@ -697,9 +717,9 @@
     "Sourdif",
     0.825
    ],
-   "jkyrou": [
-    "Kyrou",
-    8.125
+   "twilson": [
+    "Wilson",
+    6.54
    ],
    "rsandin": [
     "Sandin",
@@ -739,8 +759,8 @@
   {
    "label": "Top line vs top line",
    "away": 9.75,
-   "home": 22.38,
-   "take": "Capitals' top line costs $12.63M more; Red Wings need theirs to outplay the price tag."
+   "home": 20.0,
+   "take": "Capitals' top line costs $10.25M more; Red Wings need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -752,7 +772,7 @@
    "label": "Goalie vs goalie",
    "away": 0.975,
    "home": 5.85,
-   "take": "Postava ($0.97M, confirmed starter) vs Thompson ($5.85M, likely starter): Thompson costs $4.88M more in the crease."
+   "take": "Postava ($0.97M, confirmed starter) vs Thompson ($5.85M, confirmed starter): Thompson costs $4.88M more in the crease."
   }
  ],
  "notes": [
@@ -760,7 +780,7 @@
   "Bargain in a top spot: Finnie (DET) plays L1 for $0.92M.",
   "Contracts ending this season: DeBrincat (DET, $7.88M, UFA), Finnie (DET, $0.92M, RFA), Brandsegg-Nyg\u00e5rd (DET, $0.95M, RFA), Copp (DET, $5.62M, UFA), Dach (DET, $3.60M, UFA).",
   "DET has $15.65M of cap hit not dressed (Montembeault, Appleton, Rasmussen, Gibson).",
-  "WSH has $14.75M of cap hit not dressed (Chychrun, Jenner)."
+  "WSH has $14.75M of cap hit not dressed (Miroshnichenko, Chesley, St. Ivany, Stevenson, Chychrun)."
  ],
  "sources": [
   {
@@ -781,9 +801,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 6:30 PM ET",
- "lineup_checked": "2026-12-17T18:30-05:00",
+ "generated": "Updated Thu Dec 17, 7:15 PM ET",
+ "lineup_checked": "2026-12-17T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -791,11 +812,9 @@
   "t90"
  ],
  "lineup_changes": [
-  "WSH: Kyrou ($8.12M) in; Jenner ($5.75M) out"
+  "WSH: Kyrou ($8.12M) in; Jenner ($5.75M) out",
+  "WSH: Thompson confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-17T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

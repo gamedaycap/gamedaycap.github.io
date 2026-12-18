@@ -8,7 +8,7 @@
  "date": "Thu, Dec 17, 2026",
  "time": "7:00 PM ET",
  "venue": "PPG Paints Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, LAK",
    "value": "$0.00M",
-   "sub": "Nobody listed"
+   "sub": "Helenius, Perry, Ceci"
   },
   {
    "label": "Not dressed, PIT",
    "value": "$18.12M",
-   "sub": "Graves, Chinakhov, Soderblom, van Riemsdyk"
+   "sub": "Solovyov, Graves, Chinakhov, Soderblom"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 7.5,
   "avg_skater": 4.87,
   "top_paid": "Panarin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 1:38 PM ET (via Zach Dooley)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "dkuemper",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Forsberg",
@@ -280,10 +280,26 @@
     "total": 7.5
    }
   ],
-  "injuries": [],
+  "injuries": [
+   {
+    "n": "Helenius",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Perry",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Ceci",
+    "status": "Scratched or injured",
+    "cap": null
+   }
+  ],
   "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
   "_starter": "Kuemper",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "apanarin": [
     "Panarin",
@@ -382,8 +398,8 @@
   "goalies": 3.74,
   "avg_skater": 3.91,
   "top_paid": "Karlsson $11.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 11:16 AM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -618,6 +634,11 @@
   ],
   "injuries": [
    {
+    "n": "Solovyov",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Graves",
     "status": "IR",
     "cap": 4.5
@@ -746,14 +767,14 @@
    "label": "Goalie vs goalie",
    "away": 5.25,
    "home": 0.936,
-   "take": "Kuemper ($5.25M, likely starter) vs Murashov ($0.94M, confirmed starter): Kuemper costs $4.31M more in the crease."
+   "take": "Kuemper ($5.25M, confirmed starter) vs Murashov ($0.94M, confirmed starter): Kuemper costs $4.31M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Karlsson (PIT) at $11.50M.",
   "Bargain in a top spot: Kindel (PIT) plays L2 for $0.99M.",
   "Contracts ending this season: Zuccarello (LAK, $1.00M, UFA), Armia (LAK, $2.50M, UFA), Lee (LAK, $0.85M, RFA), Turcotte (LAK, $0.85M, RFA), Gustafsson (LAK, $1.00M, UFA).",
-  "PIT has $18.12M of cap hit not dressed (Graves, Chinakhov, Soderblom, van Riemsdyk, Lizotte)."
+  "PIT has $18.12M of cap hit not dressed (Solovyov, Graves, Chinakhov, Soderblom, van Riemsdyk)."
  ],
  "sources": [
   {
@@ -774,9 +795,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 17, 6:30 PM ET",
- "lineup_checked": "2026-12-17T18:30-05:00",
+ "generated": "Updated Thu Dec 17, 7:15 PM ET",
+ "lineup_checked": "2026-12-17T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -786,11 +808,9 @@
  "lineup_changes": [
   "PIT: Calvert ($0.93M) in; Lizotte ($2.25M) out",
   "PIT: Murashov now in net (was Silovs)",
-  "LAK: Turcotte ($0.85M) in; Perry ($1.00M) out"
+  "LAK: Turcotte ($0.85M) in; Perry ($1.00M) out",
+  "LAK: Kuemper confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-17T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
