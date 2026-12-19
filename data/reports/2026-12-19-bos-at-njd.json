@@ -4,7 +4,7 @@
  "nhl_id": 2026020567,
  "away_nick": "Bruins",
  "home_nick": "Devils",
- "headline": "New Jersey dresses $19.29M more cap hit than Boston tonight.",
+ "headline": "The Devils dress $17.14M more cap hit than the Bruins tonight.",
  "date": "Sat, Dec 19, 2026",
  "time": "12:00 PM ET",
  "venue": "Prudential Center",
@@ -40,11 +40,11 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 71.03,
+  "dressed_total": 73.18,
   "fwd": 44.41,
-  "def": 17.56,
+  "def": 19.71,
   "goalies": 9.06,
-  "avg_skater": 3.44,
+  "avg_skater": 3.56,
   "top_paid": "Pastrnak $11.25M",
   "lineup_status": "Projected",
   "lineup_source": "Daily Faceoff, updated Dec 18, 2:03 PM ET (via Jack Studley)",
@@ -234,15 +234,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Harris",
-      "full": "Jordan Harris",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "jharris"
-     },
-     {
       "n": "Lohrei",
       "full": "Mason Lohrei",
       "cap": 3.2,
@@ -250,9 +241,18 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "mlohrei"
+     },
+     {
+      "n": "Jokiharju",
+      "full": "Henri Jokiharju",
+      "cap": 3.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "hjokiharju"
      }
     ],
-    "total": 4.05
+    "total": 6.2
    },
    {
     "label": "G",
@@ -371,13 +371,13 @@
     "Clifton",
     2.25
    ],
-   "jharris": [
-    "Harris",
-    0.85
-   ],
    "mlohrei": [
     "Lohrei",
     3.2
+   ],
+   "hjokiharju": [
+    "Jokiharju",
+    3.0
    ],
    "mdipietro": [
     "DiPietro",
@@ -746,26 +746,26 @@
    "label": "Top line vs top line",
    "away": 13.05,
    "home": 19.8,
-   "take": "New Jersey's top line carries a $19.80M cap hit, dressing $6.75M more than Boston's $13.05M trio."
+   "take": "New Jersey's top forward line carries a $19.80M cap hit compared to $13.05M for Boston."
   },
   {
    "label": "Top pair vs top pair",
    "away": 10.39,
    "home": 12.4,
-   "take": "On defense, the Devils dress $2.01M more on their top pairing with a $12.40M cap hit against Boston's $10.39M pair."
+   "take": "On the blue line, New Jersey's top pair costs $12.40M against $10.39M for Boston."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.812,
    "home": 1.8,
-   "take": "In net, New Jersey dresses $0.84M more in goalie cap hit at $9.90M compared to Boston's $9.06M tandem."
+   "take": "In net, New Jersey dresses $9.90M between their goalies compared to $9.06M for Boston."
   }
  ],
  "notes": [
-  "Boston leaves $28.56M in cap hit off the ice tonight, with E. Lindholm ($7.75M) sidelined on IR.",
-  "Hamilton carries a massive $9.00M cap hit while skating on New Jersey's second defensive pairing.",
-  "Devils confirmed starting goaltender Allen offers a bargain with just a $1.80M cap hit.",
-  "Hischier enters the game on an expiring contract that carries a $7.25M cap hit for the Devils."
+  "Boston has $23.35M in cap hit sitting out, led by E. Lindholm at $7.75M and H. Lindholm at $6.50M.",
+  "New Jersey has $12.00M in cap hit sidelined on injured reserve, including Pesce at $5.50M.",
+  "Pastrnak is the highest-paid player in the matchup with an $11.25M cap hit.",
+  "Devils center Hischier is on an expiring contract carrying a $7.25M cap hit."
  ],
  "sources": [
   {
@@ -786,10 +786,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 10:30 AM ET",
- "lineup_checked": "2026-12-19T10:30-05:00",
+ "generated": "Updated Sat Dec 19, 11:30 AM ET",
+ "lineup_checked": "2026-12-19T11:30-05:00",
  "lineup_checks": [
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
@@ -797,11 +798,12 @@
  "lineup_changes": [
   "BOS: Ivan ($0.85M), Harris ($0.85M) in; Kuraly ($1.85M), Borgen ($4.10M) out",
   "BOS: DiPietro now in net (was Swayman)",
-  "NJD: Allen now in net (was Hellebuyck)"
+  "NJD: Allen now in net (was Hellebuyck)",
+  "BOS: Jokiharju ($3.00M) in; Harris ($0.85M) out"
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-19T11:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2026-12-19T12:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }

@@ -4,7 +4,7 @@
  "nhl_id": 2026020568,
  "away_nick": "Flames",
  "home_nick": "Panthers",
- "headline": "Florida dresses $23.56M more in cap hit than Calgary tonight.",
+ "headline": "Florida dresses $32.21M more cap hit than Calgary tonight.",
  "date": "Sat, Dec 19, 2026",
  "time": "1:00 PM ET",
  "venue": "Amerant Bank Arena",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, FLA",
-   "value": "$10.40M",
-   "sub": "Gadjovich, M. Tkachuk"
+   "value": "$15.65M",
+   "sub": "Gadjovich, M. Tkachuk, Marchand"
   }
  ],
  "away": {
@@ -392,14 +392,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 96.51,
-  "fwd": 60.11,
+  "dressed_total": 105.16,
+  "fwd": 68.76,
   "def": 28.4,
   "goalies": 8.0,
-  "avg_skater": 4.92,
+  "avg_skater": 5.4,
   "top_paid": "Barkov $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:16 AM ET (via Last Game (2026-12-15))",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 10:38 AM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -456,16 +456,17 @@
       "key": "sbennett"
      },
      {
-      "n": "Vilmanis",
-      "full": "Sandis Vilmanis",
-      "cap": 0.93,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "svilmanis"
+      "n": "M. Tkachuk",
+      "full": "Matthew Tkachuk",
+      "cap": 9.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mtkachuk",
+      "note": "game-time decision"
      }
     ],
-    "total": 17.14
+    "total": 25.71
    },
    {
     "label": "L3",
@@ -495,7 +496,8 @@
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bmarchand"
+      "key": "bmarchand",
+      "note": "game-time decision"
      }
     ],
     "total": 13.25
@@ -504,13 +506,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Imama",
-      "full": "Bokondji Imama",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
+      "n": "Vilmanis",
+      "full": "Sandis Vilmanis",
+      "cap": 0.93,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "bimama"
+      "kind": "RFA",
+      "key": "svilmanis"
      },
      {
       "n": "Eller",
@@ -531,7 +533,7 @@
       "key": "ghathaway"
      }
     ],
-    "total": 4.1
+    "total": 4.18
    },
    {
     "label": "D1",
@@ -616,7 +618,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jmarkstrom",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Schmid",
@@ -642,11 +644,16 @@
     "n": "M. Tkachuk",
     "status": "Day-to-day",
     "cap": 9.5
+   },
+   {
+    "n": "Marchand",
+    "status": "Day-to-day",
+    "cap": 5.25
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
   "_starter": "Markstrom",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "cverhaeghe": [
     "Verhaeghe",
@@ -668,9 +675,9 @@
     "Bennett",
     8.0
    ],
-   "svilmanis": [
-    "Vilmanis",
-    0.93
+   "mtkachuk": [
+    "M. Tkachuk",
+    9.5
    ],
    "eluostarinen": [
     "Luostarinen",
@@ -684,9 +691,9 @@
     "Marchand",
     5.25
    ],
-   "bimama": [
-    "Imama",
-    0.85
+   "svilmanis": [
+    "Vilmanis",
+    0.93
    ],
    "leller": [
     "Eller",
@@ -735,26 +742,26 @@
    "label": "Top line vs top line",
    "away": 15.88,
    "home": 25.62,
-   "take": "Florida's top line carries a $25.62M cap hit, topping Calgary's first line at $15.88M by $9.74M."
+   "take": "Florida's top line commands a $25.62M cap hit compared to $15.88M for Calgary's top trio."
   },
   {
    "label": "Top pair vs top pair",
    "away": 7.1,
    "home": 11.85,
-   "take": "On defense, Florida's top pair combines for an $11.85M cap hit compared to $7.10M for Calgary's top unit."
+   "take": "On the top blue-line pairing, Florida dresses $11.85M while Calgary deploys $7.10M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.35,
    "home": 6.0,
-   "take": "In net, Florida starts Markstrom at a $6.00M cap hit, while Calgary starts Cooley at $1.35M."
+   "take": "In net, Calgary dresses $8.85M with Cooley at $1.35M, edging Florida's $8.00M tandem featuring Markstrom at $6.00M."
   }
  ],
  "notes": [
-  "Florida has $9.50M sidelined with M. Tkachuk listed as day-to-day, while Calgary's Bahl sits on IR with a $5.35M cap hit.",
-  "Calgary's top-paid skater Huberdeau skates on the second line with a $10.50M cap hit.",
-  "Calgary backup goalie Wolf carries a $7.50M cap hit on the bench behind starter Cooley at $1.35M.",
-  "Calgary forward Strome carries an expiring contract at a $5.00M cap hit."
+  "Flames forward Huberdeau dresses on the second line with a team-high $10.50M cap hit.",
+  "Calgary defenseman Bahl is sidelined on injured reserve with a $5.35M cap hit.",
+  "Panthers forward Eller is on an expiring one-year deal carrying an economical $0.85M cap hit.",
+  "Calgary forward Strome enters the final year of his deal at a $5.00M cap hit."
  ],
  "sources": [
   {
@@ -775,17 +782,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 10:00 AM ET",
- "lineup_checked": "2026-12-19T10:00-05:00",
+ "generated": "Updated Sat Dec 19, 11:30 AM ET",
+ "lineup_checked": "2026-12-19T11:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "FLA: M. Tkachuk ($9.50M) in; Imama ($0.85M) out",
+  "FLA: Markstrom confirmed as starter"
+ ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-19T11:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-19T12:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
