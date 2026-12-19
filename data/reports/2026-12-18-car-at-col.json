@@ -4,11 +4,11 @@
  "nhl_id": 2026020565,
  "away_nick": "Hurricanes",
  "home_nick": "Avalanche",
- "headline": "Carolina dresses $10.13M more cap hit than Colorado tonight.",
+ "headline": "Carolina dresses $10.12M more cap hit than Colorado tonight.",
  "date": "Fri, Dec 18, 2026",
  "time": "9:00 PM ET",
  "venue": "Ball Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, CAR",
    "value": "$0.00M",
-   "sub": "Nobody listed"
+   "sub": "Deslauriers, Kotkaniemi, V\u00e4lim\u00e4ki"
   },
   {
    "label": "Not dressed, COL",
    "value": "$24.30M",
-   "sub": "Manson, MacKinnon, Blackwood, O'Connor"
+   "sub": "Juulsen, Manson, MacKinnon, Blackwood"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 3.9,
   "avg_skater": 4.79,
   "top_paid": "Aho $9.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 4:10 PM ET (via Last Game (2026-12-17))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pkochetkov",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Bussi",
@@ -280,10 +280,26 @@
     "total": 3.9
    }
   ],
-  "injuries": [],
+  "injuries": [
+   {
+    "n": "Deslauriers",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Kotkaniemi",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "V\u00e4lim\u00e4ki",
+    "status": "Scratched or injured",
+    "cap": null
+   }
+  ],
   "_src": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
   "_starter": "Kochetkov",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "wcarrier": [
     "Carrier",
@@ -376,14 +392,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 80.05,
-  "fwd": 49.37,
+  "dressed_total": 80.06,
+  "fwd": 49.38,
   "def": 27.2,
   "goalies": 3.48,
   "avg_skater": 4.25,
   "top_paid": "Necas $11.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 2:43 PM ET (via Aarif Deen)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -473,16 +489,16 @@
       "key": "fsvechkov"
      },
      {
-      "n": "Roy",
-      "full": "Nicolas Roy",
-      "cap": 3.0,
-      "yrs": "1 yr, UFA",
+      "n": "Lysell",
+      "full": "Fabian Lysell",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "nroy"
+      "kind": "RFA",
+      "key": "flysell"
      }
     ],
-    "total": 7.5
+    "total": 5.35
    },
    {
     "label": "L4",
@@ -497,6 +513,15 @@
       "key": "zlheureux"
      },
      {
+      "n": "Roy",
+      "full": "Nicolas Roy",
+      "cap": 3.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nroy"
+     },
+     {
       "n": "Kelly",
       "full": "Parker Kelly",
       "cap": 1.7,
@@ -504,18 +529,9 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "pkelly"
-     },
-     {
-      "n": "Lysell",
-      "full": "Fabian Lysell",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "flysell"
      }
     ],
-    "total": 3.42
+    "total": 5.58
    },
    {
     "label": "D1",
@@ -618,6 +634,11 @@
   ],
   "injuries": [
    {
+    "n": "Juulsen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Manson",
     "status": "IR",
     "cap": 3.95
@@ -674,21 +695,21 @@
     "Svechkov",
     1.25
    ],
-   "nroy": [
-    "Roy",
-    3.0
+   "flysell": [
+    "Lysell",
+    0.85
    ],
    "zlheureux": [
     "L'Heureux",
     0.875
    ],
+   "nroy": [
+    "Roy",
+    3.0
+   ],
    "pkelly": [
     "Kelly",
     1.7
-   ],
-   "flysell": [
-    "Lysell",
-    0.85
    ],
    "bkulak": [
     "Kulak",
@@ -729,26 +750,26 @@
    "label": "Top line vs top line",
    "away": 19.65,
    "home": 12.95,
-   "take": "Carolina's top line carries a $19.65M cap hit, easily outspending Colorado's $12.95M first line."
+   "take": "Carolina's top line carries a $19.65M cap hit, topping Colorado's $12.95M unit by $6.70M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.47,
    "home": 13.5,
-   "take": "Colorado answers on the blue line, dressing $13.50M on its top pairing compared to $9.47M for Carolina."
+   "take": "Colorado punches back on defense, dressing a $13.50M top pair compared to Carolina's $9.47M duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 2.5,
-   "take": "In net, Colorado confirmed starter Wedgewood carries a $2.50M cap hit against Kochetkov at $2.00M."
+   "take": "In net, Carolina starts $2.00M Kochetkov against Colorado's $2.50M starter Wedgewood."
   }
  ],
  "notes": [
-  "Colorado has key money sitting out tonight, including Blackwood at $5.25M and Manson at $3.95M.",
-  "Makar anchors Colorado's defense with a $9.00M cap hit on an expiring contract.",
-  "Aho stands as Carolina's highest-paid player dressed tonight with a $9.75M cap hit.",
-  "Colorado finds budget blue-line depth with Reilly and Burns each dressing at just $0.85M."
+  "Colorado has major money sidelined, including MacKinnon ($12.60M) and Manson ($3.95M) on IR, plus Blackwood ($5.25M) out.",
+  "Necas is the highest-paid dressed skater in the game at an $11.50M cap hit on Colorado's second line.",
+  "Colorado defenseman Makar carries a $9.00M cap hit on an expiring contract.",
+  "Aho paces Carolina's roster with a team-high $9.75M cap hit on the top line."
  ],
  "sources": [
   {
@@ -769,9 +790,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 8:30 PM ET",
- "lineup_checked": "2026-12-18T20:30-05:00",
+ "generated": "Updated Fri Dec 18, 9:15 PM ET",
+ "lineup_checked": "2026-12-18T21:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -781,11 +803,9 @@
  "lineup_changes": [
   "CAR: Kochetkov now in net (was Bussi)",
   "COL: Lysell ($0.85M), Reilly ($0.85M) in; DiMarsico ($0.98M), Juulsen ($1.10M) out",
-  "COL: Wedgewood confirmed as starter"
+  "COL: Wedgewood confirmed as starter",
+  "CAR: Kochetkov confirmed as starter"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-18T21:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
