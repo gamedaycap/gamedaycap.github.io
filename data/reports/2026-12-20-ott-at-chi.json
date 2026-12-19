@@ -1,0 +1,787 @@
+{
+ "id": "2026-12-20-ott-at-chi",
+ "puck_drop": "2026-12-20T08:00:00-05:00",
+ "nhl_id": 2026020577,
+ "away_nick": "Senators",
+ "home_nick": "Blackhawks",
+ "headline": "Ottawa dresses $30.87M more in cap hit than Chicago tonight.",
+ "date": "Sun, Dec 20, 2026",
+ "time": "8:00 AM ET",
+ "venue": "PSD Bank Dome",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$13.39M",
+   "sub": "OTT $20.95M vs CHI $7.56M"
+  },
+  {
+   "label": "In net",
+   "value": "$8.25M vs $5.83M",
+   "sub": "Ullmark vs Knight"
+  },
+  {
+   "label": "Not dressed, OTT",
+   "value": "$9.10M",
+   "sub": "Eklund, Foegele"
+  },
+  {
+   "label": "Not dressed, CHI",
+   "value": "$29.25M",
+   "sub": "Byram, Bedard, Kane"
+  }
+ ],
+ "away": {
+  "name": "Ottawa Senators",
+  "abbr": "OTT",
+  "color": "#000000",
+  "cap_total": 101.46,
+  "cap_space": 4.33,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 87.64,
+  "fwd": 49.06,
+  "def": 28.13,
+  "goalies": 10.45,
+  "avg_skater": 4.29,
+  "top_paid": "St\u00fctzle $8.35M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 12:54 PM ET (via Ottawa Senators)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Burakovsky",
+      "full": "Andre Burakovsky",
+      "cap": 5.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "aburakovsky"
+     },
+     {
+      "n": "St\u00fctzle",
+      "full": "Tim St\u00fctzle",
+      "cap": 8.35,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tstutzle"
+     },
+     {
+      "n": "Cozens",
+      "full": "Dylan Cozens",
+      "cap": 7.1,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dcozens"
+     }
+    ],
+    "total": 20.95
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Zetterlund",
+      "full": "Fabian Zetterlund",
+      "cap": 4.275,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fzetterlund"
+     },
+     {
+      "n": "Pinto",
+      "full": "Shane Pinto",
+      "cap": 7.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "spinto"
+     },
+     {
+      "n": "Batherson",
+      "full": "Drake Batherson",
+      "cap": 4.975,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "dbatherson"
+     }
+    ],
+    "total": 16.75
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Amadio",
+      "full": "Michael Amadio",
+      "cap": 2.6,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mamadio"
+     },
+     {
+      "n": "Greig",
+      "full": "Ridly Greig",
+      "cap": 3.25,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "rgreig"
+     },
+     {
+      "n": "Giroux",
+      "full": "Claude Giroux",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "cgiroux"
+     }
+    ],
+    "total": 7.85
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Cousins",
+      "full": "Nick Cousins",
+      "cap": 1.587,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ncousins"
+     },
+     {
+      "n": "Halliday",
+      "full": "Stephen Halliday",
+      "cap": 1.075,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "shalliday"
+     },
+     {
+      "n": "Hodgson",
+      "full": "Hayden Hodgson",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "hhodgson"
+     }
+    ],
+    "total": 3.51
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Sanderson",
+      "full": "Jake Sanderson",
+      "cap": 8.05,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jsanderson"
+     },
+     {
+      "n": "Zub",
+      "full": "Artem Zub",
+      "cap": 4.6,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "azub"
+     }
+    ],
+    "total": 12.65
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Chabot",
+      "full": "Thomas Chabot",
+      "cap": 8.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tchabot"
+     },
+     {
+      "n": "Spence",
+      "full": "Jordan Spence",
+      "cap": 5.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jspence"
+     }
+    ],
+    "total": 13.0
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Kleven",
+      "full": "Tyler Kleven",
+      "cap": 1.6,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "tkleven"
+     },
+     {
+      "n": "Matinpalo",
+      "full": "Nikolas Matinpalo",
+      "cap": 0.875,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nmatinpalo"
+     }
+    ],
+    "total": 2.48
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Ullmark",
+      "full": "Linus Ullmark",
+      "cap": 8.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lullmark",
+      "note": "projected starter"
+     },
+     {
+      "n": "Ersson",
+      "full": "Samuel Ersson",
+      "cap": 2.2,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sersson",
+      "note": "backup"
+     }
+    ],
+    "total": 10.45
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Eklund",
+    "status": "IR",
+    "cap": 5.6
+   },
+   {
+    "n": "Foegele",
+    "status": "Out",
+    "cap": 3.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations",
+  "_starter": "Ullmark",
+  "_starter_status": null,
+  "_dressed": {
+   "aburakovsky": [
+    "Burakovsky",
+    5.5
+   ],
+   "tstutzle": [
+    "St\u00fctzle",
+    8.35
+   ],
+   "dcozens": [
+    "Cozens",
+    7.1
+   ],
+   "fzetterlund": [
+    "Zetterlund",
+    4.275
+   ],
+   "spinto": [
+    "Pinto",
+    7.5
+   ],
+   "dbatherson": [
+    "Batherson",
+    4.975
+   ],
+   "mamadio": [
+    "Amadio",
+    2.6
+   ],
+   "rgreig": [
+    "Greig",
+    3.25
+   ],
+   "cgiroux": [
+    "Giroux",
+    2.0
+   ],
+   "ncousins": [
+    "Cousins",
+    1.587
+   ],
+   "shalliday": [
+    "Halliday",
+    1.075
+   ],
+   "hhodgson": [
+    "Hodgson",
+    0.85
+   ],
+   "jsanderson": [
+    "Sanderson",
+    8.05
+   ],
+   "azub": [
+    "Zub",
+    4.6
+   ],
+   "tchabot": [
+    "Chabot",
+    8.0
+   ],
+   "jspence": [
+    "Spence",
+    5.0
+   ],
+   "tkleven": [
+    "Kleven",
+    1.6
+   ],
+   "nmatinpalo": [
+    "Matinpalo",
+    0.875
+   ],
+   "lullmark": [
+    "Ullmark",
+    8.25
+   ],
+   "sersson": [
+    "Ersson",
+    2.2
+   ]
+  }
+ },
+ "home": {
+  "name": "Chicago Blackhawks",
+  "abbr": "CHI",
+  "color": "#E3263A",
+  "cap_total": 102.23,
+  "cap_space": 3.01,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 56.77,
+  "fwd": 36.9,
+  "def": 13.16,
+  "goalies": 6.71,
+  "avg_skater": 2.78,
+  "top_paid": "Nazar $6.60M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 12:39 PM ET (via Scott Powers)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Frondell",
+      "full": "Anton Frondell",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "afrondell"
+     },
+     {
+      "n": "Kantserov",
+      "full": "Roman Kantserov",
+      "cap": 1.075,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "rkantserov"
+     },
+     {
+      "n": "Bertuzzi",
+      "full": "Tyler Bertuzzi",
+      "cap": 5.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tbertuzzi"
+     }
+    ],
+    "total": 7.56
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Moore",
+      "full": "Oliver Moore",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "omoore"
+     },
+     {
+      "n": "Nazar",
+      "full": "Frank Nazar",
+      "cap": 6.6,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fnazar"
+     },
+     {
+      "n": "Donato",
+      "full": "Ryan Donato",
+      "cap": 4.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rdonato"
+     }
+    ],
+    "total": 11.54
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Greenway",
+      "full": "Jordan Greenway",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jgreenway"
+     },
+     {
+      "n": "Greene",
+      "full": "Ryan Greene",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "rgreene"
+     },
+     {
+      "n": "Teravainen",
+      "full": "Teuvo Teravainen",
+      "cap": 5.4,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "tteravainen"
+     }
+    ],
+    "total": 10.35
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Smith",
+      "full": "Cole Smith",
+      "cap": 3.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "csmith"
+     },
+     {
+      "n": "Glendening",
+      "full": "Luke Glendening",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "lglendening"
+     },
+     {
+      "n": "Mangiapane",
+      "full": "Andrew Mangiapane",
+      "cap": 3.6,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "amangiapane"
+     }
+    ],
+    "total": 7.45
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Vlasic",
+      "full": "Alex Vlasic",
+      "cap": 4.6,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "avlasic"
+     },
+     {
+      "n": "Rinzel",
+      "full": "Sam Rinzel",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "srinzel"
+     }
+    ],
+    "total": 5.54
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Kaiser",
+      "full": "Wyatt Kaiser",
+      "cap": 1.7,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "wkaiser"
+     },
+     {
+      "n": "Cole",
+      "full": "Ian Cole",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "icole"
+     }
+    ],
+    "total": 5.7
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Del Mastro",
+      "full": "Ethan Del Mastro",
+      "cap": 0.95,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "edelmastro"
+     },
+     {
+      "n": "Levshunov",
+      "full": "Artyom Levshunov",
+      "cap": 0.975,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "alevshunov"
+     }
+    ],
+    "total": 1.92
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Knight",
+      "full": "Spencer Knight",
+      "cap": 5.833,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sknight",
+      "note": "projected starter"
+     },
+     {
+      "n": "Commesso",
+      "full": "Drew Commesso",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dcommesso",
+      "note": "backup"
+     }
+    ],
+    "total": 6.71
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Byram",
+    "status": "IR",
+    "cap": 6.25
+   },
+   {
+    "n": "Bedard",
+    "status": "Out",
+    "cap": 15.0
+   },
+   {
+    "n": "Kane",
+    "status": "Out",
+    "cap": 8.0
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
+  "_starter": "Knight",
+  "_starter_status": null,
+  "_dressed": {
+   "afrondell": [
+    "Frondell",
+    0.986
+   ],
+   "rkantserov": [
+    "Kantserov",
+    1.075
+   ],
+   "tbertuzzi": [
+    "Bertuzzi",
+    5.5
+   ],
+   "omoore": [
+    "Moore",
+    0.942
+   ],
+   "fnazar": [
+    "Nazar",
+    6.6
+   ],
+   "rdonato": [
+    "Donato",
+    4.0
+   ],
+   "jgreenway": [
+    "Greenway",
+    4.0
+   ],
+   "rgreene": [
+    "Greene",
+    0.95
+   ],
+   "tteravainen": [
+    "Teravainen",
+    5.4
+   ],
+   "csmith": [
+    "Smith",
+    3.0
+   ],
+   "lglendening": [
+    "Glendening",
+    0.85
+   ],
+   "amangiapane": [
+    "Mangiapane",
+    3.6
+   ],
+   "avlasic": [
+    "Vlasic",
+    4.6
+   ],
+   "srinzel": [
+    "Rinzel",
+    0.942
+   ],
+   "wkaiser": [
+    "Kaiser",
+    1.7
+   ],
+   "icole": [
+    "Cole",
+    4.0
+   ],
+   "edelmastro": [
+    "Del Mastro",
+    0.95
+   ],
+   "alevshunov": [
+    "Levshunov",
+    0.975
+   ],
+   "sknight": [
+    "Knight",
+    5.833
+   ],
+   "dcommesso": [
+    "Commesso",
+    0.875
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 20.95,
+   "home": 7.56,
+   "take": "Ottawa's top line costs $20.95M, easily outpacing Chicago's young $7.56M first line."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 12.65,
+   "home": 5.54,
+   "take": "On the blue line, Ottawa's top pair commands $12.65M compared to just $5.54M for Chicago's top duo."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 8.25,
+   "home": 5.833,
+   "take": "In net, Ottawa projected starter Ullmark carries an $8.25M cap hit, topping Chicago's entire $6.71M goalie room."
+  }
+ ],
+ "notes": [
+  "Chicago has huge star power out of the lineup with Bedard ($15.00M) and Kane ($8.00M) both sidelined.",
+  "The Blackhawks also have defenseman Byram ($6.25M) sitting on injured reserve.",
+  "Senators defenseman Zub ($4.60M) is playing on an expiring deal before hitting UFA status.",
+  "Ottawa is without Eklund ($5.60M) on injured reserve and Foegele ($3.50M) listed as out."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Ottawa Senators lines",
+   "url": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Chicago Blackhawks lines",
+   "url": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-20"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020577"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sat Dec 19, 8:00 AM ET",
+ "lineup_checked": "2026-12-19T08:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": true,
+ "next_check": {
+  "at": "2026-12-19T20:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
