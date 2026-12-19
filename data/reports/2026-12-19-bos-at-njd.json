@@ -4,11 +4,11 @@
  "nhl_id": 2026020567,
  "away_nick": "Bruins",
  "home_nick": "Devils",
- "headline": "The Devils dress $17.14M more cap hit than the Bruins tonight.",
+ "headline": "Devils dress $18.91M more than the Bruins today",
  "date": "Sat, Dec 19, 2026",
  "time": "12:00 PM ET",
  "venue": "Prudential Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, BOS",
    "value": "$23.35M",
-   "sub": "E. Lindholm, Zadorov, H. Lindholm, Borgen"
+   "sub": "Kuraly, Harris, E. Lindholm, Zadorov"
   },
   {
    "label": "Not dressed, NJD",
    "value": "$12.00M",
-   "sub": "Kovacevic, Pesce, Glass"
+   "sub": "Hameenaho, Kovacevic, Pesce, Glass"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 9.06,
   "avg_skater": 3.56,
   "top_paid": "Pastrnak $11.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 2:03 PM ET (via Jack Studley)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -283,6 +283,16 @@
   ],
   "injuries": [
    {
+    "n": "Kuraly",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Harris",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "E. Lindholm",
     "status": "IR",
     "cap": 7.75
@@ -398,14 +408,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 90.32,
-  "fwd": 52.35,
+  "dressed_total": 92.09,
+  "fwd": 54.12,
   "def": 28.07,
   "goalies": 9.9,
-  "avg_skater": 4.47,
+  "avg_skater": 4.57,
   "top_paid": "L. Hughes $9.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 11:33 AM ET (via Last Game (2026-12-17))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -528,16 +538,16 @@
       "key": "alombardi"
      },
      {
-      "n": "Hameenaho",
-      "full": "Lenni Hameenaho",
-      "cap": 0.973,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "lhameenaho"
+      "n": "Noesen",
+      "full": "Stefan Noesen",
+      "cap": 2.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "snoesen"
      }
     ],
-    "total": 3.35
+    "total": 5.12
    },
    {
     "label": "D1",
@@ -640,6 +650,11 @@
   ],
   "injuries": [
    {
+    "n": "Hameenaho",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Kovacevic",
     "status": "IR",
     "cap": 4.0
@@ -703,9 +718,9 @@
     "Lombardi",
     0.875
    ],
-   "lhameenaho": [
-    "Hameenaho",
-    0.973
+   "snoesen": [
+    "Noesen",
+    2.75
    ],
    "jsiegenthaler": [
     "Siegenthaler",
@@ -746,26 +761,27 @@
    "label": "Top line vs top line",
    "away": 13.05,
    "home": 19.8,
-   "take": "New Jersey's top forward line carries a $19.80M cap hit compared to $13.05M for Boston."
+   "take": "Devils' top line costs $6.75M more; Bruins need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 10.39,
    "home": 12.4,
-   "take": "On the blue line, New Jersey's top pair costs $12.40M against $10.39M for Boston."
+   "take": "Devils' top pair costs $2.01M more; Bruins need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.812,
    "home": 1.8,
-   "take": "In net, New Jersey dresses $9.90M between their goalies compared to $9.06M for Boston."
+   "take": "DiPietro ($0.81M, confirmed starter) vs Allen ($1.80M, confirmed starter): Allen costs $0.99M more in the crease."
   }
  ],
  "notes": [
-  "Boston has $23.35M in cap hit sitting out, led by E. Lindholm at $7.75M and H. Lindholm at $6.50M.",
-  "New Jersey has $12.00M in cap hit sidelined on injured reserve, including Pesce at $5.50M.",
-  "Pastrnak is the highest-paid player in the matchup with an $11.25M cap hit.",
-  "Devils center Hischier is on an expiring contract carrying a $7.25M cap hit."
+  "Biggest cap hit in the game: Pastrnak (BOS) at $11.25M.",
+  "Bargain in a top spot: Minten (BOS) plays L1 for $0.88M.",
+  "Contracts ending this season: Khusnutdinov (BOS, $0.93M, RFA), Zacha (BOS, $4.75M, UFA), Mittelstadt (BOS, $5.75M, UFA), Ivan (BOS, $0.85M, RFA), Poitras (BOS, $0.85M, RFA).",
+  "BOS has $23.35M of cap hit not dressed (Kuraly, Harris, E. Lindholm, Zadorov, H. Lindholm).",
+  "NJD has $12.00M of cap hit not dressed (Hameenaho, Kovacevic, Pesce, Glass)."
  ],
  "sources": [
   {
@@ -785,10 +801,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020567"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 11:30 AM ET",
- "lineup_checked": "2026-12-19T11:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Sat Dec 19, 12:15 PM ET",
+ "lineup_checked": "2026-12-19T12:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -799,11 +816,9 @@
   "BOS: Ivan ($0.85M), Harris ($0.85M) in; Kuraly ($1.85M), Borgen ($4.10M) out",
   "BOS: DiPietro now in net (was Swayman)",
   "NJD: Allen now in net (was Hellebuyck)",
-  "BOS: Jokiharju ($3.00M) in; Harris ($0.85M) out"
+  "BOS: Jokiharju ($3.00M) in; Harris ($0.85M) out",
+  "NJD: Noesen ($2.75M) in; Hameenaho ($0.97M) out"
  ],
- "_ai": true,
- "next_check": {
-  "at": "2026-12-19T12:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": false,
+ "next_check": null
 }
