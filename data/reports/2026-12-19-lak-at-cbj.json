@@ -35,8 +35,8 @@
   "name": "Los Angeles Kings",
   "abbr": "LAK",
   "color": "#000000",
-  "cap_total": 102.47,
-  "cap_space": 2.59,
+  "cap_total": 103.01,
+  "cap_space": 1.68,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -378,7 +378,7 @@
   "abbr": "CBJ",
   "color": "#00285C",
   "cap_total": 103.66,
-  "cap_space": 0.83,
+  "cap_space": 0.84,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -761,13 +761,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 18, 7:00 PM ET",
- "lineup_checked": "2026-12-18T19:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sat Dec 19, 7:00 AM ET",
+ "lineup_checked": "2026-12-19T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-19T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-19T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
