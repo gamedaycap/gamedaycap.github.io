@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "yaskarov",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Nedeljkovic",
@@ -294,7 +294,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Askarov",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "istenberg": [
     "Stenberg",
@@ -611,7 +611,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "lmerilainen",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Lankinen",
@@ -656,7 +656,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
   "_starter": "Merilainen",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "lohgren": [
     "Ohgren",
@@ -757,7 +757,7 @@
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 1.1,
-   "take": "Askarov ($2.00M, projected starter) vs Merilainen ($1.10M, projected starter): Askarov costs $0.90M more in the crease."
+   "take": "Askarov ($2.00M, confirmed starter) vs Merilainen ($1.10M, likely starter): Askarov costs $0.90M more in the crease."
   }
  ],
  "notes": [
@@ -786,18 +786,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 19, 10:00 AM ET",
- "lineup_checked": "2026-12-19T10:00-05:00",
+ "generated": "Updated Sat Dec 19, 4:00 PM ET",
+ "lineup_checked": "2026-12-19T16:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
   "SJS: Lund ($0.94M) in; Dellandrea ($1.62M) out",
-  "VAN: Reinhardt ($0.81M), Willander ($0.97M) in; E. Pettersson ($11.60M), Crotty ($0.81M) out"
+  "VAN: Reinhardt ($0.81M), Willander ($0.97M) in; E. Pettersson ($11.60M), Crotty ($0.81M) out",
+  "SJS: Askarov confirmed as starter"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-19T16:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-19T19:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

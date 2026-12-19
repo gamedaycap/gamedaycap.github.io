@@ -626,7 +626,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Daws",
@@ -656,7 +656,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Skinner",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -745,26 +745,26 @@
    "label": "Top line vs top line",
    "away": 21.35,
    "home": 21.57,
-   "take": "Winnipeg's top forward line slightly edges Dallas $21.57M to $21.35M, led by Connor and Rantanen at $12.00M each."
+   "take": "Winnipeg's top line dresses $21.57M in cap hit, edging Dallas's top trio at $21.35M by $0.22M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 19.04,
    "home": 7.12,
-   "take": "Dallas holds a massive $11.92M edge on the top defensive pairing, putting $19.04M on the ice compared to Winnipeg's $7.12M duo."
+   "take": "On the top defensive pairing, Dallas dresses $19.04M, outspending Winnipeg's $7.12M duo by $11.92M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 8.25,
    "home": 3.75,
-   "take": "Between the pipes, Dallas confirmed starter Oettinger dresses at $8.25M, which is $4.50M more than Winnipeg likely starter Skinner at $3.75M."
+   "take": "Between the pipes, Dallas dresses $9.30M in cap hit featuring starter Oettinger at $8.25M versus Winnipeg's tandem at $4.85M with Skinner at $3.75M."
   }
  ],
  "notes": [
-  "Dallas has major money sitting out on injured reserve, including Seguin at $9.85M and Duchene at $4.50M.",
-  "Winnipeg has $4.90M sidelined on injured reserve in defenseman DeMelo.",
-  "Dallas forward Robertson is on an expiring one-year contract carrying a massive $12.00M cap hit.",
-  "Benn provides low-cost experience on an expiring contract for Dallas with a cap hit of just $0.85M."
+  "Seguin represents Dallas's largest sidelined cap hit at $9.85M on IR.",
+  "Robertson carries a $12.00M cap hit on an expiring 1 yr, UFA contract for Dallas.",
+  "Connor and Rantanen pace both rosters as the highest-paid skaters at a $12.00M cap hit each.",
+  "Winnipeg has money sitting out on injured reserve with DeMelo at $4.90M and Bjugstad at $1.75M."
  ],
  "sources": [
   {
@@ -785,19 +785,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 1:00 PM ET",
- "lineup_checked": "2026-12-19T13:00-05:00",
+ "generated": "Updated Sat Dec 19, 4:00 PM ET",
+ "lineup_checked": "2026-12-19T16:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
  "lineup_changes": [
   "DAL: Perron ($0.85M) in; Seguin ($9.85M) out",
-  "DAL: Oettinger confirmed as starter"
+  "DAL: Oettinger confirmed as starter",
+  "WPG: Skinner confirmed as starter"
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-19T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-19T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
