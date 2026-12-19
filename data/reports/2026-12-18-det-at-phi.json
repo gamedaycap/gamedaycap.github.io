@@ -4,11 +4,11 @@
  "nhl_id": 2026020562,
  "away_nick": "Red Wings",
  "home_nick": "Flyers",
- "headline": "The Flyers dress $7.67M more cap hit than the Red Wings tonight.",
+ "headline": "Detroit dresses $0.15M more cap hit than Philadelphia tonight.",
  "date": "Fri, Dec 18, 2026",
  "time": "7:00 PM ET",
  "venue": "Xfinity Mobile Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -17,18 +17,18 @@
   },
   {
    "label": "In net",
-   "value": "unconfirmed vs $3.67M",
-   "sub": "Tarasov vs Woll"
+   "value": "$6.40M vs $3.67M",
+   "sub": "Gibson vs Woll"
   },
   {
    "label": "Not dressed, DET",
-   "value": "$12.50M",
-   "sub": "Appleton, Rasmussen, Gibson"
+   "value": "$2.90M",
+   "sub": "Danielson, Wallinder, Montembeault, Postava"
   },
   {
    "label": "Not dressed, PHI",
    "value": "$4.45M",
-   "sub": "Grebenkin, Vladar"
+   "sub": "Acciari, Bonk, Jiricek, Grebenkin"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.69,
-  "fwd": 42.32,
-  "def": 30.4,
-  "goalies": 0.97,
-  "avg_skater": 4.04,
+  "dressed_total": 81.51,
+  "fwd": 44.61,
+  "def": 30.5,
+  "goalies": 6.4,
+  "avg_skater": 4.17,
   "top_paid": "Edvinsson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 12:17 PM ET (via Last Game (2026-12-17))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -119,39 +119,6 @@
     "label": "L3",
     "players": [
      {
-      "n": "Kasper",
-      "full": "Marco Kasper",
-      "cap": 0.887,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "mkasper"
-     },
-     {
-      "n": "Danielson",
-      "full": "Nate Danielson",
-      "cap": 0.909,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "ndanielson"
-     },
-     {
-      "n": "Mazur",
-      "full": "Carter Mazur",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "cmazur"
-     }
-    ],
-    "total": 2.67
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
       "n": "Compher",
       "full": "J.T. Compher",
       "cap": 5.1,
@@ -180,6 +147,39 @@
      }
     ],
     "total": 11.2
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Rasmussen",
+      "full": "Michael Rasmussen",
+      "cap": 3.2,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mrasmussen"
+     },
+     {
+      "n": "Kasper",
+      "full": "Marco Kasper",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mkasper"
+     },
+     {
+      "n": "Mazur",
+      "full": "Carter Mazur",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "cmazur"
+     }
+    ],
+    "total": 4.96
    },
    {
     "label": "D1",
@@ -242,20 +242,30 @@
       "key": "bchiarot"
      },
      {
-      "n": "Wallinder",
-      "full": "William Wallinder",
-      "cap": 0.875,
+      "n": "Johansson",
+      "full": "Anton Johansson",
+      "cap": 0.97,
       "yrs": "2 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "wwallinder"
+      "key": "ajohansson"
      }
     ],
-    "total": 4.72
+    "total": 4.82
    },
    {
     "label": "G",
     "players": [
+     {
+      "n": "Gibson",
+      "full": "John Gibson",
+      "cap": 6.4,
+      "yrs": "1 yr, ufa",
+      "exp_this_season": true,
+      "kind": "ufa",
+      "key": "jgibson",
+      "note": "confirmed starter"
+     },
      {
       "n": "Tarasov",
       "full": "Daniil Tarasov",
@@ -263,41 +273,42 @@
       "yrs": null,
       "exp_this_season": false,
       "kind": null,
-      "key": "dtarasov"
-     },
-     {
-      "n": "Postava",
-      "full": "Michal Postava",
-      "cap": 0.975,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mpostava",
+      "key": "dtarasov",
       "note": "backup"
      }
     ],
-    "total": 0.97
+    "total": 6.4
    }
   ],
   "injuries": [
    {
+    "n": "Danielson",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Wallinder",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Montembeault",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Postava",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Appleton",
     "status": "Out",
     "cap": 2.9
-   },
-   {
-    "n": "Rasmussen",
-    "status": "Out",
-    "cap": 3.2
-   },
-   {
-    "n": "Gibson",
-    "status": "Day-to-day",
-    "cap": 6.4
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
-  "_starter": "Tarasov",
+  "_starter": "Gibson",
   "_starter_status": "Confirmed",
   "_dressed": {
    "adebrincat": [
@@ -324,18 +335,6 @@
     "Raymond",
     8.075
    ],
-   "mkasper": [
-    "Kasper",
-    0.887
-   ],
-   "ndanielson": [
-    "Danielson",
-    0.909
-   ],
-   "cmazur": [
-    "Mazur",
-    0.875
-   ],
    "jcompher": [
     "Compher",
     5.1
@@ -348,9 +347,21 @@
     "Kolesar",
     2.5
    ],
+   "mrasmussen": [
+    "Rasmussen",
+    3.2
+   ],
+   "mkasper": [
+    "Kasper",
+    0.887
+   ],
+   "cmazur": [
+    "Mazur",
+    0.875
+   ],
    "ajohansson": [
     "Johansson",
-    1.125
+    0.97
    ],
    "mseider": [
     "Seider",
@@ -368,17 +379,13 @@
     "Chiarot",
     3.85
    ],
-   "wwallinder": [
-    "Wallinder",
-    0.875
+   "jgibson": [
+    "Gibson",
+    6.4
    ],
    "dtarasov": [
     "Tarasov",
     null
-   ],
-   "mpostava": [
-    "Postava",
-    0.975
    ]
   }
  },
@@ -397,8 +404,8 @@
   "goalies": 4.52,
   "avg_skater": 4.27,
   "top_paid": "Zegras $9.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 1:35 PM ET (via Jordan Hall)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -633,6 +640,21 @@
   ],
   "injuries": [
    {
+    "n": "Acciari",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Bonk",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Jiricek",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Grebenkin",
     "status": "IR",
     "cap": 1.1
@@ -734,26 +756,26 @@
    "label": "Top line vs top line",
    "away": 9.75,
    "home": 6.17,
-   "take": "Detroit's top line carries a $9.75M cap hit, topping Philadelphia's first line at $6.17M."
+   "take": "Detroit's top forward line edges Philadelphia's $9.75M to $6.17M, a $3.58M advantage."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.68,
    "home": 11.35,
-   "take": "Philadelphia's top defensive pair commands $11.35M compared to Detroit's top pairing at $9.68M."
+   "take": "Philadelphia's top defensive pairing checks in at $11.35M, beating Detroit's $9.68M first pair by $1.67M."
   },
   {
    "label": "Goalie vs goalie",
-   "away": null,
+   "away": 6.4,
    "home": 3.667,
-   "take": "The Flyers dress $4.52M between the pipes while the Red Wings commit just $0.97M to goaltending."
+   "take": "In net, Detroit commits $6.40M between the pipes compared to $4.52M for the Flyers."
   }
  ],
  "notes": [
-  "Philadelphia features an expensive fourth line carrying a combined $17.48M cap hit.",
-  "Detroit is missing goalie Gibson and his $6.40M cap hit due to a day-to-day designation.",
-  "Edvinsson leads all dressed Red Wings skaters tonight with a $9.50M cap hit.",
-  "The Flyers have Vladar and his $3.35M cap hit sidelined on injured reserve."
+  "Detroit defenseman Edvinsson is the highest-paid player dressed tonight with a $9.50M cap hit.",
+  "Flyers goaltender Vladar is sidelined on IR carrying a $3.35M cap hit.",
+  "Appleton represents $2.90M in cap hit sitting out of the lineup for the Red Wings.",
+  "Grebenkin is also out on IR for Philadelphia with a $1.10M cap hit."
  ],
  "sources": [
   {
@@ -774,9 +796,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 6:30 PM ET",
- "lineup_checked": "2026-12-18T18:30-05:00",
+ "generated": "Updated Fri Dec 18, 7:15 PM ET",
+ "lineup_checked": "2026-12-18T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -786,11 +809,10 @@
  "lineup_changes": [
   "DET: Tarasov now in net (was Postava)",
   "PHI: Woll confirmed as starter",
-  "DET: Tarasov confirmed as starter"
+  "DET: Tarasov confirmed as starter",
+  "DET: Rasmussen ($3.20M), Gibson ($6.40M) in; Danielson ($0.91M), Wallinder ($0.88M), Postava ($0.97M) out",
+  "DET: Gibson now in net (was Tarasov)"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-18T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

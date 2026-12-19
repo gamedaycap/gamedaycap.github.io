@@ -4,11 +4,11 @@
  "nhl_id": 2026020561,
  "away_nick": "Predators",
  "home_nick": "Rangers",
- "headline": "Nashville dresses $11.69M more cap hit than the Rangers tonight.",
+ "headline": "Nashville dresses $8.94M more in cap hit than the Rangers tonight.",
  "date": "Fri, Dec 18, 2026",
  "time": "7:00 PM ET",
  "venue": "Madison Square Garden",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: NSH lineup lists only 13 forwards and 5 defensemen, so its dressed total may be low; no cap figure found for D. Hunt (NSH), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, NSH",
-   "value": "$0.00M",
-   "sub": "Nobody listed"
+   "value": "$2.75M",
+   "sub": "Perbix, Pinchuk, Schaefer"
   },
   {
    "label": "Not dressed, NYR",
    "value": "$31.79M",
-   "sub": "Shesterkin, Veleno, Tolvanen, Perreault"
+   "sub": "Blidh, Gawdin, Sykora, Del Gaizo"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 88.42,
+  "dressed_total": 85.67,
   "fwd": 52.86,
-  "def": 26.57,
+  "def": 23.82,
   "goalies": 8.99,
-  "avg_skater": 4.41,
+  "avg_skater": 4.26,
   "top_paid": "Josi $9.06M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:36 AM ET (via Last Game (2026-12-15))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -182,6 +182,20 @@
     "total": 9.47
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "D. Hunt",
+      "full": "D. Hunt",
+      "cap": null,
+      "yrs": null,
+      "key": "dhunt",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -216,18 +230,9 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "bskjei"
-     },
-     {
-      "n": "Perbix",
-      "full": "Nick Perbix",
-      "cap": 2.75,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "nperbix"
      }
     ],
-    "total": 9.75
+    "total": 7.0
    },
    {
     "label": "D3",
@@ -280,7 +285,23 @@
     "total": 8.99
    }
   ],
-  "injuries": [],
+  "injuries": [
+   {
+    "n": "Perbix",
+    "status": "Not dressed",
+    "cap": 2.75
+   },
+   {
+    "n": "Pinchuk",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Schaefer",
+    "status": "Scratched or injured",
+    "cap": null
+   }
+  ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
   "_starter": "Saros",
   "_starter_status": "Confirmed",
@@ -333,6 +354,10 @@
     "Edstrom",
     0.975
    ],
+   "dhunt": [
+    "D. Hunt",
+    null
+   ],
    "rjosi": [
     "Josi",
     9.059
@@ -344,10 +369,6 @@
    "bskjei": [
     "Skjei",
     7.0
-   ],
-   "nperbix": [
-    "Perbix",
-    2.75
    ],
    "nhague": [
     "Hague",
@@ -382,8 +403,8 @@
   "goalies": 4.88,
   "avg_skater": 3.99,
   "top_paid": "Fox $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 1:59 PM ET (via Vince Mercogliano)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -618,6 +639,26 @@
   ],
   "injuries": [
    {
+    "n": "Blidh",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Gawdin",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Sykora",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Del Gaizo",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Shesterkin",
     "status": "IR",
     "cap": 11.568
@@ -744,26 +785,26 @@
    "label": "Top line vs top line",
    "away": 18.0,
    "home": 18.64,
-   "take": "New York's top line dresses $18.64M in cap hit, edging Nashville's $18.00M first unit by $0.64M."
+   "take": "New York's top line dresses $18.64M, edging Nashville's first line at $18.00M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.91,
    "home": 16.5,
-   "take": "The Rangers' top defense pair of Fox and Gavrikov costs $16.50M, outpacing Nashville's top pair by $6.59M."
+   "take": "The Rangers dress $16.50M on their top defense pair compared to $9.91M for Nashville."
   },
   {
    "label": "Goalie vs goalie",
    "away": 7.74,
    "home": 4.0,
-   "take": "Between the pipes, Nashville starter Saros carries a $7.74M cap hit against Korpisalo at $4.00M for New York."
+   "take": "Saros carries a $7.74M cap hit in goal for Nashville, while Korpisalo counters at $4.00M."
   }
  ],
  "notes": [
-  "The Rangers have massive money sitting out on IR, led by Shesterkin at $11.57M and Dorofeyev at $11.00M.",
-  "Fox carries the highest individual cap hit in the game at $9.50M on New York's top defense pair.",
-  "Nashville finds second-line value with Wright skating at a cap hit of just $0.89M.",
-  "O'Reilly is skating on an expiring contract with a cap hit of $4.50M on Nashville's top line."
+  "Nashville has $2.75M sitting out tonight with Perbix not dressed.",
+  "Dorofeyev represents $11.00M sitting out on IR for the Rangers.",
+  "Predators forward O'Reilly is on an expiring 1 yr, UFA contract at $4.50M.",
+  "McLeod commands a $5.00M cap hit on the Rangers' third line."
  ],
  "sources": [
   {
@@ -784,9 +825,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 6:30 PM ET",
- "lineup_checked": "2026-12-18T18:30-05:00",
+ "generated": "Updated Fri Dec 18, 7:15 PM ET",
+ "lineup_checked": "2026-12-18T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -798,11 +840,9 @@
   "NYR: Korpisalo now in net (was Garand)",
   "NSH: Saros now in net (was Annunen)",
   "NYR: Rempe ($0.97M) in; Blidh ($0.85M) out",
-  "NYR: Korpisalo confirmed as starter"
+  "NYR: Korpisalo confirmed as starter",
+  "NSH: D. Hunt (unconfirmed) in; Perbix ($2.75M) out"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-18T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
