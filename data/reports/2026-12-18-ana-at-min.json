@@ -4,11 +4,11 @@
  "nhl_id": 2026020564,
  "away_nick": "Ducks",
  "home_nick": "Wild",
- "headline": "Anaheim dresses $5.78M more cap hit than Minnesota tonight.",
+ "headline": "Ducks dress $5.78M more than the Wild tonight",
  "date": "Fri, Dec 18, 2026",
  "time": "8:00 PM ET",
  "venue": "Grand Casino Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, ANA",
    "value": "$9.66M",
-   "sub": "Washe, Terry, Malott"
+   "sub": "Vatrano, Hinds, Washe, Terry"
   },
   {
    "label": "Not dressed, MIN",
    "value": "$20.50M",
-   "sub": "Kaprizov, Trenin"
+   "sub": "Kiersted, Spacek, Kaprizov, Trenin"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 8.7,
   "avg_skater": 4.35,
   "top_paid": "Carlsson $18.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 3:16 PM ET (via Zach Cavanagh)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "vhusso",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Dostal",
@@ -281,6 +281,16 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Vatrano",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Hinds",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Washe",
     "status": "IR",
@@ -299,7 +309,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
   "_starter": "Husso",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "awahlberg": [
     "Wahlberg",
@@ -398,8 +408,8 @@
   "goalies": 9.0,
   "avg_skater": 4.01,
   "top_paid": "Faber $8.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:38 AM ET (via Last Game (2026-12-15))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -616,7 +626,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "fgustavsson",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Wallstedt",
@@ -634,6 +644,16 @@
   ],
   "injuries": [
    {
+    "n": "Kiersted",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Spacek",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Kaprizov",
     "status": "IR",
     "cap": 17.0
@@ -646,7 +666,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
   "_starter": "Gustavsson",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "bcoleman": [
     "Coleman",
@@ -735,26 +755,27 @@
    "label": "Top line vs top line",
    "away": 32.39,
    "home": 17.15,
-   "take": "Anaheim's top line costs $32.39M, outspending Minnesota's $17.15M trio by $15.24M."
+   "take": "Ducks' top line costs $15.24M more; Wild need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 10.15,
    "home": 16.35,
-   "take": "Minnesota's top defensive pairing checks in at $16.35M, edging Anaheim's $10.15M unit by $6.20M."
+   "take": "Wild' top pair costs $6.20M more; Ducks need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.2,
    "home": 6.8,
-   "take": "Between the pipes, Minnesota's likely starter Gustavsson ($6.80M) dresses $4.60M more than Anaheim's Husso ($2.20M)."
+   "take": "Husso ($2.20M, confirmed starter) vs Gustavsson ($6.80M, confirmed starter): Gustavsson costs $4.60M more in the crease."
   }
  ],
  "notes": [
-  "Minnesota leaves a massive $17.00M cap hit on injured reserve with Kaprizov sidelined.",
-  "Carlsson commands the largest individual cap hit dressed in the game at $18.00M for Anaheim.",
-  "The Ducks have $7.00M sitting out with Terry sidelined.",
-  "Wild defenseman Hughes carries a $7.85M cap hit on an expiring one-year UFA deal."
+  "Biggest cap hit in the game: Carlsson (ANA) at $18.00M.",
+  "Bargain in a top spot: Wahlberg (ANA) plays L1 for $0.89M.",
+  "Contracts ending this season: Killorn (ANA, $6.25M, UFA), Sennecke (ANA, $0.95M, RFA), Myatovic (ANA, $0.90M, RFA), Nesterenko (ANA, $0.84M, RFA), Colangelo (ANA, $0.85M, RFA).",
+  "ANA has $9.66M of cap hit not dressed (Vatrano, Hinds, Washe, Terry, Malott).",
+  "MIN has $20.50M of cap hit not dressed (Kiersted, Spacek, Kaprizov, Trenin)."
  ],
  "sources": [
   {
@@ -774,10 +795,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020564"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 7:30 PM ET",
- "lineup_checked": "2026-12-18T19:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Dec 18, 8:14 PM ET",
+ "lineup_checked": "2026-12-18T20:14-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -785,11 +807,10 @@
   "t90"
  ],
  "lineup_changes": [
-  "ANA: Myatovic ($0.90M) in; Malott ($1.85M) out"
+  "ANA: Myatovic ($0.90M) in; Malott ($1.85M) out",
+  "ANA: Husso confirmed as starter",
+  "MIN: Gustavsson confirmed as starter"
  ],
- "_ai": true,
- "next_check": {
-  "at": "2026-12-18T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": false,
+ "next_check": null
 }
