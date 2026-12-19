@@ -4,7 +4,7 @@
  "nhl_id": 2026020573,
  "away_nick": "Canadiens",
  "home_nick": "Wild",
- "headline": "Canadiens dress $8.44M more than the Wild tonight",
+ "headline": "Canadiens dress $8.45M more than the Wild tonight",
  "date": "Sat, Dec 19, 2026",
  "time": "7:00 PM ET",
  "venue": "Grand Casino Arena",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.96M vs $2.20M",
-   "sub": "Dobes vs Wallstedt"
+   "value": "$0.95M vs $2.20M",
+   "sub": "Fowler vs Wallstedt"
   },
   {
    "label": "Not dressed, MTL",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.67,
+  "dressed_total": 89.68,
   "fwd": 57.26,
-  "def": 30.5,
+  "def": 30.51,
   "goalies": 1.91,
   "avg_skater": 4.88,
   "top_paid": "Dobson $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 10:09 AM ET (via Last Game (2026-12-14))",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 11:11 AM ET (via Last Game (2026-12-18))",
   "lines": [
    {
     "label": "L1",
@@ -185,13 +185,13 @@
     "label": "D1",
     "players": [
      {
-      "n": "Hutson",
-      "full": "Lane Hutson",
-      "cap": 8.85,
-      "yrs": "8 yrs, UFA",
+      "n": "Matheson",
+      "full": "Mike Matheson",
+      "cap": 6.0,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "lhutson"
+      "key": "mmatheson"
      },
      {
       "n": "Dobson",
@@ -203,19 +203,43 @@
       "key": "ndobson"
      }
     ],
-    "total": 18.35
+    "total": 15.5
    },
    {
     "label": "D2",
     "players": [
      {
-      "n": "Matheson",
-      "full": "Mike Matheson",
-      "cap": 6.0,
-      "yrs": "5 yrs, UFA",
+      "n": "Hutson",
+      "full": "Lane Hutson",
+      "cap": 8.85,
+      "yrs": "8 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "mmatheson"
+      "key": "lhutson"
+     },
+     {
+      "n": "Reinbacher",
+      "full": "David Reinbacher",
+      "cap": 0.909,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dreinbacher"
+     }
+    ],
+    "total": 9.76
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Xhekaj",
+      "full": "Arber Xhekaj",
+      "cap": 1.5,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "axhekaj"
      },
      {
       "n": "Carrier",
@@ -227,45 +251,11 @@
       "key": "acarrier"
      }
     ],
-    "total": 9.75
-   },
-   {
-    "label": "D3",
-    "players": [
-     {
-      "n": "A. Xhekaj",
-      "full": "Arber Xhekaj",
-      "cap": 1.5,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "axhekaj"
-     },
-     {
-      "n": "Engstrom",
-      "full": "Adam Engstrom",
-      "cap": 0.897,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "aengstrom"
-     }
-    ],
-    "total": 2.4
+    "total": 5.25
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Dobes",
-      "full": "Jakub Dobes",
-      "cap": 0.965,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "jdobes",
-      "note": "projected starter"
-     },
      {
       "n": "Fowler",
       "full": "Jacob Fowler",
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "jfowler",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Dobes",
+      "full": "Jakub Dobes",
+      "cap": 0.965,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jdobes",
       "note": "backup"
      }
     ],
@@ -293,8 +293,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
-  "_starter": "Dobes",
-  "_starter_status": null,
+  "_starter": "Fowler",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ccaufield": [
     "Caufield",
@@ -344,37 +344,37 @@
     "Texier",
     2.5
    ],
-   "lhutson": [
-    "Hutson",
-    8.85
+   "mmatheson": [
+    "Matheson",
+    6.0
    ],
    "ndobson": [
     "Dobson",
     9.5
    ],
-   "mmatheson": [
-    "Matheson",
-    6.0
+   "lhutson": [
+    "Hutson",
+    8.85
+   ],
+   "dreinbacher": [
+    "Reinbacher",
+    0.909
+   ],
+   "axhekaj": [
+    "Xhekaj",
+    1.5
    ],
    "acarrier": [
     "Carrier",
     3.75
    ],
-   "axhekaj": [
-    "A. Xhekaj",
-    1.5
-   ],
-   "aengstrom": [
-    "Engstrom",
-    0.897
+   "jfowler": [
+    "Fowler",
+    0.946
    ],
    "jdobes": [
     "Dobes",
     0.965
-   ],
-   "jfowler": [
-    "Fowler",
-    0.946
    ]
   }
  },
@@ -394,7 +394,7 @@
   "avg_skater": 4.01,
   "top_paid": "Faber $8.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 16, 11:38 AM ET (via Last Game (2026-12-15))",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 11:26 AM ET (via Last Game (2026-12-18))",
   "lines": [
    {
     "label": "L1",
@@ -734,21 +734,21 @@
   },
   {
    "label": "Top pair vs top pair",
-   "away": 18.35,
+   "away": 15.5,
    "home": 16.35,
-   "take": "Canadiens' top pair costs $2.00M more; Wild need theirs to outplay the price tag."
+   "take": "Wild' top pair costs $0.85M more; Canadiens need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.965,
+   "away": 0.946,
    "home": 2.2,
-   "take": "Dobes ($0.96M, projected starter) vs Wallstedt ($2.20M, confirmed starter): Wallstedt costs $1.24M more in the crease."
+   "take": "Fowler ($0.95M, confirmed starter) vs Wallstedt ($2.20M, confirmed starter): Wallstedt costs $1.25M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Dobson (MTL) at $9.50M.",
   "Bargain in a top spot: Kapanen (MTL) plays L2 for $0.94M.",
-  "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Anderson (MTL, $5.50M, UFA), Danault (MTL, $5.50M, UFA), Carrier (MTL, $3.75M, UFA).",
+  "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Anderson (MTL, $5.50M, UFA), Danault (MTL, $5.50M, UFA), Xhekaj (MTL, $1.50M, RFA).",
   "MTL has $3.09M of cap hit not dressed (Kreider, Demidov).",
   "MIN has $20.50M of cap hit not dressed (Kaprizov, Trenin)."
  ],
@@ -771,15 +771,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 19, 7:00 AM ET",
- "lineup_checked": "2026-12-19T07:00-05:00",
+ "generated": "Updated Sat Dec 19, 1:00 PM ET",
+ "lineup_checked": "2026-12-19T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "MTL: Reinbacher ($0.91M) in; Engstrom ($0.90M) out",
+  "MTL: Fowler now in net (was Dobes)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-19T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-19T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

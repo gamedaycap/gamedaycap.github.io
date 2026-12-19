@@ -4,7 +4,7 @@
  "nhl_id": 2026020571,
  "away_nick": "Blues",
  "home_nick": "Capitals",
- "headline": "Blues dress $3.06M more than the Capitals tonight",
+ "headline": "St. Louis dresses $3.06M more cap hit than Washington tonight.",
  "date": "Sat, Dec 19, 2026",
  "time": "7:00 PM ET",
  "venue": "Capital One Arena",
@@ -612,7 +612,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lthompson",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lindgren",
@@ -642,7 +642,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Thompson",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -731,27 +731,26 @@
    "label": "Top line vs top line",
    "away": 12.82,
    "home": 20.0,
-   "take": "Capitals' top line costs $7.18M more; Blues need theirs to outplay the price tag."
+   "take": "Washington's top line costs $20.00M, outpacing St. Louis's $12.82M first unit by $7.18M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 14.5,
    "home": 10.35,
-   "take": "Blues' top pair costs $4.15M more; Capitals need theirs to outplay the price tag."
+   "take": "The Blues counter on the back end with an expensive $14.50M top defense pair against the Capitals' $10.35M unit."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.4,
    "home": 5.85,
-   "take": "Hofer ($3.40M, projected starter) vs Thompson ($5.85M, projected starter): Thompson costs $2.45M more in the crease."
+   "take": "In net, Washington confirmed starter Thompson ($5.85M) carries a higher cap hit than projected St. Louis starter Hofer ($3.40M)."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Tuch (WSH) at $10.50M.",
-  "Bargain in a top spot: I. Protas (WSH) plays L2 for $0.93M.",
-  "Contracts ending this season: Neighbours (STL, $3.75M, RFA), Snuggerud (STL, $0.95M, RFA), Berggren (STL, $2.00M, RFA), Kaskimaki (STL, $0.94M, RFA), Suter (STL, $4.12M, UFA).",
-  "STL has $8.85M of cap hit not dressed (Dube, Buchnevich).",
-  "WSH has $14.75M of cap hit not dressed (Chychrun, Jenner)."
+  "Washington has $14.75M in cap hit sidelined with Chychrun ($9.00M) on IR and Jenner ($5.75M) out.",
+  "Capitals forward Tuch commands the game's highest individual cap hit at $10.50M.",
+  "Blues backup netminder Binnington carries an expiring $6.00M cap hit.",
+  "Buchnevich is a game-time decision for St. Louis while representing an $8.00M cap hit."
  ],
  "sources": [
   {
@@ -771,16 +770,19 @@
    "url": "https://www.nhl.com/gamecenter/2026020571"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 19, 7:00 AM ET",
- "lineup_checked": "2026-12-19T07:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sat Dec 19, 1:00 PM ET",
+ "lineup_checked": "2026-12-19T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
- "_ai": false,
+ "lineup_changes": [
+  "WSH: Thompson confirmed as starter"
+ ],
+ "_ai": true,
  "next_check": {
-  "at": "2026-12-19T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-19T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
