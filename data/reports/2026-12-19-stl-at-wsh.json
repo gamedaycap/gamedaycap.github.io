@@ -4,7 +4,7 @@
  "nhl_id": 2026020571,
  "away_nick": "Blues",
  "home_nick": "Capitals",
- "headline": "St. Louis dresses $3.06M more cap hit than Washington tonight.",
+ "headline": "Washington dresses $4.00M more cap hit than St. Louis tonight.",
  "date": "Sat, Dec 19, 2026",
  "time": "7:00 PM ET",
  "venue": "Capital One Arena",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 90.41,
-  "fwd": 53.89,
+  "dressed_total": 83.35,
+  "fwd": 46.83,
   "def": 27.12,
   "goalies": 9.4,
-  "avg_skater": 4.5,
+  "avg_skater": 4.11,
   "top_paid": "Thomas $8.12M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 5:29 PM ET (via Last Game (2026-12-16))",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 5:50 PM ET (via Chris Pinkert)",
   "lines": [
    {
     "label": "L1",
@@ -137,17 +137,16 @@
       "key": "dholloway"
      },
      {
-      "n": "Buchnevich",
-      "full": "Pavel Buchnevich",
-      "cap": 8.0,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "pbuchnevich",
-      "note": "game-time decision"
+      "n": "Stenberg",
+      "full": "Otto Stenberg",
+      "cap": 0.941,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ostenberg"
      }
     ],
-    "total": 16.7
+    "total": 9.64
    },
    {
     "label": "L4",
@@ -265,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "jhofer",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Binnington",
@@ -295,7 +294,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
   "_starter": "Hofer",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jneighbours": [
     "Neighbours",
@@ -329,9 +328,9 @@
     "Holloway",
     7.75
    ],
-   "pbuchnevich": [
-    "Buchnevich",
-    8.0
+   "ostenberg": [
+    "Stenberg",
+    0.941
    ],
    "atoropchenko": [
     "Toropchenko",
@@ -731,26 +730,26 @@
    "label": "Top line vs top line",
    "away": 12.82,
    "home": 20.0,
-   "take": "Washington's top line costs $20.00M, outpacing St. Louis's $12.82M first unit by $7.18M."
+   "take": "Washington's top line carries a $20.00M cap hit, outspending St. Louis's first line at $12.82M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 14.5,
    "home": 10.35,
-   "take": "The Blues counter on the back end with an expensive $14.50M top defense pair against the Capitals' $10.35M unit."
+   "take": "On defense, the Blues dress $14.50M on their top pair compared to $10.35M for the Capitals."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.4,
    "home": 5.85,
-   "take": "In net, Washington confirmed starter Thompson ($5.85M) carries a higher cap hit than projected St. Louis starter Hofer ($3.40M)."
+   "take": "In net, Washington confirmed starter Thompson ($5.85M) carries a higher cap hit than St. Louis starter Hofer ($3.40M)."
   }
  ],
  "notes": [
-  "Washington has $14.75M in cap hit sidelined with Chychrun ($9.00M) on IR and Jenner ($5.75M) out.",
-  "Capitals forward Tuch commands the game's highest individual cap hit at $10.50M.",
-  "Blues backup netminder Binnington carries an expiring $6.00M cap hit.",
-  "Buchnevich is a game-time decision for St. Louis while representing an $8.00M cap hit."
+  "Washington is missing $14.75M in cap hit with Chychrun ($9.00M) on IR and Jenner ($5.75M) out.",
+  "St. Louis has $8.00M sitting out with Buchnevich sidelined day-to-day.",
+  "Capitals forward Tuch is the highest-paid player dressing tonight at a $10.50M cap hit.",
+  "Blues backup goaltender Binnington puts $6.00M on the bench in the final year of his UFA contract."
  ],
  "sources": [
   {
@@ -771,20 +770,23 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 5:30 PM ET",
- "lineup_checked": "2026-12-19T17:30-05:00",
+ "generated": "Updated Sat Dec 19, 6:30 PM ET",
+ "lineup_checked": "2026-12-19T18:30-05:00",
  "lineup_checks": [
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
  ],
  "lineup_changes": [
-  "WSH: Thompson confirmed as starter"
+  "WSH: Thompson confirmed as starter",
+  "STL: Stenberg ($0.94M) in; Buchnevich ($8.00M) out",
+  "STL: Hofer confirmed as starter"
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-19T18:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2026-12-19T19:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
