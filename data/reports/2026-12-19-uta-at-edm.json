@@ -4,16 +4,16 @@
  "nhl_id": 2026020569,
  "away_nick": "Mammoth",
  "home_nick": "Oilers",
- "headline": "Utah dresses $8.44M more cap hit than Edmonton tonight.",
+ "headline": "Edmonton dresses $0.11M more cap hit than Utah tonight.",
  "date": "Sat, Dec 19, 2026",
  "time": "3:30 PM ET",
  "venue": "Rogers Place",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$8.68M",
-   "sub": "UTA $20.77M vs EDM $29.45M"
+   "value": "$13.31M",
+   "sub": "UTA $16.14M vs EDM $29.45M"
   },
   {
    "label": "In net",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, UTA",
-   "value": "$1.75M",
-   "sub": "Carcone"
+   "value": "$11.75M",
+   "sub": "DeSimone, Jones, Lamoureux, Carcone"
   },
   {
    "label": "Not dressed, EDM",
    "value": "$8.20M",
-   "sub": "Regula, Andersen, Hyman, Hallander"
+   "sub": "Frederic, Janmark, Jones, Mukhamadullin"
   }
  ],
  "away": {
@@ -40,35 +40,26 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 93.5,
-  "fwd": 62.13,
+  "dressed_total": 84.5,
+  "fwd": 53.13,
   "def": 24.62,
   "goalies": 6.75,
-  "avg_skater": 4.82,
-  "top_paid": "Cooley $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 4:11 PM ET (via Last Game (2026-12-17))",
+  "avg_skater": 4.32,
+  "top_paid": "Sergachev $8.50M",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Keller",
-      "full": "Clayton Keller",
-      "cap": 7.15,
-      "yrs": "2 yrs, UFA",
+      "n": "Borikov",
+      "full": "Yegor Borikov",
+      "cap": 0.995,
+      "yrs": "3 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ckeller"
-     },
-     {
-      "n": "Trocheck",
-      "full": "Vincent Trocheck",
-      "cap": 5.625,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "vtrocheck"
+      "kind": "RFA",
+      "key": "yborikov"
      },
      {
       "n": "Schmaltz",
@@ -78,9 +69,18 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "nschmaltz"
+     },
+     {
+      "n": "Keller",
+      "full": "Clayton Keller",
+      "cap": 7.15,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ckeller"
      }
     ],
-    "total": 20.77
+    "total": 16.14
    },
    {
     "label": "L2",
@@ -95,13 +95,13 @@
       "key": "alee"
      },
      {
-      "n": "Cooley",
-      "full": "Logan Cooley",
-      "cap": 10.0,
-      "yrs": "8 yrs, UFA",
+      "n": "Trocheck",
+      "full": "Vincent Trocheck",
+      "cap": 5.625,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "lcooley"
+      "key": "vtrocheck"
      },
      {
       "n": "Guenther",
@@ -113,7 +113,7 @@
       "key": "dguenther"
      }
     ],
-    "total": 22.54
+    "total": 18.17
    },
    {
     "label": "L3",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Borikov",
-      "full": "Yegor Borikov",
-      "cap": 0.995,
-      "yrs": "3 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "yborikov"
+      "n": "O'Brien",
+      "full": "Liam O'Brien",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "lobrien"
      },
      {
       "n": "Stenlund",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "kvejmelka",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Cossa",
@@ -282,34 +282,54 @@
   ],
   "injuries": [
    {
+    "n": "DeSimone",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Jones",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Lamoureux",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Carcone",
     "status": "Out",
     "cap": 1.75
+   },
+   {
+    "n": "Cooley",
+    "status": "Day-to-day",
+    "cap": 10.0
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
   "_starter": "Vejmelka",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
-   "ckeller": [
-    "Keller",
-    7.15
-   ],
-   "vtrocheck": [
-    "Trocheck",
-    5.625
+   "yborikov": [
+    "Borikov",
+    0.995
    ],
    "nschmaltz": [
     "Schmaltz",
     8.0
    ],
+   "ckeller": [
+    "Keller",
+    7.15
+   ],
    "alee": [
     "Lee",
     5.4
    ],
-   "lcooley": [
-    "Cooley",
-    10.0
+   "vtrocheck": [
+    "Trocheck",
+    5.625
    ],
    "dguenther": [
     "Guenther",
@@ -327,9 +347,9 @@
     "Crouse",
     4.3
    ],
-   "yborikov": [
-    "Borikov",
-    0.995
+   "lobrien": [
+    "O'Brien",
+    1.0
    ],
    "kstenlund": [
     "Stenlund",
@@ -382,14 +402,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 85.06,
+  "dressed_total": 84.61,
   "fwd": 47.52,
-  "def": 31.35,
+  "def": 30.9,
   "goalies": 6.19,
-  "avg_skater": 4.38,
+  "avg_skater": 4.36,
   "top_paid": "Draisaitl $14.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 1:30 PM ET (via DFO Projections)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -575,13 +595,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Mukhamadullin",
-      "full": "Shakir Mukhamadullin",
-      "cap": 1.75,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "smukhamadullin"
+      "n": "Emberson",
+      "full": "Ty Emberson",
+      "cap": 1.3,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "temberson"
      },
      {
       "n": "Walman",
@@ -593,7 +613,7 @@
       "key": "jwalman"
      }
     ],
-    "total": 8.75
+    "total": 8.3
    },
    {
     "label": "G",
@@ -623,6 +643,26 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Frederic",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Janmark",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Jones",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Mukhamadullin",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Regula",
     "status": "IR",
@@ -712,9 +752,9 @@
     "Murphy",
     4.1
    ],
-   "smukhamadullin": [
-    "Mukhamadullin",
-    1.75
+   "temberson": [
+    "Emberson",
+    1.3
    ],
    "jwalman": [
     "Walman",
@@ -733,9 +773,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 20.77,
+   "away": 16.14,
    "home": 29.45,
-   "take": "Edmonton's top trio accounts for a $29.45M cap hit, topping Utah's $20.77M first line by $8.68M."
+   "take": "Edmonton's top line carries a $29.45M cap hit, overshadowing Utah's $16.14M first unit by $13.31M."
   },
   {
    "label": "Top pair vs top pair",
@@ -747,14 +787,14 @@
    "label": "Goalie vs goalie",
    "away": 4.75,
    "home": 5.375,
-   "take": "In goal, Utah dresses a $6.75M tandem cap hit against Edmonton's $6.19M."
+   "take": "In net, Utah dresses $6.75M in cap hit between its two goaltenders versus $6.19M for Edmonton."
   }
  ],
  "notes": [
-  "Hyman's $5.50M cap hit sits out day-to-day for Edmonton.",
-  "Draisaitl is the most expensive player dressed in the game with a $14.00M cap hit.",
-  "Peeke plays on an expiring one-year deal with a $1.00M cap hit on Utah's top defense pair.",
-  "Utah has Carcone and his $1.75M cap hit sitting out."
+  "Utah has a massive $10.00M cap hit sitting out with Cooley listed as day-to-day.",
+  "Edmonton is missing Hyman and his $5.50M cap hit while he is sidelined day-to-day.",
+  "Leon Draisaitl is the highest-paid player in the game, dressing a $14.00M cap hit.",
+  "Lawson Crouse is skating on an expiring contract for Utah with a $4.30M cap hit."
  ],
  "sources": [
   {
@@ -775,19 +815,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 3:00 PM ET",
- "lineup_checked": "2026-12-19T15:00-05:00",
+ "generated": "Updated Sat Dec 19, 3:45 PM ET",
+ "lineup_checked": "2026-12-19T15:45-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
   "t720",
   "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "UTA: O'Brien ($1.00M) in; Cooley ($10.00M) out",
+  "UTA: Vejmelka confirmed as starter",
+  "EDM: Emberson ($1.30M) in; Mukhamadullin ($1.75M) out"
+ ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-19T15:30:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
