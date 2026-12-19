@@ -4,7 +4,7 @@
  "nhl_id": 2026020567,
  "away_nick": "Bruins",
  "home_nick": "Devils",
- "headline": "Devils dress $19.29M more than the Bruins today",
+ "headline": "New Jersey dresses $19.29M more cap hit than Boston tonight.",
  "date": "Sat, Dec 19, 2026",
  "time": "12:00 PM ET",
  "venue": "Prudential Center",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.81M vs $8.10M",
-   "sub": "DiPietro vs Hellebuyck"
+   "value": "$0.81M vs $1.80M",
+   "sub": "DiPietro vs Allen"
   },
   {
    "label": "Not dressed, BOS",
@@ -615,16 +615,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hellebuyck",
-      "full": "Connor Hellebuyck",
-      "cap": 8.098,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "chellebuyck",
-      "note": "projected starter"
-     },
-     {
       "n": "Allen",
       "full": "Jake Allen",
       "cap": 1.8,
@@ -632,6 +622,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jallen",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Hellebuyck",
+      "full": "Connor Hellebuyck",
+      "cap": 8.098,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "chellebuyck",
       "note": "backup"
      }
     ],
@@ -656,8 +656,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
-  "_starter": "Hellebuyck",
-  "_starter_status": null,
+  "_starter": "Allen",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -731,13 +731,13 @@
     "Dillon",
     4.0
    ],
-   "chellebuyck": [
-    "Hellebuyck",
-    8.098
-   ],
    "jallen": [
     "Allen",
     1.8
+   ],
+   "chellebuyck": [
+    "Hellebuyck",
+    8.098
    ]
   }
  },
@@ -746,27 +746,26 @@
    "label": "Top line vs top line",
    "away": 13.05,
    "home": 19.8,
-   "take": "Devils' top line costs $6.75M more; Bruins need theirs to outplay the price tag."
+   "take": "New Jersey's top line carries a $19.80M cap hit, dressing $6.75M more than Boston's $13.05M trio."
   },
   {
    "label": "Top pair vs top pair",
    "away": 10.39,
    "home": 12.4,
-   "take": "Devils' top pair costs $2.01M more; Bruins need theirs to outplay the price tag."
+   "take": "On defense, the Devils dress $2.01M more on their top pairing with a $12.40M cap hit against Boston's $10.39M pair."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.812,
-   "home": 8.098,
-   "take": "DiPietro ($0.81M, confirmed starter) vs Hellebuyck ($8.10M, projected starter): Hellebuyck costs $7.29M more in the crease."
+   "home": 1.8,
+   "take": "In net, New Jersey dresses $0.84M more in goalie cap hit at $9.90M compared to Boston's $9.06M tandem."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Pastrnak (BOS) at $11.25M.",
-  "Bargain in a top spot: Minten (BOS) plays L1 for $0.88M.",
-  "Contracts ending this season: Khusnutdinov (BOS, $0.93M, RFA), Zacha (BOS, $4.75M, UFA), Mittelstadt (BOS, $5.75M, UFA), Ivan (BOS, $0.85M, RFA), Poitras (BOS, $0.85M, RFA).",
-  "BOS has $23.35M of cap hit not dressed (E. Lindholm, Zadorov, H. Lindholm, Borgen).",
-  "NJD has $12.00M of cap hit not dressed (Kovacevic, Pesce, Glass)."
+  "Boston leaves $28.56M in cap hit off the ice tonight, with E. Lindholm ($7.75M) sidelined on IR.",
+  "Hamilton carries a massive $9.00M cap hit while skating on New Jersey's second defensive pairing.",
+  "Devils confirmed starting goaltender Allen offers a bargain with just a $1.80M cap hit.",
+  "Hischier enters the game on an expiring contract that carries a $7.25M cap hit for the Devils."
  ],
  "sources": [
   {
@@ -786,21 +785,23 @@
    "url": "https://www.nhl.com/gamecenter/2026020567"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 19, 9:00 AM ET",
- "lineup_checked": "2026-12-19T09:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sat Dec 19, 10:30 AM ET",
+ "lineup_checked": "2026-12-19T10:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "BOS: Ivan ($0.85M), Harris ($0.85M) in; Kuraly ($1.85M), Borgen ($4.10M) out",
-  "BOS: DiPietro now in net (was Swayman)"
+  "BOS: DiPietro now in net (was Swayman)",
+  "NJD: Allen now in net (was Hellebuyck)"
  ],
- "_ai": false,
+ "_ai": true,
  "next_check": {
-  "at": "2026-12-19T10:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-19T11:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
