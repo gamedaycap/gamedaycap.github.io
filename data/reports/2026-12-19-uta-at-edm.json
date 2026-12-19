@@ -36,7 +36,7 @@
   "abbr": "UTA",
   "color": "#010101",
   "cap_total": 100.39,
-  "cap_space": 6.08,
+  "cap_space": 6.14,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -47,7 +47,7 @@
   "avg_skater": 4.82,
   "top_paid": "Cooley $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 8:34 PM ET (via Utah Mammoth)",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 4:11 PM ET (via Last Game (2026-12-17))",
   "lines": [
    {
     "label": "L1",
@@ -377,8 +377,8 @@
   "name": "Edmonton Oilers",
   "abbr": "EDM",
   "color": "#003777",
-  "cap_total": 102.86,
-  "cap_space": 1.96,
+  "cap_total": 102.85,
+  "cap_space": 1.99,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -775,13 +775,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 18, 3:30 PM ET",
- "lineup_checked": "2026-12-18T15:30-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sat Dec 19, 3:30 AM ET",
+ "lineup_checked": "2026-12-19T03:30-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-19T03:30:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-19T09:30:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
