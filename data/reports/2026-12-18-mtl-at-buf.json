@@ -4,11 +4,11 @@
  "nhl_id": 2026020559,
  "away_nick": "Canadiens",
  "home_nick": "Sabres",
- "headline": "Canadiens dress $4.23M more than the Sabres tonight",
+ "headline": "Montr\u00e9al dresses $9.87M more cap hit than Buffalo tonight.",
  "date": "Fri, Dec 18, 2026",
  "time": "7:30 PM ET",
  "venue": "KeyBank Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: MTL lineup lists only 13 forwards and 5 defensemen, so its dressed total may be low; no cap figure found for D. Reinbacher (MTL), counted as $0; BUF lineup lists only 14 forwards and 5 defensemen, so its dressed total may be low; no cap figure found for A. Lyon, J.Kulich, Z. Metsa (BUF), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, MTL",
-   "value": "$3.09M",
-   "sub": "Kreider, Demidov"
+   "value": "$3.99M",
+   "sub": "Engstrom, F. Xhekaj, Guhle, Kreider"
   },
   {
    "label": "Not dressed, BUF",
-   "value": "$6.02M",
-   "sub": "Grzelcyk, Samuelsson, Ostlund"
+   "value": "$12.56M",
+   "sub": "Kulich, Crevier, Luukkonen, Danforth"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.67,
+  "dressed_total": 88.77,
   "fwd": 57.26,
-  "def": 30.5,
+  "def": 29.6,
   "goalies": 1.91,
-  "avg_skater": 4.88,
+  "avg_skater": 4.83,
   "top_paid": "Dobson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 15, 10:09 AM ET (via Last Game (2026-12-14))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -182,6 +182,20 @@
     "total": 12.2
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "D. Reinbacher",
+      "full": "D. Reinbacher",
+      "cap": null,
+      "yrs": null,
+      "key": "dreinbacher",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -240,18 +254,9 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "axhekaj"
-     },
-     {
-      "n": "Engstrom",
-      "full": "Adam Engstrom",
-      "cap": 0.897,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "aengstrom"
      }
     ],
-    "total": 2.4
+    "total": 1.5
    },
    {
     "label": "G",
@@ -281,6 +286,21 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Engstrom",
+    "status": "Not dressed",
+    "cap": 0.897
+   },
+   {
+    "n": "F. Xhekaj",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Guhle",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Kreider",
     "status": "IR",
@@ -344,6 +364,10 @@
     "Texier",
     2.5
    ],
+   "dreinbacher": [
+    "D. Reinbacher",
+    null
+   ],
    "lhutson": [
     "Hutson",
     8.85
@@ -364,10 +388,6 @@
     "A. Xhekaj",
     1.5
    ],
-   "aengstrom": [
-    "Engstrom",
-    0.897
-   ],
    "jdobes": [
     "Dobes",
     0.965
@@ -387,14 +407,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 85.44,
-  "fwd": 48.79,
-  "def": 31.05,
-  "goalies": 5.6,
-  "avg_skater": 4.44,
+  "dressed_total": 78.9,
+  "fwd": 47.9,
+  "def": 30.15,
+  "goalies": 0.85,
+  "avg_skater": 4.11,
   "top_paid": "Dahlin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 11:36 AM ET (via Paul Hamilton)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -442,15 +462,6 @@
       "key": "jzucker"
      },
      {
-      "n": "Kulich",
-      "full": "Jiri Kulich",
-      "cap": 0.887,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jkulich"
-     },
-     {
       "n": "Quinn",
       "full": "Jack Quinn",
       "cap": 3.375,
@@ -460,7 +471,7 @@
       "key": "jquinn"
      }
     ],
-    "total": 9.01
+    "total": 8.12
    },
    {
     "label": "L3",
@@ -529,6 +540,36 @@
     "total": 4.79
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "A. Lyon",
+      "full": "A. Lyon",
+      "cap": null,
+      "yrs": null,
+      "key": "alyon",
+      "note": "dressed; cap hit not found"
+     },
+     {
+      "n": "J.Kulich",
+      "full": "J.Kulich",
+      "cap": null,
+      "yrs": null,
+      "key": "j",
+      "note": "dressed; cap hit not found"
+     },
+     {
+      "n": "Z. Metsa",
+      "full": "Z. Metsa",
+      "cap": null,
+      "yrs": null,
+      "key": "zmetsa",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -587,18 +628,9 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "ctimmins"
-     },
-     {
-      "n": "Crevier",
-      "full": "Louis Crevier",
-      "cap": 0.9,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "lcrevier"
      }
     ],
-    "total": 3.1
+    "total": 2.2
    },
    {
     "label": "G",
@@ -611,23 +643,33 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "cellis",
-      "note": "likely starter"
-     },
-     {
-      "n": "Luukkonen",
-      "full": "Ukko-Pekka Luukkonen",
-      "cap": 4.75,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "uluukkonen",
-      "note": "backup"
+      "note": "confirmed starter"
      }
     ],
-    "total": 5.6
+    "total": 0.85
    }
   ],
   "injuries": [
+   {
+    "n": "Kulich",
+    "status": "Not dressed",
+    "cap": 0.887
+   },
+   {
+    "n": "Crevier",
+    "status": "Not dressed",
+    "cap": 0.9
+   },
+   {
+    "n": "Luukkonen",
+    "status": "Not dressed",
+    "cap": 4.75
+   },
+   {
+    "n": "Danforth",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Grzelcyk",
     "status": "IR",
@@ -646,7 +688,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Ellis",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -663,10 +705,6 @@
    "jzucker": [
     "Zucker",
     4.75
-   ],
-   "jkulich": [
-    "Kulich",
-    0.887
    ],
    "jquinn": [
     "Quinn",
@@ -696,6 +734,18 @@
     "Carrick",
     1.0
    ],
+   "alyon": [
+    "A. Lyon",
+    null
+   ],
+   "j": [
+    "J.Kulich",
+    null
+   ],
+   "zmetsa": [
+    "Z. Metsa",
+    null
+   ],
    "ozellweger": [
     "Zellweger",
     3.1
@@ -716,17 +766,9 @@
     "Timmins",
     2.2
    ],
-   "lcrevier": [
-    "Crevier",
-    0.9
-   ],
    "cellis": [
     "Ellis",
     0.85
-   ],
-   "uluukkonen": [
-    "Luukkonen",
-    4.75
    ]
   }
  },
@@ -735,27 +777,26 @@
    "label": "Top line vs top line",
    "away": 23.32,
    "home": 21.59,
-   "take": "Canadiens' top line costs $1.73M more; Sabres need theirs to outplay the price tag."
+   "take": "Montr\u00e9al's top line commands a $23.32M cap hit, edging Buffalo's first unit at $21.59M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 18.35,
    "home": 14.1,
-   "take": "Canadiens' top pair costs $4.25M more; Sabres need theirs to outplay the price tag."
+   "take": "On defense, the Canadiens' top pairing dresses $18.35M compared to $14.10M for the Sabres."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.965,
    "home": 0.85,
-   "take": "Dobes ($0.96M, confirmed starter) vs Ellis ($0.85M, likely starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "In net, Montr\u00e9al dresses a $1.91M goalie tandem while Buffalo deploys a starter at $0.85M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Dahlin (BUF) at $11.00M.",
-  "Bargain in a top spot: Kulich (BUF) plays L2 for $0.89M.",
-  "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Anderson (MTL, $5.50M, UFA), Danault (MTL, $5.50M, UFA), Carrier (MTL, $3.75M, UFA).",
-  "MTL has $3.09M of cap hit not dressed (Kreider, Demidov).",
-  "BUF has $6.02M of cap hit not dressed (Grzelcyk, Samuelsson, Ostlund)."
+  "Buffalo defenseman Dahlin is the highest-paid player in the game with an $11.00M cap hit.",
+  "Sabres goaltender Luukkonen sits out with a $4.75M cap hit on the not dressed list.",
+  "Canadiens forward Anderson enters the matchup on an expiring deal carrying a $5.50M cap hit.",
+  "Montr\u00e9al has $2.15M in cap hit sidelined on injured reserve with Kreider."
  ],
  "sources": [
   {
@@ -775,10 +816,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020559"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 18, 7:00 PM ET",
- "lineup_checked": "2026-12-18T19:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Fri Dec 18, 7:45 PM ET",
+ "lineup_checked": "2026-12-18T19:45-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -787,11 +829,11 @@
  ],
  "lineup_changes": [
   "MTL: Dobes now in net (was Fowler)",
-  "MTL: Dobes confirmed as starter"
+  "MTL: Dobes confirmed as starter",
+  "MTL: D. Reinbacher (unconfirmed) in; Engstrom ($0.90M) out",
+  "BUF: A. Lyon (unconfirmed), J.Kulich (unconfirmed), Z. Metsa (unconfirmed) in; Kulich ($0.89M), Crevier ($0.90M), Luukkonen ($4.75M) out",
+  "BUF: Ellis confirmed as starter"
  ],
- "_ai": false,
- "next_check": {
-  "at": "2026-12-18T19:30:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": true,
+ "next_check": null
 }
