@@ -771,19 +771,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 4:00 PM ET",
- "lineup_checked": "2026-12-19T16:00-05:00",
+ "generated": "Updated Sat Dec 19, 5:30 PM ET",
+ "lineup_checked": "2026-12-19T17:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "WSH: Thompson confirmed as starter"
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-19T17:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-19T18:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
