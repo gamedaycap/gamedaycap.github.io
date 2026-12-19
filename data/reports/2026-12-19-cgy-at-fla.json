@@ -4,11 +4,11 @@
  "nhl_id": 2026020568,
  "away_nick": "Flames",
  "home_nick": "Panthers",
- "headline": "Florida dresses $32.21M more cap hit than Calgary tonight.",
+ "headline": "The Panthers dress $31.98M more cap hit than the Flames tonight.",
  "date": "Sat, Dec 19, 2026",
  "time": "1:00 PM ET",
  "venue": "Amerant Bank Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, CGY",
-   "value": "$7.51M",
-   "sub": "Bahl, Othmann, Pachal"
+   "value": "$7.28M",
+   "sub": "Tsyplakov, Hanley, Bahl, Othmann"
   },
   {
    "label": "Not dressed, FLA",
-   "value": "$15.65M",
-   "sub": "Gadjovich, M. Tkachuk, Marchand"
+   "value": "$0.91M",
+   "sub": "Imama, Gudas, Gadjovich"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 72.95,
+  "dressed_total": 73.18,
   "fwd": 47.08,
-  "def": 17.02,
+  "def": 17.25,
   "goalies": 8.85,
-  "avg_skater": 3.56,
+  "avg_skater": 3.57,
   "top_paid": "Huberdeau $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 11:30 AM ET (via Last Game (2026-12-17))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -242,16 +242,16 @@
       "key": "ykuznetsov"
      },
      {
-      "n": "Parekh",
-      "full": "Zayne Parekh",
-      "cap": 0.954,
-      "yrs": "1 yr, RFA",
+      "n": "Pachal",
+      "full": "Brayden Pachal",
+      "cap": 1.188,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "zparekh"
+      "kind": "UFA",
+      "key": "bpachal"
      }
     ],
-    "total": 1.77
+    "total": 2.0
    },
    {
     "label": "G",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "dcooley",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Wolf",
@@ -282,6 +282,16 @@
   ],
   "injuries": [
    {
+    "n": "Tsyplakov",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Hanley",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Bahl",
     "status": "IR",
     "cap": 5.35
@@ -292,14 +302,14 @@
     "cap": 0.975
    },
    {
-    "n": "Pachal",
+    "n": "Parekh",
     "status": "Day-to-day",
-    "cap": 1.188
+    "cap": 0.954
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
   "_starter": "Cooley",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jfarabee": [
     "Farabee",
@@ -369,9 +379,9 @@
     "Kuznetsov",
     0.812
    ],
-   "zparekh": [
-    "Parekh",
-    0.954
+   "bpachal": [
+    "Pachal",
+    1.188
    ],
    "dcooley": [
     "Cooley",
@@ -398,8 +408,8 @@
   "goalies": 8.0,
   "avg_skater": 5.4,
   "top_paid": "Barkov $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 10:38 AM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -462,8 +472,7 @@
       "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "mtkachuk",
-      "note": "game-time decision"
+      "key": "mtkachuk"
      }
     ],
     "total": 25.71
@@ -496,8 +505,7 @@
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bmarchand",
-      "note": "game-time decision"
+      "key": "bmarchand"
      }
     ],
     "total": 13.25
@@ -636,19 +644,19 @@
   ],
   "injuries": [
    {
+    "n": "Imama",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Gudas",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Gadjovich",
     "status": "IR",
     "cap": 0.905
-   },
-   {
-    "n": "M. Tkachuk",
-    "status": "Day-to-day",
-    "cap": 9.5
-   },
-   {
-    "n": "Marchand",
-    "status": "Day-to-day",
-    "cap": 5.25
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
@@ -742,26 +750,26 @@
    "label": "Top line vs top line",
    "away": 15.88,
    "home": 25.62,
-   "take": "Florida's top line commands a $25.62M cap hit compared to $15.88M for Calgary's top trio."
+   "take": "Florida's top line commands a $25.62M cap hit, easily topping Calgary's first line at $15.88M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 7.1,
    "home": 11.85,
-   "take": "On the top blue-line pairing, Florida dresses $11.85M while Calgary deploys $7.10M."
+   "take": "On the blue line, Florida's top pair carries an $11.85M cap hit compared to $7.10M for Calgary's top pairing."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.35,
    "home": 6.0,
-   "take": "In net, Calgary dresses $8.85M with Cooley at $1.35M, edging Florida's $8.00M tandem featuring Markstrom at $6.00M."
+   "take": "In goal, Florida starts Markstrom at a $6.00M cap hit, while Calgary counters with Cooley at $1.35M."
   }
  ],
  "notes": [
-  "Flames forward Huberdeau dresses on the second line with a team-high $10.50M cap hit.",
-  "Calgary defenseman Bahl is sidelined on injured reserve with a $5.35M cap hit.",
-  "Panthers forward Eller is on an expiring one-year deal carrying an economical $0.85M cap hit.",
-  "Calgary forward Strome enters the final year of his deal at a $5.00M cap hit."
+  "Calgary's highest-paid player is Huberdeau at a $10.50M cap hit on the second line.",
+  "The Flames have $5.35M in cap hit sitting on the sidelines with Bahl on IR.",
+  "Calgary forward Strome is on an expiring contract carrying a $5.00M cap hit.",
+  "Florida gets fourth-line depth from Eller on an expiring deal at a $0.85M cap hit."
  ],
  "sources": [
   {
@@ -782,9 +790,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 12:30 PM ET",
- "lineup_checked": "2026-12-19T12:30-05:00",
+ "generated": "Updated Sat Dec 19, 1:15 PM ET",
+ "lineup_checked": "2026-12-19T13:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -793,11 +802,10 @@
  ],
  "lineup_changes": [
   "FLA: M. Tkachuk ($9.50M) in; Imama ($0.85M) out",
-  "FLA: Markstrom confirmed as starter"
+  "FLA: Markstrom confirmed as starter",
+  "CGY: Pachal ($1.19M) in; Parekh ($0.95M) out",
+  "CGY: Cooley confirmed as starter"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-19T13:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
