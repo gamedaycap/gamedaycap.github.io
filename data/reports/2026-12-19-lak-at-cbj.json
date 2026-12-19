@@ -1,0 +1,773 @@
+{
+ "id": "2026-12-19-lak-at-cbj",
+ "puck_drop": "2026-12-19T19:00:00-05:00",
+ "nhl_id": 2026020572,
+ "away_nick": "Kings",
+ "home_nick": "Blue Jackets",
+ "headline": "Kings dress $0.99M more than the Blue Jackets tonight",
+ "date": "Sat, Dec 19, 2026",
+ "time": "7:00 PM ET",
+ "venue": "Nationwide Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$1.77M",
+   "sub": "LAK $25.73M vs CBJ $27.50M"
+  },
+  {
+   "label": "In net",
+   "value": "$2.25M vs $0.95M",
+   "sub": "Forsberg vs Talbot"
+  },
+  {
+   "label": "Not dressed, LAK",
+   "value": "$5.25M",
+   "sub": "Kuemper"
+  },
+  {
+   "label": "Not dressed, CBJ",
+   "value": "$3.00M",
+   "sub": "Olivier"
+  }
+ ],
+ "away": {
+  "name": "Los Angeles Kings",
+  "abbr": "LAK",
+  "color": "#000000",
+  "cap_total": 102.47,
+  "cap_space": 2.59,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 90.9,
+  "fwd": 56.35,
+  "def": 31.37,
+  "goalies": 3.18,
+  "avg_skater": 4.87,
+  "top_paid": "Panarin $11.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 1:31 PM ET (via Last Game (2026-12-17))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Panarin",
+      "full": "Artemi Panarin",
+      "cap": 11.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "apanarin"
+     },
+     {
+      "n": "Laferriere",
+      "full": "Alex Laferriere",
+      "cap": 4.1,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "alaferriere"
+     },
+     {
+      "n": "Kempe",
+      "full": "Adrian Kempe",
+      "cap": 10.625,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "akempe"
+     }
+    ],
+    "total": 25.73
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Fiala",
+      "full": "Kevin Fiala",
+      "cap": 7.875,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kfiala"
+     },
+     {
+      "n": "Byfield",
+      "full": "Quinton Byfield",
+      "cap": 6.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "qbyfield"
+     },
+     {
+      "n": "Zuccarello",
+      "full": "Mats Zuccarello",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mzuccarello"
+     }
+    ],
+    "total": 15.12
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Moore",
+      "full": "Trevor Moore",
+      "cap": 4.2,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tmoore"
+     },
+     {
+      "n": "Haula",
+      "full": "Erik Haula",
+      "cap": 3.6,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ehaula"
+     },
+     {
+      "n": "Armia",
+      "full": "Joel Armia",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jarmia"
+     }
+    ],
+    "total": 10.3
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Lee",
+      "full": "Andre Lee",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "alee"
+     },
+     {
+      "n": "Laughton",
+      "full": "Scott Laughton",
+      "cap": 3.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "slaughton"
+     },
+     {
+      "n": "Turcotte",
+      "full": "Alex Turcotte",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "aturcotte"
+     }
+    ],
+    "total": 5.2
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Gustafsson",
+      "full": "Erik Gustafsson",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "egustafsson"
+     },
+     {
+      "n": "Clarke",
+      "full": "Brandt Clarke",
+      "cap": 7.4,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bclarke"
+     }
+    ],
+    "total": 8.4
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Edmundson",
+      "full": "Joel Edmundson",
+      "cap": 3.85,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jedmundson"
+     },
+     {
+      "n": "Doughty",
+      "full": "Drew Doughty",
+      "cap": 11.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ddoughty"
+     }
+    ],
+    "total": 14.85
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Anderson",
+      "full": "Mikey Anderson",
+      "cap": 4.125,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "manderson"
+     },
+     {
+      "n": "Dumoulin",
+      "full": "Brian Dumoulin",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bdumoulin"
+     }
+    ],
+    "total": 8.12
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Forsberg",
+      "full": "Anton Forsberg",
+      "cap": 2.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "aforsberg",
+      "note": "projected starter"
+     },
+     {
+      "n": "George",
+      "full": "Carter George",
+      "cap": 0.929,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "cgeorge",
+      "note": "backup"
+     }
+    ],
+    "total": 3.18
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Kuemper",
+    "status": "Day-to-day",
+    "cap": 5.25
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
+  "_starter": "Forsberg",
+  "_starter_status": null,
+  "_dressed": {
+   "apanarin": [
+    "Panarin",
+    11.0
+   ],
+   "alaferriere": [
+    "Laferriere",
+    4.1
+   ],
+   "akempe": [
+    "Kempe",
+    10.625
+   ],
+   "kfiala": [
+    "Fiala",
+    7.875
+   ],
+   "qbyfield": [
+    "Byfield",
+    6.25
+   ],
+   "mzuccarello": [
+    "Zuccarello",
+    1.0
+   ],
+   "tmoore": [
+    "Moore",
+    4.2
+   ],
+   "ehaula": [
+    "Haula",
+    3.6
+   ],
+   "jarmia": [
+    "Armia",
+    2.5
+   ],
+   "alee": [
+    "Lee",
+    0.85
+   ],
+   "slaughton": [
+    "Laughton",
+    3.5
+   ],
+   "aturcotte": [
+    "Turcotte",
+    0.85
+   ],
+   "egustafsson": [
+    "Gustafsson",
+    1.0
+   ],
+   "bclarke": [
+    "Clarke",
+    7.4
+   ],
+   "jedmundson": [
+    "Edmundson",
+    3.85
+   ],
+   "ddoughty": [
+    "Doughty",
+    11.0
+   ],
+   "manderson": [
+    "Anderson",
+    4.125
+   ],
+   "bdumoulin": [
+    "Dumoulin",
+    4.0
+   ],
+   "aforsberg": [
+    "Forsberg",
+    2.25
+   ],
+   "cgeorge": [
+    "George",
+    0.929
+   ]
+  }
+ },
+ "home": {
+  "name": "Columbus Blue Jackets",
+  "abbr": "CBJ",
+  "color": "#00285C",
+  "cap_total": 103.66,
+  "cap_space": 0.83,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 89.91,
+  "fwd": 53.64,
+  "def": 30.32,
+  "goalies": 5.95,
+  "avg_skater": 4.66,
+  "top_paid": "Fantilli $13.75M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 18, 4:10 PM ET (via Last Game (2026-12-17))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Knies",
+      "full": "Matthew Knies",
+      "cap": 7.75,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mknies"
+     },
+     {
+      "n": "Fantilli",
+      "full": "Adam Fantilli",
+      "cap": 13.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "afantilli"
+     },
+     {
+      "n": "Coyle",
+      "full": "Charlie Coyle",
+      "cap": 6.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ccoyle"
+     }
+    ],
+    "total": 27.5
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Voronkov",
+      "full": "Dmitri Voronkov",
+      "cap": 4.175,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dvoronkov"
+     },
+     {
+      "n": "Monahan",
+      "full": "Sean Monahan",
+      "cap": 5.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "smonahan"
+     },
+     {
+      "n": "Nichushkin",
+      "full": "Valeri Nichushkin",
+      "cap": 6.125,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vnichushkin"
+     }
+    ],
+    "total": 15.8
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Sillinger",
+      "full": "Cole Sillinger",
+      "cap": 4.625,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "csillinger"
+     },
+     {
+      "n": "Del Bel Belluz",
+      "full": "Luca Del Bel Belluz",
+      "cap": 0.86,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "ldelbelbelluz"
+     },
+     {
+      "n": "Johnson",
+      "full": "Kent Johnson",
+      "cap": 1.8,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "kjohnson"
+     }
+    ],
+    "total": 7.29
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Pyyhtia",
+      "full": "Mikael Pyyhtia",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mpyyhtia"
+     },
+     {
+      "n": "Lundestrom",
+      "full": "Isac Lundestrom",
+      "cap": 1.3,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ilundestrom"
+     },
+     {
+      "n": "Williams",
+      "full": "Jack Williams",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jwilliams"
+     }
+    ],
+    "total": 3.05
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Werenski",
+      "full": "Zach Werenski",
+      "cap": 9.583,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "zwerenski"
+     },
+     {
+      "n": "Severson",
+      "full": "Damon Severson",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dseverson"
+     }
+    ],
+    "total": 15.83
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Provorov",
+      "full": "Ivan Provorov",
+      "cap": 8.5,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "iprovorov"
+     },
+     {
+      "n": "Mateychuk",
+      "full": "Denton Mateychuk",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dmateychuk"
+     }
+    ],
+    "total": 9.39
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Christiansen",
+      "full": "Jake Christiansen",
+      "cap": 0.975,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jchristiansen"
+     },
+     {
+      "n": "Fabbro",
+      "full": "Dante Fabbro",
+      "cap": 4.125,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dfabbro"
+     }
+    ],
+    "total": 5.1
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Talbot",
+      "full": "Cam Talbot",
+      "cap": 0.95,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ctalbot",
+      "note": "projected starter"
+     },
+     {
+      "n": "Greaves",
+      "full": "Jet Greaves",
+      "cap": 5.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jgreaves",
+      "note": "backup"
+     }
+    ],
+    "total": 5.95
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Olivier",
+    "status": "IR",
+    "cap": 3.0
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
+  "_starter": "Talbot",
+  "_starter_status": null,
+  "_dressed": {
+   "mknies": [
+    "Knies",
+    7.75
+   ],
+   "afantilli": [
+    "Fantilli",
+    13.75
+   ],
+   "ccoyle": [
+    "Coyle",
+    6.0
+   ],
+   "dvoronkov": [
+    "Voronkov",
+    4.175
+   ],
+   "smonahan": [
+    "Monahan",
+    5.5
+   ],
+   "vnichushkin": [
+    "Nichushkin",
+    6.125
+   ],
+   "csillinger": [
+    "Sillinger",
+    4.625
+   ],
+   "ldelbelbelluz": [
+    "Del Bel Belluz",
+    0.86
+   ],
+   "kjohnson": [
+    "Johnson",
+    1.8
+   ],
+   "mpyyhtia": [
+    "Pyyhtia",
+    0.875
+   ],
+   "ilundestrom": [
+    "Lundestrom",
+    1.3
+   ],
+   "jwilliams": [
+    "Williams",
+    0.875
+   ],
+   "zwerenski": [
+    "Werenski",
+    9.583
+   ],
+   "dseverson": [
+    "Severson",
+    6.25
+   ],
+   "iprovorov": [
+    "Provorov",
+    8.5
+   ],
+   "dmateychuk": [
+    "Mateychuk",
+    0.887
+   ],
+   "jchristiansen": [
+    "Christiansen",
+    0.975
+   ],
+   "dfabbro": [
+    "Fabbro",
+    4.125
+   ],
+   "ctalbot": [
+    "Talbot",
+    0.95
+   ],
+   "jgreaves": [
+    "Greaves",
+    5.0
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 25.73,
+   "home": 27.5,
+   "take": "Blue Jackets' top line costs $1.77M more; Kings need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 8.4,
+   "home": 15.83,
+   "take": "Blue Jackets' top pair costs $7.43M more; Kings need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 2.25,
+   "home": 0.95,
+   "take": "Forsberg ($2.25M, projected starter) vs Talbot ($0.95M, projected starter): Forsberg costs $1.30M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
+  "Bargain in a top spot: Zuccarello (LAK) plays L2 for $1.00M.",
+  "Contracts ending this season: Zuccarello (LAK, $1.00M, UFA), Armia (LAK, $2.50M, UFA), Lee (LAK, $0.85M, RFA), Turcotte (LAK, $0.85M, RFA), Gustafsson (LAK, $1.00M, UFA).",
+  "LAK has $5.25M of cap hit not dressed (Kuemper).",
+  "CBJ has $3.00M of cap hit not dressed (Olivier)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Los Angeles Kings lines",
+   "url": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Columbus Blue Jackets lines",
+   "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-19"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020572"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Dec 18, 7:00 PM ET",
+ "lineup_checked": "2026-12-18T19:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "next_check": {
+  "at": "2026-12-19T07:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
