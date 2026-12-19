@@ -8,7 +8,7 @@
  "date": "Fri, Dec 18, 2026",
  "time": "10:00 PM ET",
  "venue": "T-Mobile Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, NYI",
    "value": "$25.15M",
-   "sub": "Romanov, Palmieri, Pulock, Duclair"
+   "sub": "Engvall, Romanov, Palmieri, Pulock"
   },
   {
    "label": "Not dressed, VGK",
    "value": "$4.14M",
-   "sub": "Howden, Olofsson"
+   "sub": "Coghlan, Howden, Olofsson"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 11.0,
   "avg_skater": 3.38,
   "top_paid": "Barzal $9.15M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 2:03 PM ET (via Andrew Gross)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -137,21 +137,6 @@
       "key": "jpageau"
      },
      {
-      "n": "Maccelli",
-      "full": "Matias Maccelli",
-      "cap": 2.25,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mmaccelli"
-     }
-    ],
-    "total": 13.1
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
       "n": "Finley",
       "full": "Quinn Finley",
       "cap": 0.98,
@@ -159,6 +144,21 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "qfinley"
+     }
+    ],
+    "total": 11.83
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Maccelli",
+      "full": "Matias Maccelli",
+      "cap": 2.25,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mmaccelli"
      },
      {
       "n": "Cizikas",
@@ -179,7 +179,7 @@
       "key": "mchaffee"
      }
     ],
-    "total": 4.33
+    "total": 5.6
    },
    {
     "label": "D1",
@@ -282,6 +282,11 @@
   ],
   "injuries": [
    {
+    "n": "Engvall",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Romanov",
     "status": "IR",
     "cap": 6.25
@@ -343,13 +348,13 @@
     "Pageau",
     4.85
    ],
-   "mmaccelli": [
-    "Maccelli",
-    2.25
-   ],
    "qfinley": [
     "Finley",
     0.98
+   ],
+   "mmaccelli": [
+    "Maccelli",
+    2.25
    ],
    "ccizikas": [
     "Cizikas",
@@ -408,8 +413,8 @@
   "goalies": 8.25,
   "avg_skater": 5.19,
   "top_paid": "Eichel $13.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 17, 10:13 AM ET (via Last Game (2026-12-16))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -626,7 +631,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "chart",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Hill",
@@ -644,6 +649,11 @@
   ],
   "injuries": [
    {
+    "n": "Coghlan",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Howden",
     "status": "IR",
     "cap": 2.5
@@ -656,7 +666,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
   "_starter": "Hart",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ibarbashev": [
     "Barbashev",
@@ -757,15 +767,15 @@
    "label": "Goalie vs goalie",
    "away": 8.25,
    "home": 2.0,
-   "take": "Sorokin ($8.25M, confirmed starter) vs Hart ($2.00M, likely starter): Sorokin costs $6.25M more in the crease."
+   "take": "Sorokin ($8.25M, confirmed starter) vs Hart ($2.00M, confirmed starter): Sorokin costs $6.25M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Eichel (VGK) at $13.50M.",
   "Bargain in a top spot: Eklund (NYI) plays L2 for $0.97M.",
   "Contracts ending this season: Holmstrom (NYI, $3.62M, RFA), Heineman (NYI, $1.10M, RFA), Palat (NYI, $6.00M, UFA), Maccelli (NYI, $2.25M, RFA), Cizikas (NYI, $2.50M, UFA).",
-  "NYI has $25.15M of cap hit not dressed (Romanov, Palmieri, Pulock, Duclair, DeAngelo).",
-  "VGK has $4.14M of cap hit not dressed (Howden, Olofsson)."
+  "NYI has $25.15M of cap hit not dressed (Engvall, Romanov, Palmieri, Pulock, Duclair).",
+  "VGK has $4.14M of cap hit not dressed (Coghlan, Howden, Olofsson)."
  ],
  "sources": [
   {
@@ -786,9 +796,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 18, 9:30 PM ET",
- "lineup_checked": "2026-12-18T21:30-05:00",
+ "generated": "Updated Fri Dec 18, 10:15 PM ET",
+ "lineup_checked": "2026-12-18T22:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -797,11 +808,9 @@
  ],
  "lineup_changes": [
   "VGK: Hart now in net (was Hill)",
-  "NYI: Sorokin confirmed as starter"
+  "NYI: Sorokin confirmed as starter",
+  "VGK: Hart confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-18T22:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
