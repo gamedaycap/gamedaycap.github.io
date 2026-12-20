@@ -4,7 +4,7 @@
  "nhl_id": 2026020576,
  "away_nick": "Flyers",
  "home_nick": "Bruins",
- "headline": "Philadelphia dresses $8.18M more cap hit than Boston tonight.",
+ "headline": "The Flyers dress $8.18M more in cap hit than the Bruins tonight.",
  "date": "Sun, Dec 20, 2026",
  "time": "1:00 PM ET",
  "venue": "TD Garden",
@@ -612,7 +612,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jswayman",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "DiPietro",
@@ -652,7 +652,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
   "_starter": "Swayman",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "mkhusnutdinov": [
     "Khusnutdinov",
@@ -741,26 +741,26 @@
    "label": "Top line vs top line",
    "away": 6.17,
    "home": 13.05,
-   "take": "Boston's top line carries a $13.05M cap hit, outspending Philadelphia's $6.17M unit by $6.88M."
+   "take": "Boston's top line carries a $13.05M cap hit, easily topping Philadelphia's $6.17M first unit."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.35,
    "home": 10.39,
-   "take": "On defense, Philadelphia's top pair commands $11.35M compared to $10.39M for Boston's top duo."
+   "take": "On defense, the Flyers' top pair dresses $11.35M in cap hit compared to $10.39M for the Bruins' top duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.85,
    "home": 8.25,
-   "take": "In net, Boston starter Swayman ($8.25M) carries a far larger cap hit than Philadelphia starter Kolosov ($0.85M)."
+   "take": "In net, Boston confirmed starter Swayman commands an $8.25M cap hit against Philadelphia starter Kolosov at $0.85M."
   }
  ],
  "notes": [
-  "Boston has substantial cash sidelined, including E. Lindholm ($7.75M) on IR and H. Lindholm ($6.50M) out day-to-day.",
-  "Philadelphia gets cheap top-line production with Michkov counting just $0.95M against the cap.",
-  "The Flyers have $4.45M sitting on injured reserve between Vladar ($3.35M) and Grebenkin ($1.10M).",
-  "Both Ristolainen ($5.10M) and Zacha ($4.75M) are playing on expiring one-year UFA contracts."
+  "Boston has major money sitting out with injured stars E. Lindholm ($7.75M) and H. Lindholm ($6.50M) out of the lineup.",
+  "Philadelphia dresses a massive $17.48M cap hit on its fourth line, led by Konecny at $8.75M and Couturier at $7.75M.",
+  "Flyers rookie Michkov provides bargain top-line value at a cap hit of just $0.95M.",
+  "Flyers defenseman Ristolainen is on an expiring deal carrying a $5.10M cap hit."
  ],
  "sources": [
   {
@@ -781,20 +781,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sun Dec 20, 11:30 AM ET",
- "lineup_checked": "2026-12-20T11:30-05:00",
+ "generated": "Updated Sun Dec 20, 12:30 PM ET",
+ "lineup_checked": "2026-12-20T12:30-05:00",
  "lineup_checks": [
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
  ],
  "lineup_changes": [
-  "PHI: Kolosov now in net (was Woll)"
+  "PHI: Kolosov now in net (was Woll)",
+  "BOS: Swayman confirmed as starter"
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-20T12:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2026-12-20T13:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
