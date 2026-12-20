@@ -4,16 +4,16 @@
  "nhl_id": 2026020576,
  "away_nick": "Flyers",
  "home_nick": "Bruins",
- "headline": "The Flyers dress $8.18M more in cap hit than the Bruins tonight.",
+ "headline": "The Flyers dress $4.77M more cap hit than the Bruins tonight.",
  "date": "Sun, Dec 20, 2026",
  "time": "1:00 PM ET",
  "venue": "TD Garden",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$6.88M",
-   "sub": "PHI $6.17M vs BOS $13.05M"
+   "value": "$5.14M",
+   "sub": "PHI $23.02M vs BOS $17.88M"
   },
   {
    "label": "In net",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, PHI",
-   "value": "$4.45M",
-   "sub": "Grebenkin, Vladar"
+   "value": "$10.65M",
+   "sub": "Bonk, Jiricek, Grebenkin, Vladar"
   },
   {
    "label": "Not dressed, BOS",
    "value": "$23.35M",
-   "sub": "E. Lindholm, Zadorov, H. Lindholm, Borgen"
+   "sub": "Kuraly, E. Lindholm, Zadorov, H. Lindholm"
   }
  ],
  "away": {
@@ -40,50 +40,17 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.36,
-  "fwd": 49.79,
+  "dressed_total": 77.95,
+  "fwd": 46.38,
   "def": 27.05,
   "goalies": 4.52,
-  "avg_skater": 4.27,
+  "avg_skater": 4.08,
   "top_paid": "Zegras $9.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:20 AM ET (via Last Game (2026-12-18))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
-    "players": [
-     {
-      "n": "Bunting",
-      "full": "Michael Bunting",
-      "cap": 1.215,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "mbunting"
-     },
-     {
-      "n": "Cates",
-      "full": "Noah Cates",
-      "cap": 4.0,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ncates"
-     },
-     {
-      "n": "Michkov",
-      "full": "Matvei Michkov",
-      "cap": 0.95,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mmichkov"
-     }
-    ],
-    "total": 6.17
-   },
-   {
-    "label": "L2",
     "players": [
      {
       "n": "Zegras",
@@ -104,16 +71,49 @@
       "key": "cdvorak"
      },
      {
-      "n": "Tippett",
-      "full": "Owen Tippett",
-      "cap": 6.2,
-      "yrs": "6 yrs, UFA",
+      "n": "Konecny",
+      "full": "Travis Konecny",
+      "cap": 8.75,
+      "yrs": "7 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "otippett"
+      "key": "tkonecny"
      }
     ],
-    "total": 20.48
+    "total": 23.02
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Martone",
+      "full": "Porter Martone",
+      "cap": 0.978,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "pmartone"
+     },
+     {
+      "n": "Cates",
+      "full": "Noah Cates",
+      "cap": 4.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ncates"
+     },
+     {
+      "n": "Michkov",
+      "full": "Matvei Michkov",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mmichkov"
+     }
+    ],
+    "total": 5.93
    },
    {
     "label": "L3",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Konecny",
-      "full": "Travis Konecny",
-      "cap": 8.75,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Bunting",
+      "full": "Michael Bunting",
+      "cap": 1.215,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "tkonecny"
+      "key": "mbunting"
      },
      {
       "n": "Couturier",
@@ -170,16 +170,16 @@
       "key": "scouturier"
      },
      {
-      "n": "Martone",
-      "full": "Porter Martone",
-      "cap": 0.978,
-      "yrs": "2 yrs, RFA",
+      "n": "Acciari",
+      "full": "Noel Acciari",
+      "cap": 2.8,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "pmartone"
+      "kind": "UFA",
+      "key": "nacciari"
      }
     ],
-    "total": 17.48
+    "total": 11.77
    },
    {
     "label": "D1",
@@ -282,6 +282,16 @@
   ],
   "injuries": [
    {
+    "n": "Bonk",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Jiricek",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Grebenkin",
     "status": "IR",
     "cap": 1.1
@@ -290,24 +300,17 @@
     "n": "Vladar",
     "status": "IR",
     "cap": 3.35
+   },
+   {
+    "n": "Tippett",
+    "status": "Day-to-day",
+    "cap": 6.2
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Kolosov",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "mbunting": [
-    "Bunting",
-    1.215
-   ],
-   "ncates": [
-    "Cates",
-    4.0
-   ],
-   "mmichkov": [
-    "Michkov",
-    0.95
-   ],
    "tzegras": [
     "Zegras",
     9.125
@@ -316,9 +319,21 @@
     "Dvorak",
     5.15
    ],
-   "otippett": [
-    "Tippett",
-    6.2
+   "tkonecny": [
+    "Konecny",
+    8.75
+   ],
+   "pmartone": [
+    "Martone",
+    0.978
+   ],
+   "ncates": [
+    "Cates",
+    4.0
+   ],
+   "mmichkov": [
+    "Michkov",
+    0.95
    ],
    "tfoerster": [
     "Foerster",
@@ -332,17 +347,17 @@
     "Knuble",
     0.98
    ],
-   "tkonecny": [
-    "Konecny",
-    8.75
+   "mbunting": [
+    "Bunting",
+    1.215
    ],
    "scouturier": [
     "Couturier",
     7.75
    ],
-   "pmartone": [
-    "Martone",
-    0.978
+   "nacciari": [
+    "Acciari",
+    2.8
    ],
    "tsanheim": [
     "Sanheim",
@@ -393,20 +408,20 @@
   "goalies": 9.06,
   "avg_skater": 3.56,
   "top_paid": "Pastrnak $11.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 2:03 PM ET (via Jack Studley)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Khusnutdinov",
-      "full": "Marat Khusnutdinov",
-      "cap": 0.925,
-      "yrs": "1 yr, RFA",
+      "n": "Mittelstadt",
+      "full": "Casey Mittelstadt",
+      "cap": 5.75,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mkhusnutdinov"
+      "kind": "UFA",
+      "key": "cmittelstadt"
      },
      {
       "n": "Minten",
@@ -427,7 +442,7 @@
       "key": "dpastrnak"
      }
     ],
-    "total": 13.05
+    "total": 17.88
    },
    {
     "label": "L2",
@@ -466,22 +481,22 @@
     "label": "L3",
     "players": [
      {
-      "n": "Mittelstadt",
-      "full": "Casey Mittelstadt",
-      "cap": 5.75,
-      "yrs": "1 yr, UFA",
+      "n": "Khusnutdinov",
+      "full": "Marat Khusnutdinov",
+      "cap": 0.925,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "cmittelstadt"
+      "kind": "RFA",
+      "key": "mkhusnutdinov"
      },
      {
-      "n": "Ivan",
-      "full": "Ivan Ivan",
+      "n": "Poitras",
+      "full": "Matthew Poitras",
       "cap": 0.85,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "iivan"
+      "key": "mpoitras"
      },
      {
       "n": "Peterka",
@@ -493,7 +508,7 @@
       "key": "jpeterka"
      }
     ],
-    "total": 14.3
+    "total": 9.47
    },
    {
     "label": "L4",
@@ -508,13 +523,13 @@
       "key": "tjeannot"
      },
      {
-      "n": "Poitras",
-      "full": "Matthew Poitras",
+      "n": "Ivan",
+      "full": "Ivan Ivan",
       "cap": 0.85,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "mpoitras"
+      "key": "iivan"
      },
      {
       "n": "Kastelic",
@@ -547,8 +562,7 @@
       "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "cmcavoy",
-      "note": "game-time decision"
+      "key": "cmcavoy"
      }
     ],
     "total": 10.39
@@ -630,6 +644,11 @@
   ],
   "injuries": [
    {
+    "n": "Kuraly",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "E. Lindholm",
     "status": "IR",
     "cap": 7.75
@@ -654,9 +673,9 @@
   "_starter": "Swayman",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "mkhusnutdinov": [
-    "Khusnutdinov",
-    0.925
+   "cmittelstadt": [
+    "Mittelstadt",
+    5.75
    ],
    "fminten": [
     "Minten",
@@ -678,12 +697,12 @@
     "Hagens",
     0.986
    ],
-   "cmittelstadt": [
-    "Mittelstadt",
-    5.75
+   "mkhusnutdinov": [
+    "Khusnutdinov",
+    0.925
    ],
-   "iivan": [
-    "Ivan",
+   "mpoitras": [
+    "Poitras",
     0.85
    ],
    "jpeterka": [
@@ -694,8 +713,8 @@
     "Jeannot",
     3.4
    ],
-   "mpoitras": [
-    "Poitras",
+   "iivan": [
+    "Ivan",
     0.85
    ],
    "mkastelic": [
@@ -739,28 +758,28 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 6.17,
-   "home": 13.05,
-   "take": "Boston's top line carries a $13.05M cap hit, easily topping Philadelphia's $6.17M first unit."
+   "away": 23.02,
+   "home": 17.88,
+   "take": "Philadelphia's top line carries a $23.02M cap hit, topping Boston's $17.88M first line by $5.14M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.35,
    "home": 10.39,
-   "take": "On defense, the Flyers' top pair dresses $11.35M in cap hit compared to $10.39M for the Bruins' top duo."
+   "take": "On defense, Philadelphia's top pair edges Boston's top duo $11.35M to $10.39M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.85,
    "home": 8.25,
-   "take": "In net, Boston confirmed starter Swayman commands an $8.25M cap hit against Philadelphia starter Kolosov at $0.85M."
+   "take": "In net, Boston starter Swayman at $8.25M makes $7.40M more than Philadelphia starter Kolosov at $0.85M."
   }
  ],
  "notes": [
-  "Boston has major money sitting out with injured stars E. Lindholm ($7.75M) and H. Lindholm ($6.50M) out of the lineup.",
-  "Philadelphia dresses a massive $17.48M cap hit on its fourth line, led by Konecny at $8.75M and Couturier at $7.75M.",
-  "Flyers rookie Michkov provides bargain top-line value at a cap hit of just $0.95M.",
-  "Flyers defenseman Ristolainen is on an expiring deal carrying a $5.10M cap hit."
+  "Boston has serious money sitting out, including E. Lindholm at $7.75M and H. Lindholm at $6.50M.",
+  "Philadelphia fourth-line center Couturier commands a massive $7.75M cap hit.",
+  "Bruins forward Mittelstadt is playing on an expiring contract at $5.75M.",
+  "Flyers winger Michkov provides big bargain value on his contract at $0.95M."
  ],
  "sources": [
   {
@@ -781,9 +800,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sun Dec 20, 12:30 PM ET",
- "lineup_checked": "2026-12-20T12:30-05:00",
+ "generated": "Updated Sun Dec 20, 1:15 PM ET",
+ "lineup_checked": "2026-12-20T13:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -792,11 +812,9 @@
  ],
  "lineup_changes": [
   "PHI: Kolosov now in net (was Woll)",
-  "BOS: Swayman confirmed as starter"
+  "BOS: Swayman confirmed as starter",
+  "PHI: Acciari ($2.80M) in; Tippett ($6.20M) out"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-20T13:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
