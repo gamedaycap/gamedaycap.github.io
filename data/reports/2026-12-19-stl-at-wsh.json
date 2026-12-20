@@ -4,11 +4,11 @@
  "nhl_id": 2026020571,
  "away_nick": "Blues",
  "home_nick": "Capitals",
- "headline": "Washington dresses $4.00M more cap hit than St. Louis tonight.",
+ "headline": "Capitals dress $0.52M more than the Blues tonight",
  "date": "Sat, Dec 19, 2026",
  "time": "7:00 PM ET",
  "venue": "Capital One Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, STL",
    "value": "$8.85M",
-   "sub": "Dube, Buchnevich"
+   "sub": "Walker, Rosen, Tucker, Dube"
   },
   {
    "label": "Not dressed, WSH",
    "value": "$14.75M",
-   "sub": "Chychrun, Jenner"
+   "sub": "Frank, Chesley, Liljegren, Stevenson"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 9.4,
   "avg_skater": 4.11,
   "top_paid": "Thomas $8.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 5:50 PM ET (via Chris Pinkert)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Walker",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Rosen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Tucker",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Dube",
     "status": "IR",
     "cap": 0.85
@@ -387,14 +402,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 87.35,
-  "fwd": 53.75,
-  "def": 24.75,
+  "dressed_total": 83.87,
+  "fwd": 52.67,
+  "def": 22.35,
   "goalies": 8.85,
-  "avg_skater": 4.36,
+  "avg_skater": 4.17,
   "top_paid": "Tuch $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 12:17 PM ET (via Last Game (2026-12-17))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -499,13 +514,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Frank",
-      "full": "Ethen Frank",
-      "cap": 2.0,
-      "yrs": "2 yrs, UFA",
+      "n": "Miroshnichenko",
+      "full": "Ivan Miroshnichenko",
+      "cap": 0.925,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "efrank"
+      "kind": "RFA",
+      "key": "imiroshnichenko"
      },
      {
       "n": "Sourdif",
@@ -526,7 +541,7 @@
       "key": "twilson"
      }
     ],
-    "total": 9.37
+    "total": 8.29
    },
    {
     "label": "D1",
@@ -589,16 +604,16 @@
       "key": "chutson"
      },
      {
-      "n": "Liljegren",
-      "full": "Timothy Liljegren",
-      "cap": 3.25,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "St. Ivany",
+      "full": "Jack St. Ivany",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "tliljegren"
+      "key": "jstivany"
      }
     ],
-    "total": 4.2
+    "total": 1.8
    },
    {
     "label": "G",
@@ -628,6 +643,26 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Frank",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Chesley",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Liljegren",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Stevenson",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Chychrun",
     "status": "IR",
@@ -679,9 +714,9 @@
     "Beauvillier",
     2.75
    ],
-   "efrank": [
-    "Frank",
-    2.0
+   "imiroshnichenko": [
+    "Miroshnichenko",
+    0.925
    ],
    "jsourdif": [
     "Sourdif",
@@ -711,9 +746,9 @@
     "Hutson",
     0.952
    ],
-   "tliljegren": [
-    "Liljegren",
-    3.25
+   "jstivany": [
+    "St. Ivany",
+    0.85
    ],
    "lthompson": [
     "Thompson",
@@ -730,26 +765,27 @@
    "label": "Top line vs top line",
    "away": 12.82,
    "home": 20.0,
-   "take": "Washington's top line carries a $20.00M cap hit, outspending St. Louis's first line at $12.82M."
+   "take": "Capitals' top line costs $7.18M more; Blues need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 14.5,
    "home": 10.35,
-   "take": "On defense, the Blues dress $14.50M on their top pair compared to $10.35M for the Capitals."
+   "take": "Blues' top pair costs $4.15M more; Capitals need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.4,
    "home": 5.85,
-   "take": "In net, Washington confirmed starter Thompson ($5.85M) carries a higher cap hit than St. Louis starter Hofer ($3.40M)."
+   "take": "Hofer ($3.40M, confirmed starter) vs Thompson ($5.85M, confirmed starter): Thompson costs $2.45M more in the crease."
   }
  ],
  "notes": [
-  "Washington is missing $14.75M in cap hit with Chychrun ($9.00M) on IR and Jenner ($5.75M) out.",
-  "St. Louis has $8.00M sitting out with Buchnevich sidelined day-to-day.",
-  "Capitals forward Tuch is the highest-paid player dressing tonight at a $10.50M cap hit.",
-  "Blues backup goaltender Binnington puts $6.00M on the bench in the final year of his UFA contract."
+  "Biggest cap hit in the game: Tuch (WSH) at $10.50M.",
+  "Bargain in a top spot: I. Protas (WSH) plays L2 for $0.93M.",
+  "Contracts ending this season: Neighbours (STL, $3.75M, RFA), Snuggerud (STL, $0.95M, RFA), Berggren (STL, $2.00M, RFA), Kaskimaki (STL, $0.94M, RFA), Stenberg (STL, $0.94M, RFA).",
+  "STL has $8.85M of cap hit not dressed (Walker, Rosen, Tucker, Dube, Buchnevich).",
+  "WSH has $14.75M of cap hit not dressed (Frank, Chesley, Liljegren, Stevenson, Chychrun)."
  ],
  "sources": [
   {
@@ -769,10 +805,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020571"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 6:30 PM ET",
- "lineup_checked": "2026-12-19T18:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Sat Dec 19, 7:15 PM ET",
+ "lineup_checked": "2026-12-19T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -782,11 +819,9 @@
  "lineup_changes": [
   "WSH: Thompson confirmed as starter",
   "STL: Stenberg ($0.94M) in; Buchnevich ($8.00M) out",
-  "STL: Hofer confirmed as starter"
+  "STL: Hofer confirmed as starter",
+  "WSH: Miroshnichenko ($0.93M), St. Ivany ($0.85M) in; Frank ($2.00M), Liljegren ($3.25M) out"
  ],
- "_ai": true,
- "next_check": {
-  "at": "2026-12-19T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": false,
+ "next_check": null
 }

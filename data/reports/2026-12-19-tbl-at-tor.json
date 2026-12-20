@@ -4,16 +4,16 @@
  "nhl_id": 2026020570,
  "away_nick": "Lightning",
  "home_nick": "Maple Leafs",
- "headline": "The Maple Leafs dress $7.93M more cap hit than the Lightning.",
+ "headline": "Toronto dresses $7.96M more cap hit than Tampa Bay tonight.",
  "date": "Sat, Dec 19, 2026",
  "time": "7:00 PM ET",
  "venue": "Scotiabank Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$0.90M",
-   "sub": "TBL $20.20M vs TOR $21.10M"
+   "value": "$3.65M",
+   "sub": "TBL $24.75M vs TOR $21.10M"
   },
   {
    "label": "In net",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, TBL",
    "value": "$21.62M",
-   "sub": "Hagel, Lilleberg, Holmberg, Geekie"
+   "sub": "Pelletier, Hagel, Lilleberg, Holmberg"
   },
   {
    "label": "Not dressed, TOR",
    "value": "$17.00M",
-   "sub": "Merzlikins, Domi, Tanev, Rifai"
+   "sub": "Joshua, Mermis, Merzlikins, Domi"
   }
  ],
  "away": {
@@ -40,35 +40,35 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.45,
-  "fwd": 53.46,
+  "dressed_total": 81.42,
+  "fwd": 53.43,
   "def": 26.3,
   "goalies": 1.69,
   "avg_skater": 4.43,
-  "top_paid": "Point $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 12:31 PM ET (projected)",
+  "top_paid": "Kucherov $9.50M",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Goncalves",
-      "full": "Gage Goncalves",
-      "cap": 1.2,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ggoncalves"
-     },
-     {
-      "n": "Point",
-      "full": "Brayden Point",
-      "cap": 9.5,
-      "yrs": "4 yrs, UFA",
+      "n": "Guentzel",
+      "full": "Jake Guentzel",
+      "cap": 9.0,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bpoint"
+      "key": "jguentzel"
+     },
+     {
+      "n": "Cirelli",
+      "full": "Anthony Cirelli",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "acirelli"
      },
      {
       "n": "Kucherov",
@@ -80,19 +80,19 @@
       "key": "nkucherov"
      }
     ],
-    "total": 20.2
+    "total": 24.75
    },
    {
     "label": "L2",
     "players": [
      {
-      "n": "Cirelli",
-      "full": "Anthony Cirelli",
-      "cap": 6.25,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "acirelli"
+      "n": "Goncalves",
+      "full": "Gage Goncalves",
+      "cap": 1.2,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ggoncalves"
      },
      {
       "n": "O'Reilly",
@@ -104,16 +104,16 @@
       "key": "soreilly"
      },
      {
-      "n": "Guentzel",
-      "full": "Jake Guentzel",
-      "cap": 9.0,
-      "yrs": "5 yrs, UFA",
+      "n": "Point",
+      "full": "Brayden Point",
+      "cap": 9.5,
+      "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jguentzel"
+      "key": "bpoint"
      }
     ],
-    "total": 16.19
+    "total": 11.64
    },
    {
     "label": "L3",
@@ -170,28 +170,28 @@
       "key": "lmercuri"
      },
      {
-      "n": "Pelletier",
-      "full": "Jakob Pelletier",
-      "cap": 0.875,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Sabourin",
+      "full": "Scott Sabourin",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "jpelletier"
+      "key": "ssabourin"
      }
     ],
-    "total": 4.29
+    "total": 4.26
    },
    {
     "label": "D1",
     "players": [
      {
-      "n": "D'Astous",
-      "full": "Charle-Edouard D'Astous",
-      "cap": 0.875,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Moser",
+      "full": "J.J. Moser",
+      "cap": 6.75,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "cdastous"
+      "key": "jmoser"
      },
      {
       "n": "Carlson",
@@ -203,7 +203,7 @@
       "key": "jcarlson"
      }
     ],
-    "total": 9.38
+    "total": 15.25
    },
    {
     "label": "D2",
@@ -233,13 +233,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Moser",
-      "full": "J.J. Moser",
-      "cap": 6.75,
-      "yrs": "8 yrs, UFA",
-      "exp_this_season": false,
+      "n": "D'Astous",
+      "full": "Charle-Edouard D'Astous",
+      "cap": 0.875,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "jmoser"
+      "key": "cdastous"
      },
      {
       "n": "Crozier",
@@ -251,7 +251,7 @@
       "key": "mcrozier"
      }
     ],
-    "total": 7.62
+    "total": 1.75
    },
    {
     "label": "G",
@@ -281,6 +281,11 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Pelletier",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Hagel",
     "status": "IR",
@@ -316,29 +321,29 @@
   "_starter": "Hildeby",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "ggoncalves": [
-    "Goncalves",
-    1.2
-   ],
-   "bpoint": [
-    "Point",
-    9.5
-   ],
-   "nkucherov": [
-    "Kucherov",
-    9.5
+   "jguentzel": [
+    "Guentzel",
+    9.0
    ],
    "acirelli": [
     "Cirelli",
     6.25
    ],
+   "nkucherov": [
+    "Kucherov",
+    9.5
+   ],
+   "ggoncalves": [
+    "Goncalves",
+    1.2
+   ],
    "soreilly": [
     "O'Reilly",
     0.936
    ],
-   "jguentzel": [
-    "Guentzel",
-    9.0
+   "bpoint": [
+    "Point",
+    9.5
    ],
    "imikheyev": [
     "Mikheyev",
@@ -360,13 +365,13 @@
     "Mercuri",
     0.914
    ],
-   "jpelletier": [
-    "Pelletier",
-    0.875
+   "ssabourin": [
+    "Sabourin",
+    0.85
    ],
-   "cdastous": [
-    "D'Astous",
-    0.875
+   "jmoser": [
+    "Moser",
+    6.75
    ],
    "jcarlson": [
     "Carlson",
@@ -380,9 +385,9 @@
     "Cernak",
     5.2
    ],
-   "jmoser": [
-    "Moser",
-    6.75
+   "cdastous": [
+    "D'Astous",
+    0.875
    ],
    "mcrozier": [
     "Crozier",
@@ -413,8 +418,8 @@
   "goalies": 10.75,
   "avg_skater": 4.37,
   "top_paid": "Matthews $13.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 10:46 AM ET (via David Alter)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -631,7 +636,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "astolarz",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Bobrovsky",
@@ -648,6 +653,16 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Joshua",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Mermis",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Merzlikins",
     "status": "IR",
@@ -676,7 +691,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
   "_starter": "Stolarz",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jroslovic": [
     "Roslovic",
@@ -763,28 +778,28 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 20.2,
+   "away": 24.75,
    "home": 21.1,
-   "take": "Toronto's top line edges Tampa Bay's by $0.90M, dressing a $21.10M cap hit compared to the Lightning's $20.20M unit."
+   "take": "Tampa Bay's top line edges Toronto with a $24.75M cap hit against the Maple Leafs' $21.10M trio."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 9.38,
+   "away": 15.25,
    "home": 13.01,
-   "take": "On defense, Toronto's top pairing carries a $13.01M cap hit, dressing $3.63M more than Tampa Bay's $9.38M duo."
+   "take": "The Lightning also invest more on their top pairing, dressing $15.25M compared to Toronto's $13.01M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.842,
    "home": 3.75,
-   "take": "Between the pipes, the Maple Leafs dress $9.06M more, deploying a $10.75M tandem against Tampa Bay's $1.69M pairing."
+   "take": "Toronto heavily outspends Tampa Bay in net, dressing a $10.75M goalie tandem against the Lightning's $1.69M duo."
   }
  ],
  "notes": [
-  "Tampa Bay has $9.50M sitting out with goaltender Vasilevskiy listed as day-to-day.",
-  "Kucherov carries a $9.50M cap hit in the final year of his contract for the Lightning.",
-  "Toronto has key money sidelined on injured reserve, including Tanev at $4.50M and Merzlikins at $5.40M.",
-  "The Maple Leafs dress Nylander and his $11.50M cap hit on their third line."
+  "Tampa Bay has major money sidelined with Vasilevskiy ($9.50M) day-to-day and Hagel ($6.50M) on IR.",
+  "Kucherov carries a $9.50M cap hit on an expiring one-year contract for the Lightning.",
+  "Toronto dresses backup goaltender Bobrovsky at a $7.00M cap hit behind starter Stolarz ($3.75M).",
+  "The Maple Leafs have significant salary sitting out on IR, including Merzlikins ($5.40M) and Tanev ($4.50M)."
  ],
  "sources": [
   {
@@ -805,9 +820,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 6:30 PM ET",
- "lineup_checked": "2026-12-19T18:30-05:00",
+ "generated": "Updated Sat Dec 19, 7:15 PM ET",
+ "lineup_checked": "2026-12-19T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -817,11 +833,10 @@
  "lineup_changes": [
   "TBL: Mercuri ($0.91M), Pelletier ($0.88M) in; Gourde ($2.33M), Sabourin ($0.85M) out",
   "TBL: Hildeby confirmed as starter",
-  "TOR: MacEwen ($0.88M) in; Joshua ($3.25M) out"
+  "TOR: MacEwen ($0.88M) in; Joshua ($3.25M) out",
+  "TBL: Sabourin ($0.85M) in; Pelletier ($0.88M) out",
+  "TOR: Stolarz confirmed as starter"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-19T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

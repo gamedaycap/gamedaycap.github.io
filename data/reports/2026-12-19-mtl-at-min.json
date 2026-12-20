@@ -4,11 +4,11 @@
  "nhl_id": 2026020573,
  "away_nick": "Canadiens",
  "home_nick": "Wild",
- "headline": "Minnesota dresses $7.70M more cap hit than Montr\u00e9al tonight.",
+ "headline": "Minnesota dresses $7.71M more cap hit than Montreal tonight.",
  "date": "Sat, Dec 19, 2026",
  "time": "7:00 PM ET",
  "venue": "Grand Casino Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, MTL",
    "value": "$3.09M",
-   "sub": "Kreider, Demidov"
+   "sub": "Guhle, Reinbacher, Kreider, Demidov"
   },
   {
    "label": "Not dressed, MIN",
    "value": "$3.50M",
-   "sub": "Trenin"
+   "sub": "Gambrell, Kiersted, Spacek, Trenin"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.68,
+  "dressed_total": 89.67,
   "fwd": 57.26,
-  "def": 30.51,
+  "def": 30.5,
   "goalies": 1.91,
   "avg_skater": 4.88,
   "top_paid": "Dobson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:11 AM ET (via Last Game (2026-12-18))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -194,16 +194,16 @@
       "key": "mmatheson"
      },
      {
-      "n": "Dobson",
-      "full": "Noah Dobson",
-      "cap": 9.5,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Carrier",
+      "full": "Alexandre Carrier",
+      "cap": 3.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "ndobson"
+      "key": "acarrier"
      }
     ],
-    "total": 15.5
+    "total": 9.75
    },
    {
     "label": "D2",
@@ -218,16 +218,16 @@
       "key": "lhutson"
      },
      {
-      "n": "Reinbacher",
-      "full": "David Reinbacher",
-      "cap": 0.909,
-      "yrs": null,
+      "n": "Dobson",
+      "full": "Noah Dobson",
+      "cap": 9.5,
+      "yrs": "7 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dreinbacher"
+      "kind": "UFA",
+      "key": "ndobson"
      }
     ],
-    "total": 9.76
+    "total": 18.35
    },
    {
     "label": "D3",
@@ -242,16 +242,16 @@
       "key": "axhekaj"
      },
      {
-      "n": "Carrier",
-      "full": "Alexandre Carrier",
-      "cap": 3.75,
-      "yrs": "1 yr, UFA",
+      "n": "Engstrom",
+      "full": "Adam Engstrom",
+      "cap": 0.897,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "acarrier"
+      "kind": "RFA",
+      "key": "aengstrom"
      }
     ],
-    "total": 5.25
+    "total": 2.4
    },
    {
     "label": "G",
@@ -281,6 +281,16 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Guhle",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Reinbacher",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Kreider",
     "status": "IR",
@@ -348,25 +358,25 @@
     "Matheson",
     6.0
    ],
-   "ndobson": [
-    "Dobson",
-    9.5
+   "acarrier": [
+    "Carrier",
+    3.75
    ],
    "lhutson": [
     "Hutson",
     8.85
    ],
-   "dreinbacher": [
-    "Reinbacher",
-    0.909
+   "ndobson": [
+    "Dobson",
+    9.5
    ],
    "axhekaj": [
     "Xhekaj",
     1.5
    ],
-   "acarrier": [
-    "Carrier",
-    3.75
+   "aengstrom": [
+    "Engstrom",
+    0.897
    ],
    "jfowler": [
     "Fowler",
@@ -393,8 +403,8 @@
   "goalies": 9.0,
   "avg_skater": 4.91,
   "top_paid": "Kaprizov $17.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 6:24 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -433,13 +443,13 @@
     "label": "L2",
     "players": [
      {
-      "n": "Coleman",
-      "full": "Blake Coleman",
-      "cap": 4.9,
-      "yrs": "1 yr, UFA",
+      "n": "Shabanov",
+      "full": "Maxim Shabanov",
+      "cap": 1.6,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "bcoleman"
+      "kind": "RFA",
+      "key": "mshabanov"
      },
      {
       "n": "Hartman",
@@ -460,19 +470,19 @@
       "key": "bbrink"
      }
     ],
-    "total": 11.65
+    "total": 8.35
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "Shabanov",
-      "full": "Maxim Shabanov",
-      "cap": 1.6,
-      "yrs": "1 yr, RFA",
+      "n": "Coleman",
+      "full": "Blake Coleman",
+      "cap": 4.9,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mshabanov"
+      "kind": "UFA",
+      "key": "bcoleman"
      },
      {
       "n": "Yurov",
@@ -493,7 +503,7 @@
       "key": "mmccarron"
      }
     ],
-    "total": 5.91
+    "total": 9.21
    },
    {
     "label": "L4",
@@ -629,6 +639,21 @@
   ],
   "injuries": [
    {
+    "n": "Gambrell",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Kiersted",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Spacek",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Trenin",
     "status": "Out",
     "cap": 3.5
@@ -650,9 +675,9 @@
     "Boldy",
     7.0
    ],
-   "bcoleman": [
-    "Coleman",
-    4.9
+   "mshabanov": [
+    "Shabanov",
+    1.6
    ],
    "rhartman": [
     "Hartman",
@@ -662,9 +687,9 @@
     "Brink",
     2.75
    ],
-   "mshabanov": [
-    "Shabanov",
-    1.6
+   "bcoleman": [
+    "Coleman",
+    4.9
    ],
    "dyurov": [
     "Yurov",
@@ -725,26 +750,26 @@
    "label": "Top line vs top line",
    "away": 23.32,
    "home": 29.25,
-   "take": "Minnesota's top line carries a $29.25M cap hit led by Kaprizov's $17.00M, topping Montr\u00e9al's $23.32M unit by $5.93M."
+   "take": "Minnesota's top line carries a $29.25M cap hit led by Kaprizov's $17.00M, outpacing Montreal's top trio at $23.32M."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 15.5,
+   "away": 9.75,
    "home": 16.35,
-   "take": "On the blue line, Minnesota's top pair of Hughes and Faber costs $16.35M compared to Montr\u00e9al's $15.50M duo of Dobson and Matheson."
+   "take": "On defense, Minnesota dresses $16.35M on its top pair compared to $9.75M for Montreal's top unit."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.946,
    "home": 2.2,
-   "take": "In the crease, Minnesota dresses $9.00M between Wallstedt and Gustavsson, while Montr\u00e9al commits just a $1.91M cap hit to their tandem."
+   "take": "In goal, the Wild dress $9.00M between the pipes while the Canadiens commit just $1.91M to their tandem."
   }
  ],
  "notes": [
-  "Kaprizov is the highest-paid skater in the matchup with a massive $17.00M cap hit.",
-  "Minnesota dresses expensive depth in net, keeping backup Gustavsson on the bench with a $6.80M cap hit.",
-  "Minnesota is missing $3.50M in cap hit with Trenin ruled out.",
-  "Montr\u00e9al has money sitting out on injured reserve with Kreider sidelined at a $2.15M cap hit."
+  "Minnesota leaves money sitting out with Trenin sidelined at a $3.50M cap hit, while Montreal has Kreider on IR at $2.15M.",
+  "Hughes represents a significant expiring contract for Minnesota at a $7.85M cap hit.",
+  "Montreal heavily concentrates its blue line spending on its second pair, dressing Dobson at $9.50M and Hutson at $8.85M.",
+  "Minnesota carries an expensive backup in net, with Gustavsson holding a $6.80M cap hit behind starter Wallstedt at $2.20M."
  ],
  "sources": [
   {
@@ -765,9 +790,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 6:30 PM ET",
- "lineup_checked": "2026-12-19T18:30-05:00",
+ "generated": "Updated Sat Dec 19, 7:15 PM ET",
+ "lineup_checked": "2026-12-19T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -777,11 +803,9 @@
  "lineup_changes": [
   "MTL: Reinbacher ($0.91M) in; Engstrom ($0.90M) out",
   "MTL: Fowler now in net (was Dobes)",
-  "MIN: Kaprizov ($17.00M) in; Gambrell ($0.85M) out"
+  "MIN: Kaprizov ($17.00M) in; Gambrell ($0.85M) out",
+  "MTL: Engstrom ($0.90M) in; Reinbacher ($0.91M) out"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-19T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

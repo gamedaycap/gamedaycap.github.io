@@ -8,7 +8,7 @@
  "date": "Sat, Dec 19, 2026",
  "time": "7:00 PM ET",
  "venue": "Nationwide Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, LAK",
    "value": "$5.25M",
-   "sub": "Kuemper"
+   "sub": "Helenius, Perry, Ceci, Kuemper"
   },
   {
    "label": "Not dressed, CBJ",
    "value": "$3.00M",
-   "sub": "Olivier"
+   "sub": "Garland, Lomberg, Gudbranson, Olivier"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 3.18,
   "avg_skater": 4.87,
   "top_paid": "Panarin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 1:31 PM ET (via Last Game (2026-12-17))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Helenius",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Perry",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Ceci",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Kuemper",
     "status": "Day-to-day",
     "cap": 5.25
@@ -388,8 +403,8 @@
   "goalies": 5.95,
   "avg_skater": 4.66,
   "top_paid": "Fantilli $13.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 10:47 AM ET (via Mark Scheig)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -624,6 +639,21 @@
   ],
   "injuries": [
    {
+    "n": "Garland",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Lomberg",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Gudbranson",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Olivier",
     "status": "IR",
     "cap": 3.0
@@ -760,9 +790,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 6:30 PM ET",
- "lineup_checked": "2026-12-19T18:30-05:00",
+ "generated": "Updated Sat Dec 19, 7:15 PM ET",
+ "lineup_checked": "2026-12-19T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -774,8 +805,5 @@
   "CBJ: Greaves now in net (was Talbot)"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-19T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

@@ -4,11 +4,11 @@
  "nhl_id": 2026020574,
  "away_nick": "Stars",
  "home_nick": "Jets",
- "headline": "Dallas dresses $3.68M more cap hit than Winnipeg tonight.",
+ "headline": "Stars dress $1.56M more than the Jets tonight",
  "date": "Sat, Dec 19, 2026",
  "time": "7:00 PM ET",
  "venue": "Canada Life Centre",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -28,7 +28,7 @@
   {
    "label": "Not dressed, WPG",
    "value": "$6.65M",
-   "sub": "Bjugstad, DeMelo"
+   "sub": "Rosen, Bauer, Thrun, Bjugstad"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 9.3,
   "avg_skater": 4.27,
   "top_paid": "Rantanen $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 12:24 PM ET (via Owen Newkirk)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -119,13 +119,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Benn",
-      "full": "Jamie Benn",
-      "cap": 0.85,
+      "n": "Kiviranta",
+      "full": "Joel Kiviranta",
+      "cap": 1.0,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "jbenn"
+      "key": "jkiviranta"
      },
      {
       "n": "Steel",
@@ -137,13 +137,13 @@
       "key": "ssteel"
      },
      {
-      "n": "Kiviranta",
-      "full": "Joel Kiviranta",
-      "cap": 1.0,
+      "n": "Benn",
+      "full": "Jamie Benn",
+      "cap": 0.85,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "jkiviranta"
+      "key": "jbenn"
      }
     ],
     "total": 3.95
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Perron",
-      "full": "David Perron",
+      "n": "Blackwell",
+      "full": "Colin Blackwell",
       "cap": 0.85,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "dperron"
+      "key": "cblackwell"
      },
      {
       "n": "Back",
@@ -170,43 +170,19 @@
       "key": "oback"
      },
      {
-      "n": "Blackwell",
-      "full": "Colin Blackwell",
+      "n": "Perron",
+      "full": "David Perron",
       "cap": 0.85,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "cblackwell"
+      "key": "dperron"
      }
     ],
     "total": 2.52
    },
    {
     "label": "D1",
-    "players": [
-     {
-      "n": "Harley",
-      "full": "Thomas Harley",
-      "cap": 10.587,
-      "yrs": "8 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "tharley"
-     },
-     {
-      "n": "Heiskanen",
-      "full": "Miro Heiskanen",
-      "cap": 8.45,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mheiskanen"
-     }
-    ],
-    "total": 19.04
-   },
-   {
-    "label": "D2",
     "players": [
      {
       "n": "Lindell",
@@ -218,6 +194,30 @@
       "key": "elindell"
      },
      {
+      "n": "Heiskanen",
+      "full": "Miro Heiskanen",
+      "cap": 8.45,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mheiskanen"
+     }
+    ],
+    "total": 13.7
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Harley",
+      "full": "Thomas Harley",
+      "cap": 10.587,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tharley"
+     },
+     {
       "n": "Lundkvist",
       "full": "Nils Lundkvist",
       "cap": 1.75,
@@ -227,7 +227,7 @@
       "key": "nlundkvist"
      }
     ],
-    "total": 7.0
+    "total": 12.34
    },
    {
     "label": "D3",
@@ -335,41 +335,41 @@
     "Hyry",
     0.875
    ],
-   "jbenn": [
-    "Benn",
-    0.85
+   "jkiviranta": [
+    "Kiviranta",
+    1.0
    ],
    "ssteel": [
     "Steel",
     2.1
    ],
-   "jkiviranta": [
-    "Kiviranta",
-    1.0
+   "jbenn": [
+    "Benn",
+    0.85
    ],
-   "dperron": [
-    "Perron",
+   "cblackwell": [
+    "Blackwell",
     0.85
    ],
    "oback": [
     "Back",
     0.825
    ],
-   "cblackwell": [
-    "Blackwell",
+   "dperron": [
+    "Perron",
     0.85
    ],
-   "tharley": [
-    "Harley",
-    10.587
+   "elindell": [
+    "Lindell",
+    5.25
    ],
    "mheiskanen": [
     "Heiskanen",
     8.45
    ],
-   "elindell": [
-    "Lindell",
-    5.25
+   "tharley": [
+    "Harley",
+    10.587
    ],
    "nlundkvist": [
     "Lundkvist",
@@ -402,14 +402,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 82.53,
-  "fwd": 52.86,
+  "dressed_total": 84.65,
+  "fwd": 54.98,
   "def": 24.82,
   "goalies": 4.85,
-  "avg_skater": 4.32,
+  "avg_skater": 4.43,
   "top_paid": "Connor $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 2:04 PM ET (via Mitchell Clinton)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -523,6 +523,15 @@
       "key": "ckoepke"
      },
      {
+      "n": "Namestnikov",
+      "full": "Vladislav Namestnikov",
+      "cap": 3.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "vnamestnikov"
+     },
+     {
       "n": "Yager",
       "full": "Brayden Yager",
       "cap": 0.941,
@@ -530,18 +539,9 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "byager"
-     },
-     {
-      "n": "Bauer",
-      "full": "Tyrel Bauer",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "tbauer"
      }
     ],
-    "total": 3.27
+    "total": 5.39
    },
    {
     "label": "D1",
@@ -595,15 +595,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Fleury",
-      "full": "Haydn Fleury",
-      "cap": 0.95,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "hfleury"
-     },
-     {
       "n": "Ferraro",
       "full": "Mario Ferraro",
       "cap": 4.0,
@@ -611,6 +602,15 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "mferraro"
+     },
+     {
+      "n": "Fleury",
+      "full": "Haydn Fleury",
+      "cap": 0.95,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "hfleury"
      }
     ],
     "total": 4.95
@@ -643,6 +643,21 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Rosen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Bauer",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Thrun",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Bjugstad",
     "status": "IR",
@@ -698,13 +713,13 @@
     "Koepke",
     1.45
    ],
+   "vnamestnikov": [
+    "Namestnikov",
+    3.0
+   ],
    "byager": [
     "Yager",
     0.941
-   ],
-   "tbauer": [
-    "Bauer",
-    0.875
    ],
    "jmorrissey": [
     "Morrissey",
@@ -722,13 +737,13 @@
     "Pionk",
     7.0
    ],
-   "hfleury": [
-    "Fleury",
-    0.95
-   ],
    "mferraro": [
     "Ferraro",
     4.0
+   ],
+   "hfleury": [
+    "Fleury",
+    0.95
    ],
    "sskinner": [
     "Skinner",
@@ -745,26 +760,27 @@
    "label": "Top line vs top line",
    "away": 21.35,
    "home": 21.57,
-   "take": "Winnipeg's top line dresses $21.57M in cap hit, edging Dallas's top trio at $21.35M by $0.22M."
+   "take": "Within $0.22M of each other: an even top line in dollars."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 19.04,
+   "away": 13.7,
    "home": 7.12,
-   "take": "On the top defensive pairing, Dallas dresses $19.04M, outspending Winnipeg's $7.12M duo by $11.92M."
+   "take": "Stars' top pair costs $6.58M more; Jets need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 8.25,
    "home": 3.75,
-   "take": "Between the pipes, Dallas dresses $9.30M in cap hit featuring starter Oettinger at $8.25M versus Winnipeg's tandem at $4.85M with Skinner at $3.75M."
+   "take": "Oettinger ($8.25M, confirmed starter) vs Skinner ($3.75M, confirmed starter): Oettinger costs $4.50M more in the crease."
   }
  ],
  "notes": [
-  "Seguin represents Dallas's largest sidelined cap hit at $9.85M on IR.",
-  "Robertson carries a $12.00M cap hit on an expiring 1 yr, UFA contract for Dallas.",
-  "Connor and Rantanen pace both rosters as the highest-paid skaters at a $12.00M cap hit each.",
-  "Winnipeg has money sitting out on injured reserve with DeMelo at $4.90M and Bjugstad at $1.75M."
+  "Biggest cap hit in the game: Rantanen (DAL) at $12.00M.",
+  "Bargain in a top spot: Salomonsson (WPG) plays D1 for $0.86M.",
+  "Contracts ending this season: Robertson (DAL, $12.00M, UFA), Kiviranta (DAL, $1.00M, UFA), Steel (DAL, $2.10M, UFA), Benn (DAL, $0.85M, UFA), Blackwell (DAL, $0.85M, UFA).",
+  "DAL has $20.27M of cap hit not dressed (Duchene, Seguin, Bichsel, Faksa, Myers).",
+  "WPG has $6.65M of cap hit not dressed (Rosen, Bauer, Thrun, Bjugstad, DeMelo)."
  ],
  "sources": [
   {
@@ -784,10 +800,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020574"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 6:30 PM ET",
- "lineup_checked": "2026-12-19T18:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Sat Dec 19, 7:15 PM ET",
+ "lineup_checked": "2026-12-19T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -797,11 +814,9 @@
  "lineup_changes": [
   "DAL: Perron ($0.85M) in; Seguin ($9.85M) out",
   "DAL: Oettinger confirmed as starter",
-  "WPG: Skinner confirmed as starter"
+  "WPG: Skinner confirmed as starter",
+  "WPG: Namestnikov ($3.00M) in; Bauer ($0.88M) out"
  ],
- "_ai": true,
- "next_check": {
-  "at": "2026-12-19T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": false,
+ "next_check": null
 }
