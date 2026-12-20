@@ -4,11 +4,11 @@
  "nhl_id": 2026020577,
  "away_nick": "Senators",
  "home_nick": "Blackhawks",
- "headline": "Senators dress $30.93M more than the Blackhawks today",
+ "headline": "Senators dress $36.76M more than the Blackhawks today",
  "date": "Sun, Dec 20, 2026",
  "time": "8:00 AM ET",
  "venue": "PSD Bank Dome",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for S. Martin (CHI), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, OTT",
    "value": "$9.10M",
-   "sub": "Eklund, Foegele"
+   "sub": "Hodgson, Donovan, Yakemchuk, Eklund"
   },
   {
    "label": "Not dressed, CHI",
-   "value": "$29.25M",
-   "sub": "Byram, Bedard, Kane"
+   "value": "$35.08M",
+   "sub": "Knight, Boucher, Korchinski, Byram"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 10.45,
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:15 AM ET (via Last Game (2026-12-18))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Hodgson",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Donovan",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Yakemchuk",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Eklund",
     "status": "IR",
     "cap": 5.6
@@ -387,14 +402,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 56.77,
+  "dressed_total": 50.94,
   "fwd": 36.9,
   "def": 13.16,
-  "goalies": 6.71,
-  "avg_skater": 2.78,
+  "goalies": 0.88,
+  "avg_skater": 2.63,
   "top_paid": "Nazar $6.60M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:14 AM ET (via Last Game (2026-12-18))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -529,6 +544,20 @@
     "total": 7.45
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "S. Martin",
+      "full": "S. Martin",
+      "cap": null,
+      "yrs": null,
+      "key": "smartin",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -612,22 +641,27 @@
       "kind": "RFA",
       "key": "dcommesso",
       "note": "confirmed starter"
-     },
-     {
-      "n": "Knight",
-      "full": "Spencer Knight",
-      "cap": 5.833,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "sknight",
-      "note": "backup"
      }
     ],
-    "total": 6.71
+    "total": 0.88
    }
   ],
   "injuries": [
+   {
+    "n": "Knight",
+    "status": "Not dressed",
+    "cap": 5.833
+   },
+   {
+    "n": "Boucher",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Korchinski",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Byram",
     "status": "IR",
@@ -696,6 +730,10 @@
     "Mangiapane",
     3.6
    ],
+   "smartin": [
+    "S. Martin",
+    null
+   ],
    "avlasic": [
     "Vlasic",
     4.6
@@ -723,10 +761,6 @@
    "dcommesso": [
     "Commesso",
     0.875
-   ],
-   "sknight": [
-    "Knight",
-    5.833
    ]
   }
  },
@@ -754,8 +788,8 @@
   "Biggest cap hit in the game: St\u00fctzle (OTT) at $8.35M.",
   "Bargain in a top spot: Tomasino (OTT) plays L2 for $0.90M.",
   "Contracts ending this season: Burakovsky (OTT, $5.50M, UFA), Tomasino (OTT, $0.90M, RFA), Batherson (OTT, $4.97M, UFA), Amadio (OTT, $2.60M, UFA), Giroux (OTT, $2.00M, UFA).",
-  "OTT has $9.10M of cap hit not dressed (Eklund, Foegele).",
-  "CHI has $29.25M of cap hit not dressed (Byram, Bedard, Kane)."
+  "OTT has $9.10M of cap hit not dressed (Hodgson, Donovan, Yakemchuk, Eklund, Foegele).",
+  "CHI has $35.08M of cap hit not dressed (Knight, Boucher, Korchinski, Byram, Bedard)."
  ],
  "sources": [
   {
@@ -776,9 +810,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 7:30 AM ET",
- "lineup_checked": "2026-12-20T07:30-05:00",
+ "generated": "Updated Sun Dec 20, 8:30 AM ET",
+ "lineup_checked": "2026-12-20T08:30-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -789,11 +824,9 @@
   "CHI: Commesso now in net (was Knight)",
   "OTT: Tomasino ($0.90M) in; Hodgson ($0.85M) out",
   "OTT: Ullmark confirmed as starter",
-  "CHI: Commesso confirmed as starter"
+  "CHI: Commesso confirmed as starter",
+  "CHI: S. Martin (unconfirmed) in; Knight ($5.83M) out"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-20T08:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
