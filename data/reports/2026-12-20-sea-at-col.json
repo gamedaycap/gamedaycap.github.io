@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, COL",
-   "value": "$24.30M",
-   "sub": "Manson, MacKinnon, Blackwood, O'Connor"
+   "value": "$11.70M",
+   "sub": "Manson, Blackwood, O'Connor"
   }
  ],
  "away": {
@@ -394,7 +394,7 @@
   "avg_skater": 4.91,
   "top_paid": "MacKinnon $12.60M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 20, 9:12 AM ET (via Colleen Flynn)",
+  "lineup_source": "Daily Faceoff, updated Dec 20, 4:48 PM ET (via Colleen Flynn)",
   "lines": [
    {
     "label": "L1",
@@ -415,7 +415,8 @@
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "nmackinnon"
+      "key": "nmackinnon",
+      "note": "game-time decision"
      },
      {
       "n": "Necas",
@@ -634,11 +635,6 @@
     "cap": 3.95
    },
    {
-    "n": "MacKinnon",
-    "status": "IR",
-    "cap": 12.604
-   },
-   {
     "n": "Blackwood",
     "status": "Out",
     "cap": 5.25
@@ -781,9 +777,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 2:00 PM ET",
- "lineup_checked": "2026-12-20T14:00-05:00",
+ "generated": "Updated Sun Dec 20, 5:00 PM ET",
+ "lineup_checked": "2026-12-20T17:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
@@ -793,7 +790,7 @@
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-20T17:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-20T18:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
