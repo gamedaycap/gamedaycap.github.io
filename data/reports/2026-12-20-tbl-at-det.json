@@ -4,16 +4,16 @@
  "nhl_id": 2026020578,
  "away_nick": "Lightning",
  "home_nick": "Red Wings",
- "headline": "Lightning dress $5.34M more than the Red Wings tonight",
+ "headline": "Lightning dress $11.48M more than the Red Wings tonight",
  "date": "Sun, Dec 20, 2026",
  "time": "5:00 PM ET",
  "venue": "Little Caesars Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for N. Danielson, Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$15.00M",
-   "sub": "TBL $24.75M vs DET $9.75M"
+   "value": "$10.45M",
+   "sub": "TBL $20.20M vs DET $9.75M"
   },
   {
    "label": "In net",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, TBL",
    "value": "$21.62M",
-   "sub": "Hagel, Lilleberg, Holmberg, Geekie"
+   "sub": "Mercuri, Hagel, Lilleberg, Holmberg"
   },
   {
    "label": "Not dressed, DET",
-   "value": "$2.90M",
-   "sub": "Appleton"
+   "value": "$9.95M",
+   "sub": "Rasmussen, Gibson, Montembeault, Chiarot"
   }
  ],
  "away": {
@@ -40,17 +40,50 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.42,
-  "fwd": 53.43,
+  "dressed_total": 81.38,
+  "fwd": 53.39,
   "def": 26.3,
   "goalies": 1.69,
   "avg_skater": 4.43,
-  "top_paid": "Kucherov $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 6:43 PM ET (via Gabby Shirley)",
+  "top_paid": "Point $9.50M",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
+    "players": [
+     {
+      "n": "Goncalves",
+      "full": "Gage Goncalves",
+      "cap": 1.2,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ggoncalves"
+     },
+     {
+      "n": "Point",
+      "full": "Brayden Point",
+      "cap": 9.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bpoint"
+     },
+     {
+      "n": "Kucherov",
+      "full": "Nikita Kucherov",
+      "cap": 9.5,
+      "yrs": "1 yr, ufa",
+      "exp_this_season": true,
+      "kind": "ufa",
+      "key": "nkucherov"
+     }
+    ],
+    "total": 20.2
+   },
+   {
+    "label": "L2",
     "players": [
      {
       "n": "Guentzel",
@@ -71,49 +104,16 @@
       "key": "acirelli"
      },
      {
-      "n": "Kucherov",
-      "full": "Nikita Kucherov",
-      "cap": 9.5,
-      "yrs": "1 yr, ufa",
-      "exp_this_season": true,
-      "kind": "ufa",
-      "key": "nkucherov"
-     }
-    ],
-    "total": 24.75
-   },
-   {
-    "label": "L2",
-    "players": [
-     {
-      "n": "Goncalves",
-      "full": "Gage Goncalves",
-      "cap": 1.2,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ggoncalves"
-     },
-     {
-      "n": "O'Reilly",
-      "full": "Sam O'Reilly",
-      "cap": 0.936,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "soreilly"
-     },
-     {
-      "n": "Point",
-      "full": "Brayden Point",
-      "cap": 9.5,
-      "yrs": "4 yrs, UFA",
+      "n": "Pelletier",
+      "full": "Jakob Pelletier",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bpoint"
+      "key": "jpelletier"
      }
     ],
-    "total": 11.64
+    "total": 16.12
    },
    {
     "label": "L3",
@@ -161,13 +161,13 @@
       "key": "jviel"
      },
      {
-      "n": "Mercuri",
-      "full": "Lucas Mercuri",
-      "cap": 0.914,
+      "n": "O'Reilly",
+      "full": "Sam O'Reilly",
+      "cap": 0.936,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "lmercuri"
+      "key": "soreilly"
      },
      {
       "n": "Sabourin",
@@ -179,7 +179,7 @@
       "key": "ssabourin"
      }
     ],
-    "total": 4.26
+    "total": 4.29
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "msogaard",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Hildeby",
@@ -281,6 +281,11 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Mercuri",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Hagel",
     "status": "IR",
@@ -314,8 +319,20 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Sogaard",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
+   "ggoncalves": [
+    "Goncalves",
+    1.2
+   ],
+   "bpoint": [
+    "Point",
+    9.5
+   ],
+   "nkucherov": [
+    "Kucherov",
+    9.5
+   ],
    "jguentzel": [
     "Guentzel",
     9.0
@@ -324,21 +341,9 @@
     "Cirelli",
     6.25
    ],
-   "nkucherov": [
-    "Kucherov",
-    9.5
-   ],
-   "ggoncalves": [
-    "Goncalves",
-    1.2
-   ],
-   "soreilly": [
-    "O'Reilly",
-    0.936
-   ],
-   "bpoint": [
-    "Point",
-    9.5
+   "jpelletier": [
+    "Pelletier",
+    0.875
    ],
    "imikheyev": [
     "Mikheyev",
@@ -356,9 +361,9 @@
     "Viel",
     2.5
    ],
-   "lmercuri": [
-    "Mercuri",
-    0.914
+   "soreilly": [
+    "O'Reilly",
+    0.936
    ],
    "ssabourin": [
     "Sabourin",
@@ -407,14 +412,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 76.08,
-  "fwd": 44.61,
-  "def": 30.5,
+  "dressed_total": 69.9,
+  "fwd": 41.41,
+  "def": 27.52,
   "goalies": 0.97,
-  "avg_skater": 4.17,
+  "avg_skater": 3.83,
   "top_paid": "Edvinsson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:19 AM ET (via Last Game (2026-12-18))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -519,15 +524,6 @@
     "label": "L4",
     "players": [
      {
-      "n": "Rasmussen",
-      "full": "Michael Rasmussen",
-      "cap": 3.2,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mrasmussen"
-     },
-     {
       "n": "Kasper",
       "full": "Marco Kasper",
       "cap": 0.887,
@@ -546,7 +542,21 @@
       "key": "cmazur"
      }
     ],
-    "total": 4.96
+    "total": 1.76
+   },
+   {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "N. Danielson",
+      "full": "N. Danielson",
+      "cap": null,
+      "yrs": null,
+      "key": "ndanielson",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
    },
    {
     "label": "D1",
@@ -600,13 +610,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Chiarot",
-      "full": "Ben Chiarot",
-      "cap": 3.85,
-      "yrs": "3 yrs, UFA",
+      "n": "Wallinder",
+      "full": "William Wallinder",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "bchiarot"
+      "kind": "RFA",
+      "key": "wwallinder"
      },
      {
       "n": "Johansson",
@@ -618,7 +628,7 @@
       "key": "ajohansson"
      }
     ],
-    "total": 4.82
+    "total": 1.84
    },
    {
     "label": "G",
@@ -631,7 +641,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "mpostava",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Tarasov",
@@ -649,6 +659,26 @@
   ],
   "injuries": [
    {
+    "n": "Rasmussen",
+    "status": "Not dressed",
+    "cap": 3.2
+   },
+   {
+    "n": "Gibson",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Montembeault",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Chiarot",
+    "status": "Day-to-day",
+    "cap": 3.85
+   },
+   {
     "n": "Appleton",
     "status": "Out",
     "cap": 2.9
@@ -656,7 +686,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
   "_starter": "Postava",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "adebrincat": [
     "DeBrincat",
@@ -694,10 +724,6 @@
     "Kolesar",
     2.5
    ],
-   "mrasmussen": [
-    "Rasmussen",
-    3.2
-   ],
    "mkasper": [
     "Kasper",
     0.887
@@ -705,6 +731,10 @@
    "cmazur": [
     "Mazur",
     0.875
+   ],
+   "ndanielson": [
+    "N. Danielson",
+    null
    ],
    "ajohansson": [
     "Johansson",
@@ -722,9 +752,9 @@
     "Faulk",
     6.5
    ],
-   "bchiarot": [
-    "Chiarot",
-    3.85
+   "wwallinder": [
+    "Wallinder",
+    0.875
    ],
    "mpostava": [
     "Postava",
@@ -739,9 +769,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 24.75,
+   "away": 20.2,
    "home": 9.75,
-   "take": "Lightning' top line costs $15.00M more; Red Wings need theirs to outplay the price tag."
+   "take": "Lightning' top line costs $10.45M more; Red Wings need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -753,15 +783,15 @@
    "label": "Goalie vs goalie",
    "away": 0.85,
    "home": 0.975,
-   "take": "Sogaard ($0.85M, projected starter) vs Postava ($0.97M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Sogaard ($0.85M, confirmed starter) vs Postava ($0.97M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Kucherov (TBL) at $9.50M.",
-  "Bargain in a top spot: Finnie (DET) plays L1 for $0.92M.",
-  "Contracts ending this season: Kucherov (TBL, $9.50M, ufa), Goncalves (TBL, $1.20M, RFA), O'Reilly (TBL, $0.94M, RFA), Girgensons (TBL, $0.93M, UFA), Mercuri (TBL, $0.91M, RFA).",
-  "TBL has $21.62M of cap hit not dressed (Hagel, Lilleberg, Holmberg, Geekie, Vasilevskiy).",
-  "DET has $2.90M of cap hit not dressed (Appleton)."
+  "Biggest cap hit in the game: Point (TBL) at $9.50M.",
+  "Bargain in a top spot: Pelletier (TBL) plays L2 for $0.88M.",
+  "Contracts ending this season: Goncalves (TBL, $1.20M, RFA), Kucherov (TBL, $9.50M, ufa), Girgensons (TBL, $0.93M, UFA), O'Reilly (TBL, $0.94M, RFA), Sabourin (TBL, $0.85M, UFA).",
+  "TBL has $21.62M of cap hit not dressed (Mercuri, Hagel, Lilleberg, Holmberg, Geekie).",
+  "DET has $9.95M of cap hit not dressed (Rasmussen, Gibson, Montembeault, Chiarot, Appleton)."
  ],
  "sources": [
   {
@@ -782,9 +812,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 4:31 PM ET",
- "lineup_checked": "2026-12-20T16:31-05:00",
+ "generated": "Updated Sun Dec 20, 5:15 PM ET",
+ "lineup_checked": "2026-12-20T17:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -795,11 +826,12 @@
   "TBL: Sabourin ($0.85M) in; Pelletier ($0.88M) out",
   "TBL: Sogaard now in net (was Hildeby)",
   "DET: Postava ($0.97M) in; Gibson ($6.40M) out",
-  "DET: Postava now in net (was Gibson)"
+  "DET: Postava now in net (was Gibson)",
+  "TBL: Pelletier ($0.88M) in; Mercuri ($0.91M) out",
+  "TBL: Sogaard confirmed as starter",
+  "DET: N. Danielson (unconfirmed), Wallinder ($0.88M) in; Rasmussen ($3.20M), Chiarot ($3.85M) out",
+  "DET: Postava confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-20T17:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

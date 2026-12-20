@@ -4,11 +4,11 @@
  "nhl_id": 2026020580,
  "away_nick": "Stars",
  "home_nick": "Jets",
- "headline": "Jets dress $9.42M more than the Stars tonight",
+ "headline": "Winnipeg dresses $9.16M more cap hit than Dallas tonight.",
  "date": "Sun, Dec 20, 2026",
  "time": "5:00 PM ET",
  "venue": "Canada Life Centre",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -17,18 +17,18 @@
   },
   {
    "label": "In net",
-   "value": "$1.05M vs $1.10M",
-   "sub": "DeSmith vs Daws"
+   "value": "$1.05M vs $3.75M",
+   "sub": "DeSmith vs Skinner"
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$32.27M",
-   "sub": "Duchene, Seguin, Bichsel, Faksa"
+   "value": "$31.35M",
+   "sub": "D. Hryckowian, Seminoff, Duchene, Seguin"
   },
   {
    "label": "Not dressed, WPG",
-   "value": "$6.65M",
-   "sub": "Bjugstad, DeMelo"
+   "value": "$7.75M",
+   "sub": "Bauer, Fleury, Bjugstad, DeMelo"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 75.23,
-  "fwd": 38.16,
+  "dressed_total": 75.13,
+  "fwd": 38.06,
   "def": 27.77,
   "goalies": 9.3,
   "avg_skater": 3.66,
   "top_paid": "Robertson $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 20, 12:13 PM ET (via DFO Projections)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -168,18 +168,25 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "oback"
-     },
-     {
-      "n": "D. Hryckowian",
-      "full": "Dylan Hryckowian",
-      "cap": 1.014,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dhryckowian"
      }
     ],
-    "total": 2.69
+    "total": 1.67
+   },
+   {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "Bichsel",
+      "full": "Lian Bichsel",
+      "cap": 0.918,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "lbichsel",
+      "note": "dressed, not in projected lines"
+     }
+    ],
+    "total": 0.92
    },
    {
     "label": "D1",
@@ -282,6 +289,16 @@
   ],
   "injuries": [
    {
+    "n": "D. Hryckowian",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Seminoff",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Duchene",
     "status": "IR",
     "cap": 4.5
@@ -290,11 +307,6 @@
     "n": "Seguin",
     "status": "IR",
     "cap": 9.85
-   },
-   {
-    "n": "Bichsel",
-    "status": "IR",
-    "cap": 0.918
    },
    {
     "n": "Faksa",
@@ -360,9 +372,9 @@
     "Back",
     0.825
    ],
-   "dhryckowian": [
-    "D. Hryckowian",
-    1.014
+   "lbichsel": [
+    "Bichsel",
+    0.918
    ],
    "elindell": [
     "Lindell",
@@ -407,14 +419,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 84.65,
-  "fwd": 54.98,
-  "def": 24.82,
-  "goalies": 4.85,
+  "dressed_total": 84.29,
+  "fwd": 54.97,
+  "def": 24.72,
+  "goalies": 4.6,
   "avg_skater": 4.43,
   "top_paid": "Connor $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 6:47 PM ET (via Connor Hrabchak)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -537,16 +549,16 @@
       "key": "vnamestnikov"
      },
      {
-      "n": "Yager",
-      "full": "Brayden Yager",
-      "cap": 0.941,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
+      "n": "Rosen",
+      "full": "Isak Rosen",
+      "cap": 0.925,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
       "kind": "RFA",
-      "key": "byager"
+      "key": "irosen"
      }
     ],
-    "total": 5.39
+    "total": 5.38
    },
    {
     "label": "D1",
@@ -609,30 +621,20 @@
       "key": "mferraro"
      },
      {
-      "n": "Fleury",
-      "full": "Haydn Fleury",
-      "cap": 0.95,
-      "yrs": "1 yr, UFA",
+      "n": "Thrun",
+      "full": "Henry Thrun",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "hfleury"
+      "kind": "RFA",
+      "key": "hthrun"
      }
     ],
-    "total": 4.95
+    "total": 4.85
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Daws",
-      "full": "Nico Daws",
-      "cap": 1.1,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ndaws",
-      "note": "projected starter"
-     },
      {
       "n": "Skinner",
       "full": "Stuart Skinner",
@@ -641,13 +643,33 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Poulter",
+      "full": "Isaac Poulter",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ipoulter",
       "note": "backup"
      }
     ],
-    "total": 4.85
+    "total": 4.6
    }
   ],
   "injuries": [
+   {
+    "n": "Bauer",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Fleury",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Bjugstad",
     "status": "IR",
@@ -657,11 +679,16 @@
     "n": "DeMelo",
     "status": "IR",
     "cap": 4.9
+   },
+   {
+    "n": "Daws",
+    "status": "Day-to-day",
+    "cap": 1.1
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
-  "_starter": "Daws",
-  "_starter_status": null,
+  "_starter": "Skinner",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -707,9 +734,9 @@
     "Namestnikov",
     3.0
    ],
-   "byager": [
-    "Yager",
-    0.941
+   "irosen": [
+    "Rosen",
+    0.925
    ],
    "jmorrissey": [
     "Morrissey",
@@ -731,17 +758,17 @@
     "Ferraro",
     4.0
    ],
-   "hfleury": [
-    "Fleury",
-    0.95
-   ],
-   "ndaws": [
-    "Daws",
-    1.1
+   "hthrun": [
+    "Thrun",
+    0.85
    ],
    "sskinner": [
     "Skinner",
     3.75
+   ],
+   "ipoulter": [
+    "Poulter",
+    0.85
    ]
   }
  },
@@ -750,27 +777,26 @@
    "label": "Top line vs top line",
    "away": 10.2,
    "home": 21.57,
-   "take": "Jets' top line costs $11.37M more; Stars need theirs to outplay the price tag."
+   "take": "Winnipeg's top line carries a $21.57M cap hit, easily outspending Dallas's $10.20M trio."
   },
   {
    "label": "Top pair vs top pair",
    "away": 13.7,
    "home": 7.12,
-   "take": "Stars' top pair costs $6.58M more; Jets need theirs to outplay the price tag."
+   "take": "Dallas has the edge on the top blue-line pairing, dressing $13.70M compared to Winnipeg's $7.12M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.05,
-   "home": 1.1,
-   "take": "DeSmith ($1.05M, confirmed starter) vs Daws ($1.10M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "home": 3.75,
+   "take": "Between the pipes, Winnipeg starts Skinner at $3.75M against Dallas starter DeSmith at $1.05M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Robertson (DAL) at $12.00M.",
-  "Bargain in a top spot: Benn (DAL) plays L1 for $0.85M.",
-  "Contracts ending this season: Benn (DAL, $0.85M, UFA), Robertson (DAL, $12.00M, UFA), Kiviranta (DAL, $1.00M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA).",
-  "DAL has $32.27M of cap hit not dressed (Duchene, Seguin, Bichsel, Faksa, Myers).",
-  "WPG has $6.65M of cap hit not dressed (Bjugstad, DeMelo)."
+  "Dallas has massive cap hit sitting out, including Rantanen ($12.00M) and Seguin ($9.85M).",
+  "Stars top earner Robertson carries a $12.00M cap hit on an expiring one-year UFA deal.",
+  "Dallas leaves $8.25M netminder Oettinger on the bench in the backup role.",
+  "Winnipeg has $4.90M defenseman DeMelo sidelined on injured reserve."
  ],
  "sources": [
   {
@@ -790,10 +816,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020580"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 4:31 PM ET",
- "lineup_checked": "2026-12-20T16:31-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sun Dec 20, 5:15 PM ET",
+ "lineup_checked": "2026-12-20T17:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -805,11 +832,11 @@
   "DAL: DeSmith now in net (was Oettinger)",
   "WPG: Daws now in net (was Skinner)",
   "DAL: D. Hryckowian ($1.01M) in; Rantanen ($12.00M) out",
-  "DAL: DeSmith confirmed as starter"
+  "DAL: DeSmith confirmed as starter",
+  "DAL: Bichsel ($0.92M) in; D. Hryckowian ($1.01M) out",
+  "WPG: Rosen ($0.93M), Thrun ($0.85M), Poulter ($0.85M) in; Yager ($0.94M), Fleury ($0.95M), Daws ($1.10M) out",
+  "WPG: Skinner now in net (was Daws)"
  ],
- "_ai": false,
- "next_check": {
-  "at": "2026-12-20T17:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": true,
+ "next_check": null
 }
