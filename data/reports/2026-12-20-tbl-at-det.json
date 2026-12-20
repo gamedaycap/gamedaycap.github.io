@@ -4,7 +4,7 @@
  "nhl_id": 2026020578,
  "away_nick": "Lightning",
  "home_nick": "Red Wings",
- "headline": "Red Wings dress $0.06M more than the Lightning tonight",
+ "headline": "Red Wings dress $0.09M more than the Lightning tonight",
  "date": "Sun, Dec 20, 2026",
  "time": "5:00 PM ET",
  "venue": "Little Caesars Arena",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$10.45M",
-   "sub": "TBL $20.20M vs DET $9.75M"
+   "value": "$15.00M",
+   "sub": "TBL $24.75M vs DET $9.75M"
   },
   {
    "label": "In net",
@@ -35,40 +35,40 @@
   "name": "Tampa Bay Lightning",
   "abbr": "TBL",
   "color": "#013E7D",
-  "cap_total": 102.53,
-  "cap_space": 2.51,
+  "cap_total": 103.04,
+  "cap_space": 1.66,
   "ltir": "n/a",
-  "roster": "22/23 active",
+  "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.45,
-  "fwd": 53.46,
+  "dressed_total": 81.42,
+  "fwd": 53.43,
   "def": 26.3,
   "goalies": 1.69,
   "avg_skater": 4.43,
-  "top_paid": "Point $9.50M",
+  "top_paid": "Kucherov $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 12:31 PM ET (projected)",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 6:43 PM ET (via Gabby Shirley)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Goncalves",
-      "full": "Gage Goncalves",
-      "cap": 1.2,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ggoncalves"
-     },
-     {
-      "n": "Point",
-      "full": "Brayden Point",
-      "cap": 9.5,
-      "yrs": "4 yrs, UFA",
+      "n": "Guentzel",
+      "full": "Jake Guentzel",
+      "cap": 9.0,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bpoint"
+      "key": "jguentzel"
+     },
+     {
+      "n": "Cirelli",
+      "full": "Anthony Cirelli",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "acirelli"
      },
      {
       "n": "Kucherov",
@@ -80,19 +80,19 @@
       "key": "nkucherov"
      }
     ],
-    "total": 20.2
+    "total": 24.75
    },
    {
     "label": "L2",
     "players": [
      {
-      "n": "Cirelli",
-      "full": "Anthony Cirelli",
-      "cap": 6.25,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "acirelli"
+      "n": "Goncalves",
+      "full": "Gage Goncalves",
+      "cap": 1.2,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ggoncalves"
      },
      {
       "n": "O'Reilly",
@@ -104,16 +104,16 @@
       "key": "soreilly"
      },
      {
-      "n": "Guentzel",
-      "full": "Jake Guentzel",
-      "cap": 9.0,
-      "yrs": "5 yrs, UFA",
+      "n": "Point",
+      "full": "Brayden Point",
+      "cap": 9.5,
+      "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jguentzel"
+      "key": "bpoint"
      }
     ],
-    "total": 16.19
+    "total": 11.64
    },
    {
     "label": "L3",
@@ -170,28 +170,28 @@
       "key": "lmercuri"
      },
      {
-      "n": "Pelletier",
-      "full": "Jakob Pelletier",
-      "cap": 0.875,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Sabourin",
+      "full": "Scott Sabourin",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "jpelletier"
+      "key": "ssabourin"
      }
     ],
-    "total": 4.29
+    "total": 4.26
    },
    {
     "label": "D1",
     "players": [
      {
-      "n": "D'Astous",
-      "full": "Charle-Edouard D'Astous",
-      "cap": 0.875,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Moser",
+      "full": "J.J. Moser",
+      "cap": 6.75,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "cdastous"
+      "key": "jmoser"
      },
      {
       "n": "Carlson",
@@ -203,7 +203,7 @@
       "key": "jcarlson"
      }
     ],
-    "total": 9.38
+    "total": 15.25
    },
    {
     "label": "D2",
@@ -233,13 +233,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Moser",
-      "full": "J.J. Moser",
-      "cap": 6.75,
-      "yrs": "8 yrs, UFA",
-      "exp_this_season": false,
+      "n": "D'Astous",
+      "full": "Charle-Edouard D'Astous",
+      "cap": 0.875,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "jmoser"
+      "key": "cdastous"
      },
      {
       "n": "Crozier",
@@ -251,7 +251,7 @@
       "key": "mcrozier"
      }
     ],
-    "total": 7.62
+    "total": 1.75
    },
    {
     "label": "G",
@@ -316,29 +316,29 @@
   "_starter": "Hildeby",
   "_starter_status": null,
   "_dressed": {
-   "ggoncalves": [
-    "Goncalves",
-    1.2
-   ],
-   "bpoint": [
-    "Point",
-    9.5
-   ],
-   "nkucherov": [
-    "Kucherov",
-    9.5
+   "jguentzel": [
+    "Guentzel",
+    9.0
    ],
    "acirelli": [
     "Cirelli",
     6.25
    ],
+   "nkucherov": [
+    "Kucherov",
+    9.5
+   ],
+   "ggoncalves": [
+    "Goncalves",
+    1.2
+   ],
    "soreilly": [
     "O'Reilly",
     0.936
    ],
-   "jguentzel": [
-    "Guentzel",
-    9.0
+   "bpoint": [
+    "Point",
+    9.5
    ],
    "imikheyev": [
     "Mikheyev",
@@ -360,13 +360,13 @@
     "Mercuri",
     0.914
    ],
-   "jpelletier": [
-    "Pelletier",
-    0.875
+   "ssabourin": [
+    "Sabourin",
+    0.85
    ],
-   "cdastous": [
-    "D'Astous",
-    0.875
+   "jmoser": [
+    "Moser",
+    6.75
    ],
    "jcarlson": [
     "Carlson",
@@ -380,9 +380,9 @@
     "Cernak",
     5.2
    ],
-   "jmoser": [
-    "Moser",
-    6.75
+   "cdastous": [
+    "D'Astous",
+    0.875
    ],
    "mcrozier": [
     "Crozier",
@@ -403,7 +403,7 @@
   "abbr": "DET",
   "color": "#EC1F26",
   "cap_total": 89.48,
-  "cap_space": 24.72,
+  "cap_space": 24.94,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -739,15 +739,15 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 20.2,
+   "away": 24.75,
    "home": 9.75,
-   "take": "Lightning' top line costs $10.45M more; Red Wings need theirs to outplay the price tag."
+   "take": "Lightning' top line costs $15.00M more; Red Wings need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 9.38,
+   "away": 15.25,
    "home": 9.68,
-   "take": "Within $0.30M of each other: an even top pair in dollars."
+   "take": "Lightning' top pair costs $5.57M more; Red Wings need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
@@ -757,9 +757,9 @@
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Point (TBL) at $9.50M.",
-  "Bargain in a top spot: D'Astous (TBL) plays D1 for $0.88M.",
-  "Contracts ending this season: Goncalves (TBL, $1.20M, RFA), Kucherov (TBL, $9.50M, ufa), O'Reilly (TBL, $0.94M, RFA), Girgensons (TBL, $0.93M, UFA), Mercuri (TBL, $0.91M, RFA).",
+  "Biggest cap hit in the game: Kucherov (TBL) at $9.50M.",
+  "Bargain in a top spot: Finnie (DET) plays L1 for $0.92M.",
+  "Contracts ending this season: Kucherov (TBL, $9.50M, ufa), Goncalves (TBL, $1.20M, RFA), O'Reilly (TBL, $0.94M, RFA), Girgensons (TBL, $0.93M, UFA), Mercuri (TBL, $0.91M, RFA).",
   "TBL has $21.62M of cap hit not dressed (Hagel, Lilleberg, Holmberg, Geekie, Vasilevskiy).",
   "DET has $2.90M of cap hit not dressed (Appleton)."
  ],
@@ -782,13 +782,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 19, 5:00 PM ET",
- "lineup_checked": "2026-12-19T17:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Sun Dec 20, 5:00 AM ET",
+ "lineup_checked": "2026-12-20T05:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "TBL: Sabourin ($0.85M) in; Pelletier ($0.88M) out"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-20T05:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-20T11:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
