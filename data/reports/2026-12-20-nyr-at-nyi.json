@@ -35,8 +35,8 @@
   "name": "New York Rangers",
   "abbr": "NYR",
   "color": "#0161AB",
-  "cap_total": 109.81,
-  "cap_space": 4.71,
+  "cap_total": 108.81,
+  "cap_space": 6.44,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -411,9 +411,9 @@
   "abbr": "NYI",
   "color": "#00529B",
   "cap_total": 102.95,
-  "cap_space": 1.79,
+  "cap_space": 1.81,
   "ltir": "n/a",
-  "roster": "23/23 active",
+  "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
   "dressed_total": 71.76,
   "fwd": 47.27,
@@ -826,13 +826,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 19, 7:15 PM ET",
- "lineup_checked": "2026-12-19T19:15-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sun Dec 20, 7:00 AM ET",
+ "lineup_checked": "2026-12-20T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-20T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-20T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
