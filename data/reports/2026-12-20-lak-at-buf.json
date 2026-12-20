@@ -4,11 +4,11 @@
  "nhl_id": 2026020579,
  "away_nick": "Kings",
  "home_nick": "Sabres",
- "headline": "Kings dress $8.45M more than the Sabres tonight",
+ "headline": "Kings dress $10.18M more than the Sabres tonight",
  "date": "Sun, Dec 20, 2026",
  "time": "6:00 PM ET",
  "venue": "KeyBank Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for A. Lyon, J.Kulich (BUF), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, LAK",
    "value": "$5.25M",
-   "sub": "Kuemper"
+   "sub": "Helenius, Perry, Ceci, Kuemper"
   },
   {
    "label": "Not dressed, BUF",
-   "value": "$10.77M",
-   "sub": "Grzelcyk, Samuelsson, Zucker, Ostlund"
+   "value": "$12.51M",
+   "sub": "Kulich, Ellis, Polin, Crevier"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 3.18,
   "avg_skater": 4.87,
   "top_paid": "Panarin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 6:39 PM ET (via Zach Dooley)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "cgeorge",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Forsberg",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Helenius",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Perry",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Ceci",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Kuemper",
     "status": "Day-to-day",
     "cap": 5.25
@@ -289,7 +304,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
   "_starter": "George",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "apanarin": [
     "Panarin",
@@ -382,14 +397,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 82.45,
-  "fwd": 45.85,
+  "dressed_total": 80.72,
+  "fwd": 44.97,
   "def": 31.0,
-  "goalies": 5.6,
-  "avg_skater": 4.27,
+  "goalies": 4.75,
+  "avg_skater": 4.0,
   "top_paid": "Dahlin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 20, 10:13 AM ET (via Rachel Lenzi)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -428,22 +443,13 @@
     "label": "L2",
     "players": [
      {
-      "n": "Kozak",
-      "full": "Tyson Kozak",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
+      "n": "Krebs",
+      "full": "Peyton Krebs",
+      "cap": 4.5,
+      "yrs": "4 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "tkozak"
-     },
-     {
-      "n": "Kulich",
-      "full": "Jiri Kulich",
-      "cap": 0.887,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jkulich"
+      "kind": "UFA",
+      "key": "pkrebs"
      },
      {
       "n": "Quinn",
@@ -455,19 +461,19 @@
       "key": "jquinn"
      }
     ],
-    "total": 5.14
+    "total": 7.88
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "Krebs",
-      "full": "Peyton Krebs",
-      "cap": 4.5,
-      "yrs": "4 yrs, UFA",
+      "n": "Kozak",
+      "full": "Tyson Kozak",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "pkrebs"
+      "kind": "RFA",
+      "key": "tkozak"
      },
      {
       "n": "Norris",
@@ -488,7 +494,7 @@
       "key": "khelenius"
      }
     ],
-    "total": 13.4
+    "total": 9.78
    },
    {
     "label": "L4",
@@ -522,6 +528,28 @@
      }
     ],
     "total": 5.72
+   },
+   {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "A. Lyon",
+      "full": "A. Lyon",
+      "cap": null,
+      "yrs": null,
+      "key": "alyon",
+      "note": "dressed; cap hit not found"
+     },
+     {
+      "n": "J.Kulich",
+      "full": "J.Kulich",
+      "cap": null,
+      "yrs": null,
+      "key": "j",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
    },
    {
     "label": "D1",
@@ -606,23 +634,33 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "uluukkonen",
-      "note": "likely starter"
-     },
-     {
-      "n": "Ellis",
-      "full": "Colten Ellis",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "cellis",
-      "note": "backup"
+      "note": "confirmed starter"
      }
     ],
-    "total": 5.6
+    "total": 4.75
    }
   ],
   "injuries": [
+   {
+    "n": "Kulich",
+    "status": "Not dressed",
+    "cap": 0.887
+   },
+   {
+    "n": "Ellis",
+    "status": "Not dressed",
+    "cap": 0.85
+   },
+   {
+    "n": "Polin",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Crevier",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Grzelcyk",
     "status": "IR",
@@ -646,7 +684,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Luukkonen",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -660,21 +698,17 @@
     "Doan",
     6.95
    ],
-   "tkozak": [
-    "Kozak",
-    0.875
-   ],
-   "jkulich": [
-    "Kulich",
-    0.887
+   "pkrebs": [
+    "Krebs",
+    4.5
    ],
    "jquinn": [
     "Quinn",
     3.375
    ],
-   "pkrebs": [
-    "Krebs",
-    4.5
+   "tkozak": [
+    "Kozak",
+    0.875
    ],
    "jnorris": [
     "Norris",
@@ -695,6 +729,14 @@
    "scarrick": [
     "Carrick",
     1.0
+   ],
+   "alyon": [
+    "A. Lyon",
+    null
+   ],
+   "j": [
+    "J.Kulich",
+    null
    ],
    "ozellweger": [
     "Zellweger",
@@ -723,10 +765,6 @@
    "uluukkonen": [
     "Luukkonen",
     4.75
-   ],
-   "cellis": [
-    "Ellis",
-    0.85
    ]
   }
  },
@@ -747,15 +785,15 @@
    "label": "Goalie vs goalie",
    "away": 0.929,
    "home": 4.75,
-   "take": "George ($0.93M, projected starter) vs Luukkonen ($4.75M, likely starter): Luukkonen costs $3.82M more in the crease."
+   "take": "George ($0.93M, confirmed starter) vs Luukkonen ($4.75M, confirmed starter): Luukkonen costs $3.82M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Panarin (LAK) at $11.00M.",
-  "Bargain in a top spot: Kozak (BUF) plays L2 for $0.88M.",
+  "Bargain in a top spot: Zuccarello (LAK) plays L2 for $1.00M.",
   "Contracts ending this season: Zuccarello (LAK, $1.00M, UFA), Armia (LAK, $2.50M, UFA), Lee (LAK, $0.85M, RFA), Turcotte (LAK, $0.85M, RFA), Gustafsson (LAK, $1.00M, UFA).",
-  "LAK has $5.25M of cap hit not dressed (Kuemper).",
-  "BUF has $10.77M of cap hit not dressed (Grzelcyk, Samuelsson, Zucker, Ostlund)."
+  "LAK has $5.25M of cap hit not dressed (Helenius, Perry, Ceci, Kuemper).",
+  "BUF has $12.51M of cap hit not dressed (Kulich, Ellis, Polin, Crevier, Grzelcyk)."
  ],
  "sources": [
   {
@@ -776,9 +814,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 5:30 PM ET",
- "lineup_checked": "2026-12-20T17:30-05:00",
+ "generated": "Updated Sun Dec 20, 6:15 PM ET",
+ "lineup_checked": "2026-12-20T18:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -788,11 +827,11 @@
  "lineup_changes": [
   "LAK: George now in net (was Forsberg)",
   "BUF: Danforth ($1.80M) in; Zucker ($4.75M) out",
-  "BUF: Luukkonen now in net (was Ellis)"
+  "BUF: Luukkonen now in net (was Ellis)",
+  "LAK: George confirmed as starter",
+  "BUF: A. Lyon (unconfirmed), J.Kulich (unconfirmed) in; Kulich ($0.89M), Ellis ($0.85M) out",
+  "BUF: Luukkonen confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-20T18:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
