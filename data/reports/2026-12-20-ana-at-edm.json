@@ -4,7 +4,7 @@
  "nhl_id": 2026020583,
  "away_nick": "Ducks",
  "home_nick": "Oilers",
- "headline": "Ducks dress $2.40M more than the Oilers tonight",
+ "headline": "The Ducks dress $2.40M more cap hit than the Oilers tonight.",
  "date": "Sun, Dec 20, 2026",
  "time": "7:00 PM ET",
  "venue": "Rogers Place",
@@ -616,7 +616,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "dlevi",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Jarry",
@@ -656,7 +656,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
   "_starter": "Levi",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "vpodkolzin": [
     "Podkolzin",
@@ -745,27 +745,26 @@
    "label": "Top line vs top line",
    "away": 32.39,
    "home": 29.45,
-   "take": "Ducks' top line costs $2.94M more; Oilers need theirs to outplay the price tag."
+   "take": "Anaheim's top line carries a $32.39M cap hit, topping Edmonton's first line at $29.45M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 10.15,
    "home": 14.5,
-   "take": "Oilers' top pair costs $4.35M more; Ducks need theirs to outplay the price tag."
+   "take": "Edmonton spends $14.50M on its top defense pairing compared to Anaheim's $10.15M pair."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.2,
    "home": 0.812,
-   "take": "Husso ($2.20M, projected starter) vs Levi ($0.81M, projected starter): Husso costs $1.39M more in the crease."
+   "take": "In net, Anaheim dresses an $8.70M goalie duo while Edmonton dresses $6.19M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Carlsson (ANA) at $18.00M.",
-  "Bargain in a top spot: Wahlberg (ANA) plays L1 for $0.89M.",
-  "Contracts ending this season: Killorn (ANA, $6.25M, UFA), Sennecke (ANA, $0.95M, RFA), Myatovic (ANA, $0.90M, RFA), Nesterenko (ANA, $0.84M, RFA), Colangelo (ANA, $0.85M, RFA).",
-  "ANA has $9.66M of cap hit not dressed (Washe, Terry, Malott).",
-  "EDM has $8.20M of cap hit not dressed (Regula, Andersen, Hyman, Hallander)."
+  "Carlsson leads all players tonight with an $18.00M cap hit on Anaheim's top line.",
+  "The Ducks have $7.00M sitting out with Terry out of the lineup.",
+  "Edmonton has $5.50M sitting out with Hyman listed as day-to-day.",
+  "Killorn is playing on an expiring $6.25M cap hit for Anaheim."
  ],
  "sources": [
   {
@@ -785,16 +784,19 @@
    "url": "https://www.nhl.com/gamecenter/2026020583"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 7:00 AM ET",
- "lineup_checked": "2026-12-20T07:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sun Dec 20, 1:00 PM ET",
+ "lineup_checked": "2026-12-20T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
- "_ai": false,
+ "lineup_changes": [
+  "EDM: Levi confirmed as starter"
+ ],
+ "_ai": true,
  "next_check": {
-  "at": "2026-12-20T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-20T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

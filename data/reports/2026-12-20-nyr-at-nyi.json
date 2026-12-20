@@ -267,7 +267,7 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "dgarand",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Korpisalo",
@@ -322,7 +322,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
   "_starter": "Garand",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "gperreault": [
     "Perreault",
@@ -797,7 +797,7 @@
    "label": "Goalie vs goalie",
    "away": 0.875,
    "home": 8.25,
-   "take": "Garand ($0.88M, projected starter) vs Sorokin ($8.25M, projected starter): Sorokin costs $7.38M more in the crease."
+   "take": "Garand ($0.88M, confirmed starter) vs Sorokin ($8.25M, projected starter): Sorokin costs $7.38M more in the crease."
   }
  ],
  "notes": [
@@ -826,15 +826,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 7:00 AM ET",
- "lineup_checked": "2026-12-20T07:00-05:00",
+ "generated": "Updated Sun Dec 20, 1:00 PM ET",
+ "lineup_checked": "2026-12-20T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "NYR: Garand confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-20T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-20T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
