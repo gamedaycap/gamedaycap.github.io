@@ -36,7 +36,7 @@
   "abbr": "OTT",
   "color": "#000000",
   "cap_total": 101.46,
-  "cap_space": 4.33,
+  "cap_space": 4.37,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -382,10 +382,10 @@
   "name": "Chicago Blackhawks",
   "abbr": "CHI",
   "color": "#E3263A",
-  "cap_total": 102.23,
-  "cap_space": 3.01,
+  "cap_total": 101.71,
+  "cap_space": 3.94,
   "ltir": "n/a",
-  "roster": "23/23 active",
+  "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
   "dressed_total": 56.77,
   "fwd": 36.9,
@@ -775,9 +775,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 8:00 PM ET",
- "lineup_checked": "2026-12-19T20:00-05:00",
+ "generated": "Updated Sun Dec 20, 2:00 AM ET",
+ "lineup_checked": "2026-12-20T02:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
@@ -785,7 +786,7 @@
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-20T02:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-20T05:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
