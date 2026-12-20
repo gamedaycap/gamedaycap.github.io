@@ -1,0 +1,793 @@
+{
+ "id": "2026-12-20-sea-at-col",
+ "puck_drop": "2026-12-20T20:00:00-05:00",
+ "nhl_id": 2026020584,
+ "away_nick": "Kraken",
+ "home_nick": "Avalanche",
+ "headline": "Avalanche dress $0.26M more than the Kraken tonight",
+ "date": "Sun, Dec 20, 2026",
+ "time": "8:00 PM ET",
+ "venue": "Ball Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$4.22M",
+   "sub": "SEA $17.17M vs COL $12.95M"
+  },
+  {
+   "label": "In net",
+   "value": "$5.00M vs $0.97M",
+   "sub": "Daccord vs Nabokov"
+  },
+  {
+   "label": "Not dressed, SEA",
+   "value": "$4.80M",
+   "sub": "Catton, Samoskevich"
+  },
+  {
+   "label": "Not dressed, COL",
+   "value": "$24.30M",
+   "sub": "Manson, MacKinnon, Blackwood, O'Connor"
+  }
+ ],
+ "away": {
+  "name": "Seattle Kraken",
+  "abbr": "SEA",
+  "color": "#727272",
+  "cap_total": 88.2,
+  "cap_space": 26.88,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 79.79,
+  "fwd": 41.69,
+  "def": 27.2,
+  "goalies": 10.9,
+  "avg_skater": 3.83,
+  "top_paid": "Dunn $7.35M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 11:22 AM ET (via Last Game (2026-12-18))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Kakko",
+      "full": "Kaapo Kakko",
+      "cap": 4.525,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kkakko"
+     },
+     {
+      "n": "Beniers",
+      "full": "Matty Beniers",
+      "cap": 7.143,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mbeniers"
+     },
+     {
+      "n": "Eberle",
+      "full": "Jordan Eberle",
+      "cap": 5.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jeberle"
+     }
+    ],
+    "total": 17.17
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "McCann",
+      "full": "Jared McCann",
+      "cap": 5.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jmccann"
+     },
+     {
+      "n": "Stephenson",
+      "full": "Chandler Stephenson",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cstephenson"
+     },
+     {
+      "n": "Gaudreau",
+      "full": "Frederick Gaudreau",
+      "cap": 2.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fgaudreau"
+     }
+    ],
+    "total": 13.35
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Winterton",
+      "full": "Ryan Winterton",
+      "cap": 1.125,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "rwinterton"
+     },
+     {
+      "n": "Wood",
+      "full": "Matthew Wood",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mwood"
+     },
+     {
+      "n": "Firkus",
+      "full": "Jagger Firkus",
+      "cap": 0.892,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jfirkus"
+     }
+    ],
+    "total": 2.97
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "McMann",
+      "full": "Bobby McMann",
+      "cap": 5.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmcmann"
+     },
+     {
+      "n": "Meyers",
+      "full": "Ben Meyers",
+      "cap": 1.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmeyers"
+     },
+     {
+      "n": "Melanson",
+      "full": "Jacob Melanson",
+      "cap": 1.45,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jmelanson"
+     }
+    ],
+    "total": 8.2
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Dunn",
+      "full": "Vince Dunn",
+      "cap": 7.35,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "vdunn"
+     },
+     {
+      "n": "Evans",
+      "full": "Ryker Evans",
+      "cap": 2.05,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "revans"
+     }
+    ],
+    "total": 9.4
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Mahura",
+      "full": "Joshua Mahura",
+      "cap": 0.907,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jmahura"
+     },
+     {
+      "n": "Montour",
+      "full": "Brandon Montour",
+      "cap": 7.143,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmontour"
+     }
+    ],
+    "total": 8.05
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Lindgren",
+      "full": "Ryan Lindgren",
+      "cap": 4.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rlindgren"
+     },
+     {
+      "n": "Larsson",
+      "full": "Adam Larsson",
+      "cap": 5.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "alarsson"
+     }
+    ],
+    "total": 9.75
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Daccord",
+      "full": "Joey Daccord",
+      "cap": 5.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdaccord",
+      "note": "projected starter"
+     },
+     {
+      "n": "Grubauer",
+      "full": "Philipp Grubauer",
+      "cap": 5.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pgrubauer",
+      "note": "backup"
+     }
+    ],
+    "total": 10.9
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Catton",
+    "status": "IR",
+    "cap": 0.954
+   },
+   {
+    "n": "Samoskevich",
+    "status": "IR",
+    "cap": 3.85
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
+  "_starter": "Daccord",
+  "_starter_status": null,
+  "_dressed": {
+   "kkakko": [
+    "Kakko",
+    4.525
+   ],
+   "mbeniers": [
+    "Beniers",
+    7.143
+   ],
+   "jeberle": [
+    "Eberle",
+    5.5
+   ],
+   "jmccann": [
+    "McCann",
+    5.0
+   ],
+   "cstephenson": [
+    "Stephenson",
+    6.25
+   ],
+   "fgaudreau": [
+    "Gaudreau",
+    2.1
+   ],
+   "rwinterton": [
+    "Winterton",
+    1.125
+   ],
+   "mwood": [
+    "Wood",
+    0.95
+   ],
+   "jfirkus": [
+    "Firkus",
+    0.892
+   ],
+   "bmcmann": [
+    "McMann",
+    5.75
+   ],
+   "bmeyers": [
+    "Meyers",
+    1.0
+   ],
+   "jmelanson": [
+    "Melanson",
+    1.45
+   ],
+   "vdunn": [
+    "Dunn",
+    7.35
+   ],
+   "revans": [
+    "Evans",
+    2.05
+   ],
+   "jmahura": [
+    "Mahura",
+    0.907
+   ],
+   "bmontour": [
+    "Montour",
+    7.143
+   ],
+   "rlindgren": [
+    "Lindgren",
+    4.5
+   ],
+   "alarsson": [
+    "Larsson",
+    5.25
+   ],
+   "jdaccord": [
+    "Daccord",
+    5.0
+   ],
+   "pgrubauer": [
+    "Grubauer",
+    5.9
+   ]
+  }
+ },
+ "home": {
+  "name": "Colorado Avalanche",
+  "abbr": "COL",
+  "color": "#8B2942",
+  "cap_total": 105.8,
+  "cap_space": 1.07,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 80.05,
+  "fwd": 49.37,
+  "def": 27.2,
+  "goalies": 3.48,
+  "avg_skater": 4.25,
+  "top_paid": "Necas $11.50M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 11:08 AM ET (via Last Game (2026-12-18))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Lehkonen",
+      "full": "Artturi Lehkonen",
+      "cap": 4.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "alehkonen"
+     },
+     {
+      "n": "Nelson",
+      "full": "Brock Nelson",
+      "cap": 7.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bnelson"
+     },
+     {
+      "n": "Hughes",
+      "full": "T.J. Hughes",
+      "cap": 0.953,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "thughes"
+     }
+    ],
+    "total": 12.95
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Landeskog",
+      "full": "Gabriel Landeskog",
+      "cap": 7.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "glandeskog"
+     },
+     {
+      "n": "Kadri",
+      "full": "Nazem Kadri",
+      "cap": 7.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nkadri"
+     },
+     {
+      "n": "Necas",
+      "full": "Martin Necas",
+      "cap": 11.5,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mnecas"
+     }
+    ],
+    "total": 25.5
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Schwartz",
+      "full": "Jaden Schwartz",
+      "cap": 3.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jschwartz"
+     },
+     {
+      "n": "Svechkov",
+      "full": "Fedor Svechkov",
+      "cap": 1.25,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "fsvechkov"
+     },
+     {
+      "n": "Kelly",
+      "full": "Parker Kelly",
+      "cap": 1.7,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "pkelly"
+     }
+    ],
+    "total": 6.2
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "L'Heureux",
+      "full": "Zachary L'Heureux",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "zlheureux"
+     },
+     {
+      "n": "Roy",
+      "full": "Nicolas Roy",
+      "cap": 3.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nroy"
+     },
+     {
+      "n": "Lysell",
+      "full": "Fabian Lysell",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "flysell"
+     }
+    ],
+    "total": 4.72
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Kulak",
+      "full": "Brett Kulak",
+      "cap": 4.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bkulak"
+     },
+     {
+      "n": "Makar",
+      "full": "Cale Makar",
+      "cap": 9.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "cmakar"
+     }
+    ],
+    "total": 13.5
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Toews",
+      "full": "Devon Toews",
+      "cap": 7.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dtoews"
+     },
+     {
+      "n": "Malinski",
+      "full": "Sam Malinski",
+      "cap": 4.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "smalinski"
+     }
+    ],
+    "total": 12.0
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Reilly",
+      "full": "Mike Reilly",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mreilly"
+     },
+     {
+      "n": "Burns",
+      "full": "Brent Burns",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bburns"
+     }
+    ],
+    "total": 1.7
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Nabokov",
+      "full": "Ilya Nabokov",
+      "cap": 0.975,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "inabokov",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Wedgewood",
+      "full": "Scott Wedgewood",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "swedgewood",
+      "note": "backup"
+     }
+    ],
+    "total": 3.48
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Manson",
+    "status": "IR",
+    "cap": 3.95
+   },
+   {
+    "n": "MacKinnon",
+    "status": "IR",
+    "cap": 12.604
+   },
+   {
+    "n": "Blackwood",
+    "status": "Out",
+    "cap": 5.25
+   },
+   {
+    "n": "O'Connor",
+    "status": "Out",
+    "cap": 2.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
+  "_starter": "Nabokov",
+  "_starter_status": "Confirmed",
+  "_dressed": {
+   "alehkonen": [
+    "Lehkonen",
+    4.5
+   ],
+   "bnelson": [
+    "Nelson",
+    7.5
+   ],
+   "thughes": [
+    "Hughes",
+    0.953
+   ],
+   "glandeskog": [
+    "Landeskog",
+    7.0
+   ],
+   "nkadri": [
+    "Kadri",
+    7.0
+   ],
+   "mnecas": [
+    "Necas",
+    11.5
+   ],
+   "jschwartz": [
+    "Schwartz",
+    3.25
+   ],
+   "fsvechkov": [
+    "Svechkov",
+    1.25
+   ],
+   "pkelly": [
+    "Kelly",
+    1.7
+   ],
+   "zlheureux": [
+    "L'Heureux",
+    0.875
+   ],
+   "nroy": [
+    "Roy",
+    3.0
+   ],
+   "flysell": [
+    "Lysell",
+    0.85
+   ],
+   "bkulak": [
+    "Kulak",
+    4.5
+   ],
+   "cmakar": [
+    "Makar",
+    9.0
+   ],
+   "dtoews": [
+    "Toews",
+    7.25
+   ],
+   "smalinski": [
+    "Malinski",
+    4.75
+   ],
+   "mreilly": [
+    "Reilly",
+    0.85
+   ],
+   "bburns": [
+    "Burns",
+    0.85
+   ],
+   "inabokov": [
+    "Nabokov",
+    0.975
+   ],
+   "swedgewood": [
+    "Wedgewood",
+    2.5
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 17.17,
+   "home": 12.95,
+   "take": "Kraken' top line costs $4.22M more; Avalanche need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 9.4,
+   "home": 13.5,
+   "take": "Avalanche' top pair costs $4.10M more; Kraken need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 5.0,
+   "home": 0.975,
+   "take": "Daccord ($5.00M, projected starter) vs Nabokov ($0.97M, confirmed starter): Daccord costs $4.03M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Necas (COL) at $11.50M.",
+  "Bargain in a top spot: Hughes (COL) plays L1 for $0.95M.",
+  "Contracts ending this season: McCann (SEA, $5.00M, UFA), Wood (SEA, $0.95M, RFA), Dunn (SEA, $7.35M, UFA), Evans (SEA, $2.05M, RFA), Mahura (SEA, $0.91M, UFA).",
+  "SEA has $4.80M of cap hit not dressed (Catton, Samoskevich).",
+  "COL has $24.30M of cap hit not dressed (Manson, MacKinnon, Blackwood, O'Connor)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Seattle Kraken lines",
+   "url": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Colorado Avalanche lines",
+   "url": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-20"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020584"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Sat Dec 19, 8:00 PM ET",
+ "lineup_checked": "2026-12-19T20:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "next_check": {
+  "at": "2026-12-20T08:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}

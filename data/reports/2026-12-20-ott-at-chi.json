@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$8.25M vs $5.83M",
-   "sub": "Ullmark vs Knight"
+   "value": "$8.25M vs $0.88M",
+   "sub": "Ullmark vs Commesso"
   },
   {
    "label": "Not dressed, OTT",
@@ -47,7 +47,7 @@
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 12:54 PM ET (via Ottawa Senators)",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 11:15 AM ET (via Last Game (2026-12-18))",
   "lines": [
    {
     "label": "L1",
@@ -394,7 +394,7 @@
   "avg_skater": 2.78,
   "top_paid": "Nazar $6.60M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 12:39 PM ET (via Scott Powers)",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 11:14 AM ET (via Last Game (2026-12-18))",
   "lines": [
    {
     "label": "L1",
@@ -604,16 +604,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Knight",
-      "full": "Spencer Knight",
-      "cap": 5.833,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "sknight",
-      "note": "projected starter"
-     },
-     {
       "n": "Commesso",
       "full": "Drew Commesso",
       "cap": 0.875,
@@ -621,6 +611,16 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "dcommesso",
+      "note": "projected starter"
+     },
+     {
+      "n": "Knight",
+      "full": "Spencer Knight",
+      "cap": 5.833,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sknight",
       "note": "backup"
      }
     ],
@@ -645,7 +645,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
-  "_starter": "Knight",
+  "_starter": "Commesso",
   "_starter_status": null,
   "_dressed": {
    "afrondell": [
@@ -720,13 +720,13 @@
     "Levshunov",
     0.975
    ],
-   "sknight": [
-    "Knight",
-    5.833
-   ],
    "dcommesso": [
     "Commesso",
     0.875
+   ],
+   "sknight": [
+    "Knight",
+    5.833
    ]
   }
  },
@@ -735,26 +735,26 @@
    "label": "Top line vs top line",
    "away": 20.95,
    "home": 7.56,
-   "take": "Ottawa's top line costs $20.95M, easily outpacing Chicago's young $7.56M first line."
+   "take": "Ottawa's top line carries a $20.95M cap hit, easily outpacing Chicago's $7.56M first line."
   },
   {
    "label": "Top pair vs top pair",
    "away": 12.65,
    "home": 5.54,
-   "take": "On the blue line, Ottawa's top pair commands $12.65M compared to just $5.54M for Chicago's top duo."
+   "take": "On defense, Ottawa's top pairing accounts for a $12.65M cap hit compared to $5.54M for Chicago."
   },
   {
    "label": "Goalie vs goalie",
    "away": 8.25,
-   "home": 5.833,
-   "take": "In net, Ottawa projected starter Ullmark carries an $8.25M cap hit, topping Chicago's entire $6.71M goalie room."
+   "home": 0.875,
+   "take": "In net, Ottawa dresses an $8.25M starter in Ullmark, while Chicago's entire goalie tandem totals $6.71M."
   }
  ],
  "notes": [
-  "Chicago has huge star power out of the lineup with Bedard ($15.00M) and Kane ($8.00M) both sidelined.",
-  "The Blackhawks also have defenseman Byram ($6.25M) sitting on injured reserve.",
-  "Senators defenseman Zub ($4.60M) is playing on an expiring deal before hitting UFA status.",
-  "Ottawa is without Eklund ($5.60M) on injured reserve and Foegele ($3.50M) listed as out."
+  "Chicago has massive star power sitting out, with Bedard ($15.00M) and Kane ($8.00M) sidelined.",
+  "Ottawa is missing key contributors with Eklund ($5.60M) on IR and Foegele ($3.50M) scratched.",
+  "Ottawa commits a hefty $13.00M cap hit to its second defense pair of Chabot ($8.00M) and Spence ($5.00M).",
+  "Teravainen ($5.40M) and Greenway ($4.00M) are both playing on expiring one-year contracts for Chicago."
  ],
  "sources": [
   {
@@ -775,13 +775,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 8:00 AM ET",
- "lineup_checked": "2026-12-19T08:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Sat Dec 19, 8:00 PM ET",
+ "lineup_checked": "2026-12-19T20:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "CHI: Commesso now in net (was Knight)"
+ ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-19T20:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-20T02:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
