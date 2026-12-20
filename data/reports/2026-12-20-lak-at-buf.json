@@ -36,7 +36,7 @@
   "abbr": "LAK",
   "color": "#000000",
   "cap_total": 103.01,
-  "cap_space": 1.68,
+  "cap_space": 1.7,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -47,7 +47,7 @@
   "avg_skater": 4.87,
   "top_paid": "Panarin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 18, 1:31 PM ET (via Last Game (2026-12-17))",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 6:39 PM ET (via Zach Dooley)",
   "lines": [
    {
     "label": "L1",
@@ -378,7 +378,7 @@
   "abbr": "BUF",
   "color": "#003087",
   "cap_total": 102.0,
-  "cap_space": 3.4,
+  "cap_space": 3.43,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -776,13 +776,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 19, 6:00 PM ET",
- "lineup_checked": "2026-12-19T18:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sun Dec 20, 6:00 AM ET",
+ "lineup_checked": "2026-12-20T06:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-20T06:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-20T12:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
