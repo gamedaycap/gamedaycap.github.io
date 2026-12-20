@@ -4,7 +4,7 @@
  "nhl_id": 2026020580,
  "away_nick": "Stars",
  "home_nick": "Jets",
- "headline": "Stars dress $1.56M more than the Jets tonight",
+ "headline": "Jets dress $9.42M more than the Stars tonight",
  "date": "Sun, Dec 20, 2026",
  "time": "5:00 PM ET",
  "venue": "Canada Life Centre",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$0.22M",
-   "sub": "DAL $21.35M vs WPG $21.57M"
+   "value": "$11.37M",
+   "sub": "DAL $10.20M vs WPG $21.57M"
   },
   {
    "label": "In net",
@@ -22,7 +22,7 @@
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$20.27M",
+   "value": "$32.27M",
    "sub": "Duchene, Seguin, Bichsel, Faksa"
   },
   {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 86.21,
-  "fwd": 49.14,
+  "dressed_total": 75.23,
+  "fwd": 38.16,
   "def": 27.77,
   "goalies": 9.3,
-  "avg_skater": 4.27,
-  "top_paid": "Rantanen $12.00M",
+  "avg_skater": 3.66,
+  "top_paid": "Robertson $12.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 6:46 PM ET (via Mike Heika)",
+  "lineup_source": "Daily Faceoff, updated Dec 20, 12:13 PM ET (via DFO Projections)",
   "lines": [
    {
     "label": "L1",
@@ -71,16 +71,16 @@
       "key": "wjohnston"
      },
      {
-      "n": "Rantanen",
-      "full": "Mikko Rantanen",
-      "cap": 12.0,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Benn",
+      "full": "Jamie Benn",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "mrantanen"
+      "key": "jbenn"
      }
     ],
-    "total": 21.35
+    "total": 10.2
    },
    {
     "label": "L2",
@@ -137,13 +137,13 @@
       "key": "ssteel"
      },
      {
-      "n": "Benn",
-      "full": "Jamie Benn",
+      "n": "Perron",
+      "full": "David Perron",
       "cap": 0.85,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "jbenn"
+      "key": "dperron"
      }
     ],
     "total": 3.95
@@ -170,16 +170,16 @@
       "key": "oback"
      },
      {
-      "n": "Perron",
-      "full": "David Perron",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "dperron"
+      "n": "D. Hryckowian",
+      "full": "Dylan Hryckowian",
+      "cap": 1.014,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dhryckowian"
      }
     ],
-    "total": 2.52
+    "total": 2.69
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "cdesmith",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Oettinger",
@@ -305,11 +305,16 @@
     "n": "Myers",
     "status": "Day-to-day",
     "cap": 3.0
+   },
+   {
+    "n": "Rantanen",
+    "status": "Out",
+    "cap": 12.0
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
   "_starter": "DeSmith",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jhryckowian": [
     "J. Hryckowian",
@@ -319,9 +324,9 @@
     "Johnston",
     8.4
    ],
-   "mrantanen": [
-    "Rantanen",
-    12.0
+   "jbenn": [
+    "Benn",
+    0.85
    ],
    "jrobertson": [
     "Robertson",
@@ -343,8 +348,8 @@
     "Steel",
     2.1
    ],
-   "jbenn": [
-    "Benn",
+   "dperron": [
+    "Perron",
     0.85
    ],
    "cblackwell": [
@@ -355,9 +360,9 @@
     "Back",
     0.825
    ],
-   "dperron": [
-    "Perron",
-    0.85
+   "dhryckowian": [
+    "D. Hryckowian",
+    1.014
    ],
    "elindell": [
     "Lindell",
@@ -743,9 +748,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 21.35,
+   "away": 10.2,
    "home": 21.57,
-   "take": "Within $0.22M of each other: an even top line in dollars."
+   "take": "Jets' top line costs $11.37M more; Stars need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -757,14 +762,14 @@
    "label": "Goalie vs goalie",
    "away": 1.05,
    "home": 1.1,
-   "take": "DeSmith ($1.05M, projected starter) vs Daws ($1.10M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "DeSmith ($1.05M, confirmed starter) vs Daws ($1.10M, projected starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Rantanen (DAL) at $12.00M.",
-  "Bargain in a top spot: Salomonsson (WPG) plays D1 for $0.86M.",
-  "Contracts ending this season: Robertson (DAL, $12.00M, UFA), Kiviranta (DAL, $1.00M, UFA), Steel (DAL, $2.10M, UFA), Benn (DAL, $0.85M, UFA), Blackwell (DAL, $0.85M, UFA).",
-  "DAL has $20.27M of cap hit not dressed (Duchene, Seguin, Bichsel, Faksa, Myers).",
+  "Biggest cap hit in the game: Robertson (DAL) at $12.00M.",
+  "Bargain in a top spot: Benn (DAL) plays L1 for $0.85M.",
+  "Contracts ending this season: Benn (DAL, $0.85M, UFA), Robertson (DAL, $12.00M, UFA), Kiviranta (DAL, $1.00M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA).",
+  "DAL has $32.27M of cap hit not dressed (Duchene, Seguin, Bichsel, Faksa, Myers).",
   "WPG has $6.65M of cap hit not dressed (Bjugstad, DeMelo)."
  ],
  "sources": [
@@ -786,20 +791,23 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 11:00 AM ET",
- "lineup_checked": "2026-12-20T11:00-05:00",
+ "generated": "Updated Sun Dec 20, 2:00 PM ET",
+ "lineup_checked": "2026-12-20T14:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
  "lineup_changes": [
   "WPG: Namestnikov ($3.00M) in; Bauer ($0.88M) out",
   "DAL: DeSmith now in net (was Oettinger)",
-  "WPG: Daws now in net (was Skinner)"
+  "WPG: Daws now in net (was Skinner)",
+  "DAL: D. Hryckowian ($1.01M) in; Rantanen ($12.00M) out",
+  "DAL: DeSmith confirmed as starter"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-20T14:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-20T15:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
