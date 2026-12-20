@@ -4,7 +4,7 @@
  "nhl_id": 2026020582,
  "away_nick": "Rangers",
  "home_nick": "Islanders",
- "headline": "Rangers dress $14.44M more than the Islanders tonight",
+ "headline": "Rangers dress $19.94M more than the Islanders tonight",
  "date": "Sun, Dec 20, 2026",
  "time": "7:00 PM ET",
  "venue": "UBS Arena",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$4.38M",
-   "sub": "NYR $16.89M vs NYI $21.27M"
+   "value": "$2.38M",
+   "sub": "NYR $16.89M vs NYI $19.27M"
   },
   {
    "label": "In net",
@@ -415,14 +415,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 71.76,
-  "fwd": 47.27,
+  "dressed_total": 66.26,
+  "fwd": 41.77,
   "def": 13.49,
   "goalies": 11.0,
-  "avg_skater": 3.38,
+  "avg_skater": 3.07,
   "top_paid": "Barzal $9.15M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:28 AM ET (via Last Game (2026-12-18))",
+  "lineup_source": "Daily Faceoff, updated Dec 20, 5:43 PM ET (via DFO Projections)",
   "lines": [
    {
     "label": "L1",
@@ -437,14 +437,13 @@
       "key": "sholmstrom"
      },
      {
-      "n": "Horvat",
-      "full": "Bo Horvat",
-      "cap": 8.5,
-      "yrs": "5 yrs, UFA",
+      "n": "Schenn",
+      "full": "Brayden Schenn",
+      "cap": 6.5,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bhorvat",
-      "note": "game-time decision"
+      "key": "bschenn"
      },
      {
       "n": "Barzal",
@@ -456,7 +455,7 @@
       "key": "mbarzal"
      }
     ],
-    "total": 21.27
+    "total": 19.27
    },
    {
     "label": "L2",
@@ -471,13 +470,13 @@
       "key": "eheineman"
      },
      {
-      "n": "Schenn",
-      "full": "Brayden Schenn",
-      "cap": 6.5,
-      "yrs": "2 yrs, UFA",
+      "n": "Pageau",
+      "full": "Jean-Gabriel Pageau",
+      "cap": 4.85,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bschenn"
+      "key": "jpageau"
      },
      {
       "n": "Eklund",
@@ -489,7 +488,7 @@
       "key": "veklund"
      }
     ],
-    "total": 8.57
+    "total": 6.92
    },
    {
     "label": "L3",
@@ -504,13 +503,13 @@
       "key": "opalat"
      },
      {
-      "n": "Pageau",
-      "full": "Jean-Gabriel Pageau",
-      "cap": 4.85,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Cizikas",
+      "full": "Casey Cizikas",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "jpageau"
+      "key": "ccizikas"
      },
      {
       "n": "Finley",
@@ -522,7 +521,7 @@
       "key": "qfinley"
      }
     ],
-    "total": 11.83
+    "total": 9.48
    },
    {
     "label": "L4",
@@ -537,26 +536,25 @@
       "key": "mmaccelli"
      },
      {
-      "n": "Cizikas",
-      "full": "Casey Cizikas",
-      "cap": 2.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "ccizikas"
-     },
-     {
-      "n": "Chaffee",
-      "full": "Mitchell Chaffee",
+      "n": "MacLean",
+      "full": "Kyle MacLean",
       "cap": 0.85,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "mchaffee",
-      "note": "game-time decision"
+      "key": "kmaclean"
+     },
+     {
+      "n": "Engvall",
+      "full": "Pierre Engvall",
+      "cap": 3.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "pengvall"
      }
     ],
-    "total": 5.6
+    "total": 6.1
    },
    {
     "label": "D1",
@@ -641,7 +639,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "isorokin",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Varlamov",
@@ -696,15 +694,15 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
   "_starter": "Sorokin",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "sholmstrom": [
     "Holmstrom",
     3.625
    ],
-   "bhorvat": [
-    "Horvat",
-    8.5
+   "bschenn": [
+    "Schenn",
+    6.5
    ],
    "mbarzal": [
     "Barzal",
@@ -714,9 +712,9 @@
     "Heineman",
     1.1
    ],
-   "bschenn": [
-    "Schenn",
-    6.5
+   "jpageau": [
+    "Pageau",
+    4.85
    ],
    "veklund": [
     "Eklund",
@@ -726,9 +724,9 @@
     "Palat",
     6.0
    ],
-   "jpageau": [
-    "Pageau",
-    4.85
+   "ccizikas": [
+    "Cizikas",
+    2.5
    ],
    "qfinley": [
     "Finley",
@@ -738,13 +736,13 @@
     "Maccelli",
     2.25
    ],
-   "ccizikas": [
-    "Cizikas",
-    2.5
-   ],
-   "mchaffee": [
-    "Chaffee",
+   "kmaclean": [
+    "MacLean",
     0.85
+   ],
+   "pengvall": [
+    "Engvall",
+    3.0
    ],
    "lstanley": [
     "Stanley",
@@ -784,8 +782,8 @@
   {
    "label": "Top line vs top line",
    "away": 16.89,
-   "home": 21.27,
-   "take": "Islanders' top line costs $4.38M more; Rangers need theirs to outplay the price tag."
+   "home": 19.27,
+   "take": "Islanders' top line costs $2.38M more; Rangers need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -797,7 +795,7 @@
    "label": "Goalie vs goalie",
    "away": 0.875,
    "home": 8.25,
-   "take": "Garand ($0.88M, confirmed starter) vs Sorokin ($8.25M, projected starter): Sorokin costs $7.38M more in the crease."
+   "take": "Garand ($0.88M, confirmed starter) vs Sorokin ($8.25M, confirmed starter): Sorokin costs $7.38M more in the crease."
   }
  ],
  "notes": [
@@ -826,20 +824,23 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 5:30 PM ET",
- "lineup_checked": "2026-12-20T17:30-05:00",
+ "generated": "Updated Sun Dec 20, 6:30 PM ET",
+ "lineup_checked": "2026-12-20T18:30-05:00",
  "lineup_checks": [
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
  ],
  "lineup_changes": [
-  "NYR: Garand confirmed as starter"
+  "NYR: Garand confirmed as starter",
+  "NYI: MacLean ($0.85M), Engvall ($3.00M) in; Horvat ($8.50M), Chaffee ($0.85M) out",
+  "NYI: Sorokin confirmed as starter"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-20T18:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2026-12-20T19:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
