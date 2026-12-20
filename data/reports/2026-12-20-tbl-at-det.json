@@ -4,7 +4,7 @@
  "nhl_id": 2026020578,
  "away_nick": "Lightning",
  "home_nick": "Red Wings",
- "headline": "Red Wings dress $0.09M more than the Lightning tonight",
+ "headline": "Lightning dress $5.34M more than the Red Wings tonight",
  "date": "Sun, Dec 20, 2026",
  "time": "5:00 PM ET",
  "venue": "Little Caesars Arena",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.84M vs $6.40M",
-   "sub": "Hildeby vs Gibson"
+   "value": "$0.85M vs $0.97M",
+   "sub": "Sogaard vs Postava"
   },
   {
    "label": "Not dressed, TBL",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hildeby",
-      "full": "Dennis Hildeby",
-      "cap": 0.842,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dhildeby",
-      "note": "projected starter"
-     },
-     {
       "n": "Sogaard",
       "full": "Mads Sogaard",
       "cap": 0.85,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "msogaard",
+      "note": "projected starter"
+     },
+     {
+      "n": "Hildeby",
+      "full": "Dennis Hildeby",
+      "cap": 0.842,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dhildeby",
       "note": "backup"
      }
     ],
@@ -313,7 +313,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
-  "_starter": "Hildeby",
+  "_starter": "Sogaard",
   "_starter_status": null,
   "_dressed": {
    "jguentzel": [
@@ -388,13 +388,13 @@
     "Crozier",
     0.875
    ],
-   "dhildeby": [
-    "Hildeby",
-    0.842
-   ],
    "msogaard": [
     "Sogaard",
     0.85
+   ],
+   "dhildeby": [
+    "Hildeby",
+    0.842
    ]
   }
  },
@@ -407,10 +407,10 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.51,
+  "dressed_total": 76.08,
   "fwd": 44.61,
   "def": 30.5,
-  "goalies": 6.4,
+  "goalies": 0.97,
   "avg_skater": 4.17,
   "top_paid": "Edvinsson $9.50M",
   "lineup_status": "Projected",
@@ -624,13 +624,13 @@
     "label": "G",
     "players": [
      {
-      "n": "Gibson",
-      "full": "John Gibson",
-      "cap": 6.4,
-      "yrs": "1 yr, ufa",
+      "n": "Postava",
+      "full": "Michal Postava",
+      "cap": 0.975,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "ufa",
-      "key": "jgibson",
+      "kind": "RFA",
+      "key": "mpostava",
       "note": "projected starter"
      },
      {
@@ -644,7 +644,7 @@
       "note": "backup"
      }
     ],
-    "total": 6.4
+    "total": 0.97
    }
   ],
   "injuries": [
@@ -655,7 +655,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
-  "_starter": "Gibson",
+  "_starter": "Postava",
   "_starter_status": null,
   "_dressed": {
    "adebrincat": [
@@ -726,9 +726,9 @@
     "Chiarot",
     3.85
    ],
-   "jgibson": [
-    "Gibson",
-    6.4
+   "mpostava": [
+    "Postava",
+    0.975
    ],
    "dtarasov": [
     "Tarasov",
@@ -751,9 +751,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.842,
-   "home": 6.4,
-   "take": "Hildeby ($0.84M, projected starter) vs Gibson ($6.40M, projected starter): Gibson costs $5.56M more in the crease."
+   "away": 0.85,
+   "home": 0.975,
+   "take": "Sogaard ($0.85M, projected starter) vs Postava ($0.97M, projected starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -782,17 +782,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 5:00 AM ET",
- "lineup_checked": "2026-12-20T05:00-05:00",
+ "generated": "Updated Sun Dec 20, 11:00 AM ET",
+ "lineup_checked": "2026-12-20T11:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "TBL: Sabourin ($0.85M) in; Pelletier ($0.88M) out"
+  "TBL: Sabourin ($0.85M) in; Pelletier ($0.88M) out",
+  "TBL: Sogaard now in net (was Hildeby)",
+  "DET: Postava ($0.97M) in; Gibson ($6.40M) out",
+  "DET: Postava now in net (was Gibson)"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-20T11:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-20T14:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

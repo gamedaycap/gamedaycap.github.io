@@ -4,7 +4,7 @@
  "nhl_id": 2026020580,
  "away_nick": "Stars",
  "home_nick": "Jets",
- "headline": "Dallas dresses $1.56M more cap hit than Winnipeg tonight.",
+ "headline": "Stars dress $1.56M more than the Jets tonight",
  "date": "Sun, Dec 20, 2026",
  "time": "5:00 PM ET",
  "venue": "Canada Life Centre",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$8.25M vs $3.75M",
-   "sub": "Oettinger vs Skinner"
+   "value": "$1.05M vs $1.10M",
+   "sub": "DeSmith vs Daws"
   },
   {
    "label": "Not dressed, DAL",
@@ -53,7 +53,7 @@
     "label": "L1",
     "players": [
      {
-      "n": "Hryckowian",
+      "n": "J. Hryckowian",
       "full": "Justin Hryckowian",
       "cap": 0.95,
       "yrs": "2 yrs, UFA",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Oettinger",
-      "full": "Jake Oettinger",
-      "cap": 8.25,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "joettinger",
-      "note": "projected starter"
-     },
-     {
       "n": "DeSmith",
       "full": "Casey DeSmith",
       "cap": 1.05,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "cdesmith",
+      "note": "projected starter"
+     },
+     {
+      "n": "Oettinger",
+      "full": "Jake Oettinger",
+      "cap": 8.25,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "joettinger",
       "note": "backup"
      }
     ],
@@ -308,11 +308,11 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
-  "_starter": "Oettinger",
+  "_starter": "DeSmith",
   "_starter_status": null,
   "_dressed": {
    "jhryckowian": [
-    "Hryckowian",
+    "J. Hryckowian",
     0.95
    ],
    "wjohnston": [
@@ -383,13 +383,13 @@
     "Burroughs",
     0.85
    ],
-   "joettinger": [
-    "Oettinger",
-    8.25
-   ],
    "cdesmith": [
     "DeSmith",
     1.05
+   ],
+   "joettinger": [
+    "Oettinger",
+    8.25
    ]
   }
  },
@@ -619,16 +619,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Skinner",
-      "full": "Stuart Skinner",
-      "cap": 3.75,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "sskinner",
-      "note": "projected starter"
-     },
-     {
       "n": "Daws",
       "full": "Nico Daws",
       "cap": 1.1,
@@ -636,6 +626,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ndaws",
+      "note": "projected starter"
+     },
+     {
+      "n": "Skinner",
+      "full": "Stuart Skinner",
+      "cap": 3.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sskinner",
       "note": "backup"
      }
     ],
@@ -655,7 +655,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
-  "_starter": "Skinner",
+  "_starter": "Daws",
   "_starter_status": null,
   "_dressed": {
    "kconnor": [
@@ -730,13 +730,13 @@
     "Fleury",
     0.95
    ],
-   "sskinner": [
-    "Skinner",
-    3.75
-   ],
    "ndaws": [
     "Daws",
     1.1
+   ],
+   "sskinner": [
+    "Skinner",
+    3.75
    ]
   }
  },
@@ -745,26 +745,27 @@
    "label": "Top line vs top line",
    "away": 21.35,
    "home": 21.57,
-   "take": "Winnipeg's top forward line dresses $21.57M, edging the Dallas top trio by $0.22M."
+   "take": "Within $0.22M of each other: an even top line in dollars."
   },
   {
    "label": "Top pair vs top pair",
    "away": 13.7,
    "home": 7.12,
-   "take": "The Stars hold a major advantage on the top blue-line pair, dressing $13.70M compared to $7.12M for the Jets."
+   "take": "Stars' top pair costs $6.58M more; Jets need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 8.25,
-   "home": 3.75,
-   "take": "Between the pipes, Dallas dresses $9.30M to Winnipeg's $4.85M, led by starter Oettinger at $8.25M over Skinner at $3.75M."
+   "away": 1.05,
+   "home": 1.1,
+   "take": "DeSmith ($1.05M, projected starter) vs Daws ($1.10M, projected starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
-  "Dallas has serious money sitting out on IR, headlined by Seguin at $9.85M and Duchene at $4.50M.",
-  "Robertson is skating on an expiring contract for Dallas that carries a $12.00M cap hit.",
-  "Winnipeg has $4.90M sidelined on IR with defenseman DeMelo out of action.",
-  "Benn provides low-cost depth on the Stars' third line with an expiring $0.85M cap hit."
+  "Biggest cap hit in the game: Rantanen (DAL) at $12.00M.",
+  "Bargain in a top spot: Salomonsson (WPG) plays D1 for $0.86M.",
+  "Contracts ending this season: Robertson (DAL, $12.00M, UFA), Kiviranta (DAL, $1.00M, UFA), Steel (DAL, $2.10M, UFA), Benn (DAL, $0.85M, UFA), Blackwell (DAL, $0.85M, UFA).",
+  "DAL has $20.27M of cap hit not dressed (Duchene, Seguin, Bichsel, Faksa, Myers).",
+  "WPG has $6.65M of cap hit not dressed (Bjugstad, DeMelo)."
  ],
  "sources": [
   {
@@ -784,18 +785,21 @@
    "url": "https://www.nhl.com/gamecenter/2026020580"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sun Dec 20, 5:00 AM ET",
- "lineup_checked": "2026-12-20T05:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Sun Dec 20, 11:00 AM ET",
+ "lineup_checked": "2026-12-20T11:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "WPG: Namestnikov ($3.00M) in; Bauer ($0.88M) out"
+  "WPG: Namestnikov ($3.00M) in; Bauer ($0.88M) out",
+  "DAL: DeSmith now in net (was Oettinger)",
+  "WPG: Daws now in net (was Skinner)"
  ],
- "_ai": true,
+ "_ai": false,
  "next_check": {
-  "at": "2026-12-20T11:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-20T14:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
