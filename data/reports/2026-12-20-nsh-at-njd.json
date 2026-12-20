@@ -4,7 +4,7 @@
  "nhl_id": 2026020581,
  "away_nick": "Predators",
  "home_nick": "Devils",
- "headline": "The Devils dress $5.52M more cap hit than the Predators tonight.",
+ "headline": "New Jersey dresses $5.28M more cap hit than Nashville tonight.",
  "date": "Sun, Dec 20, 2026",
  "time": "7:00 PM ET",
  "venue": "Prudential Center",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, NJD",
-   "value": "$12.00M",
-   "sub": "Kovacevic, Pesce, Glass"
+   "value": "$9.50M",
+   "sub": "Kovacevic, Pesce"
   }
  ],
  "away": {
@@ -376,11 +376,11 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 92.09,
-  "fwd": 54.12,
+  "dressed_total": 91.85,
+  "fwd": 53.88,
   "def": 28.07,
   "goalies": 9.9,
-  "avg_skater": 4.57,
+  "avg_skater": 4.55,
   "top_paid": "L. Hughes $9.00M",
   "lineup_status": "Projected",
   "lineup_source": "Daily Faceoff, updated Dec 19, 11:58 AM ET (via New Jersey Devils)",
@@ -497,6 +497,15 @@
       "key": "jboqvist"
      },
      {
+      "n": "Glass",
+      "full": "Cody Glass",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "cglass"
+     },
+     {
       "n": "Lombardi",
       "full": "Amadeus Lombardi",
       "cap": 0.875,
@@ -504,18 +513,9 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "alombardi"
-     },
-     {
-      "n": "Noesen",
-      "full": "Stefan Noesen",
-      "cap": 2.75,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "snoesen"
      }
     ],
-    "total": 5.12
+    "total": 4.88
    },
    {
     "label": "D1",
@@ -626,11 +626,6 @@
     "n": "Pesce",
     "status": "IR",
     "cap": 5.5
-   },
-   {
-    "n": "Glass",
-    "status": "IR",
-    "cap": 2.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
@@ -677,13 +672,13 @@
     "Boqvist",
     1.5
    ],
+   "cglass": [
+    "Glass",
+    2.5
+   ],
    "alombardi": [
     "Lombardi",
     0.875
-   ],
-   "snoesen": [
-    "Noesen",
-    2.75
    ],
    "jsiegenthaler": [
     "Siegenthaler",
@@ -724,26 +719,26 @@
    "label": "Top line vs top line",
    "away": 18.0,
    "home": 19.8,
-   "take": "New Jersey's top line carries a $19.80M cap hit, topping Nashville's top trio of $18.00M by $1.80M."
+   "take": "New Jersey's top forward line carries a $19.80M cap hit, outspending Nashville's $18.00M unit by $1.80M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.91,
    "home": 12.4,
-   "take": "On defense, the Devils' top pair costs $12.40M, which is $2.49M more than the Predators' $9.91M top unit."
+   "take": "On defense, the Devils deploy a $12.40M top pair compared to $9.91M for the Predators."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.25,
    "home": 8.098,
-   "take": "Between the pipes, New Jersey dresses a $9.90M goaltending tandem, besting Nashville's $8.99M netminding duo by $0.91M."
+   "take": "Between the pipes, New Jersey's goaltending tandem accounts for $9.90M in cap hit, eclipsing Nashville's $8.99M duo by $0.91M."
   }
  ],
  "notes": [
-  "New Jersey has $12.00M sitting out on injured reserve across Kovacevic ($4.00M), Pesce ($5.50M), and Glass ($2.50M).",
-  "Wilsby provides cheap depth on Nashville's top defensive pairing with a cap hit of just $0.85M.",
-  "Devils center Hischier carries a $7.25M cap hit on an expiring contract with one year left before UFA status.",
-  "Predators top-line center O'Reilly has a $4.50M cap hit in the final year of his deal."
+  "New Jersey leaves $9.50M sitting out on injured reserve between Pesce ($5.50M) and Kovacevic ($4.00M).",
+  "Nashville confirmed starter Annunen provides budget goaltending with a cap hit of just $1.25M.",
+  "Predators center O'Reilly carries a $4.50M cap hit with just 1 yr remaining before UFA status.",
+  "Devils captain Hischier enters the final year of his deal at a $7.25M cap hit."
  ],
  "sources": [
   {
@@ -764,20 +759,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sun Dec 20, 4:31 PM ET",
- "lineup_checked": "2026-12-20T16:31-05:00",
+ "generated": "Updated Sun Dec 20, 5:30 PM ET",
+ "lineup_checked": "2026-12-20T17:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "NSH: Annunen confirmed as starter",
-  "NJD: Hellebuyck confirmed as starter"
+  "NJD: Hellebuyck confirmed as starter",
+  "NJD: Glass ($2.50M) in; Noesen ($2.75M) out"
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-20T17:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-20T18:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
