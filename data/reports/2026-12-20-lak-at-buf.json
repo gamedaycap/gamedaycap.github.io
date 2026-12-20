@@ -4,7 +4,7 @@
  "nhl_id": 2026020579,
  "away_nick": "Kings",
  "home_nick": "Sabres",
- "headline": "The Kings dress $5.51M more cap hit than the Sabres tonight.",
+ "headline": "Kings dress $8.45M more than the Sabres tonight",
  "date": "Sun, Dec 20, 2026",
  "time": "6:00 PM ET",
  "venue": "KeyBank Center",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$2.25M vs $0.85M",
-   "sub": "Forsberg vs Ellis"
+   "value": "$0.93M vs $4.75M",
+   "sub": "George vs Luukkonen"
   },
   {
    "label": "Not dressed, LAK",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Forsberg",
-      "full": "Anton Forsberg",
-      "cap": 2.25,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "aforsberg",
-      "note": "projected starter"
-     },
-     {
       "n": "George",
       "full": "Carter George",
       "cap": 0.929,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "cgeorge",
+      "note": "projected starter"
+     },
+     {
+      "n": "Forsberg",
+      "full": "Anton Forsberg",
+      "cap": 2.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "aforsberg",
       "note": "backup"
      }
     ],
@@ -288,7 +288,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
-  "_starter": "Forsberg",
+  "_starter": "George",
   "_starter_status": null,
   "_dressed": {
    "apanarin": [
@@ -363,13 +363,13 @@
     "Dumoulin",
     4.0
    ],
-   "aforsberg": [
-    "Forsberg",
-    2.25
-   ],
    "cgeorge": [
     "George",
     0.929
+   ],
+   "aforsberg": [
+    "Forsberg",
+    2.25
    ]
   }
  },
@@ -382,14 +382,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 85.39,
-  "fwd": 48.79,
+  "dressed_total": 82.45,
+  "fwd": 45.85,
   "def": 31.0,
   "goalies": 5.6,
-  "avg_skater": 4.43,
+  "avg_skater": 4.27,
   "top_paid": "Dahlin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:13 AM ET (via Last Game (2026-12-18))",
+  "lineup_source": "Daily Faceoff, updated Dec 20, 10:13 AM ET (via Rachel Lenzi)",
   "lines": [
    {
     "label": "L1",
@@ -428,14 +428,13 @@
     "label": "L2",
     "players": [
      {
-      "n": "Zucker",
-      "full": "Jason Zucker",
-      "cap": 4.75,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jzucker",
-      "note": "game-time decision"
+      "n": "Kozak",
+      "full": "Tyson Kozak",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "tkozak"
      },
      {
       "n": "Kulich",
@@ -456,7 +455,7 @@
       "key": "jquinn"
      }
     ],
-    "total": 9.01
+    "total": 5.14
    },
    {
     "label": "L3",
@@ -504,13 +503,13 @@
       "key": "bmalenstyn"
      },
      {
-      "n": "Kozak",
-      "full": "Tyson Kozak",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "tkozak"
+      "n": "Danforth",
+      "full": "Justin Danforth",
+      "cap": 1.8,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jdanforth"
      },
      {
       "n": "Carrick",
@@ -522,7 +521,7 @@
       "key": "scarrick"
      }
     ],
-    "total": 4.79
+    "total": 5.72
    },
    {
     "label": "D1",
@@ -600,16 +599,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Ellis",
-      "full": "Colten Ellis",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "cellis",
-      "note": "projected starter"
-     },
-     {
       "n": "Luukkonen",
       "full": "Ukko-Pekka Luukkonen",
       "cap": 4.75,
@@ -617,6 +606,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "uluukkonen",
+      "note": "likely starter"
+     },
+     {
+      "n": "Ellis",
+      "full": "Colten Ellis",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "cellis",
       "note": "backup"
      }
     ],
@@ -636,7 +635,7 @@
    },
    {
     "n": "Zucker",
-    "status": "Day-to-day",
+    "status": "Out",
     "cap": 4.75
    },
    {
@@ -646,8 +645,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
-  "_starter": "Ellis",
-  "_starter_status": null,
+  "_starter": "Luukkonen",
+  "_starter_status": "Likely",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -661,9 +660,9 @@
     "Doan",
     6.95
    ],
-   "jzucker": [
-    "Zucker",
-    4.75
+   "tkozak": [
+    "Kozak",
+    0.875
    ],
    "jkulich": [
     "Kulich",
@@ -689,9 +688,9 @@
     "Malenstyn",
     2.917
    ],
-   "tkozak": [
-    "Kozak",
-    0.875
+   "jdanforth": [
+    "Danforth",
+    1.8
    ],
    "scarrick": [
     "Carrick",
@@ -721,13 +720,13 @@
     "Metsa",
     0.85
    ],
-   "cellis": [
-    "Ellis",
-    0.85
-   ],
    "uluukkonen": [
     "Luukkonen",
     4.75
+   ],
+   "cellis": [
+    "Ellis",
+    0.85
    ]
   }
  },
@@ -736,26 +735,27 @@
    "label": "Top line vs top line",
    "away": 25.73,
    "home": 21.59,
-   "take": "Los Angeles dresses $25.73M on its top forward line compared to $21.59M for Buffalo."
+   "take": "Kings' top line costs $4.14M more; Sabres need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 8.4,
    "home": 14.1,
-   "take": "Buffalo controls the top defense matchup, committing $14.10M on its first pair against $8.40M for the Kings."
+   "take": "Sabres' top pair costs $5.70M more; Kings need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 2.25,
-   "home": 0.85,
-   "take": "Projected starting goaltender Forsberg carries a $2.25M cap hit against Buffalo starter Ellis at $0.85M."
+   "away": 0.929,
+   "home": 4.75,
+   "take": "George ($0.93M, projected starter) vs Luukkonen ($4.75M, likely starter): Luukkonen costs $3.82M more in the crease."
   }
  ],
  "notes": [
-  "Kings goaltender Kuemper is day-to-day with $5.25M sitting out.",
-  "Panarin and Dahlin are the highest-paid dressed skaters, each carrying an $11.00M cap hit.",
-  "Buffalo has $4.75M parked on the bench with backup goaltender Luukkonen.",
-  "Los Angeles blueliner Doughty carries an $11.00M cap hit on an expiring contract."
+  "Biggest cap hit in the game: Panarin (LAK) at $11.00M.",
+  "Bargain in a top spot: Kozak (BUF) plays L2 for $0.88M.",
+  "Contracts ending this season: Zuccarello (LAK, $1.00M, UFA), Armia (LAK, $2.50M, UFA), Lee (LAK, $0.85M, RFA), Turcotte (LAK, $0.85M, RFA), Gustafsson (LAK, $1.00M, UFA).",
+  "LAK has $5.25M of cap hit not dressed (Kuemper).",
+  "BUF has $10.77M of cap hit not dressed (Grzelcyk, Samuelsson, Zucker, Ostlund)."
  ],
  "sources": [
   {
@@ -775,16 +775,21 @@
    "url": "https://www.nhl.com/gamecenter/2026020579"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sun Dec 20, 6:00 AM ET",
- "lineup_checked": "2026-12-20T06:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Sun Dec 20, 12:00 PM ET",
+ "lineup_checked": "2026-12-20T12:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
- "_ai": true,
+ "lineup_changes": [
+  "LAK: George now in net (was Forsberg)",
+  "BUF: Danforth ($1.80M) in; Zucker ($4.75M) out",
+  "BUF: Luukkonen now in net (was Ellis)"
+ ],
+ "_ai": false,
  "next_check": {
-  "at": "2026-12-20T12:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-20T15:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
