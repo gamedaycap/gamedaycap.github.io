@@ -4,7 +4,7 @@
  "nhl_id": 2026020588,
  "away_nick": "Mammoth",
  "home_nick": "Canucks",
- "headline": "Mammoth dress $39.72M more than the Canucks tonight",
+ "headline": "Mammoth dress $39.71M more than the Canucks tonight",
  "date": "Mon, Dec 21, 2026",
  "time": "9:00 PM ET",
  "venue": "Rogers Arena",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$12.01M",
-   "sub": "UTA $25.15M vs VAN $13.14M"
+   "value": "$7.63M",
+   "sub": "UTA $20.77M vs VAN $13.14M"
   },
   {
    "label": "In net",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 93.51,
-  "fwd": 62.14,
+  "dressed_total": 93.5,
+  "fwd": 62.13,
   "def": 24.62,
   "goalies": 6.75,
   "avg_skater": 4.82,
   "top_paid": "Cooley $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 20, 5:14 PM ET (via DFO Projections)",
+  "lineup_source": "Daily Faceoff, updated Dec 21, 5:56 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -62,14 +62,13 @@
       "key": "nschmaltz"
      },
      {
-      "n": "Cooley",
-      "full": "Logan Cooley",
-      "cap": 10.0,
-      "yrs": "8 yrs, UFA",
+      "n": "Trocheck",
+      "full": "Vincent Trocheck",
+      "cap": 5.625,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "lcooley",
-      "note": "game-time decision"
+      "key": "vtrocheck"
      },
      {
       "n": "Keller",
@@ -81,7 +80,7 @@
       "key": "ckeller"
      }
     ],
-    "total": 25.15
+    "total": 20.77
    },
    {
     "label": "L2",
@@ -96,13 +95,14 @@
       "key": "alee"
      },
      {
-      "n": "Trocheck",
-      "full": "Vincent Trocheck",
-      "cap": 5.625,
-      "yrs": "3 yrs, UFA",
+      "n": "Cooley",
+      "full": "Logan Cooley",
+      "cap": 10.0,
+      "yrs": "8 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "vtrocheck"
+      "key": "lcooley",
+      "note": "game-time decision"
      },
      {
       "n": "Guenther",
@@ -114,7 +114,7 @@
       "key": "dguenther"
      }
     ],
-    "total": 18.17
+    "total": 22.54
    },
    {
     "label": "L3",
@@ -153,13 +153,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "O'Brien",
-      "full": "Liam O'Brien",
-      "cap": 1.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "lobrien"
+      "n": "Borikov",
+      "full": "Yegor Borikov",
+      "cap": 0.995,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "yborikov"
      },
      {
       "n": "Stenlund",
@@ -301,9 +301,9 @@
     "Schmaltz",
     8.0
    ],
-   "lcooley": [
-    "Cooley",
-    10.0
+   "vtrocheck": [
+    "Trocheck",
+    5.625
    ],
    "ckeller": [
     "Keller",
@@ -313,9 +313,9 @@
     "Lee",
     5.4
    ],
-   "vtrocheck": [
-    "Trocheck",
-    5.625
+   "lcooley": [
+    "Cooley",
+    10.0
    ],
    "dguenther": [
     "Guenther",
@@ -333,9 +333,9 @@
     "Crouse",
     4.3
    ],
-   "lobrien": [
-    "O'Brien",
-    1.0
+   "yborikov": [
+    "Borikov",
+    0.995
    ],
    "kstenlund": [
     "Stenlund",
@@ -612,7 +612,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "lmerilainen",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lankinen",
@@ -657,7 +657,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
   "_starter": "Merilainen",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "lohgren": [
     "Ohgren",
@@ -744,9 +744,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 25.15,
+   "away": 20.77,
    "home": 13.14,
-   "take": "Mammoth' top line costs $12.01M more; Canucks need theirs to outplay the price tag."
+   "take": "Mammoth' top line costs $7.63M more; Canucks need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -758,13 +758,13 @@
    "label": "Goalie vs goalie",
    "away": 4.75,
    "home": 1.1,
-   "take": "Vejmelka ($4.75M, projected starter) vs Merilainen ($1.10M, projected starter): Vejmelka costs $3.65M more in the crease."
+   "take": "Vejmelka ($4.75M, projected starter) vs Merilainen ($1.10M, confirmed starter): Vejmelka costs $3.65M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Cooley (UTA) at $10.00M.",
   "Bargain in a top spot: Ohgren (VAN) plays L1 for $0.89M.",
-  "Contracts ending this season: Hayton (UTA, $4.78M, UFA), Crouse (UTA, $4.30M, UFA), O'Brien (UTA, $1.00M, UFA), Stenlund (UTA, $2.75M, UFA), Peeke (UTA, $1.00M, UFA).",
+  "Contracts ending this season: Hayton (UTA, $4.78M, UFA), Crouse (UTA, $4.30M, UFA), Stenlund (UTA, $2.75M, UFA), Peeke (UTA, $1.00M, UFA), Marino (UTA, $4.40M, UFA).",
   "UTA has $11.75M of cap hit not dressed (Carcone, Cooley).",
   "VAN has $31.00M of cap hit not dressed (Demko, Chytil, Buium, DeBrusk, E. Pettersson)."
  ],
@@ -787,16 +787,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 3:00 PM ET",
- "lineup_checked": "2026-12-21T15:00-05:00",
+ "generated": "Updated Mon Dec 21, 6:00 PM ET",
+ "lineup_checked": "2026-12-21T18:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "UTA: Borikov ($0.99M) in; O'Brien ($1.00M) out",
+  "VAN: Merilainen confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-21T18:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-21T19:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
