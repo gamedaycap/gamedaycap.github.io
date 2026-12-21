@@ -8,12 +8,12 @@
  "date": "Sun, Dec 20, 2026",
  "time": "7:00 PM ET",
  "venue": "UBS Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$2.38M",
-   "sub": "NYR $16.89M vs NYI $19.27M"
+   "value": "$1.88M",
+   "sub": "NYR $16.89M vs NYI $18.77M"
   },
   {
    "label": "In net",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, NYR",
-   "value": "$31.79M",
-   "sub": "Shesterkin, Veleno, Tolvanen, Bjorkstrand"
+   "value": "$19.84M",
+   "sub": "Raddysh, Rempe, Sykora, Del Gaizo"
   },
   {
    "label": "Not dressed, NYI",
@@ -46,8 +46,8 @@
   "goalies": 4.88,
   "avg_skater": 4.52,
   "top_paid": "Dorofeyev $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 1:17 PM ET (via Andrew Crane)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -59,8 +59,7 @@
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "gperreault",
-      "note": "game-time decision"
+      "key": "gperreault"
      },
      {
       "n": "Zibanejad",
@@ -111,8 +110,7 @@
       "yrs": "7 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "pdorofeyev",
-      "note": "game-time decision"
+      "key": "pdorofeyev"
      }
     ],
     "total": 20.25
@@ -226,8 +224,7 @@
       "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "sdurzi",
-      "note": "game-time decision"
+      "key": "sdurzi"
      }
     ],
     "total": 11.5
@@ -285,6 +282,26 @@
   ],
   "injuries": [
    {
+    "n": "Raddysh",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Rempe",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Sykora",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Del Gaizo",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Shesterkin",
     "status": "IR",
     "cap": 11.568
@@ -308,16 +325,6 @@
     "n": "Smits",
     "status": "IR",
     "cap": 1.075
-   },
-   {
-    "n": "Perreault",
-    "status": "Day-to-day",
-    "cap": 0.942
-   },
-   {
-    "n": "Dorofeyev",
-    "status": "Day-to-day",
-    "cap": 11.0
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
@@ -421,8 +428,8 @@
   "goalies": 11.0,
   "avg_skater": 3.07,
   "top_paid": "Barzal $9.15M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 20, 5:43 PM ET (via DFO Projections)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -437,15 +444,6 @@
       "key": "sholmstrom"
      },
      {
-      "n": "Schenn",
-      "full": "Brayden Schenn",
-      "cap": 6.5,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "bschenn"
-     },
-     {
       "n": "Barzal",
       "full": "Mathew Barzal",
       "cap": 9.15,
@@ -453,9 +451,18 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "mbarzal"
+     },
+     {
+      "n": "Palat",
+      "full": "Ondrej Palat",
+      "cap": 6.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "opalat"
      }
     ],
-    "total": 19.27
+    "total": 18.77
    },
    {
     "label": "L2",
@@ -470,13 +477,13 @@
       "key": "eheineman"
      },
      {
-      "n": "Pageau",
-      "full": "Jean-Gabriel Pageau",
-      "cap": 4.85,
-      "yrs": "3 yrs, UFA",
+      "n": "Schenn",
+      "full": "Brayden Schenn",
+      "cap": 6.5,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jpageau"
+      "key": "bschenn"
      },
      {
       "n": "Eklund",
@@ -488,19 +495,52 @@
       "key": "veklund"
      }
     ],
-    "total": 6.92
+    "total": 8.57
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "Palat",
-      "full": "Ondrej Palat",
-      "cap": 6.0,
+      "n": "Finley",
+      "full": "Quinn Finley",
+      "cap": 0.98,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "qfinley"
+     },
+     {
+      "n": "Pageau",
+      "full": "Jean-Gabriel Pageau",
+      "cap": 4.85,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jpageau"
+     },
+     {
+      "n": "Maccelli",
+      "full": "Matias Maccelli",
+      "cap": 2.25,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mmaccelli"
+     }
+    ],
+    "total": 8.08
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "MacLean",
+      "full": "Kyle MacLean",
+      "cap": 0.85,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "opalat"
+      "key": "kmaclean"
      },
      {
       "n": "Cizikas",
@@ -512,39 +552,6 @@
       "key": "ccizikas"
      },
      {
-      "n": "Finley",
-      "full": "Quinn Finley",
-      "cap": 0.98,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "qfinley"
-     }
-    ],
-    "total": 9.48
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
-      "n": "Maccelli",
-      "full": "Matias Maccelli",
-      "cap": 2.25,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mmaccelli"
-     },
-     {
-      "n": "MacLean",
-      "full": "Kyle MacLean",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "kmaclean"
-     },
-     {
       "n": "Engvall",
       "full": "Pierre Engvall",
       "cap": 3.0,
@@ -554,7 +561,7 @@
       "key": "pengvall"
      }
     ],
-    "total": 6.1
+    "total": 6.35
    },
    {
     "label": "D1",
@@ -700,37 +707,33 @@
     "Holmstrom",
     3.625
    ],
-   "bschenn": [
-    "Schenn",
-    6.5
-   ],
    "mbarzal": [
     "Barzal",
     9.15
-   ],
-   "eheineman": [
-    "Heineman",
-    1.1
-   ],
-   "jpageau": [
-    "Pageau",
-    4.85
-   ],
-   "veklund": [
-    "Eklund",
-    0.974
    ],
    "opalat": [
     "Palat",
     6.0
    ],
-   "ccizikas": [
-    "Cizikas",
-    2.5
+   "eheineman": [
+    "Heineman",
+    1.1
+   ],
+   "bschenn": [
+    "Schenn",
+    6.5
+   ],
+   "veklund": [
+    "Eklund",
+    0.974
    ],
    "qfinley": [
     "Finley",
     0.98
+   ],
+   "jpageau": [
+    "Pageau",
+    4.85
    ],
    "mmaccelli": [
     "Maccelli",
@@ -739,6 +742,10 @@
    "kmaclean": [
     "MacLean",
     0.85
+   ],
+   "ccizikas": [
+    "Cizikas",
+    2.5
    ],
    "pengvall": [
     "Engvall",
@@ -824,9 +831,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 20, 6:30 PM ET",
- "lineup_checked": "2026-12-20T18:30-05:00",
+ "generated": "Updated Sun Dec 20, 7:15 PM ET",
+ "lineup_checked": "2026-12-20T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -839,8 +847,5 @@
   "NYI: Sorokin confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-20T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

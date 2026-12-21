@@ -8,7 +8,7 @@
  "date": "Sun, Dec 20, 2026",
  "time": "7:00 PM ET",
  "venue": "Prudential Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, NSH",
    "value": "$0.00M",
-   "sub": "Nobody listed"
+   "sub": "Pinchuk, Schaefer, Perbix"
   },
   {
    "label": "Not dressed, NJD",
    "value": "$9.50M",
-   "sub": "Kovacevic, Pesce"
+   "sub": "Noesen, Kovacevic, Pesce"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 8.99,
   "avg_skater": 4.31,
   "top_paid": "Josi $9.06M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:17 AM ET (via Last Game (2026-12-18))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -280,7 +280,23 @@
     "total": 8.99
    }
   ],
-  "injuries": [],
+  "injuries": [
+   {
+    "n": "Pinchuk",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Schaefer",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Perbix",
+    "status": "Scratched or injured",
+    "cap": null
+   }
+  ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
   "_starter": "Annunen",
   "_starter_status": "Confirmed",
@@ -382,8 +398,8 @@
   "goalies": 9.9,
   "avg_skater": 4.55,
   "top_paid": "L. Hughes $9.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:58 AM ET (via New Jersey Devils)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -618,6 +634,11 @@
   ],
   "injuries": [
    {
+    "n": "Noesen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Kovacevic",
     "status": "IR",
     "cap": 4.0
@@ -759,9 +780,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sun Dec 20, 6:30 PM ET",
- "lineup_checked": "2026-12-20T18:30-05:00",
+ "generated": "Updated Sun Dec 20, 7:15 PM ET",
+ "lineup_checked": "2026-12-20T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -774,8 +796,5 @@
   "NJD: Glass ($2.50M) in; Noesen ($2.75M) out"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-20T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
