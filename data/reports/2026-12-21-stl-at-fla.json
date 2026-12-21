@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$3.40M vs $6.00M",
-   "sub": "Hofer vs Markstrom"
+   "value": "$6.00M vs $6.00M",
+   "sub": "Binnington vs Markstrom"
   },
   {
    "label": "Not dressed, STL",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hofer",
-      "full": "Joel Hofer",
-      "cap": 3.4,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "jhofer",
-      "note": "projected starter"
-     },
-     {
       "n": "Binnington",
       "full": "Jordan Binnington",
       "cap": 6.0,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "jbinnington",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Hofer",
+      "full": "Joel Hofer",
+      "cap": 3.4,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jhofer",
       "note": "backup"
      }
     ],
@@ -293,8 +293,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
-  "_starter": "Hofer",
-  "_starter_status": null,
+  "_starter": "Binnington",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jneighbours": [
     "Neighbours",
@@ -368,13 +368,13 @@
     "Mailloux",
     0.85
    ],
-   "jhofer": [
-    "Hofer",
-    3.4
-   ],
    "jbinnington": [
     "Binnington",
     6.0
+   ],
+   "jhofer": [
+    "Hofer",
+    3.4
    ]
   }
  },
@@ -611,7 +611,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jmarkstrom",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Schmid",
@@ -636,7 +636,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
   "_starter": "Markstrom",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "cverhaeghe": [
     "Verhaeghe",
@@ -735,9 +735,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 3.4,
+   "away": 6.0,
    "home": 6.0,
-   "take": "Hofer ($3.40M, projected starter) vs Markstrom ($6.00M, projected starter): Markstrom costs $2.60M more in the crease."
+   "take": "Binnington ($6.00M, confirmed starter) vs Markstrom ($6.00M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -745,7 +745,7 @@
   "Bargain in a top spot: Snuggerud (STL) plays L1 for $0.95M.",
   "Contracts ending this season: Neighbours (STL, $3.75M, RFA), Snuggerud (STL, $0.95M, RFA), Berggren (STL, $2.00M, RFA), Kaskimaki (STL, $0.94M, RFA), Stenberg (STL, $0.94M, RFA).",
   "STL has $8.85M of cap hit not dressed (Dube, Buchnevich).",
-  "Binnington is a $6.00M backup for STL."
+  "Hofer is a $3.40M backup for STL."
  ],
  "sources": [
   {
@@ -766,15 +766,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 7:00 AM ET",
- "lineup_checked": "2026-12-21T07:00-05:00",
+ "generated": "Updated Mon Dec 21, 1:00 PM ET",
+ "lineup_checked": "2026-12-21T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "STL: Binnington now in net (was Hofer)",
+  "FLA: Markstrom confirmed as starter"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-21T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-21T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
