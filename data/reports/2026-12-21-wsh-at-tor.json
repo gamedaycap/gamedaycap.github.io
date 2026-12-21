@@ -4,7 +4,7 @@
  "nhl_id": 2026020585,
  "away_nick": "Capitals",
  "home_nick": "Maple Leafs",
- "headline": "Maple Leafs dress $7.89M more than the Capitals today",
+ "headline": "Maple Leafs dress $5.48M more than the Capitals today",
  "date": "Mon, Dec 21, 2026",
  "time": "2:00 PM ET",
  "venue": "Scotiabank Arena",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$1.10M",
-   "sub": "WSH $20.00M vs TOR $21.10M"
+   "value": "$1.28M",
+   "sub": "WSH $22.38M vs TOR $21.10M"
   },
   {
    "label": "In net",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 83.87,
-  "fwd": 52.67,
-  "def": 22.35,
+  "dressed_total": 86.28,
+  "fwd": 52.68,
+  "def": 24.75,
   "goalies": 8.85,
-  "avg_skater": 4.17,
+  "avg_skater": 4.3,
   "top_paid": "Tuch $10.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 6:38 PM ET (via Sammi Silber)",
+  "lineup_source": "Daily Faceoff, updated Dec 21, 1:12 PM ET (via Mike Vogel)",
   "lines": [
    {
     "label": "L1",
@@ -71,16 +71,16 @@
       "key": "pdubois"
      },
      {
-      "n": "Kyrou",
-      "full": "Jordan Kyrou",
-      "cap": 8.125,
-      "yrs": "5 yrs, UFA",
+      "n": "Tuch",
+      "full": "Alex Tuch",
+      "cap": 10.5,
+      "yrs": "8 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jkyrou"
+      "key": "atuch"
      }
     ],
-    "total": 20.0
+    "total": 22.38
    },
    {
     "label": "L2",
@@ -104,16 +104,16 @@
       "key": "iprotas"
      },
      {
-      "n": "Tuch",
-      "full": "Alex Tuch",
-      "cap": 10.5,
-      "yrs": "8 yrs, UFA",
+      "n": "Kyrou",
+      "full": "Jordan Kyrou",
+      "cap": 8.125,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "atuch"
+      "key": "jkyrou"
      }
     ],
-    "total": 12.38
+    "total": 10.01
    },
    {
     "label": "L3",
@@ -242,16 +242,16 @@
       "key": "chutson"
      },
      {
-      "n": "St. Ivany",
-      "full": "Jack St. Ivany",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Liljegren",
+      "full": "Timothy Liljegren",
+      "cap": 3.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "jstivany"
+      "key": "tliljegren"
      }
     ],
-    "total": 1.8
+    "total": 4.2
    },
    {
     "label": "G",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lthompson",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lindgren",
@@ -294,7 +294,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Thompson",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -304,9 +304,9 @@
     "Dubois",
     8.5
    ],
-   "jkyrou": [
-    "Kyrou",
-    8.125
+   "atuch": [
+    "Tuch",
+    10.5
    ],
    "rleonard": [
     "Leonard",
@@ -316,9 +316,9 @@
     "I. Protas",
     0.932
    ],
-   "atuch": [
-    "Tuch",
-    10.5
+   "jkyrou": [
+    "Kyrou",
+    8.125
    ],
    "aovechkin": [
     "Ovechkin",
@@ -364,9 +364,9 @@
     "Hutson",
     0.952
    ],
-   "jstivany": [
-    "St. Ivany",
-    0.85
+   "tliljegren": [
+    "Liljegren",
+    3.25
    ],
    "lthompson": [
     "Thompson",
@@ -400,13 +400,13 @@
     "label": "L1",
     "players": [
      {
-      "n": "Roslovic",
-      "full": "Jack Roslovic",
-      "cap": 4.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jroslovic"
+      "n": "Marchenko",
+      "full": "Kirill Marchenko",
+      "cap": 3.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "kmarchenko"
      },
      {
       "n": "Matthews",
@@ -418,13 +418,13 @@
       "key": "amatthews"
      },
      {
-      "n": "Marchenko",
-      "full": "Kirill Marchenko",
-      "cap": 3.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "kmarchenko"
+      "n": "Roslovic",
+      "full": "Jack Roslovic",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jroslovic"
      }
     ],
     "total": 21.1
@@ -658,17 +658,17 @@
   "_starter": "Bobrovsky",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "jroslovic": [
-    "Roslovic",
-    4.0
+   "kmarchenko": [
+    "Marchenko",
+    3.85
    ],
    "amatthews": [
     "Matthews",
     13.25
    ],
-   "kmarchenko": [
-    "Marchenko",
-    3.85
+   "jroslovic": [
+    "Roslovic",
+    4.0
    ],
    "npaul": [
     "Paul",
@@ -743,9 +743,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 20.0,
+   "away": 22.38,
    "home": 21.1,
-   "take": "Maple Leafs' top line costs $1.10M more; Capitals need theirs to outplay the price tag."
+   "take": "Capitals' top line costs $1.28M more; Maple Leafs need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -757,7 +757,7 @@
    "label": "Goalie vs goalie",
    "away": 5.85,
    "home": 7.0,
-   "take": "Thompson ($5.85M, projected starter) vs Bobrovsky ($7.00M, confirmed starter): Bobrovsky costs $1.15M more in the crease."
+   "take": "Thompson ($5.85M, confirmed starter) vs Bobrovsky ($7.00M, confirmed starter): Bobrovsky costs $1.15M more in the crease."
   }
  ],
  "notes": [
@@ -786,20 +786,23 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 12:30 PM ET",
- "lineup_checked": "2026-12-21T12:30-05:00",
+ "generated": "Updated Mon Dec 21, 1:30 PM ET",
+ "lineup_checked": "2026-12-21T13:30-05:00",
  "lineup_checks": [
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
  ],
  "lineup_changes": [
-  "TOR: Bobrovsky now in net (was Stolarz)"
+  "TOR: Bobrovsky now in net (was Stolarz)",
+  "WSH: Liljegren ($3.25M) in; St. Ivany ($0.85M) out",
+  "WSH: Thompson confirmed as starter"
  ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-21T13:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2026-12-21T14:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
