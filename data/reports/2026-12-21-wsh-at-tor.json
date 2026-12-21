@@ -4,16 +4,16 @@
  "nhl_id": 2026020585,
  "away_nick": "Capitals",
  "home_nick": "Maple Leafs",
- "headline": "Maple Leafs dress $5.48M more than the Capitals today",
+ "headline": "Maple Leafs dress $5.49M more than the Capitals today",
  "date": "Mon, Dec 21, 2026",
  "time": "2:00 PM ET",
  "venue": "Scotiabank Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$1.28M",
-   "sub": "WSH $22.38M vs TOR $21.10M"
+   "value": "$2.69M",
+   "sub": "WSH $18.41M vs TOR $21.10M"
   },
   {
    "label": "In net",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, WSH",
    "value": "$14.75M",
-   "sub": "Chychrun, Jenner"
+   "sub": "Frank, Chesley, St. Ivany, Chychrun"
   },
   {
    "label": "Not dressed, TOR",
    "value": "$17.00M",
-   "sub": "Merzlikins, Domi, Tanev, Rifai"
+   "sub": "MacEwen, Mermis, Merzlikins, Domi"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 86.28,
-  "fwd": 52.68,
+  "dressed_total": 86.27,
+  "fwd": 52.67,
   "def": 24.75,
   "goalies": 8.85,
   "avg_skater": 4.3,
   "top_paid": "Tuch $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 1:12 PM ET (via Mike Vogel)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -71,16 +71,16 @@
       "key": "pdubois"
      },
      {
-      "n": "Tuch",
-      "full": "Alex Tuch",
-      "cap": 10.5,
-      "yrs": "8 yrs, UFA",
+      "n": "Wilson",
+      "full": "Tom Wilson",
+      "cap": 6.54,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "atuch"
+      "key": "twilson"
      }
     ],
-    "total": 22.38
+    "total": 18.41
    },
    {
     "label": "L2",
@@ -104,28 +104,28 @@
       "key": "iprotas"
      },
      {
-      "n": "Kyrou",
-      "full": "Jordan Kyrou",
-      "cap": 8.125,
-      "yrs": "5 yrs, UFA",
+      "n": "Tuch",
+      "full": "Alex Tuch",
+      "cap": 10.5,
+      "yrs": "8 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jkyrou"
+      "key": "atuch"
      }
     ],
-    "total": 10.01
+    "total": 12.38
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "Ovechkin",
-      "full": "Alex Ovechkin",
-      "cap": 4.25,
+      "n": "Beauvillier",
+      "full": "Anthony Beauvillier",
+      "cap": 2.75,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "aovechkin"
+      "key": "abeauvillier"
      },
      {
       "n": "Strome",
@@ -137,28 +137,28 @@
       "key": "dstrome"
      },
      {
-      "n": "Beauvillier",
-      "full": "Anthony Beauvillier",
-      "cap": 2.75,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Kyrou",
+      "full": "Jordan Kyrou",
+      "cap": 8.125,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "abeauvillier"
+      "key": "jkyrou"
      }
     ],
-    "total": 12.0
+    "total": 15.88
    },
    {
     "label": "L4",
     "players": [
      {
-      "n": "Miroshnichenko",
-      "full": "Ivan Miroshnichenko",
-      "cap": 0.925,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "imiroshnichenko"
+      "n": "Ovechkin",
+      "full": "Alex Ovechkin",
+      "cap": 4.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "aovechkin"
      },
      {
       "n": "Sourdif",
@@ -170,16 +170,16 @@
       "key": "jsourdif"
      },
      {
-      "n": "Wilson",
-      "full": "Tom Wilson",
-      "cap": 6.54,
-      "yrs": "5 yrs, UFA",
+      "n": "Miroshnichenko",
+      "full": "Ivan Miroshnichenko",
+      "cap": 0.925,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "twilson"
+      "kind": "RFA",
+      "key": "imiroshnichenko"
      }
     ],
-    "total": 8.29
+    "total": 6.0
    },
    {
     "label": "D1",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Frank",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Chesley",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "St. Ivany",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Chychrun",
     "status": "IR",
     "cap": 9.0
@@ -304,9 +319,9 @@
     "Dubois",
     8.5
    ],
-   "atuch": [
-    "Tuch",
-    10.5
+   "twilson": [
+    "Wilson",
+    6.54
    ],
    "rleonard": [
     "Leonard",
@@ -316,6 +331,18 @@
     "I. Protas",
     0.932
    ],
+   "atuch": [
+    "Tuch",
+    10.5
+   ],
+   "abeauvillier": [
+    "Beauvillier",
+    2.75
+   ],
+   "dstrome": [
+    "Strome",
+    5.0
+   ],
    "jkyrou": [
     "Kyrou",
     8.125
@@ -324,25 +351,13 @@
     "Ovechkin",
     4.25
    ],
-   "dstrome": [
-    "Strome",
-    5.0
-   ],
-   "abeauvillier": [
-    "Beauvillier",
-    2.75
-   ],
-   "imiroshnichenko": [
-    "Miroshnichenko",
-    0.925
-   ],
    "jsourdif": [
     "Sourdif",
     0.825
    ],
-   "twilson": [
-    "Wilson",
-    6.54
+   "imiroshnichenko": [
+    "Miroshnichenko",
+    0.925
    ],
    "rsandin": [
     "Sandin",
@@ -393,8 +408,8 @@
   "goalies": 10.75,
   "avg_skater": 4.5,
   "top_paid": "Matthews $13.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 20, 12:17 PM ET (via Andre Leal)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -499,13 +514,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Duhaime",
-      "full": "Brandon Duhaime",
-      "cap": 2.6,
-      "yrs": "3 yrs, UFA",
+      "n": "Joshua",
+      "full": "Dakota Joshua",
+      "cap": 3.25,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bduhaime"
+      "key": "djoshua"
      },
      {
       "n": "Blueger",
@@ -517,13 +532,13 @@
       "key": "tblueger"
      },
      {
-      "n": "Joshua",
-      "full": "Dakota Joshua",
-      "cap": 3.25,
-      "yrs": "2 yrs, UFA",
+      "n": "Duhaime",
+      "full": "Brandon Duhaime",
+      "cap": 2.6,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "djoshua"
+      "key": "bduhaime"
      }
     ],
     "total": 8.35
@@ -629,6 +644,16 @@
   ],
   "injuries": [
    {
+    "n": "MacEwen",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Mermis",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Merzlikins",
     "status": "IR",
     "cap": 5.4
@@ -694,17 +719,17 @@
     "Nylander",
     11.5
    ],
-   "bduhaime": [
-    "Duhaime",
-    2.6
+   "djoshua": [
+    "Joshua",
+    3.25
    ],
    "tblueger": [
     "Blueger",
     2.5
    ],
-   "djoshua": [
-    "Joshua",
-    3.25
+   "bduhaime": [
+    "Duhaime",
+    2.6
    ],
    "jmccabe": [
     "McCabe",
@@ -743,9 +768,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 22.38,
+   "away": 18.41,
    "home": 21.1,
-   "take": "Capitals' top line costs $1.28M more; Maple Leafs need theirs to outplay the price tag."
+   "take": "Maple Leafs' top line costs $2.69M more; Capitals need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -763,9 +788,9 @@
  "notes": [
   "Biggest cap hit in the game: Matthews (TOR) at $13.25M.",
   "Bargain in a top spot: Cowan (TOR) plays L2 for $0.90M.",
-  "Contracts ending this season: Leonard (WSH, $0.95M, RFA), I. Protas (WSH, $0.93M, RFA), Ovechkin (WSH, $4.25M, UFA), Beauvillier (WSH, $2.75M, UFA), Sourdif (WSH, $0.82M, RFA).",
-  "WSH has $14.75M of cap hit not dressed (Chychrun, Jenner).",
-  "TOR has $17.00M of cap hit not dressed (Merzlikins, Domi, Tanev, Rifai, Wood)."
+  "Contracts ending this season: Leonard (WSH, $0.95M, RFA), I. Protas (WSH, $0.93M, RFA), Beauvillier (WSH, $2.75M, UFA), Ovechkin (WSH, $4.25M, UFA), Sourdif (WSH, $0.82M, RFA).",
+  "WSH has $14.75M of cap hit not dressed (Frank, Chesley, St. Ivany, Chychrun, Jenner).",
+  "TOR has $17.00M of cap hit not dressed (MacEwen, Mermis, Merzlikins, Domi, Tanev)."
  ],
  "sources": [
   {
@@ -786,9 +811,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 1:30 PM ET",
- "lineup_checked": "2026-12-21T13:30-05:00",
+ "generated": "Updated Mon Dec 21, 2:15 PM ET",
+ "lineup_checked": "2026-12-21T14:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -801,8 +827,5 @@
   "WSH: Thompson confirmed as starter"
  ],
  "_ai": false,
- "next_check": {
-  "at": "2026-12-21T14:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
