@@ -1,0 +1,782 @@
+{
+ "id": "2026-12-21-cbj-at-phi",
+ "puck_drop": "2026-12-21T19:00:00-05:00",
+ "nhl_id": 2026020587,
+ "away_nick": "Blue Jackets",
+ "home_nick": "Flyers",
+ "headline": "Columbus dresses $11.96M more in cap hit than Philadelphia tonight.",
+ "date": "Mon, Dec 21, 2026",
+ "time": "7:00 PM ET",
+ "venue": "Xfinity Mobile Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$4.48M",
+   "sub": "CBJ $27.50M vs PHI $23.02M"
+  },
+  {
+   "label": "In net",
+   "value": "$5.00M vs $3.67M",
+   "sub": "Greaves vs Woll"
+  },
+  {
+   "label": "Not dressed, CBJ",
+   "value": "$3.00M",
+   "sub": "Olivier"
+  },
+  {
+   "label": "Not dressed, PHI",
+   "value": "$10.65M",
+   "sub": "Grebenkin, Vladar, Tippett"
+  }
+ ],
+ "away": {
+  "name": "Columbus Blue Jackets",
+  "abbr": "CBJ",
+  "color": "#00285C",
+  "cap_total": 103.66,
+  "cap_space": 0.85,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 89.91,
+  "fwd": 53.64,
+  "def": 30.32,
+  "goalies": 5.95,
+  "avg_skater": 4.66,
+  "top_paid": "Fantilli $13.75M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 19, 6:37 PM ET (via Mark Scheig)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Knies",
+      "full": "Matthew Knies",
+      "cap": 7.75,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mknies"
+     },
+     {
+      "n": "Fantilli",
+      "full": "Adam Fantilli",
+      "cap": 13.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "afantilli"
+     },
+     {
+      "n": "Coyle",
+      "full": "Charlie Coyle",
+      "cap": 6.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ccoyle"
+     }
+    ],
+    "total": 27.5
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Sillinger",
+      "full": "Cole Sillinger",
+      "cap": 4.625,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "csillinger"
+     },
+     {
+      "n": "Del Bel Belluz",
+      "full": "Luca Del Bel Belluz",
+      "cap": 0.86,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "ldelbelbelluz"
+     },
+     {
+      "n": "Johnson",
+      "full": "Kent Johnson",
+      "cap": 1.8,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "kjohnson"
+     }
+    ],
+    "total": 7.29
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Voronkov",
+      "full": "Dmitri Voronkov",
+      "cap": 4.175,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dvoronkov"
+     },
+     {
+      "n": "Monahan",
+      "full": "Sean Monahan",
+      "cap": 5.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "smonahan"
+     },
+     {
+      "n": "Nichushkin",
+      "full": "Valeri Nichushkin",
+      "cap": 6.125,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vnichushkin"
+     }
+    ],
+    "total": 15.8
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Pyyhtia",
+      "full": "Mikael Pyyhtia",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mpyyhtia"
+     },
+     {
+      "n": "Lundestrom",
+      "full": "Isac Lundestrom",
+      "cap": 1.3,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ilundestrom"
+     },
+     {
+      "n": "Williams",
+      "full": "Jack Williams",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jwilliams"
+     }
+    ],
+    "total": 3.05
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Werenski",
+      "full": "Zach Werenski",
+      "cap": 9.583,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "zwerenski"
+     },
+     {
+      "n": "Severson",
+      "full": "Damon Severson",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dseverson"
+     }
+    ],
+    "total": 15.83
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Provorov",
+      "full": "Ivan Provorov",
+      "cap": 8.5,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "iprovorov"
+     },
+     {
+      "n": "Mateychuk",
+      "full": "Denton Mateychuk",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dmateychuk"
+     }
+    ],
+    "total": 9.39
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Christiansen",
+      "full": "Jake Christiansen",
+      "cap": 0.975,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jchristiansen"
+     },
+     {
+      "n": "Fabbro",
+      "full": "Dante Fabbro",
+      "cap": 4.125,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dfabbro"
+     }
+    ],
+    "total": 5.1
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Greaves",
+      "full": "Jet Greaves",
+      "cap": 5.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jgreaves",
+      "note": "projected starter"
+     },
+     {
+      "n": "Talbot",
+      "full": "Cam Talbot",
+      "cap": 0.95,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ctalbot",
+      "note": "backup"
+     }
+    ],
+    "total": 5.95
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Olivier",
+    "status": "IR",
+    "cap": 3.0
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
+  "_starter": "Greaves",
+  "_starter_status": null,
+  "_dressed": {
+   "mknies": [
+    "Knies",
+    7.75
+   ],
+   "afantilli": [
+    "Fantilli",
+    13.75
+   ],
+   "ccoyle": [
+    "Coyle",
+    6.0
+   ],
+   "csillinger": [
+    "Sillinger",
+    4.625
+   ],
+   "ldelbelbelluz": [
+    "Del Bel Belluz",
+    0.86
+   ],
+   "kjohnson": [
+    "Johnson",
+    1.8
+   ],
+   "dvoronkov": [
+    "Voronkov",
+    4.175
+   ],
+   "smonahan": [
+    "Monahan",
+    5.5
+   ],
+   "vnichushkin": [
+    "Nichushkin",
+    6.125
+   ],
+   "mpyyhtia": [
+    "Pyyhtia",
+    0.875
+   ],
+   "ilundestrom": [
+    "Lundestrom",
+    1.3
+   ],
+   "jwilliams": [
+    "Williams",
+    0.875
+   ],
+   "zwerenski": [
+    "Werenski",
+    9.583
+   ],
+   "dseverson": [
+    "Severson",
+    6.25
+   ],
+   "iprovorov": [
+    "Provorov",
+    8.5
+   ],
+   "dmateychuk": [
+    "Mateychuk",
+    0.887
+   ],
+   "jchristiansen": [
+    "Christiansen",
+    0.975
+   ],
+   "dfabbro": [
+    "Fabbro",
+    4.125
+   ],
+   "jgreaves": [
+    "Greaves",
+    5.0
+   ],
+   "ctalbot": [
+    "Talbot",
+    0.95
+   ]
+  }
+ },
+ "home": {
+  "name": "Philadelphia Flyers",
+  "abbr": "PHI",
+  "color": "#c36133",
+  "cap_total": 92.17,
+  "cap_space": 20.31,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 77.95,
+  "fwd": 46.38,
+  "def": 27.05,
+  "goalies": 4.52,
+  "avg_skater": 4.08,
+  "top_paid": "Zegras $9.12M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 20, 12:39 PM ET (via Gabriela Carroll)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Zegras",
+      "full": "Trevor Zegras",
+      "cap": 9.125,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tzegras"
+     },
+     {
+      "n": "Dvorak",
+      "full": "Christian Dvorak",
+      "cap": 5.15,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cdvorak"
+     },
+     {
+      "n": "Konecny",
+      "full": "Travis Konecny",
+      "cap": 8.75,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tkonecny"
+     }
+    ],
+    "total": 23.02
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Martone",
+      "full": "Porter Martone",
+      "cap": 0.978,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "pmartone"
+     },
+     {
+      "n": "Cates",
+      "full": "Noah Cates",
+      "cap": 4.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ncates"
+     },
+     {
+      "n": "Michkov",
+      "full": "Matvei Michkov",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mmichkov"
+     }
+    ],
+    "total": 5.93
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Foerster",
+      "full": "Tyson Foerster",
+      "cap": 3.75,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "tfoerster"
+     },
+     {
+      "n": "Barkey",
+      "full": "Denver Barkey",
+      "cap": 0.926,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dbarkey"
+     },
+     {
+      "n": "Knuble",
+      "full": "Cole Knuble",
+      "cap": 0.98,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "cknuble"
+     }
+    ],
+    "total": 5.66
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Bunting",
+      "full": "Michael Bunting",
+      "cap": 1.215,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mbunting"
+     },
+     {
+      "n": "Couturier",
+      "full": "Sean Couturier",
+      "cap": 7.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "scouturier"
+     },
+     {
+      "n": "Acciari",
+      "full": "Noel Acciari",
+      "cap": 2.8,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nacciari"
+     }
+    ],
+    "total": 11.77
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Sanheim",
+      "full": "Travis Sanheim",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tsanheim"
+     },
+     {
+      "n": "Ristolainen",
+      "full": "Rasmus Ristolainen",
+      "cap": 5.1,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "rristolainen"
+     }
+    ],
+    "total": 11.35
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Benoit",
+      "full": "Simon Benoit",
+      "cap": 1.35,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "sbenoit"
+     },
+     {
+      "n": "Drysdale",
+      "full": "Jamie Drysdale",
+      "cap": 6.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdrysdale"
+     }
+    ],
+    "total": 7.85
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "York",
+      "full": "Cam York",
+      "cap": 5.15,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cyork"
+     },
+     {
+      "n": "Seeler",
+      "full": "Nick Seeler",
+      "cap": 2.7,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nseeler"
+     }
+    ],
+    "total": 7.85
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Woll",
+      "full": "Joseph Woll",
+      "cap": 3.667,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jwoll",
+      "note": "projected starter"
+     },
+     {
+      "n": "Kolosov",
+      "full": "Aleksei Kolosov",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "akolosov",
+      "note": "backup"
+     }
+    ],
+    "total": 4.52
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Grebenkin",
+    "status": "IR",
+    "cap": 1.1
+   },
+   {
+    "n": "Vladar",
+    "status": "IR",
+    "cap": 3.35
+   },
+   {
+    "n": "Tippett",
+    "status": "Day-to-day",
+    "cap": 6.2
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
+  "_starter": "Woll",
+  "_starter_status": null,
+  "_dressed": {
+   "tzegras": [
+    "Zegras",
+    9.125
+   ],
+   "cdvorak": [
+    "Dvorak",
+    5.15
+   ],
+   "tkonecny": [
+    "Konecny",
+    8.75
+   ],
+   "pmartone": [
+    "Martone",
+    0.978
+   ],
+   "ncates": [
+    "Cates",
+    4.0
+   ],
+   "mmichkov": [
+    "Michkov",
+    0.95
+   ],
+   "tfoerster": [
+    "Foerster",
+    3.75
+   ],
+   "dbarkey": [
+    "Barkey",
+    0.926
+   ],
+   "cknuble": [
+    "Knuble",
+    0.98
+   ],
+   "mbunting": [
+    "Bunting",
+    1.215
+   ],
+   "scouturier": [
+    "Couturier",
+    7.75
+   ],
+   "nacciari": [
+    "Acciari",
+    2.8
+   ],
+   "tsanheim": [
+    "Sanheim",
+    6.25
+   ],
+   "rristolainen": [
+    "Ristolainen",
+    5.1
+   ],
+   "sbenoit": [
+    "Benoit",
+    1.35
+   ],
+   "jdrysdale": [
+    "Drysdale",
+    6.5
+   ],
+   "cyork": [
+    "York",
+    5.15
+   ],
+   "nseeler": [
+    "Seeler",
+    2.7
+   ],
+   "jwoll": [
+    "Woll",
+    3.667
+   ],
+   "akolosov": [
+    "Kolosov",
+    0.85
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 27.5,
+   "home": 23.02,
+   "take": "Columbus's top line carries a $27.50M cap hit led by Fantilli, topping Philadelphia's $23.02M first unit."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 15.83,
+   "home": 11.35,
+   "take": "On defense, the Blue Jackets' top pairing dresses $15.83M compared to $11.35M for the Flyers' top duo."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 5.0,
+   "home": 3.667,
+   "take": "Between the pipes, projected starter Greaves carries a $5.00M cap hit against Woll at $3.67M."
+  }
+ ],
+ "notes": [
+  "Columbus forward Fantilli is the highest-paid player in the game with a $13.75M cap hit.",
+  "Philadelphia has $6.20M sitting out with Tippett day-to-day and Vladar's $3.35M on injured reserve.",
+  "Flyers fourth-line center Couturier carries a hefty $7.75M cap hit with 4 years remaining.",
+  "Philadelphia gets bargain production on line two from Michkov at an entry-level $0.95M cap hit."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Columbus Blue Jackets lines",
+   "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Philadelphia Flyers lines",
+   "url": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-21"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020587"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sun Dec 20, 7:00 PM ET",
+ "lineup_checked": "2026-12-20T19:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": true,
+ "next_check": {
+  "at": "2026-12-21T07:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
