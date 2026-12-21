@@ -4,7 +4,7 @@
  "nhl_id": 2026020587,
  "away_nick": "Blue Jackets",
  "home_nick": "Flyers",
- "headline": "Blue Jackets dress $11.96M more than the Flyers tonight",
+ "headline": "Columbus dresses $13.78M more cap hit than Philadelphia tonight.",
  "date": "Mon, Dec 21, 2026",
  "time": "7:00 PM ET",
  "venue": "Xfinity Mobile Arena",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, CBJ",
-   "value": "$22.25M",
-   "sub": "Olivier, Fantilli, Monahan"
+   "value": "$3.00M",
+   "sub": "Olivier"
   },
   {
    "label": "Not dressed, PHI",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.91,
-  "fwd": 53.64,
+  "dressed_total": 91.73,
+  "fwd": 55.46,
   "def": 30.32,
   "goalies": 5.95,
-  "avg_skater": 4.66,
+  "avg_skater": 4.77,
   "top_paid": "Fantilli $13.75M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 9:48 AM ET (via Mark Scheig)",
+  "lineup_source": "Daily Faceoff, updated Dec 21, 2:33 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -68,8 +68,7 @@
       "yrs": "6 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "afantilli",
-      "note": "game-time decision"
+      "key": "afantilli"
      },
      {
       "n": "Coyle",
@@ -120,13 +119,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Voronkov",
-      "full": "Dmitri Voronkov",
-      "cap": 4.175,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "dvoronkov"
+      "n": "Nichushkin",
+      "full": "Valeri Nichushkin",
+      "cap": 6.125,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vnichushkin"
      },
      {
       "n": "Monahan",
@@ -135,20 +134,19 @@
       "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "smonahan",
-      "note": "game-time decision"
+      "key": "smonahan"
      },
      {
-      "n": "Nichushkin",
-      "full": "Valeri Nichushkin",
-      "cap": 6.125,
-      "yrs": "4 yrs, UFA",
+      "n": "Garland",
+      "full": "Conor Garland",
+      "cap": 6.0,
+      "yrs": "6 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "vnichushkin"
+      "key": "cgarland"
      }
     ],
-    "total": 15.8
+    "total": 17.62
    },
    {
     "label": "L4",
@@ -287,16 +285,6 @@
     "n": "Olivier",
     "status": "IR",
     "cap": 3.0
-   },
-   {
-    "n": "Fantilli",
-    "status": "Day-to-day",
-    "cap": 13.75
-   },
-   {
-    "n": "Monahan",
-    "status": "Day-to-day",
-    "cap": 5.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
@@ -327,17 +315,17 @@
     "Johnson",
     1.8
    ],
-   "dvoronkov": [
-    "Voronkov",
-    4.175
+   "vnichushkin": [
+    "Nichushkin",
+    6.125
    ],
    "smonahan": [
     "Monahan",
     5.5
    ],
-   "vnichushkin": [
-    "Nichushkin",
-    6.125
+   "cgarland": [
+    "Garland",
+    6.0
    ],
    "mpyyhtia": [
     "Pyyhtia",
@@ -742,27 +730,26 @@
    "label": "Top line vs top line",
    "away": 27.5,
    "home": 23.02,
-   "take": "Blue Jackets' top line costs $4.48M more; Flyers need theirs to outplay the price tag."
+   "take": "Columbus's top line of Knies, Fantilli, and Coyle combines for a $27.50M cap hit, outpacing Philadelphia's $23.02M top trio."
   },
   {
    "label": "Top pair vs top pair",
    "away": 15.83,
    "home": 11.35,
-   "take": "Blue Jackets' top pair costs $4.48M more; Flyers need theirs to outplay the price tag."
+   "take": "On defense, the Blue Jackets' top pairing of Werenski and Severson carries $15.83M compared to $11.35M for the Flyers' lead pair."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.95,
    "home": 3.667,
-   "take": "Talbot ($0.95M, confirmed starter) vs Woll ($3.67M, projected starter): Woll costs $2.72M more in the crease."
+   "take": "Columbus dresses $5.95M in net led by confirmed starter Talbot at $0.95M, while Philadelphia counters with a $4.52M tandem."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
-  "Bargain in a top spot: Del Bel Belluz (CBJ) plays L2 for $0.86M.",
-  "Contracts ending this season: Johnson (CBJ, $1.80M, RFA), Voronkov (CBJ, $4.17M, RFA), Lundestrom (CBJ, $1.30M, UFA), Christiansen (CBJ, $0.97M, UFA), Talbot (CBJ, $0.95M, UFA).",
-  "CBJ has $22.25M of cap hit not dressed (Olivier, Fantilli, Monahan).",
-  "PHI has $10.65M of cap hit not dressed (Grebenkin, Vladar, Tippett)."
+  "Couturier commands a hefty $7.75M cap hit while skating on Philadelphia's fourth line.",
+  "The Flyers have $6.20M on the shelf with Tippett listed as day-to-day.",
+  "Michkov provides high value on Philadelphia's second line at an expiring $0.95M cap hit.",
+  "Columbus has $3.00M sitting out with Olivier placed on injured reserve."
  ],
  "sources": [
   {
@@ -782,19 +769,21 @@
    "url": "https://www.nhl.com/gamecenter/2026020587"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 1:00 PM ET",
- "lineup_checked": "2026-12-21T13:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Mon Dec 21, 4:00 PM ET",
+ "lineup_checked": "2026-12-21T16:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
  "lineup_changes": [
-  "CBJ: Talbot now in net (was Greaves)"
+  "CBJ: Talbot now in net (was Greaves)",
+  "CBJ: Garland ($6.00M) in; Voronkov ($4.17M) out"
  ],
- "_ai": false,
+ "_ai": true,
  "next_check": {
-  "at": "2026-12-21T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-21T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
