@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$5.85M vs $3.75M",
-   "sub": "Thompson vs Stolarz"
+   "value": "$5.85M vs $7.00M",
+   "sub": "Thompson vs Bobrovsky"
   },
   {
    "label": "Not dressed, WSH",
@@ -604,16 +604,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Stolarz",
-      "full": "Anthony Stolarz",
-      "cap": 3.75,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "astolarz",
-      "note": "projected starter"
-     },
-     {
       "n": "Bobrovsky",
       "full": "Sergei Bobrovsky",
       "cap": 7.0,
@@ -621,6 +611,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sbobrovsky",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Stolarz",
+      "full": "Anthony Stolarz",
+      "cap": 3.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "astolarz",
       "note": "backup"
      }
     ],
@@ -655,8 +655,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
-  "_starter": "Stolarz",
-  "_starter_status": null,
+  "_starter": "Bobrovsky",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "jroslovic": [
     "Roslovic",
@@ -730,13 +730,13 @@
     "Danford",
     0.936
    ],
-   "astolarz": [
-    "Stolarz",
-    3.75
-   ],
    "sbobrovsky": [
     "Bobrovsky",
     7.0
+   ],
+   "astolarz": [
+    "Stolarz",
+    3.75
    ]
   }
  },
@@ -756,8 +756,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 5.85,
-   "home": 3.75,
-   "take": "Thompson ($5.85M, projected starter) vs Stolarz ($3.75M, projected starter): Thompson costs $2.10M more in the crease."
+   "home": 7.0,
+   "take": "Thompson ($5.85M, projected starter) vs Bobrovsky ($7.00M, confirmed starter): Bobrovsky costs $1.15M more in the crease."
   }
  ],
  "notes": [
@@ -786,17 +786,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 11:00 AM ET",
- "lineup_checked": "2026-12-21T11:00-05:00",
+ "generated": "Updated Mon Dec 21, 12:30 PM ET",
+ "lineup_checked": "2026-12-21T12:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "TOR: Bobrovsky now in net (was Stolarz)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-21T12:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-21T13:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
