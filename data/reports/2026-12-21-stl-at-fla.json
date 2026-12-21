@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$12.80M",
-   "sub": "STL $12.82M vs FLA $25.62M"
+   "value": "$14.01M",
+   "sub": "STL $12.82M vs FLA $26.83M"
   },
   {
    "label": "In net",
@@ -389,19 +389,19 @@
   "avg_skater": 5.4,
   "top_paid": "Barkov $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 12:40 PM ET (via Jameson Coop)",
+  "lineup_source": "Daily Faceoff, updated Dec 21, 5:27 PM ET (via Jameson Olive)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Verhaeghe",
-      "full": "Carter Verhaeghe",
-      "cap": 7.0,
-      "yrs": "7 yrs, UFA",
+      "n": "B. Tkachuk",
+      "full": "Brady Tkachuk",
+      "cap": 8.206,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "cverhaeghe"
+      "key": "btkachuk"
      },
      {
       "n": "Barkov",
@@ -422,19 +422,19 @@
       "key": "sreinhart"
      }
     ],
-    "total": 25.62
+    "total": 26.83
    },
    {
     "label": "L2",
     "players": [
      {
-      "n": "B. Tkachuk",
-      "full": "Brady Tkachuk",
-      "cap": 8.206,
-      "yrs": "2 yrs, UFA",
+      "n": "Verhaeghe",
+      "full": "Carter Verhaeghe",
+      "cap": 7.0,
+      "yrs": "7 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "btkachuk"
+      "key": "cverhaeghe"
      },
      {
       "n": "Bennett",
@@ -455,7 +455,7 @@
       "key": "mtkachuk"
      }
     ],
-    "total": 25.71
+    "total": 24.5
    },
    {
     "label": "L3",
@@ -633,9 +633,9 @@
   "_starter": "Markstrom",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "cverhaeghe": [
-    "Verhaeghe",
-    7.0
+   "btkachuk": [
+    "B. Tkachuk",
+    8.206
    ],
    "abarkov": [
     "Barkov",
@@ -645,9 +645,9 @@
     "Reinhart",
     8.625
    ],
-   "btkachuk": [
-    "B. Tkachuk",
-    8.206
+   "cverhaeghe": [
+    "Verhaeghe",
+    7.0
    ],
    "sbennett": [
     "Bennett",
@@ -760,12 +760,13 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Mon Dec 21, 4:00 PM ET",
- "lineup_checked": "2026-12-21T16:00-05:00",
+ "generated": "Updated Mon Dec 21, 5:30 PM ET",
+ "lineup_checked": "2026-12-21T17:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "STL: Binnington now in net (was Hofer)",
@@ -774,7 +775,7 @@
  ],
  "_ai": true,
  "next_check": {
-  "at": "2026-12-21T17:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-21T18:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
