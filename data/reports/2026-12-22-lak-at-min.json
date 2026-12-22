@@ -1,0 +1,772 @@
+{
+ "id": "2026-12-22-lak-at-min",
+ "puck_drop": "2026-12-22T20:00:00-05:00",
+ "nhl_id": 2026020598,
+ "away_nick": "Kings",
+ "home_nick": "Wild",
+ "headline": "Minnesota dresses $6.48M more cap hit than Los Angeles tonight.",
+ "date": "Tue, Dec 22, 2026",
+ "time": "8:00 PM ET",
+ "venue": "Grand Casino Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$3.52M",
+   "sub": "LAK $25.73M vs MIN $29.25M"
+  },
+  {
+   "label": "In net",
+   "value": "$2.25M vs $2.20M",
+   "sub": "Forsberg vs Wallstedt"
+  },
+  {
+   "label": "Not dressed, LAK",
+   "value": "$5.25M",
+   "sub": "Kuemper"
+  },
+  {
+   "label": "Not dressed, MIN",
+   "value": "$3.50M",
+   "sub": "Trenin"
+  }
+ ],
+ "away": {
+  "name": "Los Angeles Kings",
+  "abbr": "LAK",
+  "color": "#000000",
+  "cap_total": 103.01,
+  "cap_space": 1.71,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 90.9,
+  "fwd": 56.35,
+  "def": 31.37,
+  "goalies": 3.18,
+  "avg_skater": 4.87,
+  "top_paid": "Panarin $11.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 21, 10:27 AM ET (via Last Game (2026-12-20))",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Panarin",
+      "full": "Artemi Panarin",
+      "cap": 11.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "apanarin"
+     },
+     {
+      "n": "Laferriere",
+      "full": "Alex Laferriere",
+      "cap": 4.1,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "alaferriere"
+     },
+     {
+      "n": "Kempe",
+      "full": "Adrian Kempe",
+      "cap": 10.625,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "akempe"
+     }
+    ],
+    "total": 25.73
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Fiala",
+      "full": "Kevin Fiala",
+      "cap": 7.875,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kfiala"
+     },
+     {
+      "n": "Byfield",
+      "full": "Quinton Byfield",
+      "cap": 6.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "qbyfield"
+     },
+     {
+      "n": "Zuccarello",
+      "full": "Mats Zuccarello",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mzuccarello"
+     }
+    ],
+    "total": 15.12
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Moore",
+      "full": "Trevor Moore",
+      "cap": 4.2,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tmoore"
+     },
+     {
+      "n": "Haula",
+      "full": "Erik Haula",
+      "cap": 3.6,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ehaula"
+     },
+     {
+      "n": "Armia",
+      "full": "Joel Armia",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jarmia"
+     }
+    ],
+    "total": 10.3
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Lee",
+      "full": "Andre Lee",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "alee"
+     },
+     {
+      "n": "Laughton",
+      "full": "Scott Laughton",
+      "cap": 3.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "slaughton"
+     },
+     {
+      "n": "Turcotte",
+      "full": "Alex Turcotte",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "aturcotte"
+     }
+    ],
+    "total": 5.2
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Gustafsson",
+      "full": "Erik Gustafsson",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "egustafsson"
+     },
+     {
+      "n": "Clarke",
+      "full": "Brandt Clarke",
+      "cap": 7.4,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bclarke"
+     }
+    ],
+    "total": 8.4
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Edmundson",
+      "full": "Joel Edmundson",
+      "cap": 3.85,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jedmundson"
+     },
+     {
+      "n": "Doughty",
+      "full": "Drew Doughty",
+      "cap": 11.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ddoughty"
+     }
+    ],
+    "total": 14.85
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Anderson",
+      "full": "Mikey Anderson",
+      "cap": 4.125,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "manderson"
+     },
+     {
+      "n": "Dumoulin",
+      "full": "Brian Dumoulin",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bdumoulin"
+     }
+    ],
+    "total": 8.12
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Forsberg",
+      "full": "Anton Forsberg",
+      "cap": 2.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "aforsberg",
+      "note": "projected starter"
+     },
+     {
+      "n": "George",
+      "full": "Carter George",
+      "cap": 0.929,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "cgeorge",
+      "note": "backup"
+     }
+    ],
+    "total": 3.18
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Kuemper",
+    "status": "Day-to-day",
+    "cap": 5.25
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
+  "_starter": "Forsberg",
+  "_starter_status": null,
+  "_dressed": {
+   "apanarin": [
+    "Panarin",
+    11.0
+   ],
+   "alaferriere": [
+    "Laferriere",
+    4.1
+   ],
+   "akempe": [
+    "Kempe",
+    10.625
+   ],
+   "kfiala": [
+    "Fiala",
+    7.875
+   ],
+   "qbyfield": [
+    "Byfield",
+    6.25
+   ],
+   "mzuccarello": [
+    "Zuccarello",
+    1.0
+   ],
+   "tmoore": [
+    "Moore",
+    4.2
+   ],
+   "ehaula": [
+    "Haula",
+    3.6
+   ],
+   "jarmia": [
+    "Armia",
+    2.5
+   ],
+   "alee": [
+    "Lee",
+    0.85
+   ],
+   "slaughton": [
+    "Laughton",
+    3.5
+   ],
+   "aturcotte": [
+    "Turcotte",
+    0.85
+   ],
+   "egustafsson": [
+    "Gustafsson",
+    1.0
+   ],
+   "bclarke": [
+    "Clarke",
+    7.4
+   ],
+   "jedmundson": [
+    "Edmundson",
+    3.85
+   ],
+   "ddoughty": [
+    "Doughty",
+    11.0
+   ],
+   "manderson": [
+    "Anderson",
+    4.125
+   ],
+   "bdumoulin": [
+    "Dumoulin",
+    4.0
+   ],
+   "aforsberg": [
+    "Forsberg",
+    2.25
+   ],
+   "cgeorge": [
+    "George",
+    0.929
+   ]
+  }
+ },
+ "home": {
+  "name": "Minnesota Wild",
+  "abbr": "MIN",
+  "color": "#025736",
+  "cap_total": 102.72,
+  "cap_space": 2.55,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 97.38,
+  "fwd": 53.71,
+  "def": 34.67,
+  "goalies": 9.0,
+  "avg_skater": 4.91,
+  "top_paid": "Kaprizov $17.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 21, 1:10 PM ET (via Michael Russo)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Kaprizov",
+      "full": "Kirill Kaprizov",
+      "cap": 17.0,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kkaprizov"
+     },
+     {
+      "n": "Eriksson Ek",
+      "full": "Joel Eriksson Ek",
+      "cap": 5.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jerikssonek"
+     },
+     {
+      "n": "Boldy",
+      "full": "Matt Boldy",
+      "cap": 7.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mboldy"
+     }
+    ],
+    "total": 29.25
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Shabanov",
+      "full": "Maxim Shabanov",
+      "cap": 1.6,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mshabanov"
+     },
+     {
+      "n": "Hartman",
+      "full": "Ryan Hartman",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "rhartman"
+     },
+     {
+      "n": "Brink",
+      "full": "Bobby Brink",
+      "cap": 2.75,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bbrink"
+     }
+    ],
+    "total": 8.35
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Coleman",
+      "full": "Blake Coleman",
+      "cap": 4.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bcoleman"
+     },
+     {
+      "n": "Yurov",
+      "full": "Danila Yurov",
+      "cap": 0.973,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dyurov"
+     },
+     {
+      "n": "McCarron",
+      "full": "Michael McCarron",
+      "cap": 3.333,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mmccarron"
+     }
+    ],
+    "total": 9.21
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "M. Foligno",
+      "full": "Marcus Foligno",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mfoligno"
+     },
+     {
+      "n": "Sturm",
+      "full": "Nico Sturm",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nsturm"
+     },
+     {
+      "n": "N. Foligno",
+      "full": "Nick Foligno",
+      "cap": 0.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nfoligno"
+     }
+    ],
+    "total": 6.9
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Hughes",
+      "full": "Quinn Hughes",
+      "cap": 7.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "qhughes"
+     },
+     {
+      "n": "Faber",
+      "full": "Brock Faber",
+      "cap": 8.5,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bfaber"
+     }
+    ],
+    "total": 16.35
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Brodin",
+      "full": "Jonas Brodin",
+      "cap": 6.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jbrodin"
+     },
+     {
+      "n": "Spurgeon",
+      "full": "Jared Spurgeon",
+      "cap": 7.575,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jspurgeon"
+     }
+    ],
+    "total": 13.57
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Maatta",
+      "full": "Olli Maatta",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "omaatta"
+     },
+     {
+      "n": "Bogosian",
+      "full": "Zach Bogosian",
+      "cap": 1.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "zbogosian"
+     }
+    ],
+    "total": 4.75
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Wallstedt",
+      "full": "Jesper Wallstedt",
+      "cap": 2.2,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jwallstedt",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Gustavsson",
+      "full": "Filip Gustavsson",
+      "cap": 6.8,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fgustavsson",
+      "note": "backup"
+     }
+    ],
+    "total": 9.0
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Trenin",
+    "status": "Out",
+    "cap": 3.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
+  "_starter": "Wallstedt",
+  "_starter_status": "Confirmed",
+  "_dressed": {
+   "kkaprizov": [
+    "Kaprizov",
+    17.0
+   ],
+   "jerikssonek": [
+    "Eriksson Ek",
+    5.25
+   ],
+   "mboldy": [
+    "Boldy",
+    7.0
+   ],
+   "mshabanov": [
+    "Shabanov",
+    1.6
+   ],
+   "rhartman": [
+    "Hartman",
+    4.0
+   ],
+   "bbrink": [
+    "Brink",
+    2.75
+   ],
+   "bcoleman": [
+    "Coleman",
+    4.9
+   ],
+   "dyurov": [
+    "Yurov",
+    0.973
+   ],
+   "mmccarron": [
+    "McCarron",
+    3.333
+   ],
+   "mfoligno": [
+    "M. Foligno",
+    4.0
+   ],
+   "nsturm": [
+    "Sturm",
+    2.0
+   ],
+   "nfoligno": [
+    "N. Foligno",
+    0.9
+   ],
+   "qhughes": [
+    "Hughes",
+    7.85
+   ],
+   "bfaber": [
+    "Faber",
+    8.5
+   ],
+   "jbrodin": [
+    "Brodin",
+    6.0
+   ],
+   "jspurgeon": [
+    "Spurgeon",
+    7.575
+   ],
+   "omaatta": [
+    "Maatta",
+    3.5
+   ],
+   "zbogosian": [
+    "Bogosian",
+    1.25
+   ],
+   "jwallstedt": [
+    "Wallstedt",
+    2.2
+   ],
+   "fgustavsson": [
+    "Gustavsson",
+    6.8
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 25.73,
+   "home": 29.25,
+   "take": "Minnesota's top line commands $29.25M, topping the $25.73M deployed by the Kings' first unit."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 8.4,
+   "home": 16.35,
+   "take": "On defense, the Wild's top pair carries a $16.35M cap hit compared to $8.40M for Los Angeles."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 2.25,
+   "home": 2.2,
+   "take": "In goal, Minnesota starter Wallstedt ($2.20M) matches up against Kings starter Forsberg ($2.25M)."
+  }
+ ],
+ "notes": [
+  "Wild superstar Kaprizov is the game's highest-paid player with a $17.00M cap hit.",
+  "Los Angeles is missing netminder Kuemper and his $5.25M cap hit due to a day-to-day injury.",
+  "Minnesota has $6.80M on the bench with backup goaltender Gustavsson.",
+  "Kings defenseman Doughty carries an $11.00M cap hit in the final year of his contract."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Los Angeles Kings lines",
+   "url": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Minnesota Wild lines",
+   "url": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-22"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020598"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Mon Dec 21, 8:00 PM ET",
+ "lineup_checked": "2026-12-21T20:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": true,
+ "next_check": {
+  "at": "2026-12-22T08:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
