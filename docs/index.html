@@ -178,6 +178,7 @@ html,body{overflow-x:clip}
 .band h2{margin-bottom:10px}
 .fig small.eq{display:block;margin-top:4px;color:var(--mute);font-size:12px}
 .fig small.np{display:block;margin-top:3px}.fig small.np b{font-weight:600;color:var(--ink)}
+.card h3 .seeb{font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:400;color:var(--mute);text-decoration:none;margin-left:4px}.card h3 .seeb:hover{text-decoration:underline}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -202,7 +203,7 @@ html,body{overflow-x:clip}
 <main>
 <section class="band" style="background:var(--ice)"><div class="wrap"><h2>Notable matchups</h2><div class="mu" id="mu"></div></div></section>
 <section class="band" id="msband"><div class="wrap"><h2>Matchup stats</h2><div class="ms" id="ms"></div></div></section>
-<section class="band"><div class="wrap"><h2>Lineups with cap hits</h2><div class="note" id="lnote" style="margin:0 0 14px"></div><div class="lines" id="lines"></div></div></section>
+<section class="band" id="linesec"><div class="wrap"><h2>Lineups with cap hits</h2><div class="note" id="lnote" style="margin:0 0 14px"></div><div class="lines" id="lines"></div></div></section>
 <section class="band" id="newsband"><div class="wrap"><h2>Latest news</h2><p class="nsub">Previews, columns and storylines</p><div class="news2" id="news"></div><p class="nsub" style="margin-top:12px">Headlines via Google News</p></div></section>
 <section class="band"><div class="wrap two"><div><h2>Injuries and scratches</h2><div id="inj"></div></div><div><h2>Value notes</h2><ul id="notes"></ul></div></div></section>
 </main>
@@ -348,7 +349,7 @@ const adv=(ab,u)=>{if(u.label==='G'||u.label==='Extra')return'';const T=LS[ab]||
  const pc=v=>v==null?'NA':(v*100).toFixed(1)+'%';
  return `<div class="av"><span>Corsi</span><b>${x?pc(x.cf):'NA'}</b><span>xG%</span><b>${x?pc(x.xgf):'NA'}</b></div>`};
 document.getElementById('lines').innerHTML=[[A,ac],[H,hc]].map(([t,c])=>`<div class="ln"><h3 style="background:${e(c)}"><span>${e(t.name)}</span><span class="dt">${m(t.dressed_total)} <small>dressed</small></span></h3><p class="src">${e(t.lineup_status)} · ${e(t.lineup_source)}</p><div class="scroll"><table class="lt"><thead><tr><th>Unit</th><th>Players</th><th class="n">Total</th><th class="n">5-on-5</th></tr></thead><tbody>${(t.lines||[]).map(u=>`<tr><td>${e(u.label)}</td><td><div class="pg">${(u.players||[]).map(p=>`<span>${e(p.n)}</span><em>${m(p.cap)}</em>`).join('')}</div></td><td class="n tot">${m(u.total)}</td><td class="n">${adv(t.abbr,u)}</td></tr>`).join('')}</tbody></table></div><p class="fn">Corsi and xG% are this season's 5-on-5 numbers for that exact line or pair (MoneyPuck.com). NA means they haven't played at least 5 minutes together, or MoneyPuck has no data for that combination.</p></div>`).join('');}
-document.getElementById('mu').innerHTML=(D.matchups||[]).map(x=>`<div class="card"><h3>${e(x.label)}</h3><div class="vs"><span style="color:${e(ac)}">${m(x.away)}</span><span style="color:${e(hc)}">${m(x.home)}</span></div><p style="margin:0">${e(x.take)}</p></div>`).join('');
+document.getElementById('mu').innerHTML=(D.matchups||[]).map(x=>`<div class="card"><h3>${e(x.label)} <a class="seeb" href="#linesec" onclick="document.getElementById('linesec').scrollIntoView({behavior:'smooth'});return false">(see below)</a></h3><div class="vs"><span style="color:${e(ac)}">${m(x.away)}</span><span style="color:${e(hc)}">${m(x.home)}</span></div><p style="margin:0">${e(x.take)}</p></div>`).join('');
 document.getElementById('inj').innerHTML=[A,H].map(t=>`<h3>${e(t.name)}</h3><ul>${(t.injuries||[]).length?t.injuries.map(i=>`<li>${e(i.n)} (${e(i.status)})${i.cap?' · '+m(i.cap):''}</li>`).join(''):'<li>None reported</li>'}</ul>`).join('');
 document.getElementById('notes').innerHTML=(D.notes||[]).map(n=>`<li>${e(n)}</li>`).join('');
 document.getElementById('src').innerHTML=(D.sources||[]).map(s=>`<li><a href="${e(s.url)}" rel="noopener">${e(s.label||s.url)}</a></li>`).join('');
