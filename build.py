@@ -304,7 +304,7 @@ def team_block(name, abbr, goalie_info, dressed_keys):
         "lineup_source": "NHL.com game roster + Daily Faceoff" if dressed_keys is not None else
                          f"Daily Faceoff, updated {upd_txt}" + source_label(combo.get("sourceName")),
         "lines": lines, "injuries": injuries,
-        "_src": url, "_starter": gs[0]["n"] if gs else None, "_starter_status": status,
+        "_src": url, "_starter": gs[0]["n"] if gs else None, "_starter_status": status, "_dfo_upd": combo.get("updatedAt"),
         "_dressed": {p["key"]: (p["n"], p["cap"]) for p in dressed},
     }
 
@@ -870,6 +870,26 @@ def load_stats(abbrs, opp=None):
     return new
 
 
+WATCH_WINDOW = dt.timedelta(hours=8)  # in this window, also re-check whenever Daily Faceoff updates
+
+
+def dfo_changed(g, prev, drop):
+    if g["state"] in STARTED or not (NOW < drop <= NOW + WATCH_WINDOW):
+        return False
+    if NOW.minute % 30 >= 15:  # look every 30 minutes (the timer runs every 15)
+        return False
+    for side in ("away", "home"):
+        try:
+            upd = next_data(f"https://www.dailyfaceoff.com/teams/{slug(g[side])}/line-combinations")["combinations"].get("updatedAt")
+        except Exception as err:
+            log(f"dfo watch {g['id']}: {err}")
+            continue
+        if upd and upd != prev.get(side, {}).get("_dfo_upd"):
+            log(f"{g['id']}: Daily Faceoff updated {side} lines ({upd})")
+            return True
+    return False
+
+
 def due_check(g, rep):
     mins = (dt.datetime.fromisoformat(g["puck_drop"]) - NOW).total_seconds() / 60
     done = set(rep.get("lineup_checks", [])) if rep else set()
@@ -912,6 +932,8 @@ def main():
         check = due_check(g, prev) if prev else "new"
         if not check and prev.get("code_v") != REPORT_V and g["state"] not in STARTED:
             check = "refresh"  # built by older code: rebuild once
+        if not check and prev and dfo_changed(g, prev, drop):
+            check = "dfo"  # Daily Faceoff posted new lines since our last check
         if not check:
             continue
         try:

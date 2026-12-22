@@ -13,7 +13,7 @@ GitHub Actions runs `build.py` every 15 minutes, around the clock. Each run:
 
 1. deletes reports more than 12 hours past puck drop,
 2. creates a report for each game 24 hours before puck drop,
-3. re-checks lineups about 12, 6 and 3 hours and 90 and 20 minutes before puck drop, and once more from the NHL's official game roster after puck drop, listing any changes on the report,
+3. re-checks lineups about 12, 6 and 3 hours and 90 and 20 minutes before puck drop, and once more from the NHL's official game roster after puck drop, listing any changes on the report; in the last 8 hours it also looks every 30 minutes for a new Daily Faceoff lineup and re-checks right away when one appears,
 4. shows on each report when it was last updated and when the next check is, and rebuilds `docs/index.html`, which GitHub Pages serves.
 
 Runs that change nothing commit nothing.
