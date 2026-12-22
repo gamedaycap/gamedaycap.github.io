@@ -4,7 +4,7 @@
  "nhl_id": 2026020593,
  "away_nick": "Sabres",
  "home_nick": "Penguins",
- "headline": "Sabres dress $12.21M more than the Penguins tonight",
+ "headline": "Sabres dress $8.92M more than the Penguins tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "PPG Paints Arena",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, BUF",
-   "value": "$13.17M",
-   "sub": "Polin, Crevier, Lyon, Grzelcyk"
+   "value": "$17.31M",
+   "sub": "Crevier, Grzelcyk, Samuelsson, Zucker"
   },
   {
    "label": "Not dressed, PIT",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 82.45,
-  "fwd": 45.85,
+  "dressed_total": 79.16,
+  "fwd": 45.81,
   "def": 31.0,
-  "goalies": 5.6,
+  "goalies": 2.35,
   "avg_skater": 4.27,
   "top_paid": "Dahlin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:28 AM ET (based on last game, Dec 20)",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 11:36 AM ET (via Heather Engel)",
   "lines": [
    {
     "label": "L1",
@@ -95,13 +95,13 @@
       "key": "pkrebs"
      },
      {
-      "n": "Kulich",
-      "full": "Jiri Kulich",
-      "cap": 0.887,
-      "yrs": null,
-      "exp_this_season": false,
+      "n": "Helenius",
+      "full": "Konsta Helenius",
+      "cap": 0.954,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
       "kind": "RFA",
-      "key": "jkulich"
+      "key": "khelenius"
      },
      {
       "n": "Quinn",
@@ -113,7 +113,7 @@
       "key": "jquinn"
      }
     ],
-    "total": 8.76
+    "total": 8.83
    },
    {
     "label": "L3",
@@ -137,16 +137,16 @@
       "key": "jnorris"
      },
      {
-      "n": "Helenius",
-      "full": "Konsta Helenius",
-      "cap": 0.954,
-      "yrs": "1 yr, RFA",
+      "n": "Danforth",
+      "full": "Justin Danforth",
+      "cap": 1.8,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "khelenius"
+      "kind": "UFA",
+      "key": "jdanforth"
      }
     ],
-    "total": 9.78
+    "total": 10.62
    },
    {
     "label": "L4",
@@ -161,15 +161,6 @@
       "key": "bmalenstyn"
      },
      {
-      "n": "Danforth",
-      "full": "Justin Danforth",
-      "cap": 1.8,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jdanforth"
-     },
-     {
       "n": "Carrick",
       "full": "Sam Carrick",
       "cap": 1.0,
@@ -177,9 +168,18 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "scarrick"
+     },
+     {
+      "n": "Polin",
+      "full": "Jason Polin",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jpolin"
      }
     ],
-    "total": 5.72
+    "total": 4.77
    },
    {
     "label": "D1",
@@ -264,37 +264,27 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "cellis",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
-      "n": "Luukkonen",
-      "full": "Ukko-Pekka Luukkonen",
-      "cap": 4.75,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Lyon",
+      "full": "Alex Lyon",
+      "cap": 1.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "uluukkonen",
+      "key": "alyon",
       "note": "backup"
      }
     ],
-    "total": 5.6
+    "total": 2.35
    }
   ],
   "injuries": [
    {
-    "n": "Polin",
-    "status": "Healthy scratch (projected)",
-    "cap": null
-   },
-   {
     "n": "Crevier",
     "status": "Healthy scratch (projected)",
     "cap": 0.9
-   },
-   {
-    "n": "Lyon",
-    "status": "Healthy scratch (projected)",
-    "cap": 1.5
    },
    {
     "n": "Grzelcyk",
@@ -313,13 +303,23 @@
    },
    {
     "n": "Ostlund",
+    "status": "Out",
+    "cap": 0.887
+   },
+   {
+    "n": "Kulich",
     "status": "Day-to-day",
     "cap": 0.887
+   },
+   {
+    "n": "Luukkonen",
+    "status": "Day-to-day",
+    "cap": 4.75
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Ellis",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -337,9 +337,9 @@
     "Krebs",
     4.5
    ],
-   "jkulich": [
-    "Kulich",
-    0.887
+   "khelenius": [
+    "Helenius",
+    0.954
    ],
    "jquinn": [
     "Quinn",
@@ -353,21 +353,21 @@
     "Norris",
     7.95
    ],
-   "khelenius": [
-    "Helenius",
-    0.954
+   "jdanforth": [
+    "Danforth",
+    1.8
    ],
    "bmalenstyn": [
     "Malenstyn",
     2.917
    ],
-   "jdanforth": [
-    "Danforth",
-    1.8
-   ],
    "scarrick": [
     "Carrick",
     1.0
+   ],
+   "jpolin": [
+    "Polin",
+    0.85
    ],
    "ozellweger": [
     "Zellweger",
@@ -397,9 +397,9 @@
     "Ellis",
     0.85
    ],
-   "uluukkonen": [
-    "Luukkonen",
-    4.75
+   "alyon": [
+    "Lyon",
+    1.5
    ]
   }
  },
@@ -637,7 +637,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "smurashov",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Silovs",
@@ -697,7 +697,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
   "_starter": "Murashov",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "tnovak": [
     "Novak",
@@ -798,15 +798,15 @@
    "label": "Goalie vs goalie",
    "away": 0.85,
    "home": 0.936,
-   "take": "Ellis ($0.85M, projected starter) vs Murashov ($0.94M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Ellis ($0.85M, likely starter) vs Murashov ($0.94M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Karlsson (PIT) at $11.50M.",
-  "Bargain in a top spot: Kulich (BUF) plays L2 for $0.89M.",
-  "Contracts ending this season: Quinn (BUF, $3.38M, RFA), Helenius (BUF, $0.95M, RFA), Danforth (BUF, $1.80M, UFA), Carrick (BUF, $1.00M, UFA), Schneider (BUF, $5.50M, RFA).",
-  "BUF has $10.77M of cap hit not dressed (Grzelcyk, Samuelsson, Zucker, Ostlund).",
-  "PIT has $27.50M of cap hit not dressed (Graves, Chinakhov, Lizotte, Rakell, van Riemsdyk)."
+  "Bargain in a top spot: Helenius (BUF) plays L2 for $0.95M.",
+  "Contracts ending this season: Helenius (BUF, $0.95M, RFA), Quinn (BUF, $3.38M, RFA), Danforth (BUF, $1.80M, UFA), Carrick (BUF, $1.00M, UFA), Polin (BUF, $0.85M, UFA).",
+  "BUF's injured or out players carry $17.31M in cap hit (Crevier, Grzelcyk, Samuelsson, Zucker, Ostlund, Kulich, Luukkonen).",
+  "PIT's injured or out players carry $23.07M in cap hit (Zonnon, Graves, Chinakhov, Lizotte, Rakell, van Riemsdyk)."
  ],
  "sources": [
   {
@@ -827,19 +827,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:54 AM ET",
- "lineup_checked": "2026-12-22T10:54-05:00",
+ "generated": "Updated Tue Dec 22, 1:00 PM ET",
+ "lineup_checked": "2026-12-22T13:00-05:00",
  "lineup_checks": [
   "refresh",
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "PIT: Murashov now in net (was Silovs)"
+  "PIT: Murashov now in net (was Silovs)",
+  "BUF: Polin ($0.85M), Lyon ($1.50M) in; Kulich ($0.89M), Luukkonen ($4.75M) out",
+  "PIT: Murashov confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-22T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

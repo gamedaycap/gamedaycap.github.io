@@ -4,7 +4,7 @@
  "nhl_id": 2026020594,
  "away_nick": "Canadiens",
  "home_nick": "Blue Jackets",
- "headline": "Blue Jackets dress $2.06M more than the Canadiens tonight",
+ "headline": "Blue Jackets dress $2.41M more than the Canadiens tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "Nationwide Arena",
@@ -17,13 +17,13 @@
   },
   {
    "label": "In net",
-   "value": "$0.96M vs $5.00M",
-   "sub": "Dobes vs Greaves"
+   "value": "$0.95M vs $5.00M",
+   "sub": "Fowler vs Greaves"
   },
   {
    "label": "Not dressed, MTL",
-   "value": "$4.00M",
-   "sub": "Guhle, Reinbacher, Kreider, Demidov"
+   "value": "$4.35M",
+   "sub": "Texier, Guhle, Reinbacher, Demidov"
   },
   {
    "label": "Not dressed, CBJ",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.67,
-  "fwd": 57.26,
+  "dressed_total": 89.32,
+  "fwd": 56.91,
   "def": 30.5,
   "goalies": 1.91,
-  "avg_skater": 4.88,
+  "avg_skater": 4.86,
   "top_paid": "Dobson $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 7:01 PM ET (via Montreal Canadiens)",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 12:47 PM ET (via Eric Engels)",
   "lines": [
    {
     "label": "L1",
@@ -119,13 +119,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Beck",
-      "full": "Owen Beck",
-      "cap": 0.853,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "obeck"
+      "n": "Kreider",
+      "full": "Chris Kreider",
+      "cap": 2.15,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ckreider"
      },
      {
       "n": "Evans",
@@ -146,7 +146,7 @@
       "key": "janderson"
      }
     ],
-    "total": 9.2
+    "total": 10.5
    },
    {
     "label": "L4",
@@ -170,16 +170,16 @@
       "key": "pdanault"
      },
      {
-      "n": "Texier",
-      "full": "Alexandre Texier",
-      "cap": 2.5,
-      "yrs": "2 yrs, UFA",
+      "n": "Beck",
+      "full": "Owen Beck",
+      "cap": 0.853,
+      "yrs": null,
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "atexier"
+      "kind": "RFA",
+      "key": "obeck"
      }
     ],
-    "total": 12.2
+    "total": 10.55
    },
    {
     "label": "D1",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Dobes",
-      "full": "Jakub Dobes",
-      "cap": 0.965,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "jdobes",
-      "note": "projected starter"
-     },
-     {
       "n": "Fowler",
       "full": "Jacob Fowler",
       "cap": 0.946,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "jfowler",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Dobes",
+      "full": "Jakub Dobes",
+      "cap": 0.965,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jdobes",
       "note": "backup"
      }
     ],
@@ -281,6 +281,11 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Texier",
+    "status": "Healthy scratch (projected)",
+    "cap": 2.5
+   },
    {
     "n": "Guhle",
     "status": "Healthy scratch (projected)",
@@ -292,19 +297,14 @@
     "cap": 0.909
    },
    {
-    "n": "Kreider",
-    "status": "IR",
-    "cap": 2.15
-   },
-   {
     "n": "Demidov",
-    "status": "Day-to-day",
+    "status": "Out",
     "cap": 0.941
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
-  "_starter": "Dobes",
-  "_starter_status": null,
+  "_starter": "Fowler",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "ccaufield": [
     "Caufield",
@@ -330,9 +330,9 @@
     "Kapanen",
     0.943
    ],
-   "obeck": [
-    "Beck",
-    0.853
+   "ckreider": [
+    "Kreider",
+    2.15
    ],
    "jevans": [
     "Evans",
@@ -350,9 +350,9 @@
     "Danault",
     5.5
    ],
-   "atexier": [
-    "Texier",
-    2.5
+   "obeck": [
+    "Beck",
+    0.853
    ],
    "mmatheson": [
     "Matheson",
@@ -378,13 +378,13 @@
     "Engstrom",
     0.897
    ],
-   "jdobes": [
-    "Dobes",
-    0.965
-   ],
    "jfowler": [
     "Fowler",
     0.946
+   ],
+   "jdobes": [
+    "Dobes",
+    0.965
    ]
   }
  },
@@ -760,17 +760,17 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.965,
+   "away": 0.946,
    "home": 5.0,
-   "take": "Dobes ($0.96M, projected starter) vs Greaves ($5.00M, projected starter): Greaves costs $4.04M more in the crease."
+   "take": "Fowler ($0.95M, confirmed starter) vs Greaves ($5.00M, projected starter): Greaves costs $4.05M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
   "Bargain in a top spot: Del Bel Belluz (CBJ) plays L2 for $0.86M.",
-  "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Anderson (MTL, $5.50M, UFA), Danault (MTL, $5.50M, UFA), Carrier (MTL, $3.75M, UFA).",
-  "MTL has $3.09M of cap hit not dressed (Kreider, Demidov).",
-  "CBJ has $3.00M of cap hit not dressed (Olivier)."
+  "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Kreider (MTL, $2.15M, UFA), Anderson (MTL, $5.50M, UFA), Danault (MTL, $5.50M, UFA).",
+  "MTL's injured or out players carry $4.35M in cap hit (Texier, Reinbacher, Demidov).",
+  "CBJ's injured or out players carry $8.93M in cap hit (Voronkov, Gudbranson, Olivier)."
  ],
  "sources": [
   {
@@ -791,20 +791,23 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:54 AM ET",
- "lineup_checked": "2026-12-22T10:54-05:00",
+ "generated": "Updated Tue Dec 22, 1:00 PM ET",
+ "lineup_checked": "2026-12-22T13:00-05:00",
  "lineup_checks": [
   "refresh",
+  "t360",
   "t720"
  ],
  "lineup_changes": [
   "MTL: Dobes now in net (was Fowler)",
-  "CBJ: Greaves now in net (was Talbot)"
+  "CBJ: Greaves now in net (was Talbot)",
+  "MTL: Kreider ($2.15M) in; Texier ($2.50M) out",
+  "MTL: Fowler now in net (was Dobes)"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-22T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

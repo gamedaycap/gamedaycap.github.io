@@ -4,7 +4,7 @@
  "nhl_id": 2026020592,
  "away_nick": "Devils",
  "home_nick": "Rangers",
- "headline": "Devils dress $5.65M more than the Rangers tonight",
+ "headline": "New Jersey dresses $5.65M more than New York tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "Madison Square Garden",
@@ -47,7 +47,7 @@
   "avg_skater": 4.55,
   "top_paid": "L. Hughes $9.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:37 AM ET (based on last game, Dec 20)",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 11:09 AM ET (via Amanda Stein)",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Boqvist",
-      "full": "Jesper Boqvist",
-      "cap": 1.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jboqvist"
+      "n": "Lombardi",
+      "full": "Amadeus Lombardi",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "alombardi"
      },
      {
       "n": "Glass",
@@ -170,13 +170,13 @@
       "key": "cglass"
      },
      {
-      "n": "Lombardi",
-      "full": "Amadeus Lombardi",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "alombardi"
+      "n": "Boqvist",
+      "full": "Jesper Boqvist",
+      "cap": 1.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jboqvist"
      }
     ],
     "total": 4.88
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "chellebuyck",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Allen",
@@ -299,7 +299,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Hellebuyck",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -337,17 +337,17 @@
     "Bratt",
     7.875
    ],
-   "jboqvist": [
-    "Boqvist",
-    1.5
+   "alombardi": [
+    "Lombardi",
+    0.875
    ],
    "cglass": [
     "Glass",
     2.5
    ],
-   "alombardi": [
-    "Lombardi",
-    0.875
+   "jboqvist": [
+    "Boqvist",
+    1.5
    ],
    "jsiegenthaler": [
     "Siegenthaler",
@@ -770,27 +770,26 @@
    "label": "Top line vs top line",
    "away": 19.8,
    "home": 16.89,
-   "take": "Devils' top line costs $2.91M more; Rangers need theirs to outplay the price tag."
+   "take": "New Jersey's top line accounts for $19.80M, compared to $16.89M for New York's first unit."
   },
   {
    "label": "Top pair vs top pair",
    "away": 12.4,
    "home": 16.5,
-   "take": "Rangers' top pair costs $4.10M more; Devils need theirs to outplay the price tag."
+   "take": "New York's top defensive pairing commands $16.50M, outpacing New Jersey's top duo at $12.40M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 8.098,
    "home": 4.0,
-   "take": "Hellebuyck ($8.10M, likely starter) vs Korpisalo ($4.00M, confirmed starter): Hellebuyck costs $4.10M more in the crease."
+   "take": "In net, New Jersey commits $9.90M to its goaltending tandem, while New York dresses $4.88M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Dorofeyev (NYR) at $11.00M.",
-  "Bargain in a top spot: Perreault (NYR) plays L1 for $0.94M.",
-  "Contracts ending this season: Hischier (NJD, $7.25M, UFA), Evangelista (NJD, $3.00M, RFA), Rodrigues (NJD, $3.08M, UFA), Boqvist (NJD, $1.50M, UFA), Glass (NJD, $2.50M, UFA).",
-  "NJD's injured or out players carry $12.25M in cap hit (Noesen, Kovacevic, Pesce).",
-  "NYR's injured or out players carry $22.32M in cap hit (Raddysh, Rempe, Shesterkin, Veleno, Tolvanen, Bjorkstrand, Smits)."
+  "Devils defenseman Pesce sits on IR with a $5.50M cap hit.",
+  "Dorofeyev is the highest-paid player dressed for New York at $11.00M.",
+  "New York forward Bjorkstrand represents another $4.50M sitting out on IR.",
+  "Hischier enters the final year of his contract for New Jersey at $7.25M."
  ],
  "sources": [
   {
@@ -810,21 +809,23 @@
    "url": "https://www.nhl.com/gamecenter/2026020592"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:54 AM ET",
- "lineup_checked": "2026-12-22T10:54-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Tue Dec 22, 1:00 PM ET",
+ "lineup_checked": "2026-12-22T13:00-05:00",
  "lineup_checks": [
   "refresh",
+  "t360",
   "t720"
  ],
  "lineup_changes": [
   "NYR: Korpisalo now in net (was Garand)",
-  "NYR: Korpisalo confirmed as starter"
+  "NYR: Korpisalo confirmed as starter",
+  "NJD: Hellebuyck confirmed as starter"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-22T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
