@@ -454,7 +454,7 @@ def gemini_text(g, A, H, fallback):
     facts = {"game": f"{g['away']} at {g['home']}", "puck_drop_et": g["puck_drop"], "away": slim(A), "home": slim(H)}
     prompt = ("You write punchy, plain-English copy for a hockey fan page comparing how much salary-cap money each team dresses. "
               "Use ONLY the facts in this JSON; do not invent players, injuries, stats or records. The comparison is cap HIT dressed in tonight's lineup: "
-              "say 'cap hit' or 'dresses $X more', never 'cap space' (cap space is unused room under the cap and is not what is being compared). "
+              "phrase the headline like 'Minnesota dresses $6.48M more than Los Angeles tonight' (do not add 'cap hit', 'cap money' or 'in cap'), never 'cap space' (cap space is unused room under the cap and is not what is being compared). "
               "Dollar amounts must be written like $4.20M with two decimals "
               "and must be values from the facts (or exact differences of two of them). Return JSON: "
               '{"headline": one sentence under 90 characters stating who dresses more money and by how much, '
@@ -483,6 +483,8 @@ def gemini_text(g, A, H, fallback):
     headline, matchups, notes = fallback
     used = False
     h = clean(out.get("headline"), 120)
+    if h:
+        h = tidy_headline(h)
     if h and re.search(r"cap space|cap room", h, re.I):
         log("Gemini headline talked about cap space; using template headline")
         h = None
@@ -838,6 +840,11 @@ AGGR = {"MTL": "https://canadiensaggr.com", "TOR": "https://mapleleafsaggr.com",
 
 def says_any(title, names):
     return any(n and re.search(r"(?i)\b" + re.escape(n) + r"\b", title) for n in names)
+
+
+def tidy_headline(h):
+    h = re.sub(r"(?i)\s+(in\s+)?(cap hit|cap money|cap dollars|in cap|salary)(?=\s+(than|on|tonight|today)\b|[.!]?$)", "", h)
+    return re.sub(r"\s{2,}", " ", h).strip()
 
 
 def is_recap(title):

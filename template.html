@@ -323,7 +323,7 @@ const m=v=>v==null||v===''?'unconfirmed':(typeof v==='number'?'$'+v.toFixed(2)+'
 const A=D.away,H=D.home,ac=A.color||'#333',hc=H.color||'#777';
 const at=Number(A.dressed_total)||0,ht=Number(H.dressed_total)||0,tot=at+ht||1;
 document.getElementById('top').innerHTML=`
-<h1>${e(D.headline)}</h1>
+<h1>${e(String(D.headline||'').replace(/\s+(in\s+)?(cap hit|cap money|cap dollars|in cap|salary)(?=\s+(than|on|tonight|today)\b|[.!]?$)/i,'').replace(/\s{2,}/g,' '))}</h1>
 <p class="meta">${e(A.name)} at ${e(H.name)} · ${e(D.date)}${D.time?' · '+e(D.time):''}${D.venue?' · '+e(D.venue):''}</p>
 
 <div class="split">
