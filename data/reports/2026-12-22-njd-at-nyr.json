@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, NJD",
    "value": "$9.50M",
-   "sub": "Kovacevic, Pesce"
+   "sub": "Noesen, Kovacevic, Pesce"
   },
   {
    "label": "Not dressed, NYR",
    "value": "$19.84M",
-   "sub": "Shesterkin, Veleno, Tolvanen, Bjorkstrand"
+   "sub": "Raddysh, Rempe, Sykora, Del Gaizo"
   }
  ],
  "away": {
@@ -47,7 +47,7 @@
   "avg_skater": 4.55,
   "top_paid": "L. Hughes $9.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:37 AM ET (via Last Game (2026-12-20))",
+  "lineup_source": "Daily Faceoff, updated Dec 21, 10:37 AM ET (based on last game, Dec 20)",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "chellebuyck",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Allen",
@@ -282,6 +282,11 @@
   ],
   "injuries": [
    {
+    "n": "Noesen",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
     "n": "Kovacevic",
     "status": "IR",
     "cap": 4.0
@@ -294,7 +299,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Hellebuyck",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -394,7 +399,7 @@
   "avg_skater": 4.52,
   "top_paid": "Dorofeyev $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:39 AM ET (via Last Game (2026-12-20))",
+  "lineup_source": "Daily Faceoff, updated Dec 21, 10:39 AM ET (based on last game, Dec 20)",
   "lines": [
    {
     "label": "L1",
@@ -629,6 +634,26 @@
   ],
   "injuries": [
    {
+    "n": "Raddysh",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
+    "n": "Rempe",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
+    "n": "Sykora",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
+    "n": "Del Gaizo",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
     "n": "Shesterkin",
     "status": "IR",
     "cap": 11.568
@@ -785,16 +810,18 @@
    "url": "https://www.nhl.com/gamecenter/2026020592"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 7:00 AM ET",
- "lineup_checked": "2026-12-22T07:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Tue Dec 22, 10:46 AM ET",
+ "lineup_checked": "2026-12-22T10:46-05:00",
  "lineup_checks": [
+  "refresh",
   "t720"
  ],
  "lineup_changes": [
   "NYR: Korpisalo now in net (was Garand)"
  ],
  "_ai": false,
+ "code_v": 2,
  "next_check": {
   "at": "2026-12-22T13:00:00-05:00",
   "label": "about 6 hours before puck drop"

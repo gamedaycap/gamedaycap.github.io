@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, SJS",
    "value": "$3.85M",
-   "sub": "Chernyshov, Musty, Askarov"
+   "sub": "Dellandrea, Gaudette, Allan, Chernyshov"
   },
   {
    "label": "Not dressed, SEA",
    "value": "$4.80M",
-   "sub": "Catton, Samoskevich"
+   "sub": "Douglas, Fleury, Ottavainen, Catton"
   }
  ],
  "away": {
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Dellandrea",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
+    "n": "Gaudette",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
+    "n": "Allan",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
     "n": "Chernyshov",
     "status": "IR",
     "cap": 0.945
@@ -399,7 +414,7 @@
   "avg_skater": 3.83,
   "top_paid": "Dunn $7.35M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:43 AM ET (via Last Game (2026-12-20))",
+  "lineup_source": "Daily Faceoff, updated Dec 21, 10:43 AM ET (based on last game, Dec 20)",
   "lines": [
    {
     "label": "L1",
@@ -634,6 +649,21 @@
   ],
   "injuries": [
    {
+    "n": "Douglas",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
+    "n": "Fleury",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
+    "n": "Ottavainen",
+    "status": "Not in projected lineup",
+    "cap": null
+   },
+   {
     "n": "Catton",
     "status": "IR",
     "cap": 0.954
@@ -775,14 +805,16 @@
    "url": "https://www.nhl.com/gamecenter/2026020599"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 9:45 AM ET",
- "lineup_checked": "2026-12-22T09:45-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Tue Dec 22, 10:46 AM ET",
+ "lineup_checked": "2026-12-22T10:46-05:00",
  "lineup_checks": [
+  "refresh",
   "t720"
  ],
  "lineup_changes": [],
  "_ai": false,
+ "code_v": 2,
  "next_check": {
   "at": "2026-12-22T15:40:00-05:00",
   "label": "about 6 hours before puck drop"
