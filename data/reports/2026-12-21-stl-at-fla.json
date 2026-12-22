@@ -8,12 +8,12 @@
  "date": "Mon, Dec 21, 2026",
  "time": "7:00 PM ET",
  "venue": "Amerant Bank Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$14.01M",
-   "sub": "STL $12.82M vs FLA $26.83M"
+   "value": "$12.80M",
+   "sub": "STL $12.82M vs FLA $25.62M"
   },
   {
    "label": "In net",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, STL",
    "value": "$0.85M",
-   "sub": "Dube"
+   "sub": "Johnston, Walker, Tucker, Dube"
   },
   {
    "label": "Not dressed, FLA",
    "value": "$0.91M",
-   "sub": "Gadjovich"
+   "sub": "Imama, Gudas, Gadjovich"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 9.4,
   "avg_skater": 4.44,
   "top_paid": "Thomas $8.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 1:09 PM ET (via Chris Pinkert)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Johnston",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Walker",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Tucker",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Dube",
     "status": "IR",
     "cap": 0.85
@@ -388,20 +403,20 @@
   "goalies": 8.0,
   "avg_skater": 5.4,
   "top_paid": "Barkov $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 5:27 PM ET (via Jameson Olive)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "B. Tkachuk",
-      "full": "Brady Tkachuk",
-      "cap": 8.206,
-      "yrs": "2 yrs, UFA",
+      "n": "Verhaeghe",
+      "full": "Carter Verhaeghe",
+      "cap": 7.0,
+      "yrs": "7 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "btkachuk"
+      "key": "cverhaeghe"
      },
      {
       "n": "Barkov",
@@ -422,19 +437,19 @@
       "key": "sreinhart"
      }
     ],
-    "total": 26.83
+    "total": 25.62
    },
    {
     "label": "L2",
     "players": [
      {
-      "n": "Verhaeghe",
-      "full": "Carter Verhaeghe",
-      "cap": 7.0,
-      "yrs": "7 yrs, UFA",
+      "n": "B. Tkachuk",
+      "full": "Brady Tkachuk",
+      "cap": 8.206,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "cverhaeghe"
+      "key": "btkachuk"
      },
      {
       "n": "Bennett",
@@ -455,7 +470,7 @@
       "key": "mtkachuk"
      }
     ],
-    "total": 24.5
+    "total": 25.71
    },
    {
     "label": "L3",
@@ -494,13 +509,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Vilmanis",
-      "full": "Sandis Vilmanis",
-      "cap": 0.93,
-      "yrs": "1 yr, RFA",
+      "n": "Hathaway",
+      "full": "Garnet Hathaway",
+      "cap": 2.4,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "svilmanis"
+      "kind": "UFA",
+      "key": "ghathaway"
      },
      {
       "n": "Eller",
@@ -512,13 +527,13 @@
       "key": "leller"
      },
      {
-      "n": "Hathaway",
-      "full": "Garnet Hathaway",
-      "cap": 2.4,
-      "yrs": "1 yr, UFA",
+      "n": "Vilmanis",
+      "full": "Sandis Vilmanis",
+      "cap": 0.93,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "ghathaway"
+      "kind": "RFA",
+      "key": "svilmanis"
      }
     ],
     "total": 4.18
@@ -624,6 +639,16 @@
   ],
   "injuries": [
    {
+    "n": "Imama",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Gudas",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Gadjovich",
     "status": "IR",
     "cap": 0.905
@@ -633,9 +658,9 @@
   "_starter": "Markstrom",
   "_starter_status": "Confirmed",
   "_dressed": {
-   "btkachuk": [
-    "B. Tkachuk",
-    8.206
+   "cverhaeghe": [
+    "Verhaeghe",
+    7.0
    ],
    "abarkov": [
     "Barkov",
@@ -645,9 +670,9 @@
     "Reinhart",
     8.625
    ],
-   "cverhaeghe": [
-    "Verhaeghe",
-    7.0
+   "btkachuk": [
+    "B. Tkachuk",
+    8.206
    ],
    "sbennett": [
     "Bennett",
@@ -669,17 +694,17 @@
     "Marchand",
     5.25
    ],
-   "svilmanis": [
-    "Vilmanis",
-    0.93
+   "ghathaway": [
+    "Hathaway",
+    2.4
    ],
    "leller": [
     "Eller",
     0.85
    ],
-   "ghathaway": [
-    "Hathaway",
-    2.4
+   "svilmanis": [
+    "Vilmanis",
+    0.93
    ],
    "gforsling": [
     "Forsling",
@@ -760,9 +785,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Mon Dec 21, 6:30 PM ET",
- "lineup_checked": "2026-12-21T18:30-05:00",
+ "generated": "Updated Mon Dec 21, 7:15 PM ET",
+ "lineup_checked": "2026-12-21T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -775,8 +801,5 @@
   "STL: Buchnevich ($8.00M) in; Johnston ($2.00M) out"
  ],
  "_ai": true,
- "next_check": {
-  "at": "2026-12-21T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

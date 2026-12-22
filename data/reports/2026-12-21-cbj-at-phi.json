@@ -4,11 +4,11 @@
  "nhl_id": 2026020587,
  "away_nick": "Blue Jackets",
  "home_nick": "Flyers",
- "headline": "Blue Jackets dress $14.74M more than the Flyers tonight",
+ "headline": "Columbus dresses $16.52M more cap hit than Philadelphia tonight.",
  "date": "Mon, Dec 21, 2026",
  "time": "7:00 PM ET",
  "venue": "Xfinity Mobile Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: PHI lineup lists only 11 forwards and 6 defensemen, so its dressed total may be low. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for D.Jiricek (PHI), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, CBJ",
    "value": "$3.00M",
-   "sub": "Olivier"
+   "sub": "Lomberg, Voronkov, Gudbranson, Olivier"
   },
   {
    "label": "Not dressed, PHI",
-   "value": "$11.60M",
-   "sub": "Grebenkin, Vladar, Tippett, Michkov"
+   "value": "$13.10M",
+   "sub": "Jiricek, Seeler, Grebenkin, Vladar"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 5.95,
   "avg_skater": 4.77,
   "top_paid": "Fantilli $13.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 2:33 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -282,6 +282,21 @@
   ],
   "injuries": [
    {
+    "n": "Lomberg",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Voronkov",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Gudbranson",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Olivier",
     "status": "IR",
     "cap": 3.0
@@ -382,14 +397,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 76.99,
-  "fwd": 45.42,
-  "def": 27.05,
+  "dressed_total": 75.21,
+  "fwd": 45.43,
+  "def": 25.26,
   "goalies": 4.52,
-  "avg_skater": 4.26,
+  "avg_skater": 3.93,
   "top_paid": "Zegras $9.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 4:27 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -428,39 +443,6 @@
     "label": "L2",
     "players": [
      {
-      "n": "Bunting",
-      "full": "Michael Bunting",
-      "cap": 1.215,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "mbunting"
-     },
-     {
-      "n": "Cates",
-      "full": "Noah Cates",
-      "cap": 4.0,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ncates"
-     },
-     {
-      "n": "Martone",
-      "full": "Porter Martone",
-      "cap": 0.978,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "pmartone"
-     }
-    ],
-    "total": 6.19
-   },
-   {
-    "label": "L3",
-    "players": [
-     {
       "n": "Foerster",
       "full": "Tyson Foerster",
       "cap": 3.75,
@@ -491,8 +473,17 @@
     "total": 5.66
    },
    {
-    "label": "L4",
+    "label": "L3",
     "players": [
+     {
+      "n": "Bunting",
+      "full": "Michael Bunting",
+      "cap": 1.215,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mbunting"
+     },
      {
       "n": "Couturier",
       "full": "Sean Couturier",
@@ -512,7 +503,45 @@
       "key": "nacciari"
      }
     ],
-    "total": 10.55
+    "total": 11.77
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Cates",
+      "full": "Noah Cates",
+      "cap": 4.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ncates"
+     },
+     {
+      "n": "Martone",
+      "full": "Porter Martone",
+      "cap": 0.978,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "pmartone"
+     }
+    ],
+    "total": 4.98
+   },
+   {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "D.Jiricek",
+      "full": "D.Jiricek",
+      "cap": null,
+      "yrs": null,
+      "key": "d",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
    },
    {
     "label": "D1",
@@ -575,16 +604,16 @@
       "key": "cyork"
      },
      {
-      "n": "Seeler",
-      "full": "Nick Seeler",
-      "cap": 2.7,
-      "yrs": "2 yrs, UFA",
+      "n": "Bonk",
+      "full": "Oliver Bonk",
+      "cap": 0.909,
+      "yrs": null,
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "nseeler"
+      "kind": "RFA",
+      "key": "obonk"
      }
     ],
-    "total": 7.85
+    "total": 6.06
    },
    {
     "label": "G",
@@ -614,6 +643,16 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Jiricek",
+    "status": "Scratched or injured",
+    "cap": 1.5
+   },
+   {
+    "n": "Seeler",
+    "status": "Scratched or injured",
+    "cap": null
+   },
    {
     "n": "Grebenkin",
     "status": "IR",
@@ -651,18 +690,6 @@
     "Konecny",
     8.75
    ],
-   "mbunting": [
-    "Bunting",
-    1.215
-   ],
-   "ncates": [
-    "Cates",
-    4.0
-   ],
-   "pmartone": [
-    "Martone",
-    0.978
-   ],
    "tfoerster": [
     "Foerster",
     3.75
@@ -675,6 +702,10 @@
     "Knuble",
     0.98
    ],
+   "mbunting": [
+    "Bunting",
+    1.215
+   ],
    "scouturier": [
     "Couturier",
     7.75
@@ -682,6 +713,18 @@
    "nacciari": [
     "Acciari",
     2.8
+   ],
+   "ncates": [
+    "Cates",
+    4.0
+   ],
+   "pmartone": [
+    "Martone",
+    0.978
+   ],
+   "d": [
+    "D.Jiricek",
+    null
    ],
    "tsanheim": [
     "Sanheim",
@@ -703,9 +746,9 @@
     "York",
     5.15
    ],
-   "nseeler": [
-    "Seeler",
-    2.7
+   "obonk": [
+    "Bonk",
+    0.909
    ],
    "jwoll": [
     "Woll",
@@ -722,27 +765,26 @@
    "label": "Top line vs top line",
    "away": 27.5,
    "home": 23.02,
-   "take": "Blue Jackets' top line costs $4.48M more; Flyers need theirs to outplay the price tag."
+   "take": "The Blue Jackets' top line carries a $27.50M cap hit, topping Philadelphia's $23.02M first line by $4.48M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 15.83,
    "home": 11.35,
-   "take": "Blue Jackets' top pair costs $4.48M more; Flyers need theirs to outplay the price tag."
+   "take": "Columbus also leads on the back end, dressing a $15.83M top pair that costs $4.48M more than the Flyers' $11.35M duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.95,
    "home": 3.667,
-   "take": "Talbot ($0.95M, confirmed starter) vs Woll ($3.67M, confirmed starter): Woll costs $2.72M more in the crease."
+   "take": "Between the pipes, the Blue Jackets commit $5.95M to their netminders, dressing $1.43M more cap hit than Philadelphia's $4.52M tandem."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
-  "Bargain in a top spot: Del Bel Belluz (CBJ) plays L2 for $0.86M.",
-  "Contracts ending this season: Johnson (CBJ, $1.80M, RFA), Lundestrom (CBJ, $1.30M, UFA), Christiansen (CBJ, $0.97M, UFA), Talbot (CBJ, $0.95M, UFA), Bunting (PHI, $1.22M, UFA).",
-  "CBJ has $3.00M of cap hit not dressed (Olivier).",
-  "PHI has $11.60M of cap hit not dressed (Grebenkin, Vladar, Tippett, Michkov)."
+  "Columbus center Fantilli is the highest-paid player in the game with a $13.75M cap hit.",
+  "Blue Jackets starting goaltender Talbot provides value on an expiring one-year contract at just $0.95M.",
+  "Philadelphia has notable cap hit sidelined, including Tippett at $6.20M day-to-day and Vladar at $3.35M on IR.",
+  "Columbus is missing Olivier, who sits out on IR with a $3.00M cap hit."
  ],
  "sources": [
   {
@@ -762,10 +804,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020587"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 6:30 PM ET",
- "lineup_checked": "2026-12-21T18:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Mon Dec 21, 7:15 PM ET",
+ "lineup_checked": "2026-12-21T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -776,11 +819,9 @@
   "CBJ: Talbot now in net (was Greaves)",
   "CBJ: Garland ($6.00M) in; Voronkov ($4.17M) out",
   "PHI: Michkov ($0.95M) out",
-  "PHI: Woll confirmed as starter"
+  "PHI: Woll confirmed as starter",
+  "PHI: D.Jiricek (unconfirmed), Bonk ($0.91M) in; Seeler ($2.70M) out"
  ],
- "_ai": false,
- "next_check": {
-  "at": "2026-12-21T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": true,
+ "next_check": null
 }
