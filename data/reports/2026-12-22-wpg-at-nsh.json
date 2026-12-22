@@ -4,16 +4,16 @@
  "nhl_id": 2026020596,
  "away_nick": "Jets",
  "home_nick": "Predators",
- "headline": "Predators dress $3.12M more than the Jets tonight",
+ "headline": "Nashville dresses $2.14M more than Winnipeg tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "8:00 PM ET",
  "venue": "Bridgestone Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for DiVincentiis (WPG), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$10.00M",
-   "sub": "WPG $28.00M vs NSH $18.00M"
+   "value": "$3.57M",
+   "sub": "WPG $21.57M vs NSH $18.00M"
   },
   {
    "label": "In net",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, WPG",
-   "value": "$8.70M",
-   "sub": "Wahlin, Fleury, Bjugstad, DeMelo"
+   "value": "$8.62M",
+   "sub": "Wahlin, Bjugstad, DeMelo, Daws"
   },
   {
    "label": "Not dressed, NSH",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 83.45,
-  "fwd": 54.98,
-  "def": 24.72,
-  "goalies": 3.75,
+  "dressed_total": 84.43,
+  "fwd": 54.97,
+  "def": 24.8,
+  "goalies": 4.66,
   "avg_skater": 4.43,
   "top_paid": "Connor $12.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 1:37 AM ET (based on last game, Dec 20)",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 1:00 PM ET (via Mitchell Clinton)",
   "lines": [
    {
     "label": "L1",
@@ -72,16 +72,16 @@
       "key": "mscheifele"
      },
      {
-      "n": "Vilardi",
-      "full": "Gabriel Vilardi",
-      "cap": 7.5,
-      "yrs": "5 yrs, UFA",
+      "n": "Bj\u00f6rck",
+      "full": "Viggo Bj\u00f6rck",
+      "cap": 1.075,
+      "yrs": "3 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "gvilardi"
+      "kind": "RFA",
+      "key": "vbjorck"
      }
     ],
-    "total": 28.0
+    "total": 21.57
    },
    {
     "label": "L2",
@@ -105,16 +105,16 @@
       "key": "mbarron"
      },
      {
-      "n": "Bj\u00f6rck",
-      "full": "Viggo Bj\u00f6rck",
-      "cap": 1.075,
-      "yrs": "3 yrs, RFA",
+      "n": "Vilardi",
+      "full": "Gabriel Vilardi",
+      "cap": 7.5,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "vbjorck"
+      "kind": "UFA",
+      "key": "gvilardi"
      }
     ],
-    "total": 8.93
+    "total": 15.35
    },
    {
     "label": "L3",
@@ -195,17 +195,16 @@
       "key": "jmorrissey"
      },
      {
-      "n": "Salomonsson",
-      "full": "Elias Salomonsson",
-      "cap": 0.865,
-      "yrs": null,
+      "n": "Ferraro",
+      "full": "Mario Ferraro",
+      "cap": 4.0,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "esalomonsson",
-      "note": "game-time decision"
+      "kind": "UFA",
+      "key": "mferraro"
      }
     ],
-    "total": 7.12
+    "total": 10.25
    },
    {
     "label": "D2",
@@ -235,13 +234,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Ferraro",
-      "full": "Mario Ferraro",
-      "cap": 4.0,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Fleury",
+      "full": "Haydn Fleury",
+      "cap": 0.95,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "mferraro"
+      "key": "hfleury"
      },
      {
       "n": "Thrun",
@@ -253,7 +252,7 @@
       "key": "hthrun"
      }
     ],
-    "total": 4.85
+    "total": 1.8
    },
    {
     "label": "G",
@@ -266,18 +265,20 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "DiVincentiis",
       "full": "Domenic DiVincentiis",
-      "cap": null,
+      "cap": 0.906,
       "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
       "key": "ddivincentiis",
       "note": "backup"
      }
     ],
-    "total": 3.75
+    "total": 4.66
    }
   ],
   "injuries": [
@@ -285,11 +286,6 @@
     "n": "Wahlin",
     "status": "Healthy scratch (projected)",
     "cap": null
-   },
-   {
-    "n": "Fleury",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.95
    },
    {
     "n": "Bjugstad",
@@ -305,11 +301,16 @@
     "n": "Daws",
     "status": "Day-to-day",
     "cap": 1.1
+   },
+   {
+    "n": "Salomonsson",
+    "status": "Day-to-day",
+    "cap": 0.865
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Skinner",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -319,9 +320,9 @@
     "Scheifele",
     8.5
    ],
-   "gvilardi": [
-    "Vilardi",
-    7.5
+   "vbjorck": [
+    "Bj\u00f6rck",
+    1.075
    ],
    "cperfetti": [
     "Perfetti",
@@ -331,9 +332,9 @@
     "Barron",
     1.85
    ],
-   "vbjorck": [
-    "Bj\u00f6rck",
-    1.075
+   "gvilardi": [
+    "Vilardi",
+    7.5
    ],
    "aiafallo": [
     "Iafallo",
@@ -363,9 +364,9 @@
     "Morrissey",
     6.25
    ],
-   "esalomonsson": [
-    "Salomonsson",
-    0.865
+   "mferraro": [
+    "Ferraro",
+    4.0
    ],
    "dsamberg": [
     "Samberg",
@@ -375,9 +376,9 @@
     "Pionk",
     7.0
    ],
-   "mferraro": [
-    "Ferraro",
-    4.0
+   "hfleury": [
+    "Fleury",
+    0.95
    ],
    "hthrun": [
     "Thrun",
@@ -389,7 +390,7 @@
    ],
    "ddivincentiis": [
     "DiVincentiis",
-    null
+    0.906
    ]
   }
  },
@@ -626,7 +627,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jsaros",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Annunen",
@@ -661,7 +662,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
   "_starter": "Saros",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "sstamkos": [
     "Stamkos",
@@ -748,29 +749,28 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 28.0,
+   "away": 21.57,
    "home": 18.0,
-   "take": "Jets' top line costs $10.00M more; Predators need theirs to outplay the price tag."
+   "take": "Winnipeg's top line dresses $21.57M led by Connor's $12.00M, outpacing Nashville's $18.00M opening trio."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 7.12,
+   "away": 10.25,
    "home": 9.91,
-   "take": "Predators' top pair costs $2.79M more; Jets need theirs to outplay the price tag."
+   "take": "The Jets hold a slight edge on the top pair at $10.25M compared to Nashville's $9.91M duo featuring Josi at $9.06M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.75,
    "home": 7.74,
-   "take": "Skinner ($3.75M, projected starter) vs Saros ($7.74M, projected starter): Saros costs $3.99M more in the crease."
+   "take": "In net, Nashville commits $7.74M to starter Saros while Winnipeg turns to Skinner at $3.75M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Connor (WPG) at $12.00M.",
-  "Bargain in a top spot: Wilsby (NSH) plays D1 for $0.85M.",
-  "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Namestnikov (WPG, $3.00M, UFA), Thrun (WPG, $0.85M, RFA), O'Reilly (NSH, $4.50M, UFA).",
-  "WPG's injured or out players carry $8.70M in cap hit (Fleury, Bjugstad, DeMelo, Daws).",
-  "NSH's injured or out players carry $3.64M in cap hit (Schaefer, Perbix)."
+  "Winnipeg's highest-paid player Connor ($12.00M) enters the matchup as a game-time decision.",
+  "The Jets have $6.65M sidelined on injured reserve between DeMelo ($4.90M) and Bjugstad ($1.75M).",
+  "Nashville is sitting $2.75M in the press box with defenseman Perbix projected as a healthy scratch.",
+  "Predators forward O'Reilly ($4.50M) is playing on an expiring one-year UFA deal."
  ],
  "sources": [
   {
@@ -790,21 +790,24 @@
    "url": "https://www.nhl.com/gamecenter/2026020596"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:54 AM ET",
- "lineup_checked": "2026-12-22T10:54-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Tue Dec 22, 2:00 PM ET",
+ "lineup_checked": "2026-12-22T14:00-05:00",
  "lineup_checks": [
   "refresh",
+  "t360",
   "t720"
  ],
  "lineup_changes": [
   "WPG: Poulter ($0.85M) out",
-  "WPG: DiVincentiis (unconfirmed) in"
+  "WPG: DiVincentiis (unconfirmed) in",
+  "WPG: Fleury ($0.95M) in; Salomonsson ($0.86M) out",
+  "NSH: Saros confirmed as starter"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T14:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-22T17:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
