@@ -145,6 +145,17 @@ def dark_enough(hex_color):
     return "#%02x%02x%02x" % tuple(int(c * f * 255) for c in (r, g, b))
 
 
+def source_label(s):
+    s = (s or "").strip()
+    if not s or s.lower() == "projected":
+        return " (projected)"
+    m = re.match(r"(?i)last game \((\d{4}-\d{2}-\d{2})\)", s)
+    if m:
+        d = dt.date.fromisoformat(m.group(1))
+        return f" (based on last game, {d.strftime('%b')} {d.day})"
+    return f" (via {s})"
+
+
 def team_block(name, abbr, goalie_info, dressed_keys):
     """Build one team's half of the report. dressed_keys: set of NHL keys once the game started, else None."""
     url = f"https://www.dailyfaceoff.com/teams/{slug(name)}/line-combinations"
@@ -241,9 +252,10 @@ def team_block(name, abbr, goalie_info, dressed_keys):
             pl = player(by_key[k]) if k in by_key else {"n": short(full), "cap": None}
             if pl["n"] not in listed_out:
                 injuries.append({"n": pl["n"], "status": "Scratched or injured" if dressed_keys is not None else "Not in projected lineup", "cap": pl["cap"]})
+    in_lines = {p["key"] for ln in lines for p in ln["players"]}
     for p in out:
-        if dressed_keys is not None and dfo_key(p["name"]) in dressed_keys:
-            continue
+        if dfo_key(p["name"]) in in_lines or (dressed_keys is not None and dfo_key(p["name"]) in dressed_keys):
+            continue  # listed as hurt but in tonight's lineup: not out
         st = {"ir": "IR", "ltir": "LTIR", "dtd": "Day-to-day", "out": "Out"}.get((p.get("injuryStatus") or "").lower(), (p.get("injuryStatus") or "Out").upper())
         pl = player(p)
         if not any(i["n"] == pl["n"] for i in injuries):
@@ -273,7 +285,7 @@ def team_block(name, abbr, goalie_info, dressed_keys):
         "top_paid": f"{top['n']} ${top['cap']:.2f}M" if top and top["cap"] else "unconfirmed",
         "lineup_status": "Confirmed (NHL game roster)" if dressed_keys is not None else "Projected",
         "lineup_source": "NHL.com game roster + Daily Faceoff" if dressed_keys is not None else
-                         f"Daily Faceoff, updated {upd_txt}" + (f" (via {combo['sourceName']})" if (combo.get("sourceName") or "").lower() not in ("", "projected") else " (projected)"),
+                         f"Daily Faceoff, updated {upd_txt}" + source_label(combo.get("sourceName")),
         "lines": lines, "injuries": injuries,
         "_src": url, "_starter": gs[0]["n"] if gs else None, "_starter_status": status,
         "_dressed": {p["key"]: (p["n"], p["cap"]) for p in dressed},
@@ -355,7 +367,7 @@ def template_text(g, A, H):
     for t in (A, H):
         hurt = round(sum(i["cap"] or 0 for i in t["injuries"]), 2)
         if hurt >= 1:
-            notes.append(f"{t['abbr']} has {M(hurt)} of cap hit not dressed ({', '.join(i['n'] for i in t['injuries'][:5])}).")
+            notes.append(f"{t['abbr']}'s injured or out players carry {M(hurt)} in cap hit ({', '.join(i['n'] for i in t['injuries'] if i['cap'])[:120]}).")
     for t in (A, H):
         gs = unit(t, "G")["players"]
         if len(gs) > 1 and (gs[1]["cap"] or 0) >= 3:
@@ -536,7 +548,7 @@ def build_report(g, prev):
                     {"label": f"Daily Faceoff: {H['name']} lines", "url": H["_src"]},
                     {"label": "Daily Faceoff: starting goalies", "url": f"https://www.dailyfaceoff.com/starting-goalies/{g['date']}"},
                     {"label": "NHL.com game center", "url": f"https://www.nhl.com/gamecenter/{g['nhl_id']}"}],
-        "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. "
+        "caveats": "Dressed totals count the players listed in the lineup. "
                    + ("Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data." if ai else
                       "Headline and notes are generated from the numbers."),
         "generated": "Updated " + NOW.astimezone(ET).strftime("%a %b %-d, %-I:%M %p ET"),
@@ -550,7 +562,7 @@ def build_report(g, prev):
 # ---------------------------------------------------------------- matchup stats (refreshed every 6 hours)
 STATS_FILE = ROOT / "data" / "stats.json"
 STATS_MAX_AGE = dt.timedelta(hours=6)
-STATS_VERSION = 7  # bump when gathering changes, to refresh right away
+STATS_VERSION = 8  # bump when gathering changes, to refresh right away
 
 
 def season_ids():
@@ -620,7 +632,14 @@ def gather_stats(abbrs, opp=None):
                 back = (cut - v["points"]) if cut is not None and v.get("points") is not None else None
                 v["playoff"] = f"out, {back} pts back" if back is not None else "out"
                 v["in"] = False
-    summ = fetch("https://api.nhle.com/stats/rest/en/team/summary?cayenneExp=seasonId=%s%%20and%%20gameTypeId=2" % nhl_season).get("data", [])
+    try:  # the NHL stats API only accepts this exact query shape (changed Dec 2026)
+        summ = fetch("https://api.nhle.com/stats/rest/en/team/summary?isAggregate=false&isGame=false"
+                     "&sort=%5B%7B%22property%22:%22points%22,%22direction%22:%22DESC%22%7D,%7B%22property%22:%22wins%22,%22direction%22:%22DESC%22%7D,%7B%22property%22:%22teamId%22,%22direction%22:%22ASC%22%7D%5D"
+                     "&start=0&limit=50&factCayenneExp=gamesPlayed%3E=1"
+                     f"&cayenneExp=gameTypeId=2%20and%20seasonId%3C={nhl_season}%20and%20seasonId%3E={nhl_season}").get("data", [])
+    except Exception as err:
+        log("team summary:", err)
+        summ = []
     rows = []
     for r in summ:
         ab = name_to_abbr.get(plain(r.get("teamFullName", "")).lower())
