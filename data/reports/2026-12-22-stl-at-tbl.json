@@ -802,14 +802,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 22, 4:00 PM ET",
- "lineup_checked": "2026-12-22T16:00-05:00",
+ "generated": "Updated Tue Dec 22, 5:30 PM ET",
+ "lineup_checked": "2026-12-22T17:30-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "TBL: Vasilevskiy ($9.50M) in; Sogaard ($0.85M) out",
@@ -819,7 +820,7 @@
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T17:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-22T18:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
