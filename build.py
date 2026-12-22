@@ -230,16 +230,17 @@ def team_block(name, abbr, goalie_info, dressed_keys):
         if extra:
             lines.insert(len([l for l in lines if l["label"].startswith("L")]), {"label": "Extra", "players": extra})
 
-    if dressed_keys is not None:  # whoever is on the NHL roster but didn't dress
+    if roster_names:  # on the NHL roster but not in tonight's (projected) lineup
         by_key = {dfo_key(p["name"]): p for p in players}
         listed_out = {i["n"] for i in injuries} | {player(p)["n"] for p in out}
         for full in roster_names:
             k = dfo_key(full)
-            if k in dressed_keys or any(dfo_key(o["name"]) == k for o in out):
+            in_lineup = (k in dressed_keys) if dressed_keys is not None else any(p["key"] == k for ln in lines for p in ln["players"])
+            if in_lineup or any(dfo_key(o["name"]) == k for o in out):
                 continue
             pl = player(by_key[k]) if k in by_key else {"n": short(full), "cap": None}
             if pl["n"] not in listed_out:
-                injuries.append({"n": pl["n"], "status": "Scratched or injured", "cap": pl["cap"]})
+                injuries.append({"n": pl["n"], "status": "Scratched or injured" if dressed_keys is not None else "Not in projected lineup", "cap": pl["cap"]})
     for p in out:
         if dressed_keys is not None and dfo_key(p["name"]) in dressed_keys:
             continue

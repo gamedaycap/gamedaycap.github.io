@@ -176,6 +176,7 @@ html,body{overflow-x:clip}
 .hero .emb{width:clamp(104px,17vw,168px)}
 .hero .in{padding:clamp(10px,1.8vw,16px) max(4vw,16px)}
 .band h2{margin-bottom:10px}
+.fig small.eq{display:block;margin-top:4px;color:var(--mute);font-size:12px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -310,6 +311,13 @@ sec('Top players')+
 `<p class="cr">Ranks are league-wide unless marked · Hover or tap a dotted stat for its meaning<br>5-on-5 and GSAx: <a href="https://moneypuck.com" rel="noopener" target="_blank">MoneyPuck.com</a> · Stats: NHL.com${S.fetched?' · Stats updated '+e(new Date(S.fetched).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})):''}</p>`;
 }
 function render(D){
+const nd=t=>{const gap=(Number(t.cap_total)||0)-(Number(t.dressed_total)||0),I=t.injuries||[],inj=I.filter(i=>i.cap),oth=I.filter(i=>!i.cap),known=inj.reduce((s,i)=>s+i.cap,0),rest=gap-known;
+ const ls=a=>e(a.slice(0,5).map(i=>i.n).join(', ')+(a.length>5?', …':''));
+ const parts=[];if(known>0.005)parts.push(`${m(known)} injured or out (${ls(inj)})`);
+ if(rest<-0.005)parts.push('some of them are on LTIR, so they are not counted in the full roster figure');
+ if(rest>0.005)parts.push(`${m(rest)} ${oth.length?'scratches ('+ls(oth)+'), ':''}buried contracts or dead cap`);
+ return `<div class="fig"><small>Not dressed, ${e(t.abbr)}</small><div class="big">${m(Math.max(gap,0))}</div><small>${parts.join(' · ')||'Nobody listed'}</small><small class="eq">${m(t.cap_total)} full roster − ${m(t.dressed_total)} dressed</small></div>`};
+
 const _=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const m=v=>v==null||v===''?'unconfirmed':(typeof v==='number'?'$'+v.toFixed(2)+'M':e(v));
 const A=D.away,H=D.home,ac=A.color||'#333',hc=H.color||'#777';
@@ -323,7 +331,7 @@ document.getElementById('top').innerHTML=`
 <div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(H.dressed_total)}</div><div class="lbl">${m(H.cap_total)} full roster cap hit</div></div>
 </div>
 
-<div class="figs two">${(D.figures||[]).filter(f=>/^Not dressed/.test(f.label)).map(f=>`<div class="fig"><small>${e(f.label)}</small><div class="big">${e(f.value)}</div>${f.sub?`<small>${e(f.sub)}</small>`:''}</div>`).join('')}</div>
+<div class="figs two">${[A,H].map(nd).join('')}</div>
 ${upd(D)}`;
 const rows=[['Forwards','fwd'],['Defense','def'],['Goalies','goalies'],['Total dressed','dressed_total'],['Avg per skater','avg_skater']];
 const mx=Math.max(...rows.flatMap(([,k])=>[Number(A[k])||0,Number(H[k])||0]),1);
@@ -342,7 +350,7 @@ const adv=(ab,u)=>{if(u.label==='G'||u.label==='Extra')return'';const T=LS[ab]||
  return `<div class="av"><span>Corsi</span><b>${x?pc(x.cf):'NA'}</b><span>xG%</span><b>${x?pc(x.xgf):'NA'}</b></div>`};
 document.getElementById('lines').innerHTML=[[A,ac],[H,hc]].map(([t,c])=>`<div class="ln"><h3 style="background:${e(c)}"><span>${e(t.name)}</span><span class="dt">${m(t.dressed_total)} <small>dressed</small></span></h3><p class="src">${e(t.lineup_status)} · ${e(t.lineup_source)}</p><div class="scroll"><table class="lt"><thead><tr><th>Unit</th><th>Players</th><th class="n">Total</th><th class="n">5-on-5</th></tr></thead><tbody>${(t.lines||[]).map(u=>`<tr><td>${e(u.label)}</td><td><div class="pg">${(u.players||[]).map(p=>`<span>${e(p.n)}</span><em>${m(p.cap)}</em>`).join('')}</div></td><td class="n tot">${m(u.total)}</td><td class="n">${adv(t.abbr,u)}</td></tr>`).join('')}</tbody></table></div><p class="fn">Corsi and xG% are this season's 5-on-5 numbers for that exact line or pair (MoneyPuck.com). NA means they haven't played at least 5 minutes together, or MoneyPuck has no data for that combination.</p></div>`).join('');}
 document.getElementById('mu').innerHTML=(D.matchups||[]).map(x=>`<div class="card"><h3>${e(x.label)}</h3><div class="vs"><span style="color:${e(ac)}">${m(x.away)}</span><span style="color:${e(hc)}">${m(x.home)}</span></div><p style="margin:0">${e(x.take)}</p></div>`).join('');
-document.getElementById('inj').innerHTML=[A,H].map(t=>`<h3>${e(t.name)}</h3><ul>${(t.injuries||[]).length?t.injuries.map(i=>`<li>${e(i.n)} (${e(i.status)}) · ${m(i.cap)}</li>`).join(''):'<li>None reported</li>'}</ul>`).join('');
+document.getElementById('inj').innerHTML=[A,H].map(t=>`<h3>${e(t.name)}</h3><ul>${(t.injuries||[]).length?t.injuries.map(i=>`<li>${e(i.n)} (${e(i.status)})${i.cap?' · '+m(i.cap):''}</li>`).join(''):'<li>None reported</li>'}</ul>`).join('');
 document.getElementById('notes').innerHTML=(D.notes||[]).map(n=>`<li>${e(n)}</li>`).join('');
 document.getElementById('src').innerHTML=(D.sources||[]).map(s=>`<li><a href="${e(s.url)}" rel="noopener">${e(s.label||s.url)}</a></li>`).join('');
 document.getElementById('caveats').textContent=D.caveats||'';
