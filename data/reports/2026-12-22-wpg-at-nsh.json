@@ -311,6 +311,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Skinner",
   "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-22T18:00:13.858Z",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -663,6 +664,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
   "_starter": "Saros",
   "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-21T15:31:50.987Z",
   "_dressed": {
    "sstamkos": [
     "Stamkos",
@@ -791,9 +793,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 22, 2:00 PM ET",
- "lineup_checked": "2026-12-22T14:00-05:00",
+ "generated": "Updated Tue Dec 22, 2:05 PM ET",
+ "lineup_checked": "2026-12-22T14:05-05:00",
  "lineup_checks": [
+  "dfo",
   "refresh",
   "t360",
   "t720"

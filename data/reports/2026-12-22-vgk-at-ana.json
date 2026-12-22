@@ -4,7 +4,7 @@
  "nhl_id": 2026020600,
  "away_nick": "Golden Knights",
  "home_nick": "Ducks",
- "headline": "Golden Knights dress $10.98M more than the Ducks tonight",
+ "headline": "Golden Knights dress $14.70M more than the Ducks tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "9:30 PM ET",
  "venue": "Honda Center",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$4.39M",
-   "sub": "VGK $28.00M vs ANA $32.39M"
+   "value": "$4.34M",
+   "sub": "VGK $28.00M vs ANA $32.34M"
   },
   {
    "label": "In net",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, ANA",
-   "value": "$10.51M",
-   "sub": "Colangelo, Hinds, Washe, Terry"
+   "value": "$14.23M",
+   "sub": "Vatrano, Hinds, Washe, Terry"
   }
  ],
  "away": {
@@ -300,6 +300,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
   "_starter": "Hart",
   "_starter_status": null,
+  "_dfo_upd": "2026-12-22T15:19:48.746Z",
   "_dressed": {
    "ibarbashev": [
     "Barbashev",
@@ -392,26 +393,26 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 90.73,
-  "fwd": 61.77,
+  "dressed_total": 87.01,
+  "fwd": 58.05,
   "def": 20.26,
   "goalies": 8.7,
-  "avg_skater": 4.56,
+  "avg_skater": 4.35,
   "top_paid": "Carlsson $18.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:42 AM ET (based on last game, Dec 20)",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 12:45 PM ET (via Zach Cavanagh)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Wahlberg",
-      "full": "Anton Wahlberg",
-      "cap": 0.893,
-      "yrs": null,
-      "exp_this_season": false,
+      "n": "Nesterenko",
+      "full": "Nikita Nesterenko",
+      "cap": 0.838,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
       "kind": "RFA",
-      "key": "awahlberg"
+      "key": "nnesterenko"
      },
      {
       "n": "Carlsson",
@@ -432,7 +433,7 @@
       "key": "cgauthier"
      }
     ],
-    "total": 32.39
+    "total": 32.34
    },
    {
     "label": "L2",
@@ -513,25 +514,25 @@
       "key": "agreer"
      },
      {
-      "n": "Nesterenko",
-      "full": "Nikita Nesterenko",
-      "cap": 0.838,
+      "n": "Wahlberg",
+      "full": "Anton Wahlberg",
+      "cap": 0.893,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "awahlberg"
+     },
+     {
+      "n": "Colangelo",
+      "full": "Sam Colangelo",
+      "cap": 0.85,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "nnesterenko"
-     },
-     {
-      "n": "Vatrano",
-      "full": "Frank Vatrano",
-      "cap": 4.571,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "fvatrano"
+      "key": "scolangelo"
      }
     ],
-    "total": 9.66
+    "total": 5.99
    },
    {
     "label": "D1",
@@ -616,7 +617,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "vhusso",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Dostal",
@@ -634,9 +635,9 @@
   ],
   "injuries": [
    {
-    "n": "Colangelo",
+    "n": "Vatrano",
     "status": "Healthy scratch (projected)",
-    "cap": 0.85
+    "cap": 4.571
    },
    {
     "n": "Hinds",
@@ -661,11 +662,12 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
   "_starter": "Husso",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-22T17:45:24.083Z",
   "_dressed": {
-   "awahlberg": [
-    "Wahlberg",
-    0.893
+   "nnesterenko": [
+    "Nesterenko",
+    0.838
    ],
    "lcarlsson": [
     "Carlsson",
@@ -703,13 +705,13 @@
     "Greer",
     4.25
    ],
-   "nnesterenko": [
-    "Nesterenko",
-    0.838
+   "awahlberg": [
+    "Wahlberg",
+    0.893
    ],
-   "fvatrano": [
-    "Vatrano",
-    4.571
+   "scolangelo": [
+    "Colangelo",
+    0.85
    ],
    "jlacombe": [
     "Lacombe",
@@ -749,8 +751,8 @@
   {
    "label": "Top line vs top line",
    "away": 28.0,
-   "home": 32.39,
-   "take": "Ducks' top line costs $4.39M more; Golden Knights need theirs to outplay the price tag."
+   "home": 32.34,
+   "take": "Ducks' top line costs $4.34M more; Golden Knights need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -762,15 +764,15 @@
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 2.2,
-   "take": "Hart ($2.00M, projected starter) vs Husso ($2.20M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Hart ($2.00M, projected starter) vs Husso ($2.20M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Carlsson (ANA) at $18.00M.",
-  "Bargain in a top spot: Wahlberg (ANA) plays L1 for $0.89M.",
+  "Bargain in a top spot: Nesterenko (ANA) plays L1 for $0.84M.",
   "Contracts ending this season: Stone (VGK, $9.50M, UFA), Karlsson (VGK, $5.90M, UFA), Lavoie (VGK, $0.90M, RFA), Bowman (VGK, $0.91M, RFA), Rondbjerg (VGK, $0.85M, UFA).",
   "VGK's injured or out players carry $4.14M in cap hit (Howden, Olofsson).",
-  "ANA's injured or out players carry $10.51M in cap hit (Colangelo, Washe, Terry, Malott)."
+  "ANA's injured or out players carry $14.23M in cap hit (Vatrano, Washe, Terry, Malott)."
  ],
  "sources": [
   {
@@ -791,14 +793,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:54 AM ET",
- "lineup_checked": "2026-12-22T10:54-05:00",
+ "generated": "Updated Tue Dec 22, 2:05 PM ET",
+ "lineup_checked": "2026-12-22T14:05-05:00",
  "lineup_checks": [
+  "dfo",
   "refresh",
   "t720"
  ],
  "lineup_changes": [
-  "VGK: Hart now in net (was Hill)"
+  "VGK: Hart now in net (was Hill)",
+  "ANA: Colangelo ($0.85M) in; Vatrano ($4.57M) out",
+  "ANA: Husso confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,

@@ -305,6 +305,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
   "_starter": "Hofer",
   "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-22T15:11:53.941Z",
   "_dressed": {
    "jneighbours": [
     "Neighbours",
@@ -672,6 +673,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Vasilevskiy",
   "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-21T15:25:34.748Z",
   "_dressed": {
    "ggoncalves": [
     "Goncalves",
@@ -800,9 +802,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 22, 1:00 PM ET",
- "lineup_checked": "2026-12-22T13:00-05:00",
+ "generated": "Updated Tue Dec 22, 2:05 PM ET",
+ "lineup_checked": "2026-12-22T14:05-05:00",
  "lineup_checks": [
+  "dfo",
   "refresh",
   "t360",
   "t720"
