@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.85M vs $2.80M",
-   "sub": "Ellis vs Silovs"
+   "value": "$0.85M vs $0.94M",
+   "sub": "Ellis vs Murashov"
   },
   {
    "label": "Not dressed, BUF",
@@ -36,7 +36,7 @@
   "abbr": "BUF",
   "color": "#003087",
   "cap_total": 102.49,
-  "cap_space": 2.61,
+  "cap_space": 2.63,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -393,7 +393,7 @@
   "abbr": "PIT",
   "color": "#000000",
   "cap_total": 97.4,
-  "cap_space": 11.43,
+  "cap_space": 11.53,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -615,16 +615,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Silovs",
-      "full": "Arturs Silovs",
-      "cap": 2.8,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "asilovs",
-      "note": "projected starter"
-     },
-     {
       "n": "Murashov",
       "full": "Sergei Murashov",
       "cap": 0.936,
@@ -632,6 +622,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "smurashov",
+      "note": "projected starter"
+     },
+     {
+      "n": "Silovs",
+      "full": "Arturs Silovs",
+      "cap": 2.8,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "asilovs",
       "note": "backup"
      }
     ],
@@ -671,7 +671,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
-  "_starter": "Silovs",
+  "_starter": "Murashov",
   "_starter_status": null,
   "_dressed": {
    "tnovak": [
@@ -746,13 +746,13 @@
     "Letang",
     6.1
    ],
-   "asilovs": [
-    "Silovs",
-    2.8
-   ],
    "smurashov": [
     "Murashov",
     0.936
+   ],
+   "asilovs": [
+    "Silovs",
+    2.8
    ]
   }
  },
@@ -772,8 +772,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 0.85,
-   "home": 2.8,
-   "take": "Ellis ($0.85M, projected starter) vs Silovs ($2.80M, projected starter): Silovs costs $1.95M more in the crease."
+   "home": 0.936,
+   "take": "Ellis ($0.85M, projected starter) vs Murashov ($0.94M, projected starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -802,13 +802,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 7:00 PM ET",
- "lineup_checked": "2026-12-21T19:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 22, 7:00 AM ET",
+ "lineup_checked": "2026-12-22T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "PIT: Murashov now in net (was Silovs)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-22T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-22T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

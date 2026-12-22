@@ -4,7 +4,7 @@
  "nhl_id": 2026020590,
  "away_nick": "Blues",
  "home_nick": "Lightning",
- "headline": "Blues dress $7.98M more than the Lightning tonight",
+ "headline": "Lightning dress $0.67M more than the Blues tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "Benchmark International Arena",
@@ -35,8 +35,8 @@
   "name": "St. Louis Blues",
   "abbr": "STL",
   "color": "#0172B8",
-  "cap_total": 102.24,
-  "cap_space": 3.05,
+  "cap_total": 101.74,
+  "cap_space": 3.95,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -377,15 +377,15 @@
   "name": "Tampa Bay Lightning",
   "abbr": "TBL",
   "color": "#013E7D",
-  "cap_total": 103.04,
-  "cap_space": 1.67,
+  "cap_total": 102.55,
+  "cap_space": 2.54,
   "ltir": "n/a",
-  "roster": "23/23 active",
+  "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.38,
+  "dressed_total": 90.03,
   "fwd": 53.39,
   "def": 26.3,
-  "goalies": 1.69,
+  "goalies": 10.34,
   "avg_skater": 4.43,
   "top_paid": "Point $9.50M",
   "lineup_status": "Projected",
@@ -609,17 +609,17 @@
       "note": "projected starter"
      },
      {
-      "n": "Sogaard",
-      "full": "Mads Sogaard",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "msogaard",
+      "n": "Vasilevskiy",
+      "full": "Andrei Vasilevskiy",
+      "cap": 9.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "avasilevskiy",
       "note": "backup"
      }
     ],
-    "total": 1.69
+    "total": 10.34
    }
   ],
   "injuries": [
@@ -734,9 +734,9 @@
     "Hildeby",
     0.842
    ],
-   "msogaard": [
-    "Sogaard",
-    0.85
+   "avasilevskiy": [
+    "Vasilevskiy",
+    9.5
    ]
   }
  },
@@ -786,13 +786,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 7:00 PM ET",
- "lineup_checked": "2026-12-21T19:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 22, 7:00 AM ET",
+ "lineup_checked": "2026-12-22T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "TBL: Vasilevskiy ($9.50M) in; Sogaard ($0.85M) out"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-22T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-22T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

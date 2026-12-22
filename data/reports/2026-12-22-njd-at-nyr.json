@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$8.10M vs $0.88M",
-   "sub": "Hellebuyck vs Garand"
+   "value": "$8.10M vs $4.00M",
+   "sub": "Hellebuyck vs Korpisalo"
   },
   {
    "label": "Not dressed, NJD",
@@ -604,16 +604,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Garand",
-      "full": "Dylan Garand",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dgarand",
-      "note": "projected starter"
-     },
-     {
       "n": "Korpisalo",
       "full": "Joonas Korpisalo",
       "cap": 4.0,
@@ -621,6 +611,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jkorpisalo",
+      "note": "projected starter"
+     },
+     {
+      "n": "Garand",
+      "full": "Dylan Garand",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dgarand",
       "note": "backup"
      }
     ],
@@ -655,7 +655,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
-  "_starter": "Garand",
+  "_starter": "Korpisalo",
   "_starter_status": null,
   "_dressed": {
    "gperreault": [
@@ -730,13 +730,13 @@
     "Robertson",
     0.85
    ],
-   "dgarand": [
-    "Garand",
-    0.875
-   ],
    "jkorpisalo": [
     "Korpisalo",
     4.0
+   ],
+   "dgarand": [
+    "Garand",
+    0.875
    ]
   }
  },
@@ -756,8 +756,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 8.098,
-   "home": 0.875,
-   "take": "Hellebuyck ($8.10M, projected starter) vs Garand ($0.88M, projected starter): Hellebuyck costs $7.22M more in the crease."
+   "home": 4.0,
+   "take": "Hellebuyck ($8.10M, projected starter) vs Korpisalo ($4.00M, projected starter): Hellebuyck costs $4.10M more in the crease."
   }
  ],
  "notes": [
@@ -786,13 +786,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 7:00 PM ET",
- "lineup_checked": "2026-12-21T19:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 22, 7:00 AM ET",
+ "lineup_checked": "2026-12-22T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "NYR: Korpisalo now in net (was Garand)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-22T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-22T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

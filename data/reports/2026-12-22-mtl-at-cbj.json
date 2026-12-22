@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.95M vs $0.95M",
-   "sub": "Fowler vs Talbot"
+   "value": "$0.96M vs $5.00M",
+   "sub": "Dobes vs Greaves"
   },
   {
    "label": "Not dressed, MTL",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Fowler",
-      "full": "Jacob Fowler",
-      "cap": 0.946,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jfowler",
-      "note": "projected starter"
-     },
-     {
       "n": "Dobes",
       "full": "Jakub Dobes",
       "cap": 0.965,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "jdobes",
+      "note": "projected starter"
+     },
+     {
+      "n": "Fowler",
+      "full": "Jacob Fowler",
+      "cap": 0.946,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jfowler",
       "note": "backup"
      }
     ],
@@ -293,7 +293,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
-  "_starter": "Fowler",
+  "_starter": "Dobes",
   "_starter_status": null,
   "_dressed": {
    "ccaufield": [
@@ -368,13 +368,13 @@
     "Engstrom",
     0.897
    ],
-   "jfowler": [
-    "Fowler",
-    0.946
-   ],
    "jdobes": [
     "Dobes",
     0.965
+   ],
+   "jfowler": [
+    "Fowler",
+    0.946
    ]
   }
  },
@@ -604,16 +604,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Talbot",
-      "full": "Cam Talbot",
-      "cap": 0.95,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "ctalbot",
-      "note": "projected starter"
-     },
-     {
       "n": "Greaves",
       "full": "Jet Greaves",
       "cap": 5.0,
@@ -621,6 +611,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jgreaves",
+      "note": "projected starter"
+     },
+     {
+      "n": "Talbot",
+      "full": "Cam Talbot",
+      "cap": 0.95,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ctalbot",
       "note": "backup"
      }
     ],
@@ -635,7 +635,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
-  "_starter": "Talbot",
+  "_starter": "Greaves",
   "_starter_status": null,
   "_dressed": {
    "mknies": [
@@ -710,13 +710,13 @@
     "Fabbro",
     4.125
    ],
-   "ctalbot": [
-    "Talbot",
-    0.95
-   ],
    "jgreaves": [
     "Greaves",
     5.0
+   ],
+   "ctalbot": [
+    "Talbot",
+    0.95
    ]
   }
  },
@@ -735,9 +735,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.946,
-   "home": 0.95,
-   "take": "Fowler ($0.95M, projected starter) vs Talbot ($0.95M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "away": 0.965,
+   "home": 5.0,
+   "take": "Dobes ($0.96M, projected starter) vs Greaves ($5.00M, projected starter): Greaves costs $4.04M more in the crease."
   }
  ],
  "notes": [
@@ -766,13 +766,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 7:00 PM ET",
- "lineup_checked": "2026-12-21T19:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 22, 7:00 AM ET",
+ "lineup_checked": "2026-12-22T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "MTL: Dobes now in net (was Fowler)",
+  "CBJ: Greaves now in net (was Talbot)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-22T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-22T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
