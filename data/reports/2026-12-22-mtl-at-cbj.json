@@ -4,7 +4,7 @@
  "nhl_id": 2026020594,
  "away_nick": "Canadiens",
  "home_nick": "Blue Jackets",
- "headline": "Blue Jackets dress $2.40M more than the Canadiens tonight",
+ "headline": "Montr\u00e9al dresses $7.18M more than Columbus tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "Nationwide Arena",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, CBJ",
-   "value": "$8.93M",
-   "sub": "Lomberg, Voronkov, Gudbranson, Olivier"
+   "value": "$18.50M",
+   "sub": "Lomberg, Gudbranson, Olivier, Fantilli"
   }
  ],
  "away": {
@@ -393,14 +393,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 91.73,
-  "fwd": 55.46,
+  "dressed_total": 82.15,
+  "fwd": 45.88,
   "def": 30.32,
   "goalies": 5.95,
-  "avg_skater": 4.77,
-  "top_paid": "Fantilli $13.75M",
+  "avg_skater": 4.23,
+  "top_paid": "Werenski $9.58M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 10:15 AM ET (based on last game, Dec 21)",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 4:30 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -448,39 +448,6 @@
       "key": "mknies"
      },
      {
-      "n": "Fantilli",
-      "full": "Adam Fantilli",
-      "cap": 13.75,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "afantilli"
-     },
-     {
-      "n": "Garland",
-      "full": "Conor Garland",
-      "cap": 6.0,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "cgarland"
-     }
-    ],
-    "total": 27.5
-   },
-   {
-    "label": "L3",
-    "players": [
-     {
-      "n": "Sillinger",
-      "full": "Cole Sillinger",
-      "cap": 4.625,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "csillinger"
-     },
-     {
       "n": "Del Bel Belluz",
       "full": "Luca Del Bel Belluz",
       "cap": 0.86,
@@ -499,7 +466,40 @@
       "key": "kjohnson"
      }
     ],
-    "total": 7.29
+    "total": 10.41
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Sillinger",
+      "full": "Cole Sillinger",
+      "cap": 4.625,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "csillinger"
+     },
+     {
+      "n": "Lundestrom",
+      "full": "Isac Lundestrom",
+      "cap": 1.3,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ilundestrom"
+     },
+     {
+      "n": "Garland",
+      "full": "Conor Garland",
+      "cap": 6.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cgarland"
+     }
+    ],
+    "total": 11.93
    },
    {
     "label": "L4",
@@ -514,15 +514,6 @@
       "key": "mpyyhtia"
      },
      {
-      "n": "Lundestrom",
-      "full": "Isac Lundestrom",
-      "cap": 1.3,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "ilundestrom"
-     },
-     {
       "n": "Williams",
       "full": "Jack Williams",
       "cap": 0.875,
@@ -530,9 +521,18 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "jwilliams"
+     },
+     {
+      "n": "Voronkov",
+      "full": "Dmitri Voronkov",
+      "cap": 4.175,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dvoronkov"
      }
     ],
-    "total": 3.05
+    "total": 5.92
    },
    {
     "label": "D1",
@@ -617,7 +617,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jgreaves",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Talbot",
@@ -640,11 +640,6 @@
     "cap": null
    },
    {
-    "n": "Voronkov",
-    "status": "Healthy scratch (projected)",
-    "cap": 4.175
-   },
-   {
     "n": "Gudbranson",
     "status": "Healthy scratch (projected)",
     "cap": 1.75
@@ -653,12 +648,17 @@
     "n": "Olivier",
     "status": "IR",
     "cap": 3.0
+   },
+   {
+    "n": "Fantilli",
+    "status": "Day-to-day",
+    "cap": 13.75
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
   "_starter": "Greaves",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-22T15:15:21.030Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-22T21:30:17.847Z",
   "_dressed": {
    "vnichushkin": [
     "Nichushkin",
@@ -676,18 +676,6 @@
     "Knies",
     7.75
    ],
-   "afantilli": [
-    "Fantilli",
-    13.75
-   ],
-   "cgarland": [
-    "Garland",
-    6.0
-   ],
-   "csillinger": [
-    "Sillinger",
-    4.625
-   ],
    "ldelbelbelluz": [
     "Del Bel Belluz",
     0.86
@@ -696,17 +684,29 @@
     "Johnson",
     1.8
    ],
-   "mpyyhtia": [
-    "Pyyhtia",
-    0.875
+   "csillinger": [
+    "Sillinger",
+    4.625
    ],
    "ilundestrom": [
     "Lundestrom",
     1.3
    ],
+   "cgarland": [
+    "Garland",
+    6.0
+   ],
+   "mpyyhtia": [
+    "Pyyhtia",
+    0.875
+   ],
    "jwilliams": [
     "Williams",
     0.875
+   ],
+   "dvoronkov": [
+    "Voronkov",
+    4.175
    ],
    "zwerenski": [
     "Werenski",
@@ -747,27 +747,26 @@
    "label": "Top line vs top line",
    "away": 23.32,
    "home": 17.62,
-   "take": "Canadiens' top line costs $5.70M more; Blue Jackets need theirs to outplay the price tag."
+   "take": "Montr\u00e9al's top forward line accounts for $23.32M, outspending Columbus's first line of $17.62M by $5.70M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 15.5,
    "home": 15.83,
-   "take": "Within $0.33M of each other: an even top pair in dollars."
+   "take": "The Blue Jackets hold the edge on defense, dressing a $15.83M top pairing against Montr\u00e9al's $15.50M top unit."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.946,
    "home": 5.0,
-   "take": "Fowler ($0.95M, confirmed starter) vs Greaves ($5.00M, projected starter): Greaves costs $4.05M more in the crease."
+   "take": "In net, Columbus starter Greaves makes $5.00M alone, topping Montr\u00e9al's entire $1.91M goalie tandem."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
-  "Bargain in a top spot: Kapanen (MTL) plays L2 for $0.94M.",
-  "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Kreider (MTL, $2.15M, UFA), Anderson (MTL, $5.50M, UFA), Danault (MTL, $5.50M, UFA).",
-  "MTL's injured or out players carry $3.44M in cap hit (Texier, Demidov).",
-  "CBJ's injured or out players carry $8.93M in cap hit (Voronkov, Gudbranson, Olivier)."
+  "Columbus has $13.75M sitting out tonight with Fantilli listed as day-to-day.",
+  "Canadiens forwards Anderson and Danault both carry $5.50M cap hits on expiring one-year deals.",
+  "Blue Jackets forward Olivier sits on injured reserve with a $3.00M cap hit.",
+  "Texier is projected as a healthy scratch for Montr\u00e9al, leaving $2.50M in the press box."
  ],
  "sources": [
   {
@@ -787,9 +786,9 @@
    "url": "https://www.nhl.com/gamecenter/2026020594"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 4:00 PM ET",
- "lineup_checked": "2026-12-22T16:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Tue Dec 22, 4:30 PM ET",
+ "lineup_checked": "2026-12-22T16:30-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
@@ -802,9 +801,11 @@
   "CBJ: Greaves now in net (was Talbot)",
   "MTL: Kreider ($2.15M) in; Texier ($2.50M) out",
   "MTL: Fowler now in net (was Dobes)",
-  "MTL: Reinbacher ($0.91M) in; Engstrom ($0.90M) out"
+  "MTL: Reinbacher ($0.91M) in; Engstrom ($0.90M) out",
+  "CBJ: Voronkov ($4.17M) in; Fantilli ($13.75M) out",
+  "CBJ: Greaves confirmed as starter"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
  "next_check": {
   "at": "2026-12-22T17:30:00-05:00",
