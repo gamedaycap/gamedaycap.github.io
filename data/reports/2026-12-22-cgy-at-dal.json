@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$1.35M vs $8.25M",
-   "sub": "Cooley vs Oettinger"
+   "value": "$7.50M vs $8.25M",
+   "sub": "Wolf vs Oettinger"
   },
   {
    "label": "Not dressed, CGY",
@@ -36,7 +36,7 @@
   "abbr": "CGY",
   "color": "#E03A3E",
   "cap_total": 90.73,
-  "cap_space": 22.99,
+  "cap_space": 23.2,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Cooley",
-      "full": "Devin Cooley",
-      "cap": 1.35,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "dcooley",
-      "note": "projected starter"
-     },
-     {
       "n": "Wolf",
       "full": "Dustin Wolf",
       "cap": 7.5,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "dwolf",
+      "note": "projected starter"
+     },
+     {
+      "n": "Cooley",
+      "full": "Devin Cooley",
+      "cap": 1.35,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dcooley",
       "note": "backup"
      }
     ],
@@ -298,7 +298,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
-  "_starter": "Cooley",
+  "_starter": "Wolf",
   "_starter_status": null,
   "_dressed": {
    "jhuberdeau": [
@@ -373,13 +373,13 @@
     "Pachal",
     1.188
    ],
-   "dcooley": [
-    "Cooley",
-    1.35
-   ],
    "dwolf": [
     "Wolf",
     7.5
+   ],
+   "dcooley": [
+    "Cooley",
+    1.35
    ]
   }
  },
@@ -747,9 +747,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 1.35,
+   "away": 7.5,
    "home": 8.25,
-   "take": "Cooley ($1.35M, projected starter) vs Oettinger ($8.25M, projected starter): Oettinger costs $6.90M more in the crease."
+   "take": "Wolf ($7.50M, projected starter) vs Oettinger ($8.25M, projected starter): Oettinger costs $0.75M more in the crease."
   }
  ],
  "notes": [
@@ -778,13 +778,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 21, 8:00 PM ET",
- "lineup_checked": "2026-12-21T20:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 22, 8:00 AM ET",
+ "lineup_checked": "2026-12-22T08:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "CGY: Wolf now in net (was Cooley)"
+ ],
  "_ai": false,
  "next_check": {
-  "at": "2026-12-22T08:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-22T14:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
