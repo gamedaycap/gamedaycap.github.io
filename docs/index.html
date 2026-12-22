@@ -179,13 +179,14 @@ html,body{overflow-x:clip}
 .fig small.eq{display:block;margin-top:4px;color:var(--mute);font-size:12px}
 .fig small.np{display:block;margin-top:3px}.fig small.np b{font-weight:600;color:var(--ink)}
 .card h3 .seeb{font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:400;color:var(--mute);text-decoration:none;margin-left:4px}.card h3 .seeb:hover{text-decoration:underline}
+.hero a.home{display:flex;align-items:center;gap:inherit;color:inherit;text-decoration:none}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="hero" aria-label="Game Day Head to Head Cap Analysis"><div class="in">
-<img class="emb" src="logo.webp" alt="" width="1024" height="1024">
-<div><span class="kick">Game Day</span><h1><b>Head to Head</b> <i>Cap Analysis</i></h1><p>Every dollar on the ice tonight, line by line.</p></div>
+<a class="home" href="./" onclick="if(location.hash){history.pushState('','',location.pathname+location.search);dispatchEvent(new HashChangeEvent('hashchange'));scrollTo(0,0);return false}" aria-label="Game Day Head to Head Cap Analysis home"><img class="emb" src="logo.webp" alt="" width="1024" height="1024">
+<div><span class="kick">Game Day</span><h1><b>Head to Head</b> <i>Cap Analysis</i></h1><p>Every dollar on the ice tonight, line by line.</p></div></a>
 </div></header>
 <nav class="pick"><div class="wrap"><label for="game">Game</label><select id="game"></select><span class="uinfo" tabindex="0" data-tip="Each game's report posts 24 hours before puck drop, gets lineup checks about 12, 6 and 3 hours and 90 and 20 minutes out, and stays up until 12 hours after puck drop.">Update info</span></div></nav>
 <section class="empty" id="empty" hidden><h1>No games in the window right now</h1><p>Games show up here 24 hours before puck drop.</p></section>
