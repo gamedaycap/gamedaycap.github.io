@@ -173,11 +173,12 @@ def team_block(name, abbr, goalie_info, dressed_keys):
         if (p.get("cap") or {}).get("capHit"):
             team_caps[dfo_key(p["name"])] = {"n": p["name"], "cap": round(p["cap"]["capHit"] / 1e6, 3)}
     lasts = {}
-    roster_names = []
+    roster_names, roster_goalies = [], []
     try:  # full NHL roster: used to tell same-name players apart and to find scratches
         ros = fetch(f"https://api-web.nhle.com/v1/roster/{abbr}/current")
         roster_names = [rp["firstName"]["default"] + " " + rp["lastName"]["default"]
                         for grp in ("forwards", "defensemen", "goalies") for rp in ros.get(grp, [])]
+        roster_goalies = [rp["firstName"]["default"] + " " + rp["lastName"]["default"] for rp in ros.get("goalies", [])]
     except Exception as err:
         log("roster:", err)
     for full in [p["name"] for p in players] + roster_names:
@@ -227,6 +228,14 @@ def team_block(name, abbr, goalie_info, dressed_keys):
             gs[0]["note"] = {"Confirmed": "confirmed starter", "Likely": "likely starter"}.get(status, "projected starter")
     elif gs:
         gs[0]["note"] = "listed first, starter not announced"
+    if dressed_keys is None and len(gs) < 2:  # Daily Faceoff left out the backup: the healthy goalie on the roster dresses
+        hurt = {dfo_key(p["name"]) for p in out}
+        for full in roster_goalies:
+            k = dfo_key(full)
+            if k in hurt or any(g["key"] == k for g in gs):
+                continue
+            gs.append({"n": short(full), "full": full, "cap": (team_caps.get(k) or {}).get("cap"), "yrs": None, "key": k})
+            break
     for g in gs[1:]:
         g["note"] = "backup"
     if dressed_keys is not None:
@@ -571,7 +580,7 @@ def build_report(g, prev):
 STATS_FILE = ROOT / "data" / "stats.json"
 STATS_MAX_AGE = dt.timedelta(hours=6)
 STATS_VERSION = 9
-REPORT_V = 3  # bump to rebuild today's reports once after a fix  # bump when gathering changes, to refresh right away
+REPORT_V = 4  # bump to rebuild today's reports once after a fix  # bump when gathering changes, to refresh right away
 
 
 def season_ids():
