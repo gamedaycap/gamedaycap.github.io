@@ -793,11 +793,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 2:05 PM ET",
- "lineup_checked": "2026-12-22T14:05-05:00",
+ "generated": "Updated Tue Dec 22, 3:30 PM ET",
+ "lineup_checked": "2026-12-22T15:30-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "t360",
   "t720"
  ],
  "lineup_changes": [
@@ -808,7 +809,7 @@
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T15:30:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-22T18:30:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
