@@ -316,7 +316,7 @@ const nd=t=>{const gap=(Number(t.cap_total)||0)-(Number(t.dressed_total)||0),I=t
  const parts=[];if(known>0.005)parts.push(`${m(known)} injured or out (${ls(inj)})`);
  if(rest<-0.005)parts.push('some of them are on LTIR, so they are not counted in the full healthy roster figure');
  if(rest>0.005)parts.push(`${m(rest)} ${oth.length?'scratches ('+ls(oth)+'), ':''}buried contracts or dead cap`);
- return `<div class="fig"><small>Not dressed (IR or other), ${e(t.abbr)}</small><div class="big">${m(Math.max(gap,0))}</div><small>${parts.join(' · ')||'Nobody listed'}</small><small class="eq">${m(t.cap_total)} full healthy roster − ${m(t.dressed_total)} dressed</small></div>`};
+ return `<div class="fig"><small>Not dressed (IR or other)</small><div class="big">${m(Math.max(gap,0))}</div><small>${parts.join(' · ')||'Nobody listed'}</small><small class="eq">${m(t.cap_total)} full healthy roster − ${m(t.dressed_total)} dressed</small></div>`};
 
 const _=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const m=v=>v==null||v===''?'unconfirmed':(typeof v==='number'?'$'+v.toFixed(2)+'M':e(v));
