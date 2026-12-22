@@ -86,39 +86,6 @@
     "label": "L2",
     "players": [
      {
-      "n": "McMichael",
-      "full": "Connor McMichael",
-      "cap": 6.75,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "cmcmichael"
-     },
-     {
-      "n": "McTavish",
-      "full": "Mason McTavish",
-      "cap": 7.0,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mmctavish"
-     },
-     {
-      "n": "Berggren",
-      "full": "Jonatan Berggren",
-      "cap": 2.0,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "jberggren"
-     }
-    ],
-    "total": 15.75
-   },
-   {
-    "label": "L3",
-    "players": [
-     {
       "n": "Kaskimaki",
       "full": "Aleksanteri Kaskimaki",
       "cap": 0.945,
@@ -147,6 +114,39 @@
      }
     ],
     "total": 16.7
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "McMichael",
+      "full": "Connor McMichael",
+      "cap": 6.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cmcmichael"
+     },
+     {
+      "n": "McTavish",
+      "full": "Mason McTavish",
+      "cap": 7.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mmctavish"
+     },
+     {
+      "n": "Berggren",
+      "full": "Jonatan Berggren",
+      "cap": 2.0,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jberggren"
+     }
+    ],
+    "total": 15.75
    },
    {
     "label": "L4",
@@ -319,18 +319,6 @@
     "Snuggerud",
     0.95
    ],
-   "cmcmichael": [
-    "McMichael",
-    6.75
-   ],
-   "mmctavish": [
-    "McTavish",
-    7.0
-   ],
-   "jberggren": [
-    "Berggren",
-    2.0
-   ],
    "akaskimaki": [
     "Kaskimaki",
     0.945
@@ -342,6 +330,18 @@
    "pbuchnevich": [
     "Buchnevich",
     8.0
+   ],
+   "cmcmichael": [
+    "McMichael",
+    6.75
+   ],
+   "mmctavish": [
+    "McTavish",
+    7.0
+   ],
+   "jberggren": [
+    "Berggren",
+    2.0
    ],
    "ostenberg": [
     "Stenberg",
@@ -802,11 +802,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 22, 2:05 PM ET",
- "lineup_checked": "2026-12-22T14:05-05:00",
+ "generated": "Updated Tue Dec 22, 4:00 PM ET",
+ "lineup_checked": "2026-12-22T16:00-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "t180",
   "t360",
   "t720"
  ],
@@ -818,7 +819,7 @@
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-22T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }

@@ -4,7 +4,7 @@
  "nhl_id": 2026020594,
  "away_nick": "Canadiens",
  "home_nick": "Blue Jackets",
- "headline": "Blue Jackets dress $2.41M more than the Canadiens tonight",
+ "headline": "Blue Jackets dress $2.40M more than the Canadiens tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "Nationwide Arena",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$4.18M",
-   "sub": "MTL $23.32M vs CBJ $27.50M"
+   "value": "$5.70M",
+   "sub": "MTL $23.32M vs CBJ $17.62M"
   },
   {
    "label": "In net",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, MTL",
-   "value": "$4.35M",
-   "sub": "Texier, Guhle, Reinbacher, Demidov"
+   "value": "$3.44M",
+   "sub": "Texier, Guhle, Demidov"
   },
   {
    "label": "Not dressed, CBJ",
@@ -40,9 +40,9 @@
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.32,
+  "dressed_total": 89.33,
   "fwd": 56.91,
-  "def": 30.5,
+  "def": 30.51,
   "goalies": 1.91,
   "avg_skater": 4.86,
   "top_paid": "Dobson $9.50M",
@@ -194,16 +194,16 @@
       "key": "mmatheson"
      },
      {
-      "n": "Carrier",
-      "full": "Alexandre Carrier",
-      "cap": 3.75,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Dobson",
+      "full": "Noah Dobson",
+      "cap": 9.5,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "acarrier"
+      "key": "ndobson"
      }
     ],
-    "total": 9.75
+    "total": 15.5
    },
    {
     "label": "D2",
@@ -218,16 +218,16 @@
       "key": "lhutson"
      },
      {
-      "n": "Dobson",
-      "full": "Noah Dobson",
-      "cap": 9.5,
-      "yrs": "7 yrs, UFA",
+      "n": "Reinbacher",
+      "full": "David Reinbacher",
+      "cap": 0.909,
+      "yrs": null,
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ndobson"
+      "kind": "RFA",
+      "key": "dreinbacher"
      }
     ],
-    "total": 18.35
+    "total": 9.76
    },
    {
     "label": "D3",
@@ -242,16 +242,16 @@
       "key": "axhekaj"
      },
      {
-      "n": "Engstrom",
-      "full": "Adam Engstrom",
-      "cap": 0.897,
-      "yrs": "1 yr, RFA",
+      "n": "Carrier",
+      "full": "Alexandre Carrier",
+      "cap": 3.75,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "aengstrom"
+      "kind": "UFA",
+      "key": "acarrier"
      }
     ],
-    "total": 2.4
+    "total": 5.25
    },
    {
     "label": "G",
@@ -290,11 +290,6 @@
     "n": "Guhle",
     "status": "Healthy scratch (projected)",
     "cap": null
-   },
-   {
-    "n": "Reinbacher",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.909
    },
    {
     "n": "Demidov",
@@ -359,25 +354,25 @@
     "Matheson",
     6.0
    ],
-   "acarrier": [
-    "Carrier",
-    3.75
+   "ndobson": [
+    "Dobson",
+    9.5
    ],
    "lhutson": [
     "Hutson",
     8.85
    ],
-   "ndobson": [
-    "Dobson",
-    9.5
+   "dreinbacher": [
+    "Reinbacher",
+    0.909
    ],
    "axhekaj": [
     "Xhekaj",
     1.5
    ],
-   "aengstrom": [
-    "Engstrom",
-    0.897
+   "acarrier": [
+    "Carrier",
+    3.75
    ],
    "jfowler": [
     "Fowler",
@@ -411,6 +406,39 @@
     "label": "L1",
     "players": [
      {
+      "n": "Nichushkin",
+      "full": "Valeri Nichushkin",
+      "cap": 6.125,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vnichushkin"
+     },
+     {
+      "n": "Monahan",
+      "full": "Sean Monahan",
+      "cap": 5.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "smonahan"
+     },
+     {
+      "n": "Coyle",
+      "full": "Charlie Coyle",
+      "cap": 6.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ccoyle"
+     }
+    ],
+    "total": 17.62
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
       "n": "Knies",
       "full": "Matthew Knies",
       "cap": 7.75,
@@ -441,7 +469,7 @@
     "total": 27.5
    },
    {
-    "label": "L2",
+    "label": "L3",
     "players": [
      {
       "n": "Sillinger",
@@ -472,39 +500,6 @@
      }
     ],
     "total": 7.29
-   },
-   {
-    "label": "L3",
-    "players": [
-     {
-      "n": "Nichushkin",
-      "full": "Valeri Nichushkin",
-      "cap": 6.125,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "vnichushkin"
-     },
-     {
-      "n": "Monahan",
-      "full": "Sean Monahan",
-      "cap": 5.5,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "smonahan"
-     },
-     {
-      "n": "Coyle",
-      "full": "Charlie Coyle",
-      "cap": 6.0,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ccoyle"
-     }
-    ],
-    "total": 17.62
    },
    {
     "label": "L4",
@@ -665,6 +660,18 @@
   "_starter_status": null,
   "_dfo_upd": "2026-12-22T15:15:21.030Z",
   "_dressed": {
+   "vnichushkin": [
+    "Nichushkin",
+    6.125
+   ],
+   "smonahan": [
+    "Monahan",
+    5.5
+   ],
+   "ccoyle": [
+    "Coyle",
+    6.0
+   ],
    "mknies": [
     "Knies",
     7.75
@@ -688,18 +695,6 @@
    "kjohnson": [
     "Johnson",
     1.8
-   ],
-   "vnichushkin": [
-    "Nichushkin",
-    6.125
-   ],
-   "smonahan": [
-    "Monahan",
-    5.5
-   ],
-   "ccoyle": [
-    "Coyle",
-    6.0
    ],
    "mpyyhtia": [
     "Pyyhtia",
@@ -751,14 +746,14 @@
   {
    "label": "Top line vs top line",
    "away": 23.32,
-   "home": 27.5,
-   "take": "Blue Jackets' top line costs $4.18M more; Canadiens need theirs to outplay the price tag."
+   "home": 17.62,
+   "take": "Canadiens' top line costs $5.70M more; Blue Jackets need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 9.75,
+   "away": 15.5,
    "home": 15.83,
-   "take": "Blue Jackets' top pair costs $6.08M more; Canadiens need theirs to outplay the price tag."
+   "take": "Within $0.33M of each other: an even top pair in dollars."
   },
   {
    "label": "Goalie vs goalie",
@@ -769,9 +764,9 @@
  ],
  "notes": [
   "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
-  "Bargain in a top spot: Del Bel Belluz (CBJ) plays L2 for $0.86M.",
+  "Bargain in a top spot: Kapanen (MTL) plays L2 for $0.94M.",
   "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Kreider (MTL, $2.15M, UFA), Anderson (MTL, $5.50M, UFA), Danault (MTL, $5.50M, UFA).",
-  "MTL's injured or out players carry $4.35M in cap hit (Texier, Reinbacher, Demidov).",
+  "MTL's injured or out players carry $3.44M in cap hit (Texier, Demidov).",
   "CBJ's injured or out players carry $8.93M in cap hit (Voronkov, Gudbranson, Olivier)."
  ],
  "sources": [
@@ -793,11 +788,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 2:05 PM ET",
- "lineup_checked": "2026-12-22T14:05-05:00",
+ "generated": "Updated Tue Dec 22, 4:00 PM ET",
+ "lineup_checked": "2026-12-22T16:00-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "t180",
   "t360",
   "t720"
  ],
@@ -805,12 +801,13 @@
   "MTL: Dobes now in net (was Fowler)",
   "CBJ: Greaves now in net (was Talbot)",
   "MTL: Kreider ($2.15M) in; Texier ($2.50M) out",
-  "MTL: Fowler now in net (was Dobes)"
+  "MTL: Fowler now in net (was Dobes)",
+  "MTL: Reinbacher ($0.91M) in; Engstrom ($0.90M) out"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-22T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
