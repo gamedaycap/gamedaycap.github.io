@@ -22,12 +22,12 @@
   },
   {
    "label": "Not dressed, LAK",
-   "value": "$5.25M",
+   "value": "$11.62M",
    "sub": "Helenius, Perry, Ceci, Kuemper"
   },
   {
    "label": "Not dressed, MIN",
-   "value": "$3.50M",
+   "value": "$5.20M",
    "sub": "Stramel, Kiersted, Spacek, Trenin"
   }
  ],
@@ -283,18 +283,18 @@
   "injuries": [
    {
     "n": "Helenius",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 0.875
    },
    {
     "n": "Perry",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 1.0
    },
    {
     "n": "Ceci",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 4.5
    },
    {
     "n": "Kuemper",
@@ -640,18 +640,18 @@
   "injuries": [
    {
     "n": "Stramel",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": null
    },
    {
     "n": "Kiersted",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
    },
    {
     "n": "Spacek",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
    },
    {
     "n": "Trenin",
@@ -790,15 +790,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 22, 10:46 AM ET",
- "lineup_checked": "2026-12-22T10:46-05:00",
+ "generated": "Updated Tue Dec 22, 10:51 AM ET",
+ "lineup_checked": "2026-12-22T10:51-05:00",
  "lineup_checks": [
   "refresh",
   "t720"
  ],
  "lineup_changes": [],
  "_ai": true,
- "code_v": 2,
+ "code_v": 3,
  "next_check": {
   "at": "2026-12-22T14:00:00-05:00",
   "label": "about 6 hours before puck drop"

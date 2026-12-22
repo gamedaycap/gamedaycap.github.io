@@ -22,12 +22,12 @@
   },
   {
    "label": "Not dressed, BOS",
-   "value": "$23.35M",
+   "value": "$26.05M",
    "sub": "Kuraly, Harris, E. Lindholm, Zadorov"
   },
   {
    "label": "Not dressed, NYI",
-   "value": "$38.25M",
+   "value": "$42.75M",
    "sub": "DeAngelo, Romanov, Palmieri, Pulock"
   }
  ],
@@ -283,13 +283,13 @@
   "injuries": [
    {
     "n": "Kuraly",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 1.85
    },
    {
     "n": "Harris",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
    },
    {
     "n": "E. Lindholm",
@@ -650,8 +650,8 @@
   "injuries": [
    {
     "n": "DeAngelo",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 4.5
    },
    {
     "n": "Romanov",
@@ -799,8 +799,8 @@
   "Biggest cap hit in the game: Pastrnak (BOS) at $11.25M.",
   "Bargain in a top spot: Minten (BOS) plays L2 for $0.88M.",
   "Contracts ending this season: Mittelstadt (BOS, $5.75M, UFA), Zacha (BOS, $4.75M, UFA), Khusnutdinov (BOS, $0.93M, RFA), Poitras (BOS, $0.85M, RFA), Ivan (BOS, $0.85M, RFA).",
-  "BOS's injured or out players carry $23.35M in cap hit (E. Lindholm, Zadorov, H. Lindholm, Borgen).",
-  "NYI's injured or out players carry $38.25M in cap hit (Romanov, Palmieri, Pulock, Duclair, Horvat, Chaffee, Sorokin)."
+  "BOS's injured or out players carry $26.05M in cap hit (Kuraly, Harris, E. Lindholm, Zadorov, H. Lindholm, Borgen).",
+  "NYI's injured or out players carry $42.75M in cap hit (DeAngelo, Romanov, Palmieri, Pulock, Duclair, Horvat, Chaffee, Sorokin)."
  ],
  "sources": [
   {
@@ -821,8 +821,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:46 AM ET",
- "lineup_checked": "2026-12-22T10:46-05:00",
+ "generated": "Updated Tue Dec 22, 10:51 AM ET",
+ "lineup_checked": "2026-12-22T10:51-05:00",
  "lineup_checks": [
   "refresh",
   "t720"
@@ -832,7 +832,7 @@
   "NYI: Kotai ($0.96M) in; Sorokin ($8.25M) out"
  ],
  "_ai": false,
- "code_v": 2,
+ "code_v": 3,
  "next_check": {
   "at": "2026-12-22T13:00:00-05:00",
   "label": "about 6 hours before puck drop"

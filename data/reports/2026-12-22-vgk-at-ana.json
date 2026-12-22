@@ -27,7 +27,7 @@
   },
   {
    "label": "Not dressed, ANA",
-   "value": "$9.66M",
+   "value": "$10.51M",
    "sub": "Colangelo, Hinds, Washe, Terry"
   }
  ],
@@ -283,7 +283,7 @@
   "injuries": [
    {
     "n": "Coghlan",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": null
    },
    {
@@ -635,12 +635,12 @@
   "injuries": [
    {
     "n": "Colangelo",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
    },
    {
     "n": "Hinds",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": null
    },
    {
@@ -770,7 +770,7 @@
   "Bargain in a top spot: Wahlberg (ANA) plays L1 for $0.89M.",
   "Contracts ending this season: Stone (VGK, $9.50M, UFA), Karlsson (VGK, $5.90M, UFA), Lavoie (VGK, $0.90M, RFA), Bowman (VGK, $0.91M, RFA), Rondbjerg (VGK, $0.85M, UFA).",
   "VGK's injured or out players carry $4.14M in cap hit (Howden, Olofsson).",
-  "ANA's injured or out players carry $9.66M in cap hit (Washe, Terry, Malott)."
+  "ANA's injured or out players carry $10.51M in cap hit (Colangelo, Washe, Terry, Malott)."
  ],
  "sources": [
   {
@@ -791,8 +791,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:46 AM ET",
- "lineup_checked": "2026-12-22T10:46-05:00",
+ "generated": "Updated Tue Dec 22, 10:51 AM ET",
+ "lineup_checked": "2026-12-22T10:51-05:00",
  "lineup_checks": [
   "refresh",
   "t720"
@@ -801,7 +801,7 @@
   "VGK: Hart now in net (was Hill)"
  ],
  "_ai": false,
- "code_v": 2,
+ "code_v": 3,
  "next_check": {
   "at": "2026-12-22T15:30:00-05:00",
   "label": "about 6 hours before puck drop"

@@ -22,12 +22,12 @@
   },
   {
    "label": "Not dressed, NJD",
-   "value": "$9.50M",
+   "value": "$12.25M",
    "sub": "Noesen, Kovacevic, Pesce"
   },
   {
    "label": "Not dressed, NYR",
-   "value": "$19.84M",
+   "value": "$22.32M",
    "sub": "Raddysh, Rempe, Sykora, Del Gaizo"
   }
  ],
@@ -283,8 +283,8 @@
   "injuries": [
    {
     "n": "Noesen",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 2.75
    },
    {
     "n": "Kovacevic",
@@ -616,7 +616,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jkorpisalo",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Garand",
@@ -635,22 +635,22 @@
   "injuries": [
    {
     "n": "Raddysh",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 1.5
    },
    {
     "n": "Rempe",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 0.975
    },
    {
     "n": "Sykora",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": null
    },
    {
     "n": "Del Gaizo",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": null
    },
    {
@@ -681,7 +681,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
   "_starter": "Korpisalo",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dressed": {
    "gperreault": [
     "Perreault",
@@ -782,15 +782,15 @@
    "label": "Goalie vs goalie",
    "away": 8.098,
    "home": 4.0,
-   "take": "Hellebuyck ($8.10M, projected starter) vs Korpisalo ($4.00M, projected starter): Hellebuyck costs $4.10M more in the crease."
+   "take": "Hellebuyck ($8.10M, likely starter) vs Korpisalo ($4.00M, confirmed starter): Hellebuyck costs $4.10M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Dorofeyev (NYR) at $11.00M.",
   "Bargain in a top spot: Perreault (NYR) plays L1 for $0.94M.",
   "Contracts ending this season: Hischier (NJD, $7.25M, UFA), Evangelista (NJD, $3.00M, RFA), Rodrigues (NJD, $3.08M, UFA), Boqvist (NJD, $1.50M, UFA), Glass (NJD, $2.50M, UFA).",
-  "NJD has $9.50M of cap hit not dressed (Kovacevic, Pesce).",
-  "NYR has $19.84M of cap hit not dressed (Shesterkin, Veleno, Tolvanen, Bjorkstrand, Smits)."
+  "NJD's injured or out players carry $12.25M in cap hit (Noesen, Kovacevic, Pesce).",
+  "NYR's injured or out players carry $22.32M in cap hit (Raddysh, Rempe, Shesterkin, Veleno, Tolvanen, Bjorkstrand, Smits)."
  ],
  "sources": [
   {
@@ -811,17 +811,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:46 AM ET",
- "lineup_checked": "2026-12-22T10:46-05:00",
+ "generated": "Updated Tue Dec 22, 10:51 AM ET",
+ "lineup_checked": "2026-12-22T10:51-05:00",
  "lineup_checks": [
   "refresh",
   "t720"
  ],
  "lineup_changes": [
-  "NYR: Korpisalo now in net (was Garand)"
+  "NYR: Korpisalo now in net (was Garand)",
+  "NYR: Korpisalo confirmed as starter"
  ],
  "_ai": false,
- "code_v": 2,
+ "code_v": 3,
  "next_check": {
   "at": "2026-12-22T13:00:00-05:00",
   "label": "about 6 hours before puck drop"

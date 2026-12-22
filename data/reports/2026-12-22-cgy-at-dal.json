@@ -22,12 +22,12 @@
   },
   {
    "label": "Not dressed, CGY",
-   "value": "$7.28M",
+   "value": "$8.18M",
    "sub": "Tsyplakov, Englund, Bahl, Othmann"
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$32.23M",
+   "value": "$33.24M",
    "sub": "D. Hryckowian, Seminoff, Capobianco, Duchene"
   }
  ],
@@ -283,13 +283,13 @@
   "injuries": [
    {
     "n": "Tsyplakov",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": null
    },
    {
     "n": "Englund",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 0.9
    },
    {
     "n": "Bahl",
@@ -636,17 +636,17 @@
   "injuries": [
    {
     "n": "D. Hryckowian",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 1.014
    },
    {
     "n": "Seminoff",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": null
    },
    {
     "n": "Capobianco",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": 0.875
    },
    {
@@ -803,8 +803,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:46 AM ET",
- "lineup_checked": "2026-12-22T10:46-05:00",
+ "generated": "Updated Tue Dec 22, 10:51 AM ET",
+ "lineup_checked": "2026-12-22T10:51-05:00",
  "lineup_checks": [
   "refresh",
   "t720"
@@ -813,7 +813,7 @@
   "CGY: Wolf now in net (was Cooley)"
  ],
  "_ai": false,
- "code_v": 2,
+ "code_v": 3,
  "next_check": {
   "at": "2026-12-22T14:00:00-05:00",
   "label": "about 6 hours before puck drop"
