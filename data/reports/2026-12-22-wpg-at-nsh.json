@@ -8,7 +8,7 @@
  "date": "Tue, Dec 22, 2026",
  "time": "8:00 PM ET",
  "venue": "Bridgestone Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for DiVincentiis (WPG), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,12 +22,12 @@
   },
   {
    "label": "Not dressed, WPG",
-   "value": "$7.75M",
-   "sub": "Wahlin, Fleury, DiVincentiis, Bjugstad"
+   "value": "$8.70M",
+   "sub": "Wahlin, Fleury, Bjugstad, DeMelo"
   },
   {
    "label": "Not dressed, NSH",
-   "value": "$0.00M",
+   "value": "$3.64M",
    "sub": "Pinchuk, Schaefer, Perbix"
   }
  ],
@@ -267,6 +267,14 @@
       "kind": "UFA",
       "key": "sskinner",
       "note": "projected starter"
+     },
+     {
+      "n": "DiVincentiis",
+      "full": "Domenic DiVincentiis",
+      "cap": null,
+      "yrs": null,
+      "key": "ddivincentiis",
+      "note": "backup"
      }
     ],
     "total": 3.75
@@ -275,18 +283,13 @@
   "injuries": [
    {
     "n": "Wahlin",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": null
    },
    {
     "n": "Fleury",
-    "status": "Not in projected lineup",
-    "cap": null
-   },
-   {
-    "n": "DiVincentiis",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 0.95
    },
    {
     "n": "Bjugstad",
@@ -383,6 +386,10 @@
    "sskinner": [
     "Skinner",
     3.75
+   ],
+   "ddivincentiis": [
+    "DiVincentiis",
+    null
    ]
   }
  },
@@ -638,18 +645,18 @@
   "injuries": [
    {
     "n": "Pinchuk",
-    "status": "Not in projected lineup",
+    "status": "Healthy scratch (projected)",
     "cap": null
    },
    {
     "n": "Schaefer",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 0.887
    },
    {
     "n": "Perbix",
-    "status": "Not in projected lineup",
-    "cap": null
+    "status": "Healthy scratch (projected)",
+    "cap": 2.75
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
@@ -762,7 +769,8 @@
   "Biggest cap hit in the game: Connor (WPG) at $12.00M.",
   "Bargain in a top spot: Wilsby (NSH) plays D1 for $0.85M.",
   "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Namestnikov (WPG, $3.00M, UFA), Thrun (WPG, $0.85M, RFA), O'Reilly (NSH, $4.50M, UFA).",
-  "WPG has $20.62M of cap hit not dressed (Bjugstad, DeMelo, Daws, Connor, Salomonsson)."
+  "WPG's injured or out players carry $8.70M in cap hit (Fleury, Bjugstad, DeMelo, Daws).",
+  "NSH's injured or out players carry $3.64M in cap hit (Schaefer, Perbix)."
  ],
  "sources": [
   {
@@ -783,17 +791,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 10:46 AM ET",
- "lineup_checked": "2026-12-22T10:46-05:00",
+ "generated": "Updated Tue Dec 22, 10:54 AM ET",
+ "lineup_checked": "2026-12-22T10:54-05:00",
  "lineup_checks": [
   "refresh",
   "t720"
  ],
  "lineup_changes": [
-  "WPG: Poulter ($0.85M) out"
+  "WPG: Poulter ($0.85M) out",
+  "WPG: DiVincentiis (unconfirmed) in"
  ],
  "_ai": false,
- "code_v": 2,
+ "code_v": 4,
  "next_check": {
   "at": "2026-12-22T14:00:00-05:00",
   "label": "about 6 hours before puck drop"
