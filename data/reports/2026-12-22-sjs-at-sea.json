@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "anedeljkovic",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Comrie",
@@ -314,7 +314,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-20T02:43:30.355Z",
   "_dressed": {
    "istenberg": [
@@ -779,15 +779,15 @@
    "label": "Goalie vs goalie",
    "away": 3.0,
    "home": 5.9,
-   "take": "Nedeljkovic ($3.00M, projected starter) vs Grubauer ($5.90M, projected starter): Grubauer costs $2.90M more in the crease."
+   "take": "Nedeljkovic ($3.00M, confirmed starter) vs Grubauer ($5.90M, likely starter): Grubauer costs $2.90M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Nurse (SJS) at $9.25M.",
   "Bargain in a top spot: Celebrini (SJS) plays L1 for $0.97M.",
   "Contracts ending this season: Celebrini (SJS, $0.97M, RFA), Goodrow (SJS, $3.64M, UFA), Lund (SJS, $0.94M, RFA), Dickinson (SJS, $0.95M, RFA), Orlov (SJS, $6.50M, UFA).",
-  "SJS has $3.85M of cap hit not dressed (Chernyshov, Musty, Askarov).",
-  "SEA has $4.80M of cap hit not dressed (Catton, Samoskevich)."
+  "SJS's injured or out players carry $7.48M in cap hit (Dellandrea, Gaudette, Chernyshov, Musty, Askarov).",
+  "SEA's injured or out players carry $4.80M in cap hit (Catton, Samoskevich)."
  ],
  "sources": [
   {
@@ -808,18 +808,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 2:05 PM ET",
- "lineup_checked": "2026-12-22T14:05-05:00",
+ "generated": "Updated Tue Dec 22, 3:45 PM ET",
+ "lineup_checked": "2026-12-22T15:45-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "SJS: Nedeljkovic confirmed as starter"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T15:40:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-22T18:40:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
