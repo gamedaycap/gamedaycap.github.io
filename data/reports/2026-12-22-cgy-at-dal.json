@@ -4,11 +4,11 @@
  "nhl_id": 2026020597,
  "away_nick": "Flames",
  "home_nick": "Stars",
- "headline": "Dallas dresses $3.25M more than Calgary tonight",
+ "headline": "Stars dress $2.37M more than the Flames tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "8:00 PM ET",
  "venue": "American Airlines Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: DAL lineup lists only 11 forwards and 6 defensemen, so its dressed total may be low. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$31.09M",
-   "sub": "D. Hryckowian, Burroughs, Capobianco, Duchene"
+   "value": "$31.96M",
+   "sub": "D. Hryckowian, Seminoff, Burroughs, Capobianco"
   }
  ],
  "away": {
@@ -403,11 +403,11 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 77.28,
-  "fwd": 38.02,
+  "dressed_total": 76.4,
+  "fwd": 37.14,
   "def": 29.96,
   "goalies": 9.3,
-  "avg_skater": 3.78,
+  "avg_skater": 3.95,
   "top_paid": "Robertson $12.00M",
   "lineup_status": "Projected",
   "lineup_source": "Daily Faceoff, updated Dec 22, 12:44 PM ET (via Robert Tiffin)",
@@ -524,15 +524,6 @@
       "key": "oback"
      },
      {
-      "n": "Seminoff",
-      "full": "Matthew Seminoff",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "mseminoff"
-     },
-     {
       "n": "Blackwell",
       "full": "Colin Blackwell",
       "cap": 0.85,
@@ -542,7 +533,7 @@
       "key": "cblackwell"
      }
     ],
-    "total": 2.55
+    "total": 1.67
    },
    {
     "label": "D1",
@@ -650,6 +641,11 @@
     "cap": 1.014
    },
    {
+    "n": "Seminoff",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.875
+   },
+   {
     "n": "Burroughs",
     "status": "Healthy scratch (projected)",
     "cap": 0.85
@@ -725,10 +721,6 @@
     "Back",
     0.825
    ],
-   "mseminoff": [
-    "Seminoff",
-    0.875
-   ],
    "cblackwell": [
     "Blackwell",
     0.85
@@ -772,26 +764,27 @@
    "label": "Top line vs top line",
    "away": 13.95,
    "home": 21.32,
-   "take": "Dallas commits $21.32M to its top line led by Robertson, outpricing Calgary's first line total of $13.95M."
+   "take": "Stars' top line costs $7.37M more; Flames need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 7.1,
    "home": 13.7,
-   "take": "On defense, the Stars dress $13.70M on their top pairing compared to just $7.10M for the Flames' top duo."
+   "take": "Stars' top pair costs $6.60M more; Flames need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 7.5,
    "home": 8.25,
-   "take": "Between the pipes, confirmed starter Oettinger carries an $8.25M price tag against Wolf at $7.50M."
+   "take": "Wolf ($7.50M, confirmed starter) vs Oettinger ($8.25M, confirmed starter): Oettinger costs $0.75M more in the crease."
   }
  ],
  "notes": [
-  "Dallas has heavy salary sitting on IR, including Rantanen ($12.00M), Seguin ($9.85M), and Duchene ($4.50M).",
-  "Stars forward Robertson is the highest-paid player in the game at $12.00M on an expiring contract.",
-  "Calgary's top earner Huberdeau commands $10.50M on a deal with five years remaining.",
-  "Flames defenseman Bahl is sidelined on IR with a $5.35M hit."
+  "Biggest cap hit in the game: Robertson (DAL) at $12.00M.",
+  "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
+  "Contracts ending this season: Gridin (CGY, $0.95M, RFA), Frost (CGY, $4.38M, UFA), Suniev (CGY, $0.92M, RFA), Strome (CGY, $5.00M, UFA), Klapka (CGY, $1.25M, RFA).",
+  "CGY's injured or out players carry $8.18M in cap hit (Englund, Bahl, Othmann, Parekh).",
+  "DAL's injured or out players carry $31.96M in cap hit (D. Hryckowian, Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa)."
  ],
  "sources": [
   {
@@ -811,12 +804,13 @@
    "url": "https://www.nhl.com/gamecenter/2026020597"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 22, 2:05 PM ET",
- "lineup_checked": "2026-12-22T14:05-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Tue Dec 22, 5:00 PM ET",
+ "lineup_checked": "2026-12-22T17:00-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "t180",
   "t360",
   "t720"
  ],
@@ -824,12 +818,13 @@
   "CGY: Wolf now in net (was Cooley)",
   "CGY: Wolf confirmed as starter",
   "DAL: Seminoff ($0.88M), Myers ($3.00M) in; Burroughs ($0.85M) out",
-  "DAL: Oettinger confirmed as starter"
+  "DAL: Oettinger confirmed as starter",
+  "DAL: Seminoff ($0.88M) out"
  ],
- "_ai": true,
+ "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-22T17:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-22T18:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
