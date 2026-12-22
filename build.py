@@ -145,6 +145,10 @@ def dark_enough(hex_color):
     return "#%02x%02x%02x" % tuple(int(c * f * 255) for c in (r, g, b))
 
 
+CAPS_FILE = ROOT / "data" / "caps.json"
+CAPS = json.loads(CAPS_FILE.read_text()) if CAPS_FILE.exists() else {}
+
+
 def source_label(s):
     s = (s or "").strip()
     if not s or s.lower() == "projected":
@@ -164,6 +168,10 @@ def team_block(name, abbr, goalie_info, dressed_keys):
     season = (cap.get("currentSeason") or {})
     season_end = season.get("year")
     players = combo["players"]
+    team_caps = CAPS.setdefault(abbr, {})
+    for p in players:  # remember every cap hit we see, for scratches on later nights
+        if (p.get("cap") or {}).get("capHit"):
+            team_caps[dfo_key(p["name"])] = {"n": p["name"], "cap": round(p["cap"]["capHit"] / 1e6, 3)}
     lasts = {}
     roster_names = []
     try:  # full NHL roster: used to tell same-name players apart and to find scratches
@@ -249,9 +257,9 @@ def team_block(name, abbr, goalie_info, dressed_keys):
             in_lineup = (k in dressed_keys) if dressed_keys is not None else any(p["key"] == k for ln in lines for p in ln["players"])
             if in_lineup or any(dfo_key(o["name"]) == k for o in out):
                 continue
-            pl = player(by_key[k]) if k in by_key else {"n": short(full), "cap": None}
+            pl = player(by_key[k]) if k in by_key else {"n": short(full), "cap": (team_caps.get(k) or {}).get("cap")}
             if pl["n"] not in listed_out:
-                injuries.append({"n": pl["n"], "status": "Scratched or injured" if dressed_keys is not None else "Not in projected lineup", "cap": pl["cap"]})
+                injuries.append({"n": pl["n"], "status": "Healthy scratch" if dressed_keys is not None else "Healthy scratch (projected)", "cap": pl["cap"]})
     in_lines = {p["key"] for ln in lines for p in ln["players"]}
     for p in out:
         if dfo_key(p["name"]) in in_lines or (dressed_keys is not None and dfo_key(p["name"]) in dressed_keys):
@@ -563,7 +571,7 @@ def build_report(g, prev):
 STATS_FILE = ROOT / "data" / "stats.json"
 STATS_MAX_AGE = dt.timedelta(hours=6)
 STATS_VERSION = 9
-REPORT_V = 2  # bump to rebuild today's reports once after a fix  # bump when gathering changes, to refresh right away
+REPORT_V = 3  # bump to rebuild today's reports once after a fix  # bump when gathering changes, to refresh right away
 
 
 def season_ids():
@@ -908,6 +916,7 @@ def main():
         rep["next_check"] = next_check(drop, mins, done)
         f.write_text(json.dumps(rep, indent=1))
         log(f"{g['id']}: {check} -> {rep['headline']}" + (f" | changes: {len(rep['lineup_changes'])}" if rep["lineup_changes"] else ""))
+    CAPS_FILE.write_text(json.dumps(CAPS, indent=0, sort_keys=True))
     # 4. page
     reports = {}
     for f in sorted(REPORTS.glob("*.json")):

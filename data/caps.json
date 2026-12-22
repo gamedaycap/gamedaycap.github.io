@@ -1,0 +1,2978 @@
+{
+"ANA": {
+"agreer": {
+"cap": 4.25,
+"n": "A.J. Greer"
+},
+"akillorn": {
+"cap": 6.25,
+"n": "Alex Killorn"
+},
+"awahlberg": {
+"cap": 0.893,
+"n": "Anton Wahlberg"
+},
+"bsennecke": {
+"cap": 0.954,
+"n": "Beckett Sennecke"
+},
+"cgauthier": {
+"cap": 13.5,
+"n": "Cutter Gauthier"
+},
+"dhelleson": {
+"cap": 1.1,
+"n": "Drew Helleson"
+},
+"fvatrano": {
+"cap": 4.571,
+"n": "Frank Vatrano"
+},
+"imoore": {
+"cap": 1.15,
+"n": "Ian Moore"
+},
+"jcaulfield": {
+"cap": 0.875,
+"n": "Judd Caulfield"
+},
+"jlacombe": {
+"cap": 9.0,
+"n": "Jackson Lacombe"
+},
+"jmalott": {
+"cap": 1.85,
+"n": "Jeff Malott"
+},
+"lcarlsson": {
+"cap": 18.0,
+"n": "Leo Carlsson"
+},
+"ldostal": {
+"cap": 6.5,
+"n": "Lukas Dostal"
+},
+"mgranlund": {
+"cap": 7.0,
+"n": "Mikael Granlund"
+},
+"nmyatovic": {
+"cap": 0.897,
+"n": "Nico Myatovic"
+},
+"nnesterenko": {
+"cap": 0.838,
+"n": "Nikita Nesterenko"
+},
+"pmintyukov": {
+"cap": 7.2,
+"n": "Pavel Mintyukov"
+},
+"rpoehling": {
+"cap": 3.75,
+"n": "Ryan Poehling"
+},
+"scolangelo": {
+"cap": 0.85,
+"n": "Sam Colangelo"
+},
+"ssolberg": {
+"cap": 0.942,
+"n": "Stian Solberg"
+},
+"tluneau": {
+"cap": 0.865,
+"n": "Tristan Luneau"
+},
+"vhusso": {
+"cap": 2.2,
+"n": "Ville Husso"
+}
+},
+"BOS": {
+"asteeves": {
+"cap": 1.625,
+"n": "Alexander Steeves"
+},
+"cclifton": {
+"cap": 2.25,
+"n": "Connor Clifton"
+},
+"cmcavoy": {
+"cap": 9.5,
+"n": "Charlie McAvoy"
+},
+"cmittelstadt": {
+"cap": 5.75,
+"n": "Casey Mittelstadt"
+},
+"dpastrnak": {
+"cap": 11.25,
+"n": "David Pastrnak"
+},
+"fbrunet": {
+"cap": 0.875,
+"n": "Frederic Brunet"
+},
+"fminten": {
+"cap": 0.879,
+"n": "Fraser Minten"
+},
+"hjokiharju": {
+"cap": 3.0,
+"n": "Henri Jokiharju"
+},
+"hlindholm": {
+"cap": 6.5,
+"n": "Hampus Lindholm"
+},
+"iivan": {
+"cap": 0.85,
+"n": "Ivan Ivan"
+},
+"jaspirot": {
+"cap": 0.887,
+"n": "Jonathan Aspirot"
+},
+"jhagens": {
+"cap": 0.986,
+"n": "James Hagens"
+},
+"jharris": {
+"cap": 0.85,
+"n": "Jordan Harris"
+},
+"jpeterka": {
+"cap": 7.7,
+"n": "JJ Peterka"
+},
+"jswayman": {
+"cap": 8.25,
+"n": "Jeremy Swayman"
+},
+"mdipietro": {
+"cap": 0.812,
+"n": "Michael DiPietro"
+},
+"mgeekie": {
+"cap": 5.5,
+"n": "Morgan Geekie"
+},
+"mkastelic": {
+"cap": 1.567,
+"n": "Mark Kastelic"
+},
+"mkhusnutdinov": {
+"cap": 0.925,
+"n": "Marat Khusnutdinov"
+},
+"mlohrei": {
+"cap": 3.2,
+"n": "Mason Lohrei"
+},
+"mpoitras": {
+"cap": 0.85,
+"n": "Matthew Poitras"
+},
+"pzacha": {
+"cap": 4.75,
+"n": "Pavel Zacha"
+},
+"skuraly": {
+"cap": 1.85,
+"n": "Sean Kuraly"
+},
+"tjeannot": {
+"cap": 3.4,
+"n": "Tanner Jeannot"
+},
+"wborgen": {
+"cap": 4.1,
+"n": "Will Borgen"
+}
+},
+"BUF": {
+"alyon": {
+"cap": 1.5,
+"n": "Alex Lyon"
+},
+"bmalenstyn": {
+"cap": 2.917,
+"n": "Beck Malenstyn"
+},
+"bschneider": {
+"cap": 5.5,
+"n": "Braden Schneider"
+},
+"cellis": {
+"cap": 0.85,
+"n": "Colten Ellis"
+},
+"ctimmins": {
+"cap": 2.2,
+"n": "Conor Timmins"
+},
+"jdanforth": {
+"cap": 1.8,
+"n": "Justin Danforth"
+},
+"jdoan": {
+"cap": 6.95,
+"n": "Josh Doan"
+},
+"jkulich": {
+"cap": 0.887,
+"n": "Jiri Kulich"
+},
+"jnorris": {
+"cap": 7.95,
+"n": "Josh Norris"
+},
+"jquinn": {
+"cap": 3.375,
+"n": "Jack Quinn"
+},
+"jzucker": {
+"cap": 4.75,
+"n": "Jason Zucker"
+},
+"khelenius": {
+"cap": 0.954,
+"n": "Konsta Helenius"
+},
+"lcrevier": {
+"cap": 0.9,
+"n": "Louis Crevier"
+},
+"opower": {
+"cap": 8.35,
+"n": "Owen Power"
+},
+"ozellweger": {
+"cap": 3.1,
+"n": "Olen Zellweger"
+},
+"pkrebs": {
+"cap": 4.5,
+"n": "Peyton Krebs"
+},
+"rdahlin": {
+"cap": 11.0,
+"n": "Rasmus Dahlin"
+},
+"scarrick": {
+"cap": 1.0,
+"n": "Sam Carrick"
+},
+"tkozak": {
+"cap": 0.875,
+"n": "Tyson Kozak"
+},
+"tthompson": {
+"cap": 7.143,
+"n": "Tage Thompson"
+},
+"uluukkonen": {
+"cap": 4.75,
+"n": "Ukko-Pekka Luukkonen"
+},
+"zbenson": {
+"cap": 7.5,
+"n": "Zach Benson"
+},
+"zmetsa": {
+"cap": 0.85,
+"n": "Zach Metsa"
+}
+},
+"CAR": {
+"anikishin": {
+"cap": 3.0,
+"n": "Alexander Nikishin"
+},
+"asvechnikov": {
+"cap": 7.75,
+"n": "Andrei Svechnikov"
+},
+"bbussi": {
+"cap": 1.9,
+"n": "Brandon Bussi"
+},
+"erobinson": {
+"cap": 1.7,
+"n": "Eric Robinson"
+},
+"jblake": {
+"cap": 5.117,
+"n": "Jackson Blake"
+},
+"jchatfield": {
+"cap": 3.075,
+"n": "Jalen Chatfield"
+},
+"jmartinook": {
+"cap": 3.125,
+"n": "Jordan Martinook"
+},
+"jslavin": {
+"cap": 6.396,
+"n": "Jaccob Slavin"
+},
+"jstaal": {
+"cap": 2.975,
+"n": "Jordan Staal"
+},
+"kmiller": {
+"cap": 7.5,
+"n": "K'Andre Miller"
+},
+"lstankoven": {
+"cap": 6.0,
+"n": "Logan Stankoven"
+},
+"mjankowski": {
+"cap": 1.85,
+"n": "Mark Jankowski"
+},
+"ndeslauriers": {
+"cap": 0.875,
+"n": "Nicolas Deslauriers"
+},
+"nehlers": {
+"cap": 8.5,
+"n": "Nikolaj Ehlers"
+},
+"pkochetkov": {
+"cap": 2.0,
+"n": "Pyotr Kochetkov"
+},
+"saho": {
+"cap": 9.75,
+"n": "Sebastian Aho"
+},
+"sgostisbehere": {
+"cap": 3.2,
+"n": "Shayne Gostisbehere"
+},
+"sjarvis": {
+"cap": 7.42,
+"n": "Seth Jarvis"
+},
+"swalker": {
+"cap": 3.625,
+"n": "Sean Walker"
+},
+"thall": {
+"cap": 3.167,
+"n": "Taylor Hall"
+},
+"wcarrier": {
+"cap": 2.15,
+"n": "William Carrier"
+}
+},
+"CBJ": {
+"afantilli": {
+"cap": 13.75,
+"n": "Adam Fantilli"
+},
+"ccoyle": {
+"cap": 6.0,
+"n": "Charlie Coyle"
+},
+"cgarland": {
+"cap": 6.0,
+"n": "Conor Garland"
+},
+"csillinger": {
+"cap": 4.625,
+"n": "Cole Sillinger"
+},
+"ctalbot": {
+"cap": 0.95,
+"n": "Cam Talbot"
+},
+"dfabbro": {
+"cap": 4.125,
+"n": "Dante Fabbro"
+},
+"dmateychuk": {
+"cap": 0.887,
+"n": "Denton Mateychuk"
+},
+"dseverson": {
+"cap": 6.25,
+"n": "Damon Severson"
+},
+"dvoronkov": {
+"cap": 4.175,
+"n": "Dmitri Voronkov"
+},
+"egudbranson": {
+"cap": 1.75,
+"n": "Erik Gudbranson"
+},
+"ilundestrom": {
+"cap": 1.3,
+"n": "Isac Lundestrom"
+},
+"iprovorov": {
+"cap": 8.5,
+"n": "Ivan Provorov"
+},
+"jchristiansen": {
+"cap": 0.975,
+"n": "Jake Christiansen"
+},
+"jgreaves": {
+"cap": 5.0,
+"n": "Jet Greaves"
+},
+"jwilliams": {
+"cap": 0.875,
+"n": "Jack Williams"
+},
+"kjohnson": {
+"cap": 1.8,
+"n": "Kent Johnson"
+},
+"ldelbelbelluz": {
+"cap": 0.86,
+"n": "Luca Del Bel Belluz"
+},
+"mknies": {
+"cap": 7.75,
+"n": "Matthew Knies"
+},
+"mpyyhtia": {
+"cap": 0.875,
+"n": "Mikael Pyyhtia"
+},
+"smonahan": {
+"cap": 5.5,
+"n": "Sean Monahan"
+},
+"vnichushkin": {
+"cap": 6.125,
+"n": "Valeri Nichushkin"
+},
+"zwerenski": {
+"cap": 9.583,
+"n": "Zach Werenski"
+}
+},
+"CGY": {
+"aenglund": {
+"cap": 0.9,
+"n": "Andreas Englund"
+},
+"aklapka": {
+"cap": 1.25,
+"n": "Adam Klapka"
+},
+"asuniev": {
+"cap": 0.923,
+"n": "Aydar Suniev"
+},
+"bpachal": {
+"cap": 1.188,
+"n": "Brayden Pachal"
+},
+"dcooley": {
+"cap": 1.35,
+"n": "Devin Cooley"
+},
+"dwolf": {
+"cap": 7.5,
+"n": "Dustin Wolf"
+},
+"jcastagna": {
+"cap": 1.075,
+"n": "Jonathan Castagna"
+},
+"jfarabee": {
+"cap": 5.0,
+"n": "Joel Farabee"
+},
+"jhanley": {
+"cap": 1.75,
+"n": "Joel Hanley"
+},
+"jhuberdeau": {
+"cap": 10.5,
+"n": "Jonathan Huberdeau"
+},
+"jmiddleton": {
+"cap": 4.35,
+"n": "Jacob Middleton"
+},
+"mbacklund": {
+"cap": 3.25,
+"n": "Mikael Backlund"
+},
+"mcoronato": {
+"cap": 6.5,
+"n": "Matt Coronato"
+},
+"mfrost": {
+"cap": 4.375,
+"n": "Morgan Frost"
+},
+"mgridin": {
+"cap": 0.954,
+"n": "Matvei Gridin"
+},
+"mpospisil": {
+"cap": 2.5,
+"n": "Martin Pospisil"
+},
+"rkerins": {
+"cap": 0.85,
+"n": "Rory Kerins"
+},
+"rstrome": {
+"cap": 5.0,
+"n": "Ryan Strome"
+},
+"snemec": {
+"cap": 7.25,
+"n": "Simon Nemec"
+},
+"ykuznetsov": {
+"cap": 0.812,
+"n": "Yan Kuznetsov"
+},
+"ysharangovich": {
+"cap": 5.75,
+"n": "Yegor Sharangovich"
+},
+"zparekh": {
+"cap": 0.954,
+"n": "Zayne Parekh"
+},
+"zwhitecloud": {
+"cap": 2.75,
+"n": "Zach Whitecloud"
+}
+},
+"CHI": {
+"afrondell": {
+"cap": 0.986,
+"n": "Anton Frondell"
+},
+"alevshunov": {
+"cap": 0.975,
+"n": "Artyom Levshunov"
+},
+"amangiapane": {
+"cap": 3.6,
+"n": "Andrew Mangiapane"
+},
+"avlasic": {
+"cap": 4.6,
+"n": "Alex Vlasic"
+},
+"bbyram": {
+"cap": 6.25,
+"n": "Bowen Byram"
+},
+"csmith": {
+"cap": 3.0,
+"n": "Cole Smith"
+},
+"dboucher": {
+"cap": 0.85,
+"n": "Dillon Boucher"
+},
+"dcommesso": {
+"cap": 0.875,
+"n": "Drew Commesso"
+},
+"edelmastro": {
+"cap": 0.95,
+"n": "Ethan Del Mastro"
+},
+"fnazar": {
+"cap": 6.6,
+"n": "Frank Nazar"
+},
+"icole": {
+"cap": 4.0,
+"n": "Ian Cole"
+},
+"jgreenway": {
+"cap": 4.0,
+"n": "Jordan Greenway"
+},
+"lglendening": {
+"cap": 0.85,
+"n": "Luke Glendening"
+},
+"omoore": {
+"cap": 0.942,
+"n": "Oliver Moore"
+},
+"rdonato": {
+"cap": 4.0,
+"n": "Ryan Donato"
+},
+"rgreene": {
+"cap": 0.95,
+"n": "Ryan Greene"
+},
+"rkantserov": {
+"cap": 1.075,
+"n": "Roman Kantserov"
+},
+"sknight": {
+"cap": 5.833,
+"n": "Spencer Knight"
+},
+"srinzel": {
+"cap": 0.942,
+"n": "Sam Rinzel"
+},
+"tbertuzzi": {
+"cap": 5.5,
+"n": "Tyler Bertuzzi"
+},
+"tteravainen": {
+"cap": 5.4,
+"n": "Teuvo Teravainen"
+},
+"wkaiser": {
+"cap": 1.7,
+"n": "Wyatt Kaiser"
+}
+},
+"COL": {
+"alehkonen": {
+"cap": 4.5,
+"n": "Artturi Lehkonen"
+},
+"bburns": {
+"cap": 0.85,
+"n": "Brent Burns"
+},
+"bkulak": {
+"cap": 4.5,
+"n": "Brett Kulak"
+},
+"bnelson": {
+"cap": 7.5,
+"n": "Brock Nelson"
+},
+"cmakar": {
+"cap": 9.0,
+"n": "Cale Makar"
+},
+"dtoews": {
+"cap": 7.25,
+"n": "Devon Toews"
+},
+"flysell": {
+"cap": 0.85,
+"n": "Fabian Lysell"
+},
+"fsvechkov": {
+"cap": 1.25,
+"n": "Fedor Svechkov"
+},
+"glandeskog": {
+"cap": 7.0,
+"n": "Gabriel Landeskog"
+},
+"inabokov": {
+"cap": 0.975,
+"n": "Ilya Nabokov"
+},
+"jschwartz": {
+"cap": 3.25,
+"n": "Jaden Schwartz"
+},
+"loconnor": {
+"cap": 2.5,
+"n": "Logan O'Connor"
+},
+"mdimarsico": {
+"cap": 0.98,
+"n": "Matthew DiMarsico"
+},
+"mjedlicka": {
+"cap": 0.885,
+"n": "Maros Jedlicka"
+},
+"mnecas": {
+"cap": 11.5,
+"n": "Martin Necas"
+},
+"mreilly": {
+"cap": 0.85,
+"n": "Mike Reilly"
+},
+"njuulsen": {
+"cap": 1.1,
+"n": "Noah Juulsen"
+},
+"nkadri": {
+"cap": 7.0,
+"n": "Nazem Kadri"
+},
+"nmackinnon": {
+"cap": 12.604,
+"n": "Nathan MacKinnon"
+},
+"nroy": {
+"cap": 3.0,
+"n": "Nicolas Roy"
+},
+"pkelly": {
+"cap": 1.7,
+"n": "Parker Kelly"
+},
+"smalinski": {
+"cap": 4.75,
+"n": "Sam Malinski"
+},
+"swedgewood": {
+"cap": 2.5,
+"n": "Scott Wedgewood"
+},
+"thughes": {
+"cap": 0.953,
+"n": "T.J. Hughes"
+},
+"zlheureux": {
+"cap": 0.875,
+"n": "Zachary L'Heureux"
+}
+},
+"DAL": {
+"ahyry": {
+"cap": 0.875,
+"n": "Arttu Hyry"
+},
+"cblackwell": {
+"cap": 0.85,
+"n": "Colin Blackwell"
+},
+"cdesmith": {
+"cap": 1.05,
+"n": "Casey DeSmith"
+},
+"dhryckowian": {
+"cap": 1.014,
+"n": "Dylan Hryckowian"
+},
+"dperron": {
+"cap": 0.85,
+"n": "David Perron"
+},
+"elindell": {
+"cap": 5.25,
+"n": "Esa Lindell"
+},
+"jbenn": {
+"cap": 0.85,
+"n": "Jamie Benn"
+},
+"jhryckowian": {
+"cap": 0.95,
+"n": "Justin Hryckowian"
+},
+"jkiviranta": {
+"cap": 1.0,
+"n": "Joel Kiviranta"
+},
+"joettinger": {
+"cap": 8.25,
+"n": "Jake Oettinger"
+},
+"jrobertson": {
+"cap": 12.0,
+"n": "Jason Robertson"
+},
+"kburroughs": {
+"cap": 0.85,
+"n": "Kyle Burroughs"
+},
+"kcapobianco": {
+"cap": 0.875,
+"n": "Kyle Capobianco"
+},
+"lbichsel": {
+"cap": 0.918,
+"n": "Lian Bichsel"
+},
+"mheiskanen": {
+"cap": 8.45,
+"n": "Miro Heiskanen"
+},
+"mrantanen": {
+"cap": 12.0,
+"n": "Mikko Rantanen"
+},
+"nlundkvist": {
+"cap": 1.75,
+"n": "Nils Lundkvist"
+},
+"oback": {
+"cap": 0.825,
+"n": "Oskar Back"
+},
+"rhintz": {
+"cap": 8.45,
+"n": "Roope Hintz"
+},
+"ssteel": {
+"cap": 2.1,
+"n": "Sam Steel"
+},
+"tharley": {
+"cap": 10.587,
+"n": "Thomas Harley"
+},
+"tmyers": {
+"cap": 3.0,
+"n": "Tyler Myers"
+},
+"tseguin": {
+"cap": 9.85,
+"n": "Tyler Seguin"
+},
+"wjohnston": {
+"cap": 8.4,
+"n": "Wyatt Johnston"
+}
+},
+"DET": {
+"acopp": {
+"cap": 5.625,
+"n": "Andrew Copp"
+},
+"adebrincat": {
+"cap": 7.875,
+"n": "Alex DeBrincat"
+},
+"ajohansson": {
+"cap": 1.125,
+"n": "Albert Johansson"
+},
+"bchiarot": {
+"cap": 3.85,
+"n": "Ben Chiarot"
+},
+"cmazur": {
+"cap": 0.875,
+"n": "Carter Mazur"
+},
+"efinnie": {
+"cap": 0.922,
+"n": "Emmitt Finnie"
+},
+"jcompher": {
+"cap": 5.1,
+"n": "J.T. Compher"
+},
+"jfaulk": {
+"cap": 6.5,
+"n": "Justin Faulk"
+},
+"jgibson": {
+"cap": 6.4,
+"n": "John Gibson"
+},
+"kdach": {
+"cap": 3.6,
+"n": "Kirby Dach"
+},
+"kkolesar": {
+"cap": 2.5,
+"n": "Keegan Kolesar"
+},
+"lraymond": {
+"cap": 8.075,
+"n": "Lucas Raymond"
+},
+"mbrandseggnygard": {
+"cap": 0.954,
+"n": "Michael Brandsegg-Nyg\u00e5rd"
+},
+"mkasper": {
+"cap": 0.887,
+"n": "Marco Kasper"
+},
+"mpostava": {
+"cap": 0.975,
+"n": "Michal Postava"
+},
+"mrasmussen": {
+"cap": 3.2,
+"n": "Michael Rasmussen"
+},
+"mseider": {
+"cap": 8.55,
+"n": "Moritz Seider"
+},
+"ndanielson": {
+"cap": 0.909,
+"n": "Nate Danielson"
+},
+"sedvinsson": {
+"cap": 9.5,
+"n": "Simon Edvinsson"
+},
+"varvidsson": {
+"cap": 5.0,
+"n": "Viktor Arvidsson"
+},
+"wwallinder": {
+"cap": 0.875,
+"n": "William Wallinder"
+}
+},
+"EDM": {
+"aformenton": {
+"cap": 0.85,
+"n": "Alex Formenton"
+},
+"cdach": {
+"cap": 1.2,
+"n": "Colton Dach"
+},
+"cmcdavid": {
+"cap": 12.5,
+"n": "Connor McDavid"
+},
+"cmurphy": {
+"cap": 4.1,
+"n": "Connor Murphy"
+},
+"dlevi": {
+"cap": 0.812,
+"n": "Devon Levi"
+},
+"ebouchard": {
+"cap": 10.5,
+"n": "Evan Bouchard"
+},
+"jbrazeau": {
+"cap": 1.5,
+"n": "Justin Brazeau"
+},
+"jdickinson": {
+"cap": 4.0,
+"n": "Jason Dickinson"
+},
+"jwalman": {
+"cap": 7.0,
+"n": "Jake Walman"
+},
+"kkapanen": {
+"cap": 2.6,
+"n": "Kasperi Kapanen"
+},
+"ldraisaitl": {
+"cap": 14.0,
+"n": "Leon Draisaitl"
+},
+"mekholm": {
+"cap": 4.0,
+"n": "Mattias Ekholm"
+},
+"mjones": {
+"cap": 0.85,
+"n": "Max Jones"
+},
+"mjoseph": {
+"cap": 1.0,
+"n": "Mathieu Joseph"
+},
+"msavoie": {
+"cap": 0.887,
+"n": "Matthew Savoie"
+},
+"omichaels": {
+"cap": 0.9,
+"n": "Owen Michaels"
+},
+"rnugenthopkins": {
+"cap": 5.125,
+"n": "Ryan Nugent-Hopkins"
+},
+"rshea": {
+"cap": 4.0,
+"n": "Ryan Shea"
+},
+"smukhamadullin": {
+"cap": 1.75,
+"n": "Shakir Mukhamadullin"
+},
+"temberson": {
+"cap": 1.3,
+"n": "Ty Emberson"
+},
+"tfrederic": {
+"cap": 3.85,
+"n": "Trent Frederic"
+},
+"tjarry": {
+"cap": 5.375,
+"n": "Tristan Jarry"
+},
+"vpodkolzin": {
+"cap": 2.95,
+"n": "Vasily Podkolzin"
+}
+},
+"FLA": {
+"abarkov": {
+"cap": 10.0,
+"n": "Aleksander Barkov"
+},
+"aekblad": {
+"cap": 6.1,
+"n": "Aaron Ekblad"
+},
+"alundell": {
+"cap": 5.0,
+"n": "Anton Lundell"
+},
+"aschmid": {
+"cap": 2.0,
+"n": "Akira Schmid"
+},
+"bimama": {
+"cap": 0.85,
+"n": "Bokondji Imama"
+},
+"bmarchand": {
+"cap": 5.25,
+"n": "Brad Marchand"
+},
+"btkachuk": {
+"cap": 8.206,
+"n": "Brady Tkachuk"
+},
+"cverhaeghe": {
+"cap": 7.0,
+"n": "Carter Verhaeghe"
+},
+"dkulikov": {
+"cap": 1.18,
+"n": "Dmitry Kulikov"
+},
+"eluostarinen": {
+"cap": 3.0,
+"n": "Eetu Luostarinen"
+},
+"gforsling": {
+"cap": 5.75,
+"n": "Gustav Forsling"
+},
+"ghathaway": {
+"cap": 2.4,
+"n": "Garnet Hathaway"
+},
+"jmarkstrom": {
+"cap": 6.0,
+"n": "Jacob Markstrom"
+},
+"leller": {
+"cap": 0.85,
+"n": "Lars Eller"
+},
+"mtkachuk": {
+"cap": 9.5,
+"n": "Matthew Tkachuk"
+},
+"nmikkola": {
+"cap": 5.0,
+"n": "Niko Mikkola"
+},
+"sbennett": {
+"cap": 8.0,
+"n": "Sam Bennett"
+},
+"sjones": {
+"cap": 9.5,
+"n": "Seth Jones"
+},
+"sreinhart": {
+"cap": 8.625,
+"n": "Sam Reinhart"
+},
+"svilmanis": {
+"cap": 0.93,
+"n": "Sandis Vilmanis"
+},
+"ubalinskis": {
+"cap": 0.875,
+"n": "Uvis Balinskis"
+}
+},
+"LAK": {
+"aforsberg": {
+"cap": 2.25,
+"n": "Anton Forsberg"
+},
+"akempe": {
+"cap": 10.625,
+"n": "Adrian Kempe"
+},
+"alaferriere": {
+"cap": 4.1,
+"n": "Alex Laferriere"
+},
+"alee": {
+"cap": 0.85,
+"n": "Andre Lee"
+},
+"apanarin": {
+"cap": 11.0,
+"n": "Artemi Panarin"
+},
+"aturcotte": {
+"cap": 0.85,
+"n": "Alex Turcotte"
+},
+"bclarke": {
+"cap": 7.4,
+"n": "Brandt Clarke"
+},
+"bdumoulin": {
+"cap": 4.0,
+"n": "Brian Dumoulin"
+},
+"cceci": {
+"cap": 4.5,
+"n": "Cody Ceci"
+},
+"cgeorge": {
+"cap": 0.929,
+"n": "Carter George"
+},
+"cperry": {
+"cap": 1.0,
+"n": "Corey Perry"
+},
+"ddoughty": {
+"cap": 11.0,
+"n": "Drew Doughty"
+},
+"dkuemper": {
+"cap": 5.25,
+"n": "Darcy Kuemper"
+},
+"egustafsson": {
+"cap": 1.0,
+"n": "Erik Gustafsson"
+},
+"ehaula": {
+"cap": 3.6,
+"n": "Erik Haula"
+},
+"jarmia": {
+"cap": 2.5,
+"n": "Joel Armia"
+},
+"jedmundson": {
+"cap": 3.85,
+"n": "Joel Edmundson"
+},
+"kfiala": {
+"cap": 7.875,
+"n": "Kevin Fiala"
+},
+"manderson": {
+"cap": 4.125,
+"n": "Mikey Anderson"
+},
+"mzuccarello": {
+"cap": 1.0,
+"n": "Mats Zuccarello"
+},
+"qbyfield": {
+"cap": 6.25,
+"n": "Quinton Byfield"
+},
+"shelenius": {
+"cap": 0.875,
+"n": "Samuel Helenius"
+},
+"slaughton": {
+"cap": 3.5,
+"n": "Scott Laughton"
+},
+"tmoore": {
+"cap": 4.2,
+"n": "Trevor Moore"
+}
+},
+"MIN": {
+"bbrink": {
+"cap": 2.75,
+"n": "Bobby Brink"
+},
+"bcoleman": {
+"cap": 4.9,
+"n": "Blake Coleman"
+},
+"bfaber": {
+"cap": 8.5,
+"n": "Brock Faber"
+},
+"dgambrell": {
+"cap": 0.85,
+"n": "Dylan Gambrell"
+},
+"dspacek": {
+"cap": 0.85,
+"n": "David Spacek"
+},
+"dyurov": {
+"cap": 0.973,
+"n": "Danila Yurov"
+},
+"fgustavsson": {
+"cap": 6.8,
+"n": "Filip Gustavsson"
+},
+"jbrodin": {
+"cap": 6.0,
+"n": "Jonas Brodin"
+},
+"jerikssonek": {
+"cap": 5.25,
+"n": "Joel Eriksson Ek"
+},
+"jspurgeon": {
+"cap": 7.575,
+"n": "Jared Spurgeon"
+},
+"jwallstedt": {
+"cap": 2.2,
+"n": "Jesper Wallstedt"
+},
+"kkaprizov": {
+"cap": 17.0,
+"n": "Kirill Kaprizov"
+},
+"mboldy": {
+"cap": 7.0,
+"n": "Matt Boldy"
+},
+"mfoligno": {
+"cap": 4.0,
+"n": "Marcus Foligno"
+},
+"mkiersted": {
+"cap": 0.85,
+"n": "Matt Kiersted"
+},
+"mmccarron": {
+"cap": 3.333,
+"n": "Michael McCarron"
+},
+"mshabanov": {
+"cap": 1.6,
+"n": "Maxim Shabanov"
+},
+"nfoligno": {
+"cap": 0.9,
+"n": "Nick Foligno"
+},
+"nsturm": {
+"cap": 2.0,
+"n": "Nico Sturm"
+},
+"omaatta": {
+"cap": 3.5,
+"n": "Olli Maatta"
+},
+"qhughes": {
+"cap": 7.85,
+"n": "Quinn Hughes"
+},
+"rhartman": {
+"cap": 4.0,
+"n": "Ryan Hartman"
+},
+"tpitlick": {
+"cap": 0.85,
+"n": "Tyler Pitlick"
+},
+"zbogosian": {
+"cap": 1.25,
+"n": "Zach Bogosian"
+}
+},
+"MTL": {
+"acarrier": {
+"cap": 3.75,
+"n": "Alexandre Carrier"
+},
+"aengstrom": {
+"cap": 0.897,
+"n": "Adam Engstrom"
+},
+"anewhook": {
+"cap": 2.9,
+"n": "Alex Newhook"
+},
+"atexier": {
+"cap": 2.5,
+"n": "Alexandre Texier"
+},
+"axhekaj": {
+"cap": 1.5,
+"n": "Arber Xhekaj"
+},
+"ccaufield": {
+"cap": 7.85,
+"n": "Cole Caufield"
+},
+"dlarkin": {
+"cap": 8.7,
+"n": "Dylan Larkin"
+},
+"dreinbacher": {
+"cap": 0.909,
+"n": "David Reinbacher"
+},
+"janderson": {
+"cap": 5.5,
+"n": "Josh Anderson"
+},
+"jdobes": {
+"cap": 0.965,
+"n": "Jakub Dobes"
+},
+"jevans": {
+"cap": 2.85,
+"n": "Jake Evans"
+},
+"jfowler": {
+"cap": 0.946,
+"n": "Jacob Fowler"
+},
+"jslafkovsky": {
+"cap": 7.6,
+"n": "Juraj Slafkovsky"
+},
+"lhutson": {
+"cap": 8.85,
+"n": "Lane Hutson"
+},
+"mmatheson": {
+"cap": 6.0,
+"n": "Mike Matheson"
+},
+"ndobson": {
+"cap": 9.5,
+"n": "Noah Dobson"
+},
+"nsuzuki": {
+"cap": 7.875,
+"n": "Nick Suzuki"
+},
+"obeck": {
+"cap": 0.853,
+"n": "Owen Beck"
+},
+"okapanen": {
+"cap": 0.943,
+"n": "Oliver Kapanen"
+},
+"pdanault": {
+"cap": 5.5,
+"n": "Phillip Danault"
+},
+"zbolduc": {
+"cap": 4.2,
+"n": "Zack Bolduc"
+}
+},
+"NJD": {
+"agritsyuk": {
+"cap": 3.25,
+"n": "Arseny Gritsyuk"
+},
+"alombardi": {
+"cap": 0.875,
+"n": "Amadeus Lombardi"
+},
+"amantha": {
+"cap": 4.75,
+"n": "Anthony Mantha"
+},
+"asilaev": {
+"cap": 1.075,
+"n": "Anton Silaev"
+},
+"bdillon": {
+"cap": 4.0,
+"n": "Brenden Dillon"
+},
+"bsteeves": {
+"cap": 0.85,
+"n": "Ben Steeves"
+},
+"cbrown": {
+"cap": 3.0,
+"n": "Connor Brown"
+},
+"cglass": {
+"cap": 2.5,
+"n": "Cody Glass"
+},
+"chellebuyck": {
+"cap": 8.098,
+"n": "Connor Hellebuyck"
+},
+"dchisholm": {
+"cap": 1.6,
+"n": "Declan Chisholm"
+},
+"dhamilton": {
+"cap": 9.0,
+"n": "Dougie Hamilton"
+},
+"erodrigues": {
+"cap": 3.075,
+"n": "Evan Rodrigues"
+},
+"jallen": {
+"cap": 1.8,
+"n": "Jake Allen"
+},
+"jboqvist": {
+"cap": 1.5,
+"n": "Jesper Boqvist"
+},
+"jbratt": {
+"cap": 7.875,
+"n": "Jesper Bratt"
+},
+"jhughes": {
+"cap": 8.0,
+"n": "Jack Hughes"
+},
+"jsiegenthaler": {
+"cap": 3.4,
+"n": "Jonas Siegenthaler"
+},
+"levangelista": {
+"cap": 3.0,
+"n": "Luke Evangelista"
+},
+"lhameenaho": {
+"cap": 0.973,
+"n": "Lenni Hameenaho"
+},
+"lhughes": {
+"cap": 9.0,
+"n": "Luke Hughes"
+},
+"mmclaughlin": {
+"cap": 0.85,
+"n": "Marc McLaughlin"
+},
+"nhischier": {
+"cap": 7.25,
+"n": "Nico Hischier"
+},
+"snoesen": {
+"cap": 2.75,
+"n": "Stefan Noesen"
+},
+"tmeier": {
+"cap": 8.8,
+"n": "Timo Meier"
+}
+},
+"NSH": {
+"aedstrom": {
+"cap": 0.975,
+"n": "Adam Edstrom"
+},
+"akerfoot": {
+"cap": 3.5,
+"n": "Alex Kerfoot"
+},
+"awilsby": {
+"cap": 0.85,
+"n": "Adam Wilsby"
+},
+"bskjei": {
+"cap": 7.0,
+"n": "Brady Skjei"
+},
+"dhunt": {
+"cap": 0.9,
+"n": "Daemon Hunt"
+},
+"fforsberg": {
+"cap": 8.5,
+"n": "Filip Forsberg"
+},
+"jannunen": {
+"cap": 1.25,
+"n": "Justus Annunen"
+},
+"jdrury": {
+"cap": 4.5,
+"n": "Jack Drury"
+},
+"jmarchessault": {
+"cap": 5.5,
+"n": "Jonathan Marchessault"
+},
+"jsaros": {
+"cap": 7.74,
+"n": "Juuse Saros"
+},
+"jstruble": {
+"cap": 1.413,
+"n": "Jayden Struble"
+},
+"mbourque": {
+"cap": 5.5,
+"n": "Mavrik Bourque"
+},
+"nhague": {
+"cap": 5.5,
+"n": "Nicolas Hague"
+},
+"nhoglander": {
+"cap": 3.0,
+"n": "Nils Hoglander"
+},
+"nniederreiter": {
+"cap": 4.0,
+"n": "Nino Niederreiter"
+},
+"nperbix": {
+"cap": 2.75,
+"n": "Nick Perbix"
+},
+"rcolton": {
+"cap": 4.0,
+"n": "Ross Colton"
+},
+"rjosi": {
+"cap": 9.059,
+"n": "Roman Josi"
+},
+"roreilly": {
+"cap": 4.5,
+"n": "Ryan O'Reilly"
+},
+"rschaefer": {
+"cap": 0.887,
+"n": "Reid Schaefer"
+},
+"sstamkos": {
+"cap": 8.0,
+"n": "Steven Stamkos"
+},
+"swright": {
+"cap": 0.887,
+"n": "Shane Wright"
+}
+},
+"NYI": {
+"apelech": {
+"cap": 5.75,
+"n": "Adam Pelech"
+},
+"bhorvat": {
+"cap": 8.5,
+"n": "Bo Horvat"
+},
+"bhutton": {
+"cap": 0.9,
+"n": "Ben Hutton"
+},
+"bschenn": {
+"cap": 6.5,
+"n": "Brayden Schenn"
+},
+"ccizikas": {
+"cap": 2.5,
+"n": "Casey Cizikas"
+},
+"eheineman": {
+"cap": 1.1,
+"n": "Emil Heineman"
+},
+"isorokin": {
+"cap": 8.25,
+"n": "Ilya Sorokin"
+},
+"jpageau": {
+"cap": 4.85,
+"n": "Jean-Gabriel Pageau"
+},
+"kmaclean": {
+"cap": 0.85,
+"n": "Kyle MacLean"
+},
+"lstanley": {
+"cap": 1.5,
+"n": "Logan Stanley"
+},
+"mbarzal": {
+"cap": 9.15,
+"n": "Mathew Barzal"
+},
+"mchaffee": {
+"cap": 0.85,
+"n": "Mitchell Chaffee"
+},
+"mkessel": {
+"cap": 0.85,
+"n": "Matthew Kessel"
+},
+"mmaccelli": {
+"cap": 2.25,
+"n": "Matias Maccelli"
+},
+"mschaefer": {
+"cap": 0.986,
+"n": "Matthew Schaefer"
+},
+"opalat": {
+"cap": 6.0,
+"n": "Ondrej Palat"
+},
+"pengvall": {
+"cap": 3.0,
+"n": "Pierre Engvall"
+},
+"qfinley": {
+"cap": 0.98,
+"n": "Quinn Finley"
+},
+"sholmstrom": {
+"cap": 3.625,
+"n": "Simon Holmstrom"
+},
+"smayfield": {
+"cap": 3.5,
+"n": "Scott Mayfield"
+},
+"svarlamov": {
+"cap": 2.75,
+"n": "Semyon Varlamov"
+},
+"tdeangelo": {
+"cap": 4.5,
+"n": "Tony DeAngelo"
+},
+"veklund": {
+"cap": 0.974,
+"n": "Victor Eklund"
+}
+},
+"NYR": {
+"ablidh": {
+"cap": 0.85,
+"n": "Anton Blidh"
+},
+"afox": {
+"cap": 9.5,
+"n": "Adam Fox"
+},
+"alafreniere": {
+"cap": 7.45,
+"n": "Alexis Lafreni\u00e8re"
+},
+"dgarand": {
+"cap": 0.875,
+"n": "Dylan Garand"
+},
+"gperreault": {
+"cap": 0.942,
+"n": "Gabriel Perreault"
+},
+"jchmelar": {
+"cap": 0.943,
+"n": "Jaroslav Chmelar"
+},
+"jkorpisalo": {
+"cap": 4.0,
+"n": "Joonas Korpisalo"
+},
+"jmiller": {
+"cap": 8.0,
+"n": "J.T. Miller"
+},
+"mpettersson": {
+"cap": 5.5,
+"n": "Marcus Pettersson"
+},
+"mrempe": {
+"cap": 0.975,
+"n": "Matt Rempe"
+},
+"mrobertson": {
+"cap": 0.85,
+"n": "Matthew Robertson"
+},
+"msasson": {
+"cap": 1.0,
+"n": "Max Sasson"
+},
+"mzibanejad": {
+"cap": 8.5,
+"n": "Mika Zibanejad"
+},
+"nlaba": {
+"cap": 0.945,
+"n": "Noah Laba"
+},
+"pdorofeyev": {
+"cap": 11.0,
+"n": "Pavel Dorofeyev"
+},
+"rmcleod": {
+"cap": 5.0,
+"n": "Ryan McLeod"
+},
+"sdurzi": {
+"cap": 6.0,
+"n": "Sean Durzi"
+},
+"smorrow": {
+"cap": 0.85,
+"n": "Scott Morrow"
+},
+"tkartye": {
+"cap": 1.25,
+"n": "Tye Kartye"
+},
+"traddysh": {
+"cap": 1.5,
+"n": "Taylor Raddysh"
+},
+"vgavrikov": {
+"cap": 7.0,
+"n": "Vladislav Gavrikov"
+},
+"vtarasenko": {
+"cap": 2.689,
+"n": "Vladimir Tarasenko"
+},
+"wcuylle": {
+"cap": 3.9,
+"n": "Will Cuylle"
+}
+},
+"OTT": {
+"aburakovsky": {
+"cap": 5.5,
+"n": "Andre Burakovsky"
+},
+"azub": {
+"cap": 4.6,
+"n": "Artem Zub"
+},
+"cgiroux": {
+"cap": 2.0,
+"n": "Claude Giroux"
+},
+"dbatherson": {
+"cap": 4.975,
+"n": "Drake Batherson"
+},
+"dcozens": {
+"cap": 7.1,
+"n": "Dylan Cozens"
+},
+"fzetterlund": {
+"cap": 4.275,
+"n": "Fabian Zetterlund"
+},
+"hhodgson": {
+"cap": 0.85,
+"n": "Hayden Hodgson"
+},
+"jsanderson": {
+"cap": 8.05,
+"n": "Jake Sanderson"
+},
+"jspence": {
+"cap": 5.0,
+"n": "Jordan Spence"
+},
+"lullmark": {
+"cap": 8.25,
+"n": "Linus Ullmark"
+},
+"mamadio": {
+"cap": 2.6,
+"n": "Michael Amadio"
+},
+"ncousins": {
+"cap": 1.587,
+"n": "Nick Cousins"
+},
+"nmatinpalo": {
+"cap": 0.875,
+"n": "Nikolas Matinpalo"
+},
+"ptomasino": {
+"cap": 0.9,
+"n": "Philip Tomasino"
+},
+"rgreig": {
+"cap": 3.25,
+"n": "Ridly Greig"
+},
+"sersson": {
+"cap": 2.2,
+"n": "Samuel Ersson"
+},
+"shalliday": {
+"cap": 1.075,
+"n": "Stephen Halliday"
+},
+"spinto": {
+"cap": 7.5,
+"n": "Shane Pinto"
+},
+"tchabot": {
+"cap": 8.0,
+"n": "Thomas Chabot"
+},
+"tkleven": {
+"cap": 1.6,
+"n": "Tyler Kleven"
+},
+"tstutzle": {
+"cap": 8.35,
+"n": "Tim St\u00fctzle"
+}
+},
+"PHI": {
+"akolosov": {
+"cap": 0.85,
+"n": "Aleksei Kolosov"
+},
+"cdvorak": {
+"cap": 5.15,
+"n": "Christian Dvorak"
+},
+"cknuble": {
+"cap": 0.98,
+"n": "Cole Knuble"
+},
+"cyork": {
+"cap": 5.15,
+"n": "Cam York"
+},
+"dbarkey": {
+"cap": 0.926,
+"n": "Denver Barkey"
+},
+"djiricek": {
+"cap": 1.5,
+"n": "David Jiricek"
+},
+"eportillo": {
+"cap": 0.833,
+"n": "Erik Portillo"
+},
+"jdrysdale": {
+"cap": 6.5,
+"n": "Jamie Drysdale"
+},
+"jwoll": {
+"cap": 3.667,
+"n": "Joseph Woll"
+},
+"mbunting": {
+"cap": 1.215,
+"n": "Michael Bunting"
+},
+"mmichkov": {
+"cap": 0.95,
+"n": "Matvei Michkov"
+},
+"nacciari": {
+"cap": 2.8,
+"n": "Noel Acciari"
+},
+"ncates": {
+"cap": 4.0,
+"n": "Noah Cates"
+},
+"nseeler": {
+"cap": 2.7,
+"n": "Nick Seeler"
+},
+"obonk": {
+"cap": 0.909,
+"n": "Oliver Bonk"
+},
+"otippett": {
+"cap": 6.2,
+"n": "Owen Tippett"
+},
+"pmartone": {
+"cap": 0.978,
+"n": "Porter Martone"
+},
+"rristolainen": {
+"cap": 5.1,
+"n": "Rasmus Ristolainen"
+},
+"sbenoit": {
+"cap": 1.35,
+"n": "Simon Benoit"
+},
+"scouturier": {
+"cap": 7.75,
+"n": "Sean Couturier"
+},
+"tfoerster": {
+"cap": 3.75,
+"n": "Tyson Foerster"
+},
+"tkonecny": {
+"cap": 8.75,
+"n": "Travis Konecny"
+},
+"tsanheim": {
+"cap": 6.25,
+"n": "Travis Sanheim"
+},
+"tzegras": {
+"cap": 9.125,
+"n": "Trevor Zegras"
+}
+},
+"PIT": {
+"acalvert": {
+"cap": 0.93,
+"n": "Atley Calvert"
+},
+"asilovs": {
+"cap": 2.8,
+"n": "Arturs Silovs"
+},
+"bkindel": {
+"cap": 0.986,
+"n": "Ben Kindel"
+},
+"blizotte": {
+"cap": 2.25,
+"n": "Blake Lizotte"
+},
+"brust": {
+"cap": 5.125,
+"n": "Bryan Rust"
+},
+"bzonnon": {
+"cap": 1.075,
+"n": "Bill Zonnon"
+},
+"cdewar": {
+"cap": 2.25,
+"n": "Connor Dewar"
+},
+"dcarlile": {
+"cap": 1.5,
+"n": "Declan Carlile"
+},
+"ekarlsson": {
+"cap": 11.5,
+"n": "Erik Karlsson"
+},
+"emalkin": {
+"cap": 5.5,
+"n": "Evgeni Malkin"
+},
+"esoderblom": {
+"cap": 1.125,
+"n": "Elmer Soderblom"
+},
+"hlapierre": {
+"cap": 1.3,
+"n": "Hendrix Lapierre"
+},
+"kkorczak": {
+"cap": 3.25,
+"n": "Kaedan Korczak"
+},
+"kletang": {
+"cap": 6.1,
+"n": "Kris Letang"
+},
+"nrobertson": {
+"cap": 3.25,
+"n": "Nicholas Robertson"
+},
+"rmcgroarty": {
+"cap": 0.95,
+"n": "Rutger McGroarty"
+},
+"rrakell": {
+"cap": 5.0,
+"n": "Rickard Rakell"
+},
+"scrosby": {
+"cap": 8.7,
+"n": "Sidney Crosby"
+},
+"sgirard": {
+"cap": 5.0,
+"n": "Samuel Girard"
+},
+"smurashov": {
+"cap": 0.936,
+"n": "Sergei Murashov"
+},
+"sstastney": {
+"cap": 1.525,
+"n": "Spencer Stastney"
+},
+"tnovak": {
+"cap": 3.5,
+"n": "Tommy Novak"
+},
+"vkoivunen": {
+"cap": 4.0,
+"n": "Ville Koivunen"
+}
+},
+"SEA": {
+"alarsson": {
+"cap": 5.25,
+"n": "Adam Larsson"
+},
+"bmcmann": {
+"cap": 5.75,
+"n": "Bobby McMann"
+},
+"bmeyers": {
+"cap": 1.0,
+"n": "Ben Meyers"
+},
+"bmontour": {
+"cap": 7.143,
+"n": "Brandon Montour"
+},
+"cstephenson": {
+"cap": 6.25,
+"n": "Chandler Stephenson"
+},
+"fgaudreau": {
+"cap": 2.1,
+"n": "Frederick Gaudreau"
+},
+"jdaccord": {
+"cap": 5.0,
+"n": "Joey Daccord"
+},
+"jeberle": {
+"cap": 5.5,
+"n": "Jordan Eberle"
+},
+"jfirkus": {
+"cap": 0.892,
+"n": "Jagger Firkus"
+},
+"jmahura": {
+"cap": 0.907,
+"n": "Joshua Mahura"
+},
+"jmccann": {
+"cap": 5.0,
+"n": "Jared McCann"
+},
+"jmelanson": {
+"cap": 1.45,
+"n": "Jacob Melanson"
+},
+"kkakko": {
+"cap": 4.525,
+"n": "Kaapo Kakko"
+},
+"mbeniers": {
+"cap": 7.143,
+"n": "Matty Beniers"
+},
+"mwood": {
+"cap": 0.95,
+"n": "Matthew Wood"
+},
+"pgrubauer": {
+"cap": 5.9,
+"n": "Philipp Grubauer"
+},
+"revans": {
+"cap": 2.05,
+"n": "Ryker Evans"
+},
+"rlindgren": {
+"cap": 4.5,
+"n": "Ryan Lindgren"
+},
+"rwinterton": {
+"cap": 1.125,
+"n": "Ryan Winterton"
+},
+"vdunn": {
+"cap": 7.35,
+"n": "Vince Dunn"
+}
+},
+"SJS": {
+"agaudette": {
+"cap": 2.0,
+"n": "Adam Gaudette"
+},
+"anedeljkovic": {
+"cap": 3.0,
+"n": "Alex Nedeljkovic"
+},
+"awennberg": {
+"cap": 6.0,
+"n": "Alexander Wennberg"
+},
+"bgoodrow": {
+"cap": 3.642,
+"n": "Barclay Goodrow"
+},
+"cgraf": {
+"cap": 4.25,
+"n": "Collin Graf"
+},
+"clund": {
+"cap": 0.942,
+"n": "Cameron Lund"
+},
+"dnurse": {
+"cap": 9.25,
+"n": "Darnell Nurse"
+},
+"dorlov": {
+"cap": 6.5,
+"n": "Dmitry Orlov"
+},
+"ecomrie": {
+"cap": 1.15,
+"n": "Eric Comrie"
+},
+"istenberg": {
+"cap": 1.075,
+"n": "Ivar Stenberg"
+},
+"jtrouba": {
+"cap": 8.25,
+"n": "Jacob Trouba"
+},
+"ksherwood": {
+"cap": 5.75,
+"n": "Kiefer Sherwood"
+},
+"lcagnoni": {
+"cap": 0.92,
+"n": "Luca Cagnoni"
+},
+"mcelebrini": {
+"cap": 0.975,
+"n": "Macklin Celebrini"
+},
+"mkesselring": {
+"cap": 4.5,
+"n": "Michael Kesselring"
+},
+"mmarchment": {
+"cap": 6.75,
+"n": "Mason Marchment"
+},
+"mmisa": {
+"cap": 0.986,
+"n": "Michael Misa"
+},
+"sdickinson": {
+"cap": 0.954,
+"n": "Sam Dickinson"
+},
+"tdellandrea": {
+"cap": 1.625,
+"n": "Ty Dellandrea"
+},
+"ttoffoli": {
+"cap": 6.0,
+"n": "Tyler Toffoli"
+},
+"yaskarov": {
+"cap": 2.0,
+"n": "Yaroslav Askarov"
+},
+"zostapchuk": {
+"cap": 2.35,
+"n": "Zack Ostapchuk"
+}
+},
+"STL": {
+"akaskimaki": {
+"cap": 0.945,
+"n": "Aleksanteri Kaskimaki"
+},
+"atoropchenko": {
+"cap": 2.5,
+"n": "Alexey Toropchenko"
+},
+"bcarlo": {
+"cap": 4.1,
+"n": "Brandon Carlo"
+},
+"cfowler": {
+"cap": 6.1,
+"n": "Cam Fowler"
+},
+"cmcmichael": {
+"cap": 6.75,
+"n": "Connor McMichael"
+},
+"cparayko": {
+"cap": 6.5,
+"n": "Colton Parayko"
+},
+"dholloway": {
+"cap": 7.75,
+"n": "Dylan Holloway"
+},
+"jbarron": {
+"cap": 1.575,
+"n": "Justin Barron"
+},
+"jberggren": {
+"cap": 2.0,
+"n": "Jonatan Berggren"
+},
+"jbinnington": {
+"cap": 6.0,
+"n": "Jordan Binnington"
+},
+"jhofer": {
+"cap": 3.4,
+"n": "Joel Hofer"
+},
+"jneighbours": {
+"cap": 3.75,
+"n": "Jake Neighbours"
+},
+"jsnuggerud": {
+"cap": 0.95,
+"n": "Jimmy Snuggerud"
+},
+"lmailloux": {
+"cap": 0.85,
+"n": "Logan Mailloux"
+},
+"mmctavish": {
+"cap": 7.0,
+"n": "Mason McTavish"
+},
+"ostenberg": {
+"cap": 0.941,
+"n": "Otto Stenberg"
+},
+"pbroberg": {
+"cap": 8.0,
+"n": "Philip Broberg"
+},
+"pbuchnevich": {
+"cap": 8.0,
+"n": "Pavel Buchnevich"
+},
+"psuter": {
+"cap": 4.125,
+"n": "Pius Suter"
+},
+"rjohnston": {
+"cap": 2.0,
+"n": "Ross Johnston"
+},
+"rthomas": {
+"cap": 8.125,
+"n": "Robert Thomas"
+}
+},
+"TBL": {
+"acirelli": {
+"cap": 6.25,
+"n": "Anthony Cirelli"
+},
+"avasilevskiy": {
+"cap": 9.5,
+"n": "Andrei Vasilevskiy"
+},
+"bpoint": {
+"cap": 9.5,
+"n": "Brayden Point"
+},
+"cdastous": {
+"cap": 0.875,
+"n": "Charle-Edouard D'Astous"
+},
+"dhildeby": {
+"cap": 0.842,
+"n": "Dennis Hildeby"
+},
+"ecernak": {
+"cap": 5.2,
+"n": "Erik Cernak"
+},
+"ggoncalves": {
+"cap": 1.2,
+"n": "Gage Goncalves"
+},
+"imikheyev": {
+"cap": 3.85,
+"n": "Ilya Mikheyev"
+},
+"jcarlson": {
+"cap": 8.5,
+"n": "John Carlson"
+},
+"jguentzel": {
+"cap": 9.0,
+"n": "Jake Guentzel"
+},
+"jharkins": {
+"cap": 0.85,
+"n": "Jansen Harkins"
+},
+"jmoser": {
+"cap": 6.75,
+"n": "J.J. Moser"
+},
+"jpelletier": {
+"cap": 0.875,
+"n": "Jakob Pelletier"
+},
+"jviel": {
+"cap": 2.5,
+"n": "Jeffrey Viel"
+},
+"lmercuri": {
+"cap": 0.914,
+"n": "Lucas Mercuri"
+},
+"mcrozier": {
+"cap": 0.875,
+"n": "Maxwell Crozier"
+},
+"msogaard": {
+"cap": 0.85,
+"n": "Mads Sogaard"
+},
+"nkucherov": {
+"cap": 9.5,
+"n": "Nikita Kucherov"
+},
+"rmcdonagh": {
+"cap": 4.1,
+"n": "Ryan McDonagh"
+},
+"soreilly": {
+"cap": 0.936,
+"n": "Sam O'Reilly"
+},
+"ssabourin": {
+"cap": 0.85,
+"n": "Scott Sabourin"
+},
+"vhedman": {
+"cap": 8.0,
+"n": "Victor Hedman"
+},
+"ygourde": {
+"cap": 2.333,
+"n": "Yanni Gourde"
+},
+"zgirgensons": {
+"cap": 0.925,
+"n": "Zemgus Girgensons"
+}
+},
+"TOR": {
+"aakhtyamov": {
+"cap": 0.9,
+"n": "Artur Akhtyamov"
+},
+"amatthews": {
+"cap": 13.25,
+"n": "Auston Matthews"
+},
+"astolarz": {
+"cap": 3.75,
+"n": "Anthony Stolarz"
+},
+"bdanford": {
+"cap": 0.936,
+"n": "Ben Danford"
+},
+"bduhaime": {
+"cap": 2.6,
+"n": "Brandon Duhaime"
+},
+"csissons": {
+"cap": 4.25,
+"n": "Colton Sissons"
+},
+"djoshua": {
+"cap": 3.25,
+"n": "Dakota Joshua"
+},
+"dmermis": {
+"cap": 0.812,
+"n": "Dakota Mermis"
+},
+"draddysh": {
+"cap": 8.5,
+"n": "Darren Raddysh"
+},
+"ecowan": {
+"cap": 0.9,
+"n": "Easton Cowan"
+},
+"gmckenna": {
+"cap": 1.075,
+"n": "Gavin McKenna"
+},
+"jmccabe": {
+"cap": 4.513,
+"n": "Jake McCabe"
+},
+"jroslovic": {
+"cap": 4.0,
+"n": "Jack Roslovic"
+},
+"jtavares": {
+"cap": 4.389,
+"n": "John Tavares"
+},
+"kmarchenko": {
+"cap": 3.85,
+"n": "Kirill Marchenko"
+},
+"mrielly": {
+"cap": 7.5,
+"n": "Morgan Rielly"
+},
+"nblankenburg": {
+"cap": 1.4,
+"n": "Nick Blankenburg"
+},
+"npaul": {
+"cap": 3.15,
+"n": "Nick Paul"
+},
+"oekmanlarsson": {
+"cap": 3.5,
+"n": "Oliver Ekman-Larsson"
+},
+"sbobrovsky": {
+"cap": 7.0,
+"n": "Sergei Bobrovsky"
+},
+"tblueger": {
+"cap": 2.5,
+"n": "Teddy Blueger"
+},
+"tstecher": {
+"cap": 1.35,
+"n": "Troy Stecher"
+},
+"wnylander": {
+"cap": 11.5,
+"n": "William Nylander"
+},
+"zmacewen": {
+"cap": 0.875,
+"n": "Zack MacEwen"
+}
+},
+"UTA": {
+"alee": {
+"cap": 5.4,
+"n": "Anders Lee"
+},
+"apeeke": {
+"cap": 1.0,
+"n": "Andrew Peeke"
+},
+"bhayton": {
+"cap": 4.775,
+"n": "Barrett Hayton"
+},
+"ckeller": {
+"cap": 7.15,
+"n": "Clayton Keller"
+},
+"dguenther": {
+"cap": 7.143,
+"n": "Dylan Guenther"
+},
+"dsimashev": {
+"cap": 0.973,
+"n": "Dmitri Simashev"
+},
+"jmarino": {
+"cap": 4.4,
+"n": "John Marino"
+},
+"jmcbain": {
+"cap": 4.25,
+"n": "Jack McBain"
+},
+"kstenlund": {
+"cap": 2.75,
+"n": "Kevin Stenlund"
+},
+"kvejmelka": {
+"cap": 4.75,
+"n": "Karel Vejmelka"
+},
+"kyamamoto": {
+"cap": 1.75,
+"n": "Kailer Yamamoto"
+},
+"lcooley": {
+"cap": 10.0,
+"n": "Logan Cooley"
+},
+"lcrouse": {
+"cap": 4.3,
+"n": "Lawson Crouse"
+},
+"lobrien": {
+"cap": 1.0,
+"n": "Liam O'Brien"
+},
+"msergachev": {
+"cap": 8.5,
+"n": "Mikhail Sergachev"
+},
+"mweegar": {
+"cap": 6.25,
+"n": "MacKenzie Weegar"
+},
+"nschmaltz": {
+"cap": 8.0,
+"n": "Nick Schmaltz"
+},
+"nschmidt": {
+"cap": 3.5,
+"n": "Nate Schmidt"
+},
+"scossa": {
+"cap": 2.0,
+"n": "Sebastian Cossa"
+},
+"vtrocheck": {
+"cap": 5.625,
+"n": "Vincent Trocheck"
+},
+"yborikov": {
+"cap": 0.995,
+"n": "Yegor Borikov"
+},
+"zjones": {
+"cap": 0.875,
+"n": "Zac Jones"
+}
+},
+"VAN": {
+"bboeser": {
+"cap": 7.25,
+"n": "Brock Boeser"
+},
+"bcootes": {
+"cap": 0.974,
+"n": "Braeden Cootes"
+},
+"bgallagher": {
+"cap": 6.5,
+"n": "Brendan Gallagher"
+},
+"ccrotty": {
+"cap": 0.812,
+"n": "Cameron Crotty"
+},
+"creinhardt": {
+"cap": 0.812,
+"n": "Cole Reinhardt"
+},
+"cwouters": {
+"cap": 0.85,
+"n": "Chase Wouters"
+},
+"doconnor": {
+"cap": 2.5,
+"n": "Drew O'Connor"
+},
+"enilspettersson": {
+"cap": 0.913,
+"n": "Elias Nils Pettersson"
+},
+"epettersson": {
+"cap": 11.6,
+"n": "Elias Pettersson"
+},
+"fhronek": {
+"cap": 7.25,
+"n": "Filip Hronek"
+},
+"jlekkerimaki": {
+"cap": 0.918,
+"n": "Jonathan Lekkerimaki"
+},
+"joleksiak": {
+"cap": 5.0,
+"n": "Jamie Oleksiak"
+},
+"jquillan": {
+"cap": 0.85,
+"n": "Jacob Quillan"
+},
+"kkudryavtsev": {
+"cap": 0.9,
+"n": "Kirill Kudryavtsev"
+},
+"klankinen": {
+"cap": 4.5,
+"n": "Kevin Lankinen"
+},
+"lkarlsson": {
+"cap": 2.25,
+"n": "Linus Karlsson"
+},
+"lmerilainen": {
+"cap": 1.1,
+"n": "Leevi Merilainen"
+},
+"lohgren": {
+"cap": 0.887,
+"n": "Liam Ohgren"
+},
+"lschenn": {
+"cap": 2.25,
+"n": "Luke Schenn"
+},
+"mrossi": {
+"cap": 5.0,
+"n": "Marco Rossi"
+},
+"pcotter": {
+"cap": 2.15,
+"n": "Paul Cotter"
+},
+"tmueller": {
+"cap": 0.945,
+"n": "Ty Mueller"
+},
+"twillander": {
+"cap": 0.973,
+"n": "Tom Willander"
+}
+},
+"VGK": {
+"ahill": {
+"cap": 6.25,
+"n": "Adin Hill"
+},
+"bbowman": {
+"cap": 0.912,
+"n": "Braeden Bowman"
+},
+"bhowden": {
+"cap": 2.5,
+"n": "Brett Howden"
+},
+"bmcnabb": {
+"cap": 3.65,
+"n": "Brayden McNabb"
+},
+"chart": {
+"cap": 2.0,
+"n": "Carter Hart"
+},
+"ibarbashev": {
+"cap": 5.0,
+"n": "Ivan Barbashev"
+},
+"jeichel": {
+"cap": 13.5,
+"n": "Jack Eichel"
+},
+"jlauzon": {
+"cap": 4.0,
+"n": "Jeremy Lauzon"
+},
+"jrondbjerg": {
+"cap": 0.85,
+"n": "Jonas Rondbjerg"
+},
+"mgatcomb": {
+"cap": 0.875,
+"n": "Marc Gatcomb"
+},
+"mmarner": {
+"cap": 12.0,
+"n": "Mitch Marner"
+},
+"mstone": {
+"cap": 9.5,
+"n": "Mark Stone"
+},
+"ndowd": {
+"cap": 3.0,
+"n": "Nic Dowd"
+},
+"nhanifin": {
+"cap": 7.35,
+"n": "Noah Hanifin"
+},
+"pwotherspoon": {
+"cap": 1.0,
+"n": "Parker Wotherspoon"
+},
+"randersson": {
+"cap": 8.5,
+"n": "Rasmus Andersson"
+},
+"rlavoie": {
+"cap": 0.9,
+"n": "Raphael Lavoie"
+},
+"stheodore": {
+"cap": 7.425,
+"n": "Shea Theodore"
+},
+"tconnelly": {
+"cap": 0.974,
+"n": "Trevor Connelly"
+},
+"thertl": {
+"cap": 8.137,
+"n": "Tomas Hertl"
+},
+"volofsson": {
+"cap": 1.638,
+"n": "Victor Olofsson"
+},
+"wkarlsson": {
+"cap": 5.9,
+"n": "William Karlsson"
+}
+},
+"WPG": {
+"aiafallo": {
+"cap": 3.667,
+"n": "Alex Iafallo"
+},
+"alowry": {
+"cap": 5.0,
+"n": "Adam Lowry"
+},
+"byager": {
+"cap": 0.941,
+"n": "Brayden Yager"
+},
+"ckoepke": {
+"cap": 1.45,
+"n": "Cole Koepke"
+},
+"cperfetti": {
+"cap": 6.0,
+"n": "Cole Perfetti"
+},
+"ddemelo": {
+"cap": 4.9,
+"n": "Dylan DeMelo"
+},
+"dmercer": {
+"cap": 4.0,
+"n": "Dawson Mercer"
+},
+"dsamberg": {
+"cap": 5.75,
+"n": "Dylan Samberg"
+},
+"esalomonsson": {
+"cap": 0.865,
+"n": "Elias Salomonsson"
+},
+"gvilardi": {
+"cap": 7.5,
+"n": "Gabriel Vilardi"
+},
+"hfleury": {
+"cap": 0.95,
+"n": "Haydn Fleury"
+},
+"hthrun": {
+"cap": 0.85,
+"n": "Henry Thrun"
+},
+"ipoulter": {
+"cap": 0.85,
+"n": "Isaac Poulter"
+},
+"irosen": {
+"cap": 0.925,
+"n": "Isak Rosen"
+},
+"jmorrissey": {
+"cap": 6.25,
+"n": "Josh Morrissey"
+},
+"kconnor": {
+"cap": 12.0,
+"n": "Kyle Connor"
+},
+"mbarron": {
+"cap": 1.85,
+"n": "Morgan Barron"
+},
+"mferraro": {
+"cap": 4.0,
+"n": "Mario Ferraro"
+},
+"mscheifele": {
+"cap": 8.5,
+"n": "Mark Scheifele"
+},
+"nbjugstad": {
+"cap": 1.75,
+"n": "Nick Bjugstad"
+},
+"ndaws": {
+"cap": 1.1,
+"n": "Nico Daws"
+},
+"npionk": {
+"cap": 7.0,
+"n": "Neal Pionk"
+},
+"sskinner": {
+"cap": 3.75,
+"n": "Stuart Skinner"
+},
+"tbauer": {
+"cap": 0.875,
+"n": "Tyrel Bauer"
+},
+"vbjorck": {
+"cap": 1.075,
+"n": "Viggo Bj\u00f6rck"
+},
+"vnamestnikov": {
+"cap": 3.0,
+"n": "Vladislav Namestnikov"
+}
+},
+"WSH": {
+"abeauvillier": {
+"cap": 2.75,
+"n": "Anthony Beauvillier"
+},
+"aovechkin": {
+"cap": 4.25,
+"n": "Alex Ovechkin"
+},
+"aprotas": {
+"cap": 3.375,
+"n": "Aliaksei Protas"
+},
+"atuch": {
+"cap": 10.5,
+"n": "Alex Tuch"
+},
+"bjenner": {
+"cap": 5.75,
+"n": "Boone Jenner"
+},
+"chutson": {
+"cap": 0.952,
+"n": "Cole Hutson"
+},
+"clindgren": {
+"cap": 3.0,
+"n": "Charlie Lindgren"
+},
+"dstrome": {
+"cap": 5.0,
+"n": "Dylan Strome"
+},
+"efrank": {
+"cap": 2.0,
+"n": "Ethen Frank"
+},
+"imiroshnichenko": {
+"cap": 0.925,
+"n": "Ivan Miroshnichenko"
+},
+"iprotas": {
+"cap": 0.932,
+"n": "Ilya Protas"
+},
+"jkyrou": {
+"cap": 8.125,
+"n": "Jordan Kyrou"
+},
+"jsourdif": {
+"cap": 0.825,
+"n": "Justin Sourdif"
+},
+"jstivany": {
+"cap": 0.85,
+"n": "Jack St. Ivany"
+},
+"lthompson": {
+"cap": 5.85,
+"n": "Logan Thompson"
+},
+"mfehervary": {
+"cap": 6.0,
+"n": "Martin Fehervary"
+},
+"mroy": {
+"cap": 5.75,
+"n": "Matt Roy"
+},
+"pdubois": {
+"cap": 8.5,
+"n": "Pierre-Luc Dubois"
+},
+"rleonard": {
+"cap": 0.95,
+"n": "Ryan Leonard"
+},
+"rsandin": {
+"cap": 4.6,
+"n": "Rasmus Sandin"
+},
+"tliljegren": {
+"cap": 3.25,
+"n": "Timothy Liljegren"
+},
+"twilson": {
+"cap": 6.54,
+"n": "Tom Wilson"
+},
+"vdesharnais": {
+"cap": 4.2,
+"n": "Vincent Desharnais"
+}
+}
+}

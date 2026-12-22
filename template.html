@@ -177,6 +177,7 @@ html,body{overflow-x:clip}
 .hero .in{padding:clamp(10px,1.8vw,16px) max(4vw,16px)}
 .band h2{margin-bottom:10px}
 .fig small.eq{display:block;margin-top:4px;color:var(--mute);font-size:12px}
+.fig small.np{display:block;margin-top:3px}.fig small.np b{font-weight:600;color:var(--ink)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -311,12 +312,10 @@ sec('Top players')+
 `<p class="cr">Ranks are league-wide unless marked · Hover or tap a dotted stat for its meaning<br>5-on-5 and GSAx: <a href="https://moneypuck.com" rel="noopener" target="_blank">MoneyPuck.com</a> · Stats: NHL.com${S.fetched?' · Stats updated '+e(new Date(S.fetched).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})):''}</p>`;
 }
 function render(D){
-const nd=t=>{const gap=(Number(t.cap_total)||0)-(Number(t.dressed_total)||0),I=t.injuries||[],inj=I.filter(i=>i.cap),oth=I.filter(i=>!i.cap),known=inj.reduce((s,i)=>s+i.cap,0),rest=gap-known;
- const ls=a=>e(a.slice(0,5).map(i=>i.n).join(', ')+(a.length>5?', …':''));
- const parts=[];if(known>0.005)parts.push(`${m(known)} injured or out (${ls(inj)})`);
- if(rest<-0.005)parts.push('some of them are on LTIR, so they are not counted in the full healthy roster figure');
- if(rest>0.005)parts.push(`${m(rest)} ${oth.length?'scratches ('+ls(oth)+'), ':''}buried contracts or dead cap`);
- return `<div class="fig"><small>Not dressed (IR or other)</small><div class="big">${m(Math.max(gap,0))}</div><small>${parts.join(' · ')||'Nobody listed'}</small><small class="eq">${m(t.cap_total)} full healthy roster − ${m(t.dressed_total)} dressed</small></div>`};
+const nd=t=>{const I=t.injuries||[],sc=I.filter(i=>/scratch/i.test(i.status)),inj=I.filter(i=>!/scratch/i.test(i.status)),tot=I.reduce((s,i)=>s+(i.cap||0),0);
+ const ls=a=>a.map(i=>e(i.n)+(i.cap?' '+m(i.cap):'')).join(', ');
+ const rows=[];if(inj.length)rows.push(`<small class="np"><b>Injured:</b> ${ls(inj)}</small>`);if(sc.length)rows.push(`<small class="np"><b>Healthy scratches${sc.some(i=>/projected/.test(i.status))?' (projected)':''}:</b> ${ls(sc)}</small>`);
+ return `<div class="fig"><small>Not playing tonight</small><div class="big">${m(tot)}</div>${rows.join('')||'<small>Everyone is in the lineup</small>'}</div>`};
 
 const _=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const m=v=>v==null||v===''?'unconfirmed':(typeof v==='number'?'$'+v.toFixed(2)+'M':e(v));
@@ -327,8 +326,8 @@ document.getElementById('top').innerHTML=`
 <p class="meta">${e(A.name)} at ${e(H.name)} · ${e(D.date)}${D.time?' · '+e(D.time):''}${D.venue?' · '+e(D.venue):''}</p>
 
 <div class="split">
-<div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(A.dressed_total)}</div><div class="lbl">${m(A.cap_total)} full healthy roster</div></div>
-<div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(H.dressed_total)}</div><div class="lbl">${m(H.cap_total)} full healthy roster</div></div>
+<div class="team"><span class="tag" style="background:${e(ac)}">Away · ${e(A.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(A.dressed_total)}</div></div>
+<div class="team home"><span class="tag" style="background:${e(hc)}">Home · ${e(H.abbr)}</span><div class="lbl dt">Dressed tonight</div><div class="big">${m(H.dressed_total)}</div></div>
 </div>
 
 <div class="figs two">${[A,H].map(nd).join('')}</div>
