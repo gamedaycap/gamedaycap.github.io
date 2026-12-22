@@ -4,11 +4,11 @@
  "nhl_id": 2026020589,
  "away_nick": "Hurricanes",
  "home_nick": "Golden Knights",
- "headline": "Vegas dresses $11.53M more cap hit than Carolina tonight.",
+ "headline": "Golden Knights dress $11.53M more than the Hurricanes tonight",
  "date": "Mon, Dec 21, 2026",
  "time": "10:00 PM ET",
  "venue": "T-Mobile Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, CAR",
    "value": "$0.00M",
-   "sub": "Nobody listed"
+   "sub": "Deslauriers, Kotkaniemi, V\u00e4lim\u00e4ki"
   },
   {
    "label": "Not dressed, VGK",
    "value": "$4.14M",
-   "sub": "Howden, Olofsson"
+   "sub": "Coghlan, Howden, Olofsson"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 3.9,
   "avg_skater": 4.79,
   "top_paid": "Aho $9.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 2:54 PM ET (via Walt Ruff)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "bbussi",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Kochetkov",
@@ -280,10 +280,26 @@
     "total": 3.9
    }
   ],
-  "injuries": [],
+  "injuries": [
+   {
+    "n": "Deslauriers",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "Kotkaniemi",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
+    "n": "V\u00e4lim\u00e4ki",
+    "status": "Scratched or injured",
+    "cap": null
+   }
+  ],
   "_src": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
   "_starter": "Bussi",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dressed": {
    "wcarrier": [
     "Carrier",
@@ -382,8 +398,8 @@
   "goalies": 8.25,
   "avg_skater": 5.19,
   "top_paid": "Eichel $13.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 11:30 AM ET (via Last Game (2026-12-18))",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -618,6 +634,11 @@
   ],
   "injuries": [
    {
+    "n": "Coghlan",
+    "status": "Scratched or injured",
+    "cap": null
+   },
+   {
     "n": "Howden",
     "status": "IR",
     "cap": 2.5
@@ -719,26 +740,26 @@
    "label": "Top line vs top line",
    "away": 19.65,
    "home": 28.0,
-   "take": "Vegas dresses $28.00M on its top forward line compared to Carolina's $19.65M, creating an $8.35M gap."
+   "take": "Golden Knights' top line costs $8.35M more; Hurricanes need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.47,
    "home": 11.07,
-   "take": "On the blue line, Vegas holds the edge as its top defense pairing dresses $11.07M against Carolina's $9.47M."
+   "take": "Golden Knights' top pair costs $1.60M more; Hurricanes need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.9,
    "home": 6.25,
-   "take": "In net, confirmed starter Hill carries a $6.25M cap hit, which is $4.35M more than likely starter Bussi at $1.90M."
+   "take": "Bussi ($1.90M, confirmed starter) vs Hill ($6.25M, confirmed starter): Hill costs $4.35M more in the crease."
   }
  ],
  "notes": [
-  "Stone is the highest-earning player on an expiring contract tonight with a $9.50M cap hit.",
-  "Vegas deploys Marner on its second line carrying a massive $12.00M cap hit.",
-  "Carolina gets value on defense from Gostisbehere on an expiring contract at a $3.20M cap hit.",
-  "Howden represents $2.50M in cap hit sitting out on injured reserve for Vegas."
+  "Biggest cap hit in the game: Eichel (VGK) at $13.50M.",
+  "Bargain in a top spot: Connelly (VGK) plays L2 for $0.97M.",
+  "Contracts ending this season: Staal (CAR, $2.98M, UFA), Martinook (CAR, $3.12M, UFA), Chatfield (CAR, $3.08M, UFA), Gostisbehere (CAR, $3.20M, UFA), Nikishin (CAR, $3.00M, RFA).",
+  "VGK has $4.14M of cap hit not dressed (Coghlan, Howden, Olofsson)."
  ],
  "sources": [
   {
@@ -758,10 +779,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020589"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Mon Dec 21, 9:30 PM ET",
- "lineup_checked": "2026-12-21T21:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Years left count this season. Headline and notes are generated from the numbers.",
+ "generated": "Updated Mon Dec 21, 10:15 PM ET",
+ "lineup_checked": "2026-12-21T22:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -771,11 +793,9 @@
  "lineup_changes": [
   "CAR: Bussi now in net (was Kochetkov)",
   "VGK: Hill now in net (was Hart)",
-  "VGK: Hill confirmed as starter"
+  "VGK: Hill confirmed as starter",
+  "CAR: Bussi confirmed as starter"
  ],
- "_ai": true,
- "next_check": {
-  "at": "2026-12-21T22:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "_ai": false,
+ "next_check": null
 }
