@@ -554,7 +554,7 @@ def build_report(g, prev):
         "generated": "Updated " + NOW.astimezone(ET).strftime("%a %b %-d, %-I:%M %p ET"),
         "lineup_checked": NOW.astimezone(ET).isoformat(timespec="minutes"),
         "lineup_checks": list((prev or {}).get("lineup_checks", [])),
-        "lineup_changes": changes, "_ai": ai,
+        "lineup_changes": changes, "_ai": ai, "code_v": REPORT_V,
     }
 
 
@@ -562,7 +562,8 @@ def build_report(g, prev):
 # ---------------------------------------------------------------- matchup stats (refreshed every 6 hours)
 STATS_FILE = ROOT / "data" / "stats.json"
 STATS_MAX_AGE = dt.timedelta(hours=6)
-STATS_VERSION = 8  # bump when gathering changes, to refresh right away
+STATS_VERSION = 9
+REPORT_V = 2  # bump to rebuild today's reports once after a fix  # bump when gathering changes, to refresh right away
 
 
 def season_ids():
@@ -764,23 +765,26 @@ def gather_stats(abbrs, opp=None):
                     continue  # no recaps of games already played, no pages that just list lines
                 if PREVIEWISH.search(tt) and any(re.search(r"(?i)\b" + re.escape(n) + r"\b", tt) for n in others(ab)):
                     continue  # a preview of some other game
+                if says_any(tt, others(ab)) and not says_any(tt, [nick.get(ab), place.get(ab)]):
+                    continue  # a story about some other team
                 o = opp.get(ab)
                 says = lambda names: any(n and re.search(r"(?i)\b" + re.escape(n) + r"\b", tt) for n in names)
                 if o and says([nick.get(o), place.get(o)]) and not says([nick.get(ab), place.get(ab)]) and not PREVIEWISH.search(tt):
                     continue  # a story about tonight's opponent, not this team
                 items.append({"t": tt, "u": link.group(1).strip(), "s": so, "score": story_score(tt)})
             items.sort(key=lambda x: -x["score"])  # previews, opinion and storylines first (stable: newest first within a tier)
-            picked, seen, previews = [], set(), 0
+            picked, seen, previews = [], [], 0
+            stop = {"the", "a", "an", "to", "of", "and", "for", "in", "on", "with", "as", "at", "vs", "is", "nhl"}
             for x in items:
-                norm = re.sub(r"[^a-z0-9 ]", "", x["t"].lower())
-                norm = re.sub(r"\s+", " ", norm).strip()
-                if norm in seen:
-                    continue
+                norm = re.sub(r"[^a-z0-9 ]", " ", x["t"].lower())
+                words = {w for w in norm.split() if w not in stop and len(w) > 2}
+                if any(len(words & s) >= max(3, 0.5 * min(len(words), len(s))) for s in seen):
+                    continue  # same story from another outlet
                 if PREVIEWISH.search(x["t"]):
                     if previews:
                         continue  # one preview per team is plenty
                     previews += 1
-                seen.add(norm)
+                seen.append(words)
                 picked.append({k: v for k, v in x.items() if k != "score"})
                 if len(picked) == 4:
                     break
@@ -806,13 +810,17 @@ PREVIEW = re.compile(r"(?i)\bpreview\b|need to know|what to watch|keys to|storyl
 NOT_STORY = re.compile(r"(?i)line combinations?|line combos?\b|lines?,? (and )?(defensive |defense |d )?pairings|defensive pairings|"
                        r"projected lineups?|lineups? for|starting goalies|"
                        r"depth chart|roster \| |schedule|tickets|standings")
-PREVIEWISH = re.compile(r"(?i)\bpreview\b|\bvs\.?\b|\bversus\b| @ |\bgm \d+|\bgame ?day\b|need to know|what to watch|countdown|how to watch|game central|\bat\b.*\|")
+PREVIEWISH = re.compile(r"(?i)\bpreview\b|\bvs\.?\b|\bversus\b| @ |\bgm \d+|\bgame ?day\b|need to know|what to watch|countdown|how to watch|game central|nuts (&|and) bolts|game information|\bat\b.*\|")
 
 
 # team news aggregators (sportsaggr.com network): only the Canadian teams have one
 AGGR = {"MTL": "https://canadiensaggr.com", "TOR": "https://mapleleafsaggr.com", "WPG": "https://jetsaggr.com",
         "EDM": "https://oilersaggr.com", "CGY": "https://flamesaggr.com", "VAN": "https://canucksaggr.com",
         "OTT": "https://senatorsaggr.com"}
+
+
+def says_any(title, names):
+    return any(n and re.search(r"(?i)\b" + re.escape(n) + r"\b", title) for n in names)
 
 
 def is_recap(title):
@@ -878,6 +886,8 @@ def main():
         if prev is None and not (drop - CREATE_LEAD <= NOW <= drop + KEEP_AFTER):
             continue
         check = due_check(g, prev) if prev else "new"
+        if not check and prev.get("code_v") != REPORT_V and g["state"] not in STARTED:
+            check = "refresh"  # built by older code: rebuild once
         if not check:
             continue
         try:
@@ -886,6 +896,7 @@ def main():
             log(f"{g['id']}: {err}")
             if prev and check != "new":
                 prev["lineup_checks"] = sorted(set(prev.get("lineup_checks", [])) | {check})
+                prev["code_v"] = REPORT_V
                 f.write_text(json.dumps(prev, indent=1))
             continue
         done = set(rep["lineup_checks"]) | ({check} if check != "new" else set())
