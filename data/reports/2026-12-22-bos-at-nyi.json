@@ -4,7 +4,7 @@
  "nhl_id": 2026020591,
  "away_nick": "Bruins",
  "home_nick": "Islanders",
- "headline": "Bruins dress $14.21M more than the Islanders tonight",
+ "headline": "Bruins dress $15.21M more than the Islanders tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "UBS Arena",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, BOS",
-   "value": "$26.05M",
-   "sub": "Kuraly, Harris, E. Lindholm, Zadorov"
+   "value": "$25.05M",
+   "sub": "Ivan, Harris, E. Lindholm, Zadorov"
   },
   {
    "label": "Not dressed, NYI",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.18,
-  "fwd": 44.41,
+  "dressed_total": 74.18,
+  "fwd": 45.41,
   "def": 19.71,
   "goalies": 9.06,
-  "avg_skater": 3.56,
+  "avg_skater": 3.62,
   "top_paid": "Pastrnak $11.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:20 AM ET (based on last game, Dec 20)",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 2:30 PM ET (via Belle Fraser)",
   "lines": [
    {
     "label": "L1",
@@ -86,13 +86,13 @@
     "label": "L2",
     "players": [
      {
-      "n": "Geekie",
-      "full": "Morgan Geekie",
-      "cap": 5.5,
-      "yrs": "5 yrs, UFA",
+      "n": "Hagens",
+      "full": "James Hagens",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mgeekie"
+      "kind": "RFA",
+      "key": "jhagens"
      },
      {
       "n": "Minten",
@@ -104,13 +104,13 @@
       "key": "fminten"
      },
      {
-      "n": "Hagens",
-      "full": "James Hagens",
-      "cap": 0.986,
-      "yrs": "2 yrs, RFA",
+      "n": "Geekie",
+      "full": "Morgan Geekie",
+      "cap": 5.5,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jhagens"
+      "kind": "UFA",
+      "key": "mgeekie"
      }
     ],
     "total": 7.37
@@ -161,13 +161,13 @@
       "key": "tjeannot"
      },
      {
-      "n": "Ivan",
-      "full": "Ivan Ivan",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
+      "n": "Kuraly",
+      "full": "Sean Kuraly",
+      "cap": 1.85,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "iivan"
+      "kind": "UFA",
+      "key": "skuraly"
      },
      {
       "n": "Kastelic",
@@ -179,7 +179,7 @@
       "key": "mkastelic"
      }
     ],
-    "total": 5.82
+    "total": 6.82
    },
    {
     "label": "D1",
@@ -209,30 +209,6 @@
     "label": "D2",
     "players": [
      {
-      "n": "Brunet",
-      "full": "Frederic Brunet",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "fbrunet"
-     },
-     {
-      "n": "Clifton",
-      "full": "Connor Clifton",
-      "cap": 2.25,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "cclifton"
-     }
-    ],
-    "total": 3.12
-   },
-   {
-    "label": "D3",
-    "players": [
-     {
       "n": "Lohrei",
       "full": "Mason Lohrei",
       "cap": 3.2,
@@ -252,6 +228,30 @@
      }
     ],
     "total": 6.2
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Brunet",
+      "full": "Frederic Brunet",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "fbrunet"
+     },
+     {
+      "n": "Clifton",
+      "full": "Connor Clifton",
+      "cap": 2.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cclifton"
+     }
+    ],
+    "total": 3.12
    },
    {
     "label": "G",
@@ -282,9 +282,9 @@
   ],
   "injuries": [
    {
-    "n": "Kuraly",
+    "n": "Ivan",
     "status": "Healthy scratch (projected)",
-    "cap": 1.85
+    "cap": 0.85
    },
    {
     "n": "Harris",
@@ -315,7 +315,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
   "_starter": "DiPietro",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-21T15:20:41.106Z",
+  "_dfo_upd": "2026-12-22T19:30:24.034Z",
   "_dressed": {
    "cmittelstadt": [
     "Mittelstadt",
@@ -329,17 +329,17 @@
     "Pastrnak",
     11.25
    ],
-   "mgeekie": [
-    "Geekie",
-    5.5
+   "jhagens": [
+    "Hagens",
+    0.986
    ],
    "fminten": [
     "Minten",
     0.879
    ],
-   "jhagens": [
-    "Hagens",
-    0.986
+   "mgeekie": [
+    "Geekie",
+    5.5
    ],
    "mkhusnutdinov": [
     "Khusnutdinov",
@@ -357,9 +357,9 @@
     "Jeannot",
     3.4
    ],
-   "iivan": [
-    "Ivan",
-    0.85
+   "skuraly": [
+    "Kuraly",
+    1.85
    ],
    "mkastelic": [
     "Kastelic",
@@ -373,14 +373,6 @@
     "McAvoy",
     9.5
    ],
-   "fbrunet": [
-    "Brunet",
-    0.875
-   ],
-   "cclifton": [
-    "Clifton",
-    2.25
-   ],
    "mlohrei": [
     "Lohrei",
     3.2
@@ -388,6 +380,14 @@
    "hjokiharju": [
     "Jokiharju",
     3.0
+   ],
+   "fbrunet": [
+    "Brunet",
+    0.875
+   ],
+   "cclifton": [
+    "Clifton",
+    2.25
    ],
    "mdipietro": [
     "DiPietro",
@@ -800,8 +800,8 @@
  "notes": [
   "Biggest cap hit in the game: Pastrnak (BOS) at $11.25M.",
   "Bargain in a top spot: Minten (BOS) plays L2 for $0.88M.",
-  "Contracts ending this season: Mittelstadt (BOS, $5.75M, UFA), Zacha (BOS, $4.75M, UFA), Khusnutdinov (BOS, $0.93M, RFA), Poitras (BOS, $0.85M, RFA), Ivan (BOS, $0.85M, RFA).",
-  "BOS's injured or out players carry $26.05M in cap hit (Kuraly, Harris, E. Lindholm, Zadorov, H. Lindholm, Borgen).",
+  "Contracts ending this season: Mittelstadt (BOS, $5.75M, UFA), Zacha (BOS, $4.75M, UFA), Khusnutdinov (BOS, $0.93M, RFA), Poitras (BOS, $0.85M, RFA), Kuraly (BOS, $1.85M, UFA).",
+  "BOS's injured or out players carry $25.05M in cap hit (Ivan, Harris, E. Lindholm, Zadorov, H. Lindholm, Borgen).",
   "NYI's injured or out players carry $42.75M in cap hit (DeAngelo, Romanov, Palmieri, Pulock, Duclair, Horvat, Chaffee, Sorokin)."
  ],
  "sources": [
@@ -823,8 +823,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 2:05 PM ET",
- "lineup_checked": "2026-12-22T14:05-05:00",
+ "generated": "Updated Tue Dec 22, 2:41 PM ET",
+ "lineup_checked": "2026-12-22T14:41-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
@@ -834,7 +834,8 @@
  "lineup_changes": [
   "BOS: DiPietro now in net (was Swayman)",
   "NYI: Kotai ($0.96M) in; Sorokin ($8.25M) out",
-  "NYI: Varlamov confirmed as starter"
+  "NYI: Varlamov confirmed as starter",
+  "BOS: Kuraly ($1.85M) in; Ivan ($0.85M) out"
  ],
  "_ai": false,
  "code_v": 4,

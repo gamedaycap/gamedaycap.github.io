@@ -4,7 +4,7 @@
  "nhl_id": 2026020595,
  "away_nick": "Maple Leafs",
  "home_nick": "Red Wings",
- "headline": "Maple Leafs dress $18.07M more than the Red Wings tonight",
+ "headline": "Maple Leafs dress $20.95M more than the Red Wings tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "Little Caesars Arena",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, DET",
-   "value": "$12.50M",
-   "sub": "Rasmussen, Gibson, Montembeault, Appleton"
+   "value": "$16.35M",
+   "sub": "Rasmussen, Gibson, Montembeault, Chiarot"
   }
  ],
  "away": {
@@ -413,14 +413,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.69,
+  "dressed_total": 70.81,
   "fwd": 42.32,
-  "def": 30.4,
+  "def": 27.52,
   "goalies": 0.97,
-  "avg_skater": 4.04,
+  "avg_skater": 3.88,
   "top_paid": "Edvinsson $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 1:11 PM ET (via Ansar Khan)",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 2:31 PM ET (via Ansar Khan)",
   "lines": [
    {
     "label": "L1",
@@ -615,17 +615,16 @@
       "key": "wwallinder"
      },
      {
-      "n": "Chiarot",
-      "full": "Ben Chiarot",
-      "cap": 3.85,
-      "yrs": "3 yrs, UFA",
+      "n": "Johansson",
+      "full": "Anton Johansson",
+      "cap": 0.97,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "bchiarot",
-      "note": "game-time decision"
+      "kind": "RFA",
+      "key": "ajohansson"
      }
     ],
-    "total": 4.72
+    "total": 1.84
    },
    {
     "label": "G",
@@ -671,6 +670,11 @@
     "cap": null
    },
    {
+    "n": "Chiarot",
+    "status": "Day-to-day",
+    "cap": 3.85
+   },
+   {
     "n": "Appleton",
     "status": "Out",
     "cap": 2.9
@@ -679,7 +683,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
   "_starter": "Postava",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-21T18:11:12.537Z",
+  "_dfo_upd": "2026-12-22T19:31:07.142Z",
   "_dressed": {
    "adebrincat": [
     "DeBrincat",
@@ -731,7 +735,7 @@
    ],
    "ajohansson": [
     "Johansson",
-    1.125
+    0.97
    ],
    "mseider": [
     "Seider",
@@ -748,10 +752,6 @@
    "wwallinder": [
     "Wallinder",
     0.875
-   ],
-   "bchiarot": [
-    "Chiarot",
-    3.85
    ],
    "mpostava": [
     "Postava",
@@ -787,8 +787,8 @@
   "Biggest cap hit in the game: Matthews (TOR) at $13.25M.",
   "Bargain in a top spot: Cowan (TOR) plays L2 for $0.90M.",
   "Contracts ending this season: Marchenko (TOR, $3.85M, RFA), Danford (TOR, $0.94M, RFA), DeBrincat (DET, $7.88M, UFA), Finnie (DET, $0.92M, RFA), Brandsegg-Nyg\u00e5rd (DET, $0.95M, RFA).",
-  "TOR has $17.00M of cap hit not dressed (Merzlikins, Domi, Tanev, Rifai, Wood).",
-  "DET has $6.75M of cap hit not dressed (Chiarot, Appleton)."
+  "TOR's injured or out players carry $18.69M in cap hit (MacEwen, Mermis, Merzlikins, Domi, Tanev, Rifai, Wood).",
+  "DET's injured or out players carry $16.35M in cap hit (Rasmussen, Gibson, Chiarot, Appleton)."
  ],
  "sources": [
   {
@@ -809,15 +809,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 2:05 PM ET",
- "lineup_checked": "2026-12-22T14:05-05:00",
+ "generated": "Updated Tue Dec 22, 2:41 PM ET",
+ "lineup_checked": "2026-12-22T14:41-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
   "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "DET: Chiarot ($3.85M) out"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
