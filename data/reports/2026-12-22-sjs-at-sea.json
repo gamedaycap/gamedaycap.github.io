@@ -47,7 +47,7 @@
   "avg_skater": 3.84,
   "top_paid": "Nurse $9.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 19, 9:43 PM ET (via Sheng Peng)",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 9:25 PM ET (via Sheng Peng)",
   "lines": [
    {
     "label": "L1",
@@ -315,7 +315,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-20T02:43:30.355Z",
+  "_dfo_upd": "2026-12-23T02:25:55.881Z",
   "_dressed": {
    "istenberg": [
     "Stenberg",
@@ -632,7 +632,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pgrubauer",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Daccord",
@@ -677,7 +677,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
   "_starter": "Grubauer",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-21T15:43:55.841Z",
   "_dressed": {
    "kkakko": [
@@ -779,7 +779,7 @@
    "label": "Goalie vs goalie",
    "away": 3.0,
    "home": 5.9,
-   "take": "Nedeljkovic ($3.00M, confirmed starter) vs Grubauer ($5.90M, likely starter): Grubauer costs $2.90M more in the crease."
+   "take": "Nedeljkovic ($3.00M, confirmed starter) vs Grubauer ($5.90M, confirmed starter): Grubauer costs $2.90M more in the crease."
   }
  ],
  "notes": [
@@ -808,8 +808,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 9:15 PM ET",
- "lineup_checked": "2026-12-22T21:15-05:00",
+ "generated": "Updated Tue Dec 22, 9:30 PM ET",
+ "lineup_checked": "2026-12-22T21:30-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
@@ -820,7 +820,8 @@
   "t90"
  ],
  "lineup_changes": [
-  "SJS: Nedeljkovic confirmed as starter"
+  "SJS: Nedeljkovic confirmed as starter",
+  "SEA: Grubauer confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
