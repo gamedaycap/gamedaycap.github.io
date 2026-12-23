@@ -4,11 +4,11 @@
  "nhl_id": 2026020590,
  "away_nick": "Blues",
  "home_nick": "Lightning",
- "headline": "Lightning dress $0.71M more than the Blues tonight",
+ "headline": "Lightning dress $1.66M more than the Blues tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "Benchmark International Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for R. Johnston (STL), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, STL",
-   "value": "$2.85M",
-   "sub": "Johnston, Walker, Tucker, Dube"
+   "value": "$1.79M",
+   "sub": "Stenberg, Walker, Tucker, Dube"
   },
   {
    "label": "Not dressed, TBL",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 89.36,
-  "fwd": 52.84,
+  "dressed_total": 88.41,
+  "fwd": 51.89,
   "def": 27.12,
   "goalies": 9.4,
-  "avg_skater": 4.44,
+  "avg_skater": 4.39,
   "top_paid": "Thomas $8.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 10:11 AM ET (based on last game, Dec 21)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -152,15 +152,6 @@
     "label": "L4",
     "players": [
      {
-      "n": "Stenberg",
-      "full": "Otto Stenberg",
-      "cap": 0.941,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ostenberg"
-     },
-     {
       "n": "Suter",
       "full": "Pius Suter",
       "cap": 4.125,
@@ -179,7 +170,21 @@
       "key": "atoropchenko"
      }
     ],
-    "total": 7.57
+    "total": 6.62
+   },
+   {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "R. Johnston",
+      "full": "R. Johnston",
+      "cap": null,
+      "yrs": null,
+      "key": "rjohnston",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
    },
    {
     "label": "D1",
@@ -282,18 +287,18 @@
   ],
   "injuries": [
    {
-    "n": "Johnston",
-    "status": "Healthy scratch (projected)",
-    "cap": 2.0
+    "n": "Stenberg",
+    "status": "Not dressed",
+    "cap": 0.941
    },
    {
     "n": "Walker",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Tucker",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -343,10 +348,6 @@
     "Berggren",
     2.0
    ],
-   "ostenberg": [
-    "Stenberg",
-    0.941
-   ],
    "psuter": [
     "Suter",
     4.125
@@ -354,6 +355,10 @@
    "atoropchenko": [
     "Toropchenko",
     2.5
+   ],
+   "rjohnston": [
+    "R. Johnston",
+    null
    ],
    "pbroberg": [
     "Broberg",
@@ -404,8 +409,8 @@
   "goalies": 10.34,
   "avg_skater": 4.43,
   "top_paid": "Point $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 5:54 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -444,15 +449,6 @@
     "label": "L2",
     "players": [
      {
-      "n": "Guentzel",
-      "full": "Jake Guentzel",
-      "cap": 9.0,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jguentzel"
-     },
-     {
       "n": "Cirelli",
       "full": "Anthony Cirelli",
       "cap": 6.25,
@@ -469,6 +465,15 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "soreilly"
+     },
+     {
+      "n": "Guentzel",
+      "full": "Jake Guentzel",
+      "cap": 9.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jguentzel"
      }
     ],
     "total": 16.19
@@ -668,7 +673,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Vasilevskiy",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-22T22:54:26.435Z",
+  "_dfo_upd": "2026-12-22T23:35:13.206Z",
   "_dressed": {
    "ggoncalves": [
     "Goncalves",
@@ -682,10 +687,6 @@
     "Kucherov",
     9.5
    ],
-   "jguentzel": [
-    "Guentzel",
-    9.0
-   ],
    "acirelli": [
     "Cirelli",
     6.25
@@ -693,6 +694,10 @@
    "soreilly": [
     "O'Reilly",
     0.936
+   ],
+   "jguentzel": [
+    "Guentzel",
+    9.0
    ],
    "imikheyev": [
     "Mikheyev",
@@ -775,8 +780,8 @@
  "notes": [
   "Biggest cap hit in the game: Point (TBL) at $9.50M.",
   "Bargain in a top spot: O'Reilly (TBL) plays L2 for $0.94M.",
-  "Contracts ending this season: Neighbours (STL, $3.75M, RFA), Snuggerud (STL, $0.95M, RFA), Kaskimaki (STL, $0.94M, RFA), Berggren (STL, $2.00M, RFA), Stenberg (STL, $0.94M, RFA).",
-  "STL's injured or out players carry $2.85M in cap hit (Johnston, Dube).",
+  "Contracts ending this season: Neighbours (STL, $3.75M, RFA), Snuggerud (STL, $0.95M, RFA), Kaskimaki (STL, $0.94M, RFA), Berggren (STL, $2.00M, RFA), Suter (STL, $4.12M, UFA).",
+  "STL's injured or out players carry $1.79M in cap hit (Stenberg, Dube).",
   "TBL's injured or out players carry $12.12M in cap hit (Hagel, Lilleberg, Holmberg, Geekie, Gourde)."
  ],
  "sources": [
@@ -798,11 +803,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 6:30 PM ET",
- "lineup_checked": "2026-12-22T18:30-05:00",
+ "generated": "Updated Tue Dec 22, 7:15 PM ET",
+ "lineup_checked": "2026-12-22T19:15-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -813,12 +819,10 @@
   "TBL: Vasilevskiy ($9.50M) in; Sogaard ($0.85M) out",
   "TBL: Vasilevskiy now in net (was Hildeby)",
   "TBL: Vasilevskiy confirmed as starter",
-  "TBL: Mercuri ($0.91M) in; Pelletier ($0.88M) out"
+  "TBL: Mercuri ($0.91M) in; Pelletier ($0.88M) out",
+  "STL: R. Johnston (unconfirmed) in; Stenberg ($0.94M) out"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-22T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

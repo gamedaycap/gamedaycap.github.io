@@ -8,7 +8,7 @@
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "PPG Paints Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -46,8 +46,8 @@
   "goalies": 2.35,
   "avg_skater": 4.27,
   "top_paid": "Dahlin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 11:36 AM ET (via Heather Engel)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "cellis",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lyon",
@@ -283,7 +283,7 @@
   "injuries": [
    {
     "n": "Crevier",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.9
    },
    {
@@ -319,7 +319,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Ellis",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-22T16:36:02.959Z",
   "_dressed": {
    "zbenson": [
@@ -419,8 +419,8 @@
   "goalies": 3.74,
   "avg_skater": 3.25,
   "top_paid": "Karlsson $11.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 1:58 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -656,7 +656,7 @@
   "injuries": [
    {
     "n": "Pietila",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -799,7 +799,7 @@
    "label": "Goalie vs goalie",
    "away": 0.85,
    "home": 0.936,
-   "take": "Ellis ($0.85M, likely starter) vs Murashov ($0.94M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Ellis ($0.85M, confirmed starter) vs Murashov ($0.94M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -828,11 +828,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 6:30 PM ET",
- "lineup_checked": "2026-12-22T18:30-05:00",
+ "generated": "Updated Tue Dec 22, 7:15 PM ET",
+ "lineup_checked": "2026-12-22T19:15-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -843,12 +844,10 @@
   "PIT: Murashov now in net (was Silovs)",
   "BUF: Polin ($0.85M), Lyon ($1.50M) in; Kulich ($0.89M), Luukkonen ($4.75M) out",
   "PIT: Murashov confirmed as starter",
-  "PIT: Zonnon ($1.07M), Blankenburg ($1.40M) in; Malkin ($5.50M), Girard ($5.00M) out"
+  "PIT: Zonnon ($1.07M), Blankenburg ($1.40M) in; Malkin ($5.50M), Girard ($5.00M) out",
+  "BUF: Ellis confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-22T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

@@ -8,7 +8,7 @@
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "Madison Square Garden",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -46,8 +46,8 @@
   "goalies": 9.9,
   "avg_skater": 4.55,
   "top_paid": "L. Hughes $9.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 11:09 AM ET (via Amanda Stein)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -283,7 +283,7 @@
   "injuries": [
    {
     "n": "Noesen",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 2.75
    },
    {
@@ -300,7 +300,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Hellebuyck",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-22T16:09:10.699Z",
+  "_dfo_upd": "2026-12-22T23:51:21.028Z",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -399,8 +399,8 @@
   "goalies": 4.88,
   "avg_skater": 4.52,
   "top_paid": "Dorofeyev $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:39 AM ET (based on last game, Dec 20)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -571,6 +571,30 @@
       "key": "mpettersson"
      },
      {
+      "n": "Durzi",
+      "full": "Sean Durzi",
+      "cap": 6.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sdurzi"
+     }
+    ],
+    "total": 11.5
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Robertson",
+      "full": "Matthew Robertson",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mrobertson"
+     },
+     {
       "n": "Morrow",
       "full": "Scott Morrow",
       "cap": 0.85,
@@ -580,31 +604,7 @@
       "key": "smorrow"
      }
     ],
-    "total": 6.35
-   },
-   {
-    "label": "D3",
-    "players": [
-     {
-      "n": "Durzi",
-      "full": "Sean Durzi",
-      "cap": 6.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "sdurzi"
-     },
-     {
-      "n": "Robertson",
-      "full": "Matthew Robertson",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mrobertson"
-     }
-    ],
-    "total": 6.85
+    "total": 1.7
    },
    {
     "label": "G",
@@ -636,22 +636,22 @@
   "injuries": [
    {
     "n": "Raddysh",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.5
    },
    {
     "n": "Rempe",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.975
    },
    {
     "n": "Sykora",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Del Gaizo",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -683,7 +683,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
   "_starter": "Korpisalo",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-21T15:39:03.786Z",
+  "_dfo_upd": "2026-12-22T23:37:20.024Z",
   "_dressed": {
    "gperreault": [
     "Perreault",
@@ -745,16 +745,16 @@
     "Pettersson",
     5.5
    ],
-   "smorrow": [
-    "Morrow",
-    0.85
-   ],
    "sdurzi": [
     "Durzi",
     6.0
    ],
    "mrobertson": [
     "Robertson",
+    0.85
+   ],
+   "smorrow": [
+    "Morrow",
     0.85
    ],
    "jkorpisalo": [
@@ -812,11 +812,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 22, 6:30 PM ET",
- "lineup_checked": "2026-12-22T18:30-05:00",
+ "generated": "Updated Tue Dec 22, 7:15 PM ET",
+ "lineup_checked": "2026-12-22T19:15-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -830,8 +831,5 @@
  ],
  "_ai": true,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-22T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

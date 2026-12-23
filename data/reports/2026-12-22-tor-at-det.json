@@ -4,11 +4,11 @@
  "nhl_id": 2026020595,
  "away_nick": "Maple Leafs",
  "home_nick": "Red Wings",
- "headline": "Maple Leafs dress $20.95M more than the Red Wings tonight",
+ "headline": "Maple Leafs dress $18.26M more than the Red Wings tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "7:00 PM ET",
  "venue": "Little Caesars Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -17,13 +17,13 @@
   },
   {
    "label": "In net",
-   "value": "$3.75M vs $0.97M",
-   "sub": "Stolarz vs Postava"
+   "value": "$7.00M vs $0.97M",
+   "sub": "Bobrovsky vs Postava"
   },
   {
    "label": "Not dressed, TOR",
-   "value": "$18.69M",
-   "sub": "MacEwen, Mermis, Merzlikins, Domi"
+   "value": "$21.38M",
+   "sub": "MacEwen, Ekman-Larsson, Merzlikins, Domi"
   },
   {
    "label": "Not dressed, DET",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 91.76,
+  "dressed_total": 89.07,
   "fwd": 54.71,
-  "def": 26.3,
+  "def": 23.61,
   "goalies": 10.75,
-  "avg_skater": 4.5,
+  "avg_skater": 4.35,
   "top_paid": "Matthews $13.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 10:10 AM ET (based on last game, Dec 21)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Joshua",
-      "full": "Dakota Joshua",
-      "cap": 3.25,
-      "yrs": "2 yrs, UFA",
+      "n": "Duhaime",
+      "full": "Brandon Duhaime",
+      "cap": 2.6,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "djoshua"
+      "key": "bduhaime"
      },
      {
       "n": "Blueger",
@@ -170,13 +170,13 @@
       "key": "tblueger"
      },
      {
-      "n": "Duhaime",
-      "full": "Brandon Duhaime",
-      "cap": 2.6,
-      "yrs": "3 yrs, UFA",
+      "n": "Joshua",
+      "full": "Dakota Joshua",
+      "cap": 3.25,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bduhaime"
+      "key": "djoshua"
      }
     ],
     "total": 8.35
@@ -233,13 +233,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Ekman-Larsson",
-      "full": "Oliver Ekman-Larsson",
-      "cap": 3.5,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Mermis",
+      "full": "Dakota Mermis",
+      "cap": 0.812,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "oekmanlarsson"
+      "key": "dmermis"
      },
      {
       "n": "Danford",
@@ -251,21 +251,11 @@
       "key": "bdanford"
      }
     ],
-    "total": 4.44
+    "total": 1.75
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Stolarz",
-      "full": "Anthony Stolarz",
-      "cap": 3.75,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "astolarz",
-      "note": "likely starter"
-     },
      {
       "n": "Bobrovsky",
       "full": "Sergei Bobrovsky",
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sbobrovsky",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Stolarz",
+      "full": "Anthony Stolarz",
+      "cap": 3.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "astolarz",
       "note": "backup"
      }
     ],
@@ -283,13 +283,13 @@
   "injuries": [
    {
     "n": "MacEwen",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.875
    },
    {
-    "n": "Mermis",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.812
+    "n": "Ekman-Larsson",
+    "status": "Healthy scratch",
+    "cap": 3.5
    },
    {
     "n": "Merzlikins",
@@ -318,9 +318,9 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
-  "_starter": "Stolarz",
-  "_starter_status": "Likely",
-  "_dfo_upd": "2026-12-22T15:10:49.840Z",
+  "_starter": "Bobrovsky",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-22T23:43:29.106Z",
   "_dressed": {
    "kmarchenko": [
     "Marchenko",
@@ -358,17 +358,17 @@
     "Nylander",
     11.5
    ],
-   "djoshua": [
-    "Joshua",
-    3.25
+   "bduhaime": [
+    "Duhaime",
+    2.6
    ],
    "tblueger": [
     "Blueger",
     2.5
    ],
-   "bduhaime": [
-    "Duhaime",
-    2.6
+   "djoshua": [
+    "Joshua",
+    3.25
    ],
    "jmccabe": [
     "McCabe",
@@ -386,21 +386,21 @@
     "Stecher",
     1.35
    ],
-   "oekmanlarsson": [
-    "Ekman-Larsson",
-    3.5
+   "dmermis": [
+    "Mermis",
+    0.812
    ],
    "bdanford": [
     "Danford",
     0.936
    ],
-   "astolarz": [
-    "Stolarz",
-    3.75
-   ],
    "sbobrovsky": [
     "Bobrovsky",
     7.0
+   ],
+   "astolarz": [
+    "Stolarz",
+    3.75
    ]
   }
  },
@@ -419,8 +419,8 @@
   "goalies": 0.97,
   "avg_skater": 3.88,
   "top_paid": "Edvinsson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 2:31 PM ET (via Ansar Khan)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -656,17 +656,17 @@
   "injuries": [
    {
     "n": "Rasmussen",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 3.2
    },
    {
     "n": "Gibson",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 6.4
    },
    {
     "n": "Montembeault",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -778,16 +778,16 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 3.75,
+   "away": 7.0,
    "home": 0.975,
-   "take": "Stolarz ($3.75M, likely starter) vs Postava ($0.97M, confirmed starter): Stolarz costs $2.77M more in the crease."
+   "take": "Bobrovsky ($7.00M, confirmed starter) vs Postava ($0.97M, confirmed starter): Bobrovsky costs $6.03M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Matthews (TOR) at $13.25M.",
   "Bargain in a top spot: Cowan (TOR) plays L2 for $0.90M.",
-  "Contracts ending this season: Marchenko (TOR, $3.85M, RFA), Danford (TOR, $0.94M, RFA), DeBrincat (DET, $7.88M, UFA), Finnie (DET, $0.92M, RFA), Brandsegg-Nyg\u00e5rd (DET, $0.95M, RFA).",
-  "TOR's injured or out players carry $18.69M in cap hit (MacEwen, Mermis, Merzlikins, Domi, Tanev, Rifai, Wood).",
+  "Contracts ending this season: Marchenko (TOR, $3.85M, RFA), Mermis (TOR, $0.81M, UFA), Danford (TOR, $0.94M, RFA), DeBrincat (DET, $7.88M, UFA), Finnie (DET, $0.92M, RFA).",
+  "TOR's injured or out players carry $21.38M in cap hit (MacEwen, Ekman-Larsson, Merzlikins, Domi, Tanev, Rifai, Wood).",
   "DET's injured or out players carry $16.35M in cap hit (Rasmussen, Gibson, Chiarot, Appleton)."
  ],
  "sources": [
@@ -809,11 +809,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 6:30 PM ET",
- "lineup_checked": "2026-12-22T18:30-05:00",
+ "generated": "Updated Tue Dec 22, 7:15 PM ET",
+ "lineup_checked": "2026-12-22T19:15-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -821,12 +822,11 @@
   "t90"
  ],
  "lineup_changes": [
-  "DET: Chiarot ($3.85M) out"
+  "DET: Chiarot ($3.85M) out",
+  "TOR: Mermis ($0.81M) in; Ekman-Larsson ($3.50M) out",
+  "TOR: Bobrovsky now in net (was Stolarz)"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-22T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
