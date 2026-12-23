@@ -4,11 +4,11 @@
  "nhl_id": 2026020597,
  "away_nick": "Flames",
  "home_nick": "Stars",
- "headline": "Stars dress $2.37M more than the Flames tonight",
+ "headline": "Stars dress $3.25M more than the Flames tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "8:00 PM ET",
  "venue": "American Airlines Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: DAL lineup lists only 11 forwards and 6 defensemen, so its dressed total may be low. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$31.96M",
-   "sub": "D. Hryckowian, Seminoff, Burroughs, Capobianco"
+   "value": "$31.09M",
+   "sub": "D. Hryckowian, Seminoff, Burroughs, Duchene"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 8.85,
   "avg_skater": 3.62,
   "top_paid": "Huberdeau $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 3:23 PM ET (via Derek Wills)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -283,12 +283,12 @@
   "injuries": [
    {
     "n": "Tsyplakov",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Englund",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.9
    },
    {
@@ -403,14 +403,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 76.4,
-  "fwd": 37.14,
+  "dressed_total": 77.28,
+  "fwd": 38.02,
   "def": 29.96,
   "goalies": 9.3,
-  "avg_skater": 3.95,
+  "avg_skater": 3.78,
   "top_paid": "Robertson $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 12:44 PM ET (via Robert Tiffin)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -536,6 +536,22 @@
     "total": 1.67
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "Capobianco",
+      "full": "Kyle Capobianco",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kcapobianco",
+      "note": "dressed, not in projected lines"
+     }
+    ],
+    "total": 0.88
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -637,23 +653,18 @@
   "injuries": [
    {
     "n": "D. Hryckowian",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.014
    },
    {
     "n": "Seminoff",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.875
    },
    {
     "n": "Burroughs",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
-   },
-   {
-    "n": "Capobianco",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.875
    },
    {
     "n": "Duchene",
@@ -679,7 +690,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
   "_starter": "Oettinger",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-22T17:44:36.555Z",
+  "_dfo_upd": "2026-12-23T00:42:35.346Z",
   "_dressed": {
    "jrobertson": [
     "Robertson",
@@ -724,6 +735,10 @@
    "cblackwell": [
     "Blackwell",
     0.85
+   ],
+   "kcapobianco": [
+    "Capobianco",
+    0.875
    ],
    "elindell": [
     "Lindell",
@@ -784,7 +799,7 @@
   "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
   "Contracts ending this season: Gridin (CGY, $0.95M, RFA), Frost (CGY, $4.38M, UFA), Suniev (CGY, $0.92M, RFA), Strome (CGY, $5.00M, UFA), Klapka (CGY, $1.25M, RFA).",
   "CGY's injured or out players carry $8.18M in cap hit (Englund, Bahl, Othmann, Parekh).",
-  "DAL's injured or out players carry $31.96M in cap hit (D. Hryckowian, Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa)."
+  "DAL's injured or out players carry $31.09M in cap hit (D. Hryckowian, Seminoff, Burroughs, Duchene, Rantanen, Seguin, Faksa)."
  ],
  "sources": [
   {
@@ -805,11 +820,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 7:30 PM ET",
- "lineup_checked": "2026-12-22T19:30-05:00",
+ "generated": "Updated Tue Dec 22, 8:15 PM ET",
+ "lineup_checked": "2026-12-22T20:15-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -821,12 +837,10 @@
   "CGY: Wolf confirmed as starter",
   "DAL: Seminoff ($0.88M), Myers ($3.00M) in; Burroughs ($0.85M) out",
   "DAL: Oettinger confirmed as starter",
-  "DAL: Seminoff ($0.88M) out"
+  "DAL: Seminoff ($0.88M) out",
+  "DAL: Capobianco ($0.88M) in"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-22T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

@@ -8,7 +8,7 @@
  "date": "Tue, Dec 22, 2026",
  "time": "8:00 PM ET",
  "venue": "Bridgestone Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -46,8 +46,8 @@
   "goalies": 4.66,
   "avg_skater": 4.43,
   "top_paid": "Connor $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 1:00 PM ET (via Mitchell Clinton)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -59,8 +59,7 @@
       "yrs": "8 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "kconnor",
-      "note": "game-time decision"
+      "key": "kconnor"
      },
      {
       "n": "Scheifele",
@@ -265,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "DiVincentiis",
@@ -284,7 +283,7 @@
   "injuries": [
    {
     "n": "Wahlin",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -310,8 +309,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Skinner",
-  "_starter_status": "Likely",
-  "_dfo_upd": "2026-12-22T18:00:13.858Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-23T00:39:18.750Z",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -410,8 +409,8 @@
   "goalies": 8.99,
   "avg_skater": 4.31,
   "top_paid": "Josi $9.06M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:31 AM ET (based on last game, Dec 20)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -647,17 +646,17 @@
   "injuries": [
    {
     "n": "Pinchuk",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Schaefer",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.887
    },
    {
     "n": "Perbix",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 2.75
    }
   ],
@@ -753,26 +752,26 @@
    "label": "Top line vs top line",
    "away": 21.57,
    "home": 18.0,
-   "take": "Winnipeg's top line dresses $21.57M led by Connor's $12.00M, outpacing Nashville's $18.00M opening trio."
+   "take": "Winnipeg's top trio accounts for $21.57M, edging out Nashville's $18.00M first line featuring Stamkos at $8.00M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 10.25,
    "home": 9.91,
-   "take": "The Jets hold a slight edge on the top pair at $10.25M compared to Nashville's $9.91M duo featuring Josi at $9.06M."
+   "take": "On the back end, the Jets dress $10.25M on their top pairing against the Predators' $9.91M first defense unit."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.75,
    "home": 7.74,
-   "take": "In net, Nashville commits $7.74M to starter Saros while Winnipeg turns to Skinner at $3.75M."
+   "take": "In net, Nashville commits $7.74M to starter Saros, while Winnipeg counters with Skinner at $3.75M."
   }
  ],
  "notes": [
-  "Winnipeg's highest-paid player Connor ($12.00M) enters the matchup as a game-time decision.",
-  "The Jets have $6.65M sidelined on injured reserve between DeMelo ($4.90M) and Bjugstad ($1.75M).",
-  "Nashville is sitting $2.75M in the press box with defenseman Perbix projected as a healthy scratch.",
-  "Predators forward O'Reilly ($4.50M) is playing on an expiring one-year UFA deal."
+  "Connor stands as the highest-paid player in the contest with a $12.00M cap hit.",
+  "Winnipeg is missing $4.90M on the blue line with DeMelo sidelined on injured reserve.",
+  "Nashville has $2.75M sitting in the press box with defenseman Perbix designated as a healthy scratch.",
+  "Predators first-line center O'Reilly is skating on an expiring $4.50M contract."
  ],
  "sources": [
   {
@@ -793,11 +792,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 22, 7:30 PM ET",
- "lineup_checked": "2026-12-22T19:30-05:00",
+ "generated": "Updated Tue Dec 22, 8:15 PM ET",
+ "lineup_checked": "2026-12-22T20:15-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -808,12 +808,10 @@
   "WPG: Poulter ($0.85M) out",
   "WPG: DiVincentiis (unconfirmed) in",
   "WPG: Fleury ($0.95M) in; Salomonsson ($0.86M) out",
-  "NSH: Saros confirmed as starter"
+  "NSH: Saros confirmed as starter",
+  "WPG: Skinner confirmed as starter"
  ],
  "_ai": true,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-22T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
