@@ -4,16 +4,16 @@
  "nhl_id": 2026020599,
  "away_nick": "Sharks",
  "home_nick": "Kraken",
- "headline": "Kraken dress $6.55M more than the Sharks tonight",
+ "headline": "Kraken dress $5.63M more than the Sharks tonight",
  "date": "Tue, Dec 22, 2026",
  "time": "9:40 PM ET",
  "venue": "Climate Pledge Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$15.12M",
-   "sub": "SJS $2.05M vs SEA $17.17M"
+   "value": "$11.95M",
+   "sub": "SJS $5.22M vs SEA $17.17M"
   },
   {
    "label": "In net",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, SJS",
-   "value": "$7.48M",
-   "sub": "Dellandrea, Gaudette, Allan, Chernyshov"
+   "value": "$6.55M",
+   "sub": "Dellandrea, Allan, Chernyshov, Musty"
   },
   {
    "label": "Not dressed, SEA",
@@ -40,26 +40,26 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.24,
-  "fwd": 38.72,
+  "dressed_total": 74.16,
+  "fwd": 39.64,
   "def": 30.37,
   "goalies": 4.15,
-  "avg_skater": 3.84,
+  "avg_skater": 3.89,
   "top_paid": "Nurse $9.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 9:25 PM ET (via Sheng Peng)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Stenberg",
-      "full": "Ivar Stenberg",
-      "cap": 1.075,
+      "n": "Graf",
+      "full": "Collin Graf",
+      "cap": 4.25,
       "yrs": "3 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "istenberg"
+      "key": "cgraf"
      },
      {
       "n": "Celebrini",
@@ -80,7 +80,7 @@
       "key": "wsmith"
      }
     ],
-    "total": 2.05
+    "total": 5.22
    },
    {
     "label": "L2",
@@ -104,16 +104,16 @@
       "key": "awennberg"
      },
      {
-      "n": "Graf",
-      "full": "Collin Graf",
-      "cap": 4.25,
-      "yrs": "3 yrs, RFA",
+      "n": "Sherwood",
+      "full": "Kiefer Sherwood",
+      "cap": 5.75,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "cgraf"
+      "kind": "UFA",
+      "key": "ksherwood"
      }
     ],
-    "total": 16.25
+    "total": 17.75
    },
    {
     "label": "L3",
@@ -137,16 +137,16 @@
       "key": "mmisa"
      },
      {
-      "n": "Sherwood",
-      "full": "Kiefer Sherwood",
-      "cap": 5.75,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ksherwood"
+      "n": "Lund",
+      "full": "Cameron Lund",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "clund"
      }
     ],
-    "total": 13.49
+    "total": 8.68
    },
    {
     "label": "L4",
@@ -170,16 +170,16 @@
       "key": "zostapchuk"
      },
      {
-      "n": "Lund",
-      "full": "Cameron Lund",
-      "cap": 0.942,
-      "yrs": "1 yr, RFA",
+      "n": "Gaudette",
+      "full": "Adam Gaudette",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "clund"
+      "kind": "UFA",
+      "key": "agaudette"
      }
     ],
-    "total": 6.93
+    "total": 7.99
    },
    {
     "label": "D1",
@@ -283,17 +283,12 @@
   "injuries": [
    {
     "n": "Dellandrea",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.625
    },
    {
-    "n": "Gaudette",
-    "status": "Healthy scratch (projected)",
-    "cap": 2.0
-   },
-   {
     "n": "Allan",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -310,16 +305,21 @@
     "n": "Askarov",
     "status": "IR",
     "cap": 2.0
+   },
+   {
+    "n": "Stenberg",
+    "status": "Day-to-day",
+    "cap": 1.075
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-23T02:25:55.881Z",
+  "_dfo_upd": "2026-12-23T02:46:45.397Z",
   "_dressed": {
-   "istenberg": [
-    "Stenberg",
-    1.075
+   "cgraf": [
+    "Graf",
+    4.25
    ],
    "mcelebrini": [
     "Celebrini",
@@ -337,9 +337,9 @@
     "Wennberg",
     6.0
    ],
-   "cgraf": [
-    "Graf",
-    4.25
+   "ksherwood": [
+    "Sherwood",
+    5.75
    ],
    "mmarchment": [
     "Marchment",
@@ -349,9 +349,9 @@
     "Misa",
     0.986
    ],
-   "ksherwood": [
-    "Sherwood",
-    5.75
+   "clund": [
+    "Lund",
+    0.942
    ],
    "bgoodrow": [
     "Goodrow",
@@ -361,9 +361,9 @@
     "Ostapchuk",
     2.35
    ],
-   "clund": [
-    "Lund",
-    0.942
+   "agaudette": [
+    "Gaudette",
+    2.0
    ],
    "dnurse": [
     "Nurse",
@@ -414,8 +414,8 @@
   "goalies": 10.9,
   "avg_skater": 3.83,
   "top_paid": "Dunn $7.35M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:43 AM ET (based on last game, Dec 20)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -651,17 +651,17 @@
   "injuries": [
    {
     "n": "Douglas",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Fleury",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Ottavainen",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -678,7 +678,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
   "_starter": "Grubauer",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-21T15:43:55.841Z",
+  "_dfo_upd": "2026-12-23T02:50:20.697Z",
   "_dressed": {
    "kkakko": [
     "Kakko",
@@ -765,9 +765,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 2.05,
+   "away": 5.22,
    "home": 17.17,
-   "take": "Kraken' top line costs $15.12M more; Sharks need theirs to outplay the price tag."
+   "take": "Kraken' top line costs $11.95M more; Sharks need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -785,8 +785,8 @@
  "notes": [
   "Biggest cap hit in the game: Nurse (SJS) at $9.25M.",
   "Bargain in a top spot: Celebrini (SJS) plays L1 for $0.97M.",
-  "Contracts ending this season: Celebrini (SJS, $0.97M, RFA), Goodrow (SJS, $3.64M, UFA), Lund (SJS, $0.94M, RFA), Dickinson (SJS, $0.95M, RFA), Orlov (SJS, $6.50M, UFA).",
-  "SJS's injured or out players carry $7.48M in cap hit (Dellandrea, Gaudette, Chernyshov, Musty, Askarov).",
+  "Contracts ending this season: Celebrini (SJS, $0.97M, RFA), Lund (SJS, $0.94M, RFA), Goodrow (SJS, $3.64M, UFA), Gaudette (SJS, $2.00M, UFA), Dickinson (SJS, $0.95M, RFA).",
+  "SJS's injured or out players carry $6.55M in cap hit (Dellandrea, Chernyshov, Musty, Askarov, Stenberg).",
   "SEA's injured or out players carry $4.80M in cap hit (Catton, Samoskevich)."
  ],
  "sources": [
@@ -808,11 +808,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 22, 9:30 PM ET",
- "lineup_checked": "2026-12-22T21:30-05:00",
+ "generated": "Updated Tue Dec 22, 10:00 PM ET",
+ "lineup_checked": "2026-12-22T22:00-05:00",
  "lineup_checks": [
   "dfo",
   "refresh",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -821,12 +822,10 @@
  ],
  "lineup_changes": [
   "SJS: Nedeljkovic confirmed as starter",
-  "SEA: Grubauer confirmed as starter"
+  "SEA: Grubauer confirmed as starter",
+  "SJS: Gaudette ($2.00M) in; Stenberg ($1.07M) out"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-22T21:40:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
