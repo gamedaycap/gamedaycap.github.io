@@ -405,7 +405,7 @@
   "avg_skater": 3.93,
   "top_paid": "Nurse $9.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 1:53 PM ET (via Max Miller)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 2:20 PM ET (via Max Miller)",
   "lines": [
    {
     "label": "L1",
@@ -417,8 +417,7 @@
       "yrs": "3 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "istenberg",
-      "note": "game-time decision"
+      "key": "istenberg"
      },
      {
       "n": "Celebrini",
@@ -623,7 +622,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "anedeljkovic",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Comrie",
@@ -673,8 +672,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-26T18:53:01.651Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-26T19:20:41.123Z",
   "_dressed": {
    "istenberg": [
     "Stenberg",
@@ -775,7 +774,7 @@
    "label": "Goalie vs goalie",
    "away": 6.25,
    "home": 3.0,
-   "take": "Hill ($6.25M, projected starter) vs Nedeljkovic ($3.00M, projected starter): Hill costs $3.25M more in the crease."
+   "take": "Hill ($6.25M, projected starter) vs Nedeljkovic ($3.00M, confirmed starter): Hill costs $3.25M more in the crease."
   }
  ],
  "notes": [
@@ -804,15 +803,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 2:00 PM ET",
- "lineup_checked": "2026-12-26T14:00-05:00",
+ "generated": "Updated Sat Dec 26, 2:30 PM ET",
+ "lineup_checked": "2026-12-26T14:30-05:00",
  "lineup_checks": [
   "dfo",
   "t720"
  ],
  "lineup_changes": [
   "VGK: Hill now in net (was Hart)",
-  "SJS: Stenberg ($1.07M), Dellandrea ($1.62M) in; Misa ($0.99M), Lund ($0.94M) out"
+  "SJS: Stenberg ($1.07M), Dellandrea ($1.62M) in; Misa ($0.99M), Lund ($0.94M) out",
+  "SJS: Nedeljkovic confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
