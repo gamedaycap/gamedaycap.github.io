@@ -35,8 +35,8 @@
   "name": "Winnipeg Jets",
   "abbr": "WPG",
   "color": "#002E62",
-  "cap_total": 95.4,
-  "cap_space": 15.46,
+  "cap_total": 95.86,
+  "cap_space": 14.75,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -404,7 +404,7 @@
   "abbr": "MIN",
   "color": "#025736",
   "cap_total": 102.73,
-  "cap_space": 2.62,
+  "cap_space": 2.65,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -798,14 +798,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 25, 7:00 PM ET",
- "lineup_checked": "2026-12-25T19:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sat Dec 26, 7:00 AM ET",
+ "lineup_checked": "2026-12-26T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-26T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-26T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
