@@ -47,7 +47,7 @@
   "avg_skater": 4.43,
   "top_paid": "Connor $12.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:40 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 12:14 PM ET (based on last game, Dec 22)",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "DiVincentiis",
@@ -314,8 +314,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Skinner",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:40:50.999Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-26T17:14:45.314Z",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -798,8 +798,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 12:00 PM ET",
- "lineup_checked": "2026-12-26T12:00-05:00",
+ "generated": "Updated Sat Dec 26, 12:30 PM ET",
+ "lineup_checked": "2026-12-26T12:30-05:00",
  "lineup_checks": [
   "dfo",
   "t720"
