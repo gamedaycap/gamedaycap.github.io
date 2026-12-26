@@ -1,0 +1,811 @@
+{
+ "id": "2026-12-26-wpg-at-min",
+ "puck_drop": "2026-12-26T19:00:00-05:00",
+ "nhl_id": 2026020608,
+ "away_nick": "Jets",
+ "home_nick": "Wild",
+ "headline": "Wild dress $12.95M more than the Jets tonight",
+ "date": "Sat, Dec 26, 2026",
+ "time": "7:00 PM ET",
+ "venue": "Grand Casino Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$7.68M",
+   "sub": "WPG $21.57M vs MIN $29.25M"
+  },
+  {
+   "label": "In net",
+   "value": "$3.75M vs $2.20M",
+   "sub": "Skinner vs Wallstedt"
+  },
+  {
+   "label": "Not dressed, WPG",
+   "value": "$9.49M",
+   "sub": "Gregor, Bauer, Bjugstad, DeMelo"
+  },
+  {
+   "label": "Not dressed, MIN",
+   "value": "$5.20M",
+   "sub": "Kiersted, Spacek, Trenin"
+  }
+ ],
+ "away": {
+  "name": "Winnipeg Jets",
+  "abbr": "WPG",
+  "color": "#002E62",
+  "cap_total": 95.4,
+  "cap_space": 15.46,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 84.43,
+  "fwd": 54.97,
+  "def": 24.8,
+  "goalies": 4.66,
+  "avg_skater": 4.43,
+  "top_paid": "Connor $12.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 23, 1:40 PM ET (based on last game, Dec 22)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Connor",
+      "full": "Kyle Connor",
+      "cap": 12.0,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kconnor"
+     },
+     {
+      "n": "Scheifele",
+      "full": "Mark Scheifele",
+      "cap": 8.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mscheifele"
+     },
+     {
+      "n": "Bj\u00f6rck",
+      "full": "Viggo Bj\u00f6rck",
+      "cap": 1.075,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "vbjorck"
+     }
+    ],
+    "total": 21.57
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Perfetti",
+      "full": "Cole Perfetti",
+      "cap": 6.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cperfetti"
+     },
+     {
+      "n": "Barron",
+      "full": "Morgan Barron",
+      "cap": 1.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mbarron"
+     },
+     {
+      "n": "Vilardi",
+      "full": "Gabriel Vilardi",
+      "cap": 7.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "gvilardi"
+     }
+    ],
+    "total": 15.35
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Iafallo",
+      "full": "Alex Iafallo",
+      "cap": 3.667,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "aiafallo"
+     },
+     {
+      "n": "Lowry",
+      "full": "Adam Lowry",
+      "cap": 5.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "alowry"
+     },
+     {
+      "n": "Mercer",
+      "full": "Dawson Mercer",
+      "cap": 4.0,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dmercer"
+     }
+    ],
+    "total": 12.67
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Koepke",
+      "full": "Cole Koepke",
+      "cap": 1.45,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ckoepke"
+     },
+     {
+      "n": "Namestnikov",
+      "full": "Vladislav Namestnikov",
+      "cap": 3.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "vnamestnikov"
+     },
+     {
+      "n": "Rosen",
+      "full": "Isak Rosen",
+      "cap": 0.925,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "irosen"
+     }
+    ],
+    "total": 5.38
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Morrissey",
+      "full": "Josh Morrissey",
+      "cap": 6.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmorrissey"
+     },
+     {
+      "n": "Ferraro",
+      "full": "Mario Ferraro",
+      "cap": 4.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mferraro"
+     }
+    ],
+    "total": 10.25
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Samberg",
+      "full": "Dylan Samberg",
+      "cap": 5.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dsamberg"
+     },
+     {
+      "n": "Pionk",
+      "full": "Neal Pionk",
+      "cap": 7.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "npionk"
+     }
+    ],
+    "total": 12.75
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Fleury",
+      "full": "Haydn Fleury",
+      "cap": 0.95,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "hfleury"
+     },
+     {
+      "n": "Thrun",
+      "full": "Henry Thrun",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "hthrun"
+     }
+    ],
+    "total": 1.8
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Skinner",
+      "full": "Stuart Skinner",
+      "cap": 3.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sskinner",
+      "note": "projected starter"
+     },
+     {
+      "n": "DiVincentiis",
+      "full": "Domenic DiVincentiis",
+      "cap": 0.906,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "ddivincentiis",
+      "note": "backup"
+     }
+    ],
+    "total": 4.66
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Gregor",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
+    "n": "Bauer",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.875
+   },
+   {
+    "n": "Bjugstad",
+    "status": "IR",
+    "cap": 1.75
+   },
+   {
+    "n": "DeMelo",
+    "status": "IR",
+    "cap": 4.9
+   },
+   {
+    "n": "Daws",
+    "status": "Day-to-day",
+    "cap": 1.1
+   },
+   {
+    "n": "Salomonsson",
+    "status": "Day-to-day",
+    "cap": 0.865
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
+  "_starter": "Skinner",
+  "_starter_status": null,
+  "_dfo_upd": "2026-12-23T18:40:50.999Z",
+  "_dressed": {
+   "kconnor": [
+    "Connor",
+    12.0
+   ],
+   "mscheifele": [
+    "Scheifele",
+    8.5
+   ],
+   "vbjorck": [
+    "Bj\u00f6rck",
+    1.075
+   ],
+   "cperfetti": [
+    "Perfetti",
+    6.0
+   ],
+   "mbarron": [
+    "Barron",
+    1.85
+   ],
+   "gvilardi": [
+    "Vilardi",
+    7.5
+   ],
+   "aiafallo": [
+    "Iafallo",
+    3.667
+   ],
+   "alowry": [
+    "Lowry",
+    5.0
+   ],
+   "dmercer": [
+    "Mercer",
+    4.0
+   ],
+   "ckoepke": [
+    "Koepke",
+    1.45
+   ],
+   "vnamestnikov": [
+    "Namestnikov",
+    3.0
+   ],
+   "irosen": [
+    "Rosen",
+    0.925
+   ],
+   "jmorrissey": [
+    "Morrissey",
+    6.25
+   ],
+   "mferraro": [
+    "Ferraro",
+    4.0
+   ],
+   "dsamberg": [
+    "Samberg",
+    5.75
+   ],
+   "npionk": [
+    "Pionk",
+    7.0
+   ],
+   "hfleury": [
+    "Fleury",
+    0.95
+   ],
+   "hthrun": [
+    "Thrun",
+    0.85
+   ],
+   "sskinner": [
+    "Skinner",
+    3.75
+   ],
+   "ddivincentiis": [
+    "DiVincentiis",
+    0.906
+   ]
+  }
+ },
+ "home": {
+  "name": "Minnesota Wild",
+  "abbr": "MIN",
+  "color": "#025736",
+  "cap_total": 102.73,
+  "cap_space": 2.62,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 97.38,
+  "fwd": 53.71,
+  "def": 34.67,
+  "goalies": 9.0,
+  "avg_skater": 4.91,
+  "top_paid": "Kaprizov $17.00M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 23, 1:49 PM ET (based on last game, Dec 22)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Kaprizov",
+      "full": "Kirill Kaprizov",
+      "cap": 17.0,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kkaprizov"
+     },
+     {
+      "n": "Eriksson Ek",
+      "full": "Joel Eriksson Ek",
+      "cap": 5.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jerikssonek"
+     },
+     {
+      "n": "Boldy",
+      "full": "Matt Boldy",
+      "cap": 7.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mboldy"
+     }
+    ],
+    "total": 29.25
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Shabanov",
+      "full": "Maxim Shabanov",
+      "cap": 1.6,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mshabanov"
+     },
+     {
+      "n": "Hartman",
+      "full": "Ryan Hartman",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "rhartman"
+     },
+     {
+      "n": "Brink",
+      "full": "Bobby Brink",
+      "cap": 2.75,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bbrink"
+     }
+    ],
+    "total": 8.35
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Coleman",
+      "full": "Blake Coleman",
+      "cap": 4.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bcoleman"
+     },
+     {
+      "n": "Yurov",
+      "full": "Danila Yurov",
+      "cap": 0.973,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dyurov"
+     },
+     {
+      "n": "McCarron",
+      "full": "Michael McCarron",
+      "cap": 3.333,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mmccarron"
+     }
+    ],
+    "total": 9.21
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "M. Foligno",
+      "full": "Marcus Foligno",
+      "cap": 4.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mfoligno"
+     },
+     {
+      "n": "Sturm",
+      "full": "Nico Sturm",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nsturm"
+     },
+     {
+      "n": "N. Foligno",
+      "full": "Nick Foligno",
+      "cap": 0.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nfoligno"
+     }
+    ],
+    "total": 6.9
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Hughes",
+      "full": "Quinn Hughes",
+      "cap": 7.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "qhughes"
+     },
+     {
+      "n": "Faber",
+      "full": "Brock Faber",
+      "cap": 8.5,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bfaber"
+     }
+    ],
+    "total": 16.35
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Brodin",
+      "full": "Jonas Brodin",
+      "cap": 6.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jbrodin"
+     },
+     {
+      "n": "Spurgeon",
+      "full": "Jared Spurgeon",
+      "cap": 7.575,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jspurgeon"
+     }
+    ],
+    "total": 13.57
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Maatta",
+      "full": "Olli Maatta",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "omaatta"
+     },
+     {
+      "n": "Bogosian",
+      "full": "Zach Bogosian",
+      "cap": 1.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "zbogosian"
+     }
+    ],
+    "total": 4.75
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Wallstedt",
+      "full": "Jesper Wallstedt",
+      "cap": 2.2,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jwallstedt",
+      "note": "projected starter"
+     },
+     {
+      "n": "Gustavsson",
+      "full": "Filip Gustavsson",
+      "cap": 6.8,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fgustavsson",
+      "note": "backup"
+     }
+    ],
+    "total": 9.0
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Kiersted",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
+   },
+   {
+    "n": "Spacek",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
+   },
+   {
+    "n": "Trenin",
+    "status": "Out",
+    "cap": 3.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
+  "_starter": "Wallstedt",
+  "_starter_status": null,
+  "_dfo_upd": "2026-12-23T18:49:52.833Z",
+  "_dressed": {
+   "kkaprizov": [
+    "Kaprizov",
+    17.0
+   ],
+   "jerikssonek": [
+    "Eriksson Ek",
+    5.25
+   ],
+   "mboldy": [
+    "Boldy",
+    7.0
+   ],
+   "mshabanov": [
+    "Shabanov",
+    1.6
+   ],
+   "rhartman": [
+    "Hartman",
+    4.0
+   ],
+   "bbrink": [
+    "Brink",
+    2.75
+   ],
+   "bcoleman": [
+    "Coleman",
+    4.9
+   ],
+   "dyurov": [
+    "Yurov",
+    0.973
+   ],
+   "mmccarron": [
+    "McCarron",
+    3.333
+   ],
+   "mfoligno": [
+    "M. Foligno",
+    4.0
+   ],
+   "nsturm": [
+    "Sturm",
+    2.0
+   ],
+   "nfoligno": [
+    "N. Foligno",
+    0.9
+   ],
+   "qhughes": [
+    "Hughes",
+    7.85
+   ],
+   "bfaber": [
+    "Faber",
+    8.5
+   ],
+   "jbrodin": [
+    "Brodin",
+    6.0
+   ],
+   "jspurgeon": [
+    "Spurgeon",
+    7.575
+   ],
+   "omaatta": [
+    "Maatta",
+    3.5
+   ],
+   "zbogosian": [
+    "Bogosian",
+    1.25
+   ],
+   "jwallstedt": [
+    "Wallstedt",
+    2.2
+   ],
+   "fgustavsson": [
+    "Gustavsson",
+    6.8
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 21.57,
+   "home": 29.25,
+   "take": "Wild' top line costs $7.68M more; Jets need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 10.25,
+   "home": 16.35,
+   "take": "Wild' top pair costs $6.10M more; Jets need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 3.75,
+   "home": 2.2,
+   "take": "Skinner ($3.75M, projected starter) vs Wallstedt ($2.20M, projected starter): Skinner costs $1.55M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Kaprizov (MIN) at $17.00M.",
+  "Bargain in a top spot: Bj\u00f6rck (WPG) plays L1 for $1.07M.",
+  "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Namestnikov (WPG, $3.00M, UFA), Fleury (WPG, $0.95M, UFA), Thrun (WPG, $0.85M, RFA).",
+  "WPG's injured or out players carry $9.49M in cap hit (Bauer, Bjugstad, DeMelo, Daws, Salomonsson).",
+  "MIN's injured or out players carry $5.20M in cap hit (Kiersted, Spacek, Trenin)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Winnipeg Jets lines",
+   "url": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Minnesota Wild lines",
+   "url": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020608"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Dec 25, 7:00 PM ET",
+ "lineup_checked": "2026-12-25T19:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "code_v": 4,
+ "next_check": {
+  "at": "2026-12-26T07:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
