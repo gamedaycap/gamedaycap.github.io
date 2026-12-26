@@ -47,7 +47,7 @@
   "avg_skater": 3.25,
   "top_paid": "Karlsson $11.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:35 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 11:50 AM ET (via @PensInsideScoop)",
   "lines": [
    {
     "label": "L1",
@@ -209,30 +209,6 @@
     "label": "D2",
     "players": [
      {
-      "n": "Carlile",
-      "full": "Declan Carlile",
-      "cap": 1.5,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "dcarlile"
-     },
-     {
-      "n": "Letang",
-      "full": "Kris Letang",
-      "cap": 6.1,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "kletang"
-     }
-    ],
-    "total": 7.6
-   },
-   {
-    "label": "D3",
-    "players": [
-     {
       "n": "Blankenburg",
       "full": "Nick Blankenburg",
       "cap": 1.4,
@@ -252,6 +228,30 @@
      }
     ],
     "total": 4.65
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Carlile",
+      "full": "Declan Carlile",
+      "cap": 1.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dcarlile"
+     },
+     {
+      "n": "Letang",
+      "full": "Kris Letang",
+      "cap": 6.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kletang"
+     }
+    ],
+    "total": 7.6
    },
    {
     "label": "G",
@@ -330,7 +330,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
   "_starter": "Silovs",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:35:18.607Z",
+  "_dfo_upd": "2026-12-26T16:50:37.150Z",
   "_dressed": {
    "tnovak": [
     "Novak",
@@ -388,14 +388,6 @@
     "Karlsson",
     11.5
    ],
-   "dcarlile": [
-    "Carlile",
-    1.5
-   ],
-   "kletang": [
-    "Letang",
-    6.1
-   ],
    "nblankenburg": [
     "Blankenburg",
     1.4
@@ -403,6 +395,14 @@
    "kkorczak": [
     "Korczak",
     3.25
+   ],
+   "dcarlile": [
+    "Carlile",
+    1.5
+   ],
+   "kletang": [
+    "Letang",
+    6.1
    ],
    "asilovs": [
     "Silovs",
@@ -812,8 +812,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 11:00 AM ET",
- "lineup_checked": "2026-12-26T11:00-05:00",
+ "generated": "Updated Sat Dec 26, 12:00 PM ET",
+ "lineup_checked": "2026-12-26T12:00-05:00",
  "lineup_checks": [
   "dfo",
   "t720"

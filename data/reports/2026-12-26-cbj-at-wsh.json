@@ -4,7 +4,7 @@
  "nhl_id": 2026020605,
  "away_nick": "Blue Jackets",
  "home_nick": "Capitals",
- "headline": "Capitals dress $4.11M more than the Blue Jackets tonight",
+ "headline": "Blue Jackets dress $2.02M more than the Capitals tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "8:00 PM ET",
  "venue": "Capital One Arena",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, WSH",
-   "value": "$17.60M",
-   "sub": "Frank, St. Ivany, Chychrun, Jenner"
+   "value": "$23.73M",
+   "sub": "St. Ivany, Chychrun, Jenner, Kyrou"
   }
  ],
  "away": {
@@ -398,14 +398,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 86.27,
-  "fwd": 52.67,
+  "dressed_total": 80.14,
+  "fwd": 46.54,
   "def": 24.75,
   "goalies": 8.85,
-  "avg_skater": 4.3,
+  "avg_skater": 3.96,
   "top_paid": "Tuch $10.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 10:10 AM ET (based on last game, Dec 21)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 11:45 AM ET (via Tarik El-Bashir)",
   "lines": [
    {
     "label": "L1",
@@ -477,13 +477,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Beauvillier",
-      "full": "Anthony Beauvillier",
-      "cap": 2.75,
+      "n": "Ovechkin",
+      "full": "Alex Ovechkin",
+      "cap": 4.25,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "abeauvillier"
+      "key": "aovechkin"
      },
      {
       "n": "Strome",
@@ -495,28 +495,28 @@
       "key": "dstrome"
      },
      {
-      "n": "Kyrou",
-      "full": "Jordan Kyrou",
-      "cap": 8.125,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Beauvillier",
+      "full": "Anthony Beauvillier",
+      "cap": 2.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "jkyrou"
+      "key": "abeauvillier"
      }
     ],
-    "total": 15.88
+    "total": 12.0
    },
    {
     "label": "L4",
     "players": [
      {
-      "n": "Ovechkin",
-      "full": "Alex Ovechkin",
-      "cap": 4.25,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "aovechkin"
+      "n": "Miroshnichenko",
+      "full": "Ivan Miroshnichenko",
+      "cap": 0.925,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "imiroshnichenko"
      },
      {
       "n": "Sourdif",
@@ -528,16 +528,16 @@
       "key": "jsourdif"
      },
      {
-      "n": "Miroshnichenko",
-      "full": "Ivan Miroshnichenko",
-      "cap": 0.925,
-      "yrs": "2 yrs, RFA",
+      "n": "Frank",
+      "full": "Ethen Frank",
+      "cap": 2.0,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "imiroshnichenko"
+      "kind": "UFA",
+      "key": "efrank"
      }
     ],
-    "total": 6.0
+    "total": 3.75
    },
    {
     "label": "D1",
@@ -622,7 +622,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lthompson",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lindgren",
@@ -640,11 +640,6 @@
   ],
   "injuries": [
    {
-    "n": "Frank",
-    "status": "Healthy scratch (projected)",
-    "cap": 2.0
-   },
-   {
     "n": "St. Ivany",
     "status": "Healthy scratch (projected)",
     "cap": 0.85
@@ -658,12 +653,17 @@
     "n": "Jenner",
     "status": "Out",
     "cap": 5.75
+   },
+   {
+    "n": "Kyrou",
+    "status": "Day-to-day",
+    "cap": 8.125
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Thompson",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-22T15:10:09.961Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-26T16:45:49.641Z",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -689,29 +689,29 @@
     "Tuch",
     10.5
    ],
-   "abeauvillier": [
-    "Beauvillier",
-    2.75
+   "aovechkin": [
+    "Ovechkin",
+    4.25
    ],
    "dstrome": [
     "Strome",
     5.0
    ],
-   "jkyrou": [
-    "Kyrou",
-    8.125
+   "abeauvillier": [
+    "Beauvillier",
+    2.75
    ],
-   "aovechkin": [
-    "Ovechkin",
-    4.25
+   "imiroshnichenko": [
+    "Miroshnichenko",
+    0.925
    ],
    "jsourdif": [
     "Sourdif",
     0.825
    ],
-   "imiroshnichenko": [
-    "Miroshnichenko",
-    0.925
+   "efrank": [
+    "Frank",
+    2.0
    ],
    "rsandin": [
     "Sandin",
@@ -764,7 +764,7 @@
    "label": "Goalie vs goalie",
    "away": 5.0,
    "home": 5.85,
-   "take": "Greaves ($5.00M, projected starter) vs Thompson ($5.85M, projected starter): Thompson costs $0.85M more in the crease."
+   "take": "Greaves ($5.00M, projected starter) vs Thompson ($5.85M, confirmed starter): Thompson costs $0.85M more in the crease."
   }
  ],
  "notes": [
@@ -772,7 +772,7 @@
   "Bargain in a top spot: Del Bel Belluz (CBJ) plays L1 for $0.86M.",
   "Contracts ending this season: Johnson (CBJ, $1.80M, RFA), Voronkov (CBJ, $4.17M, RFA), Lundestrom (CBJ, $1.30M, UFA), Christiansen (CBJ, $0.97M, UFA), Talbot (CBJ, $0.95M, UFA).",
   "CBJ's injured or out players carry $18.50M in cap hit (Gudbranson, Olivier, Fantilli).",
-  "WSH's injured or out players carry $17.60M in cap hit (Frank, St. Ivany, Chychrun, Jenner)."
+  "WSH's injured or out players carry $23.73M in cap hit (St. Ivany, Chychrun, Jenner, Kyrou)."
  ],
  "sources": [
   {
@@ -793,12 +793,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 8:00 AM ET",
- "lineup_checked": "2026-12-26T08:00-05:00",
+ "generated": "Updated Sat Dec 26, 12:00 PM ET",
+ "lineup_checked": "2026-12-26T12:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "WSH: Frank ($2.00M) in; Kyrou ($8.12M) out",
+  "WSH: Thompson confirmed as starter"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {

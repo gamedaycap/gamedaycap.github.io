@@ -4,7 +4,7 @@
  "nhl_id": 2026020602,
  "away_nick": "Islanders",
  "home_nick": "Bruins",
- "headline": "Bruins dress $14.21M more than the Islanders tonight",
+ "headline": "Bruins dress $12.71M more than the Islanders tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "7:00 PM ET",
  "venue": "TD Garden",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, NYI",
-   "value": "$42.75M",
-   "sub": "DeAngelo, Romanov, Palmieri, Pulock"
+   "value": "$41.25M",
+   "sub": "Engvall, Romanov, Palmieri, Pulock"
   },
   {
    "label": "Not dressed, BOS",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 58.97,
-  "fwd": 41.77,
+  "dressed_total": 60.47,
+  "fwd": 43.27,
   "def": 13.49,
   "goalies": 3.71,
-  "avg_skater": 3.07,
+  "avg_skater": 3.15,
   "top_paid": "Barzal $9.15M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:28 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 11:49 AM ET (via Russ Macias)",
   "lines": [
    {
     "label": "L1",
@@ -170,16 +170,16 @@
       "key": "ccizikas"
      },
      {
-      "n": "Engvall",
-      "full": "Pierre Engvall",
-      "cap": 3.0,
-      "yrs": "4 yrs, UFA",
+      "n": "DeAngelo",
+      "full": "Tony DeAngelo",
+      "cap": 4.5,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "pengvall"
+      "key": "tdeangelo"
      }
     ],
-    "total": 6.35
+    "total": 7.85
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "svarlamov",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Kotai",
@@ -282,9 +282,9 @@
   ],
   "injuries": [
    {
-    "n": "DeAngelo",
+    "n": "Engvall",
     "status": "Healthy scratch (projected)",
-    "cap": 4.5
+    "cap": 3.0
    },
    {
     "n": "Romanov",
@@ -324,8 +324,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
   "_starter": "Varlamov",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:28:40.183Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-26T16:49:14.035Z",
   "_dressed": {
    "sholmstrom": [
     "Holmstrom",
@@ -371,9 +371,9 @@
     "Cizikas",
     2.5
    ],
-   "pengvall": [
-    "Engvall",
-    3.0
+   "tdeangelo": [
+    "DeAngelo",
+    4.5
    ],
    "lstanley": [
     "Stanley",
@@ -794,14 +794,14 @@
    "label": "Goalie vs goalie",
    "away": 2.75,
    "home": 0.812,
-   "take": "Varlamov ($2.75M, projected starter) vs DiPietro ($0.81M, confirmed starter): Varlamov costs $1.94M more in the crease."
+   "take": "Varlamov ($2.75M, confirmed starter) vs DiPietro ($0.81M, confirmed starter): Varlamov costs $1.94M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Pastrnak (BOS) at $11.25M.",
   "Bargain in a top spot: Minten (BOS) plays L2 for $0.88M.",
   "Contracts ending this season: Holmstrom (NYI, $3.62M, RFA), Palat (NYI, $6.00M, UFA), Heineman (NYI, $1.10M, RFA), Maccelli (NYI, $2.25M, RFA), MacLean (NYI, $0.85M, UFA).",
-  "NYI's injured or out players carry $42.75M in cap hit (DeAngelo, Romanov, Palmieri, Pulock, Duclair, Horvat, Chaffee, Sorokin).",
+  "NYI's injured or out players carry $41.25M in cap hit (Engvall, Romanov, Palmieri, Pulock, Duclair, Horvat, Chaffee, Sorokin).",
   "BOS's injured or out players carry $26.05M in cap hit (Kuraly, Harris, E. Lindholm, Zadorov, H. Lindholm, Borgen)."
  ],
  "sources": [
@@ -823,15 +823,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 11:00 AM ET",
- "lineup_checked": "2026-12-26T11:00-05:00",
+ "generated": "Updated Sat Dec 26, 12:00 PM ET",
+ "lineup_checked": "2026-12-26T12:00-05:00",
  "lineup_checks": [
   "dfo",
   "t720"
  ],
  "lineup_changes": [
   "BOS: Ivan ($0.85M) in; Kuraly ($1.85M) out",
-  "BOS: DiPietro now in net (was Swayman)"
+  "BOS: DiPietro now in net (was Swayman)",
+  "NYI: DeAngelo ($4.50M) in; Engvall ($3.00M) out",
+  "NYI: Varlamov confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,

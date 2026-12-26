@@ -4,7 +4,7 @@
  "nhl_id": 2026020608,
  "away_nick": "Jets",
  "home_nick": "Wild",
- "headline": "Wild dress $12.95M more than the Jets tonight",
+ "headline": "Wild dress $12.96M more than the Jets tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "7:00 PM ET",
  "venue": "Grand Casino Arena",
@@ -408,14 +408,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 97.38,
+  "dressed_total": 97.39,
   "fwd": 53.71,
-  "def": 34.67,
+  "def": 34.68,
   "goalies": 9.0,
   "avg_skater": 4.91,
   "top_paid": "Kaprizov $17.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:49 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 11:47 AM ET (via Michael Russo)",
   "lines": [
    {
     "label": "L1",
@@ -562,16 +562,16 @@
       "key": "qhughes"
      },
      {
-      "n": "Faber",
-      "full": "Brock Faber",
-      "cap": 8.5,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Spurgeon",
+      "full": "Jared Spurgeon",
+      "cap": 7.575,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "bfaber"
+      "key": "jspurgeon"
      }
     ],
-    "total": 16.35
+    "total": 15.43
    },
    {
     "label": "D2",
@@ -586,16 +586,16 @@
       "key": "jbrodin"
      },
      {
-      "n": "Spurgeon",
-      "full": "Jared Spurgeon",
-      "cap": 7.575,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Faber",
+      "full": "Brock Faber",
+      "cap": 8.5,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "jspurgeon"
+      "key": "bfaber"
      }
     ],
-    "total": 13.57
+    "total": 14.5
    },
    {
     "label": "D3",
@@ -632,7 +632,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "jwallstedt",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Gustavsson",
@@ -667,8 +667,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
   "_starter": "Wallstedt",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:49:52.833Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-26T16:47:00.139Z",
   "_dressed": {
    "kkaprizov": [
     "Kaprizov",
@@ -722,17 +722,17 @@
     "Hughes",
     7.85
    ],
-   "bfaber": [
-    "Faber",
-    8.5
+   "jspurgeon": [
+    "Spurgeon",
+    7.575
    ],
    "jbrodin": [
     "Brodin",
     6.0
    ],
-   "jspurgeon": [
-    "Spurgeon",
-    7.575
+   "bfaber": [
+    "Faber",
+    8.5
    ],
    "omaatta": [
     "Maatta",
@@ -762,14 +762,14 @@
   {
    "label": "Top pair vs top pair",
    "away": 10.25,
-   "home": 16.35,
-   "take": "Wild' top pair costs $6.10M more; Jets need theirs to outplay the price tag."
+   "home": 15.43,
+   "take": "Wild' top pair costs $5.18M more; Jets need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.75,
    "home": 2.2,
-   "take": "Skinner ($3.75M, projected starter) vs Wallstedt ($2.20M, projected starter): Skinner costs $1.55M more in the crease."
+   "take": "Skinner ($3.75M, projected starter) vs Wallstedt ($2.20M, confirmed starter): Skinner costs $1.55M more in the crease."
   }
  ],
  "notes": [
@@ -798,12 +798,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 7:00 AM ET",
- "lineup_checked": "2026-12-26T07:00-05:00",
+ "generated": "Updated Sat Dec 26, 12:00 PM ET",
+ "lineup_checked": "2026-12-26T12:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "MIN: Wallstedt confirmed as starter"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
