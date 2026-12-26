@@ -400,7 +400,7 @@
   "avg_skater": 4.27,
   "top_paid": "Dahlin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:34 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 10:57 AM ET (via Paul Hamilton)",
   "lines": [
    {
     "label": "L1",
@@ -448,13 +448,13 @@
       "key": "pkrebs"
      },
      {
-      "n": "Norris",
-      "full": "Josh Norris",
-      "cap": 7.95,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jnorris"
+      "n": "Helenius",
+      "full": "Konsta Helenius",
+      "cap": 0.954,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "khelenius"
      },
      {
       "n": "Quinn",
@@ -466,7 +466,7 @@
       "key": "jquinn"
      }
     ],
-    "total": 15.82
+    "total": 8.83
    },
    {
     "label": "L3",
@@ -481,13 +481,13 @@
       "key": "tkozak"
      },
      {
-      "n": "Helenius",
-      "full": "Konsta Helenius",
-      "cap": 0.954,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "khelenius"
+      "n": "Norris",
+      "full": "Josh Norris",
+      "cap": 7.95,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jnorris"
      },
      {
       "n": "Danforth",
@@ -499,7 +499,7 @@
       "key": "jdanforth"
      }
     ],
-    "total": 3.63
+    "total": 10.62
    },
    {
     "label": "L4",
@@ -617,7 +617,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "cellis",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Lyon",
@@ -672,8 +672,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Ellis",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:34:16.787Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-26T15:57:11.017Z",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -691,9 +691,9 @@
     "Krebs",
     4.5
    ],
-   "jnorris": [
-    "Norris",
-    7.95
+   "khelenius": [
+    "Helenius",
+    0.954
    ],
    "jquinn": [
     "Quinn",
@@ -703,9 +703,9 @@
     "Kozak",
     0.875
    ],
-   "khelenius": [
-    "Helenius",
-    0.954
+   "jnorris": [
+    "Norris",
+    7.95
    ],
    "jdanforth": [
     "Danforth",
@@ -802,9 +802,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 26, 7:00 AM ET",
- "lineup_checked": "2026-12-26T07:00-05:00",
+ "generated": "Updated Sat Dec 26, 11:00 AM ET",
+ "lineup_checked": "2026-12-26T11:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [],

@@ -4,7 +4,7 @@
  "nhl_id": 2026020601,
  "away_nick": "Lightning",
  "home_nick": "Panthers",
- "headline": "Florida dresses $15.09M more than Tampa Bay tonight",
+ "headline": "Panthers dress $9.50M more than the Lightning tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "6:00 PM ET",
  "venue": "Amerant Bank Arena",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, TBL",
-   "value": "$12.12M",
-   "sub": "Hagel, Lilleberg, Holmberg, Geekie"
+   "value": "$6.53M",
+   "sub": "Mercuri, Lilleberg, Holmberg, Geekie"
   },
   {
    "label": "Not dressed, FLA",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 90.07,
-  "fwd": 53.43,
+  "dressed_total": 95.66,
+  "fwd": 59.02,
   "def": 26.3,
   "goalies": 10.34,
-  "avg_skater": 4.43,
+  "avg_skater": 4.74,
   "top_paid": "Point $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:26 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 10:38 AM ET (via Gabby Shirley)",
   "lines": [
    {
     "label": "L1",
@@ -86,6 +86,16 @@
     "label": "L2",
     "players": [
      {
+      "n": "Hagel",
+      "full": "Brandon Hagel",
+      "cap": 6.5,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bhagel",
+      "note": "game-time decision"
+     },
+     {
       "n": "Cirelli",
       "full": "Anthony Cirelli",
       "cap": 6.25,
@@ -93,15 +103,6 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "acirelli"
-     },
-     {
-      "n": "O'Reilly",
-      "full": "Sam O'Reilly",
-      "cap": 0.936,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "soreilly"
      },
      {
       "n": "Guentzel",
@@ -113,7 +114,7 @@
       "key": "jguentzel"
      }
     ],
-    "total": 16.19
+    "total": 21.75
    },
    {
     "label": "L3",
@@ -161,13 +162,13 @@
       "key": "jviel"
      },
      {
-      "n": "Mercuri",
-      "full": "Lucas Mercuri",
-      "cap": 0.914,
+      "n": "O'Reilly",
+      "full": "Sam O'Reilly",
+      "cap": 0.936,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "lmercuri"
+      "key": "soreilly"
      },
      {
       "n": "Sabourin",
@@ -179,7 +180,7 @@
       "key": "ssabourin"
      }
     ],
-    "total": 4.26
+    "total": 4.29
    },
    {
     "label": "D1",
@@ -282,9 +283,9 @@
   ],
   "injuries": [
    {
-    "n": "Hagel",
-    "status": "IR",
-    "cap": 6.5
+    "n": "Mercuri",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.914
    },
    {
     "n": "Lilleberg",
@@ -310,7 +311,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Vasilevskiy",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:26:34.794Z",
+  "_dfo_upd": "2026-12-26T15:38:32.047Z",
   "_dressed": {
    "ggoncalves": [
     "Goncalves",
@@ -324,13 +325,13 @@
     "Kucherov",
     9.5
    ],
+   "bhagel": [
+    "Hagel",
+    6.5
+   ],
    "acirelli": [
     "Cirelli",
     6.25
-   ],
-   "soreilly": [
-    "O'Reilly",
-    0.936
    ],
    "jguentzel": [
     "Guentzel",
@@ -352,9 +353,9 @@
     "Viel",
     2.5
    ],
-   "lmercuri": [
-    "Mercuri",
-    0.914
+   "soreilly": [
+    "O'Reilly",
+    0.936
    ],
    "ssabourin": [
     "Sabourin",
@@ -627,7 +628,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jmarkstrom",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Schmid",
@@ -662,7 +663,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
   "_starter": "Markstrom",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-22T15:13:51.692Z",
   "_dressed": {
    "btkachuk": [
@@ -752,26 +753,27 @@
    "label": "Top line vs top line",
    "away": 20.2,
    "home": 26.83,
-   "take": "Florida's top line outspends Tampa Bay's $26.83M to $20.20M, creating a $6.63M advantage led by Barkov at $10.00M."
+   "take": "Panthers' top line costs $6.63M more; Lightning need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 15.25,
    "home": 11.85,
-   "take": "Tampa Bay holds the upper hand on the top blue-line pairing, where Carlson and Moser combine for $15.25M against Florida's $11.85M duo."
+   "take": "Lightning' top pair costs $3.40M more; Panthers need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 9.5,
    "home": 6.0,
-   "take": "In net, projected starter Vasilevskiy earns $9.50M for the Lightning, exceeding Florida's Markstrom at $6.00M by $3.50M."
+   "take": "Vasilevskiy ($9.50M, projected starter) vs Markstrom ($6.00M, confirmed starter): Vasilevskiy costs $3.50M more in the crease."
   }
  ],
  "notes": [
-  "Hagel leaves $6.50M on injured reserve for Tampa Bay.",
-  "Kucherov skates on an expiring $9.50M deal for the Lightning.",
-  "Florida carries Luostarinen on an expiring $3.00M contract on the third forward line.",
-  "Jones is Florida's highest-paid defenseman at $9.50M on the second pairing."
+  "Biggest cap hit in the game: Barkov (FLA) at $10.00M.",
+  "Bargain in a top spot: Goncalves (TBL) plays L1 for $1.20M.",
+  "Contracts ending this season: Goncalves (TBL, $1.20M, RFA), Kucherov (TBL, $9.50M, ufa), Girgensons (TBL, $0.93M, UFA), O'Reilly (TBL, $0.94M, RFA), Sabourin (TBL, $0.85M, UFA).",
+  "TBL's injured or out players carry $6.53M in cap hit (Mercuri, Lilleberg, Holmberg, Geekie, Gourde).",
+  "FLA's injured or out players carry $1.75M in cap hit (Imama, Gadjovich)."
  ],
  "sources": [
   {
@@ -791,14 +793,18 @@
    "url": "https://www.nhl.com/gamecenter/2026020601"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 26, 6:00 AM ET",
- "lineup_checked": "2026-12-26T06:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Sat Dec 26, 11:00 AM ET",
+ "lineup_checked": "2026-12-26T11:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
- "_ai": true,
+ "lineup_changes": [
+  "TBL: Hagel ($6.50M) in; Mercuri ($0.91M) out",
+  "FLA: Markstrom confirmed as starter"
+ ],
+ "_ai": false,
  "code_v": 4,
  "next_check": {
   "at": "2026-12-26T12:00:00-05:00",

@@ -406,7 +406,7 @@
   "avg_skater": 4.31,
   "top_paid": "Josi $9.06M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:41 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 10:55 AM ET (via Max Herz)",
   "lines": [
    {
     "label": "L1",
@@ -623,7 +623,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jsaros",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Annunen",
@@ -658,8 +658,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
   "_starter": "Saros",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:41:33.287Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-26T15:55:29.282Z",
   "_dressed": {
    "sstamkos": [
     "Stamkos",
@@ -789,9 +789,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 7:00 AM ET",
- "lineup_checked": "2026-12-26T07:00-05:00",
+ "generated": "Updated Sat Dec 26, 11:00 AM ET",
+ "lineup_checked": "2026-12-26T11:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [],

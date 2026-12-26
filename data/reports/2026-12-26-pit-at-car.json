@@ -17,13 +17,13 @@
   },
   {
    "label": "In net",
-   "value": "$0.94M vs $2.00M",
-   "sub": "Murashov vs Kochetkov"
+   "value": "$2.80M vs $2.00M",
+   "sub": "Silovs vs Kochetkov"
   },
   {
    "label": "Not dressed, PIT",
    "value": "$32.50M",
-   "sub": "Pietila, Graves, Chinakhov, Lizotte"
+   "sub": "Gustafsson, Pietila, Graves, Chinakhov"
   },
   {
    "label": "Not dressed, CAR",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Murashov",
-      "full": "Sergei Murashov",
-      "cap": 0.936,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "smurashov",
-      "note": "projected starter"
-     },
-     {
       "n": "Silovs",
       "full": "Arturs Silovs",
       "cap": 2.8,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "asilovs",
+      "note": "projected starter"
+     },
+     {
+      "n": "Murashov",
+      "full": "Sergei Murashov",
+      "cap": 0.936,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "smurashov",
       "note": "backup"
      }
     ],
@@ -281,6 +281,11 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Gustafsson",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
    {
     "n": "Pietila",
     "status": "Healthy scratch (projected)",
@@ -323,7 +328,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
-  "_starter": "Murashov",
+  "_starter": "Silovs",
   "_starter_status": null,
   "_dfo_upd": "2026-12-23T18:35:18.607Z",
   "_dressed": {
@@ -399,13 +404,13 @@
     "Korczak",
     3.25
    ],
-   "smurashov": [
-    "Murashov",
-    0.936
-   ],
    "asilovs": [
     "Silovs",
     2.8
+   ],
+   "smurashov": [
+    "Murashov",
+    0.936
    ]
   }
  },
@@ -425,7 +430,7 @@
   "avg_skater": 4.79,
   "top_paid": "Aho $9.75M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 10:19 AM ET (based on last game, Dec 21)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 10:39 AM ET (via Walt Ruff)",
   "lines": [
    {
     "label": "L1",
@@ -642,7 +647,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pkochetkov",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Bussi",
@@ -677,8 +682,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
   "_starter": "Kochetkov",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-22T15:19:08.856Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-26T15:39:54.184Z",
   "_dressed": {
    "wcarrier": [
     "Carrier",
@@ -777,9 +782,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.936,
+   "away": 2.8,
    "home": 2.0,
-   "take": "Murashov ($0.94M, projected starter) vs Kochetkov ($2.00M, projected starter): Kochetkov costs $1.06M more in the crease."
+   "take": "Silovs ($2.80M, projected starter) vs Kochetkov ($2.00M, likely starter): Silovs costs $0.80M more in the crease."
   }
  ],
  "notes": [
@@ -807,12 +812,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 7:00 AM ET",
- "lineup_checked": "2026-12-26T07:00-05:00",
+ "generated": "Updated Sat Dec 26, 11:00 AM ET",
+ "lineup_checked": "2026-12-26T11:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "PIT: Silovs now in net (was Murashov)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
