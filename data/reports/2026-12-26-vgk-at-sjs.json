@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$2.00M vs $3.00M",
-   "sub": "Hart vs Nedeljkovic"
+   "value": "$6.25M vs $3.00M",
+   "sub": "Hill vs Nedeljkovic"
   },
   {
    "label": "Not dressed, VGK",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hart",
-      "full": "Carter Hart",
-      "cap": 2.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "chart",
-      "note": "projected starter"
-     },
-     {
       "n": "Hill",
       "full": "Adin Hill",
       "cap": 6.25,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ahill",
+      "note": "projected starter"
+     },
+     {
+      "n": "Hart",
+      "full": "Carter Hart",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "chart",
       "note": "backup"
      }
     ],
@@ -298,7 +298,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
-  "_starter": "Hart",
+  "_starter": "Hill",
   "_starter_status": null,
   "_dfo_upd": "2026-12-23T18:52:58.290Z",
   "_dressed": {
@@ -374,13 +374,13 @@
     "Coghlan",
     0.875
    ],
-   "chart": [
-    "Hart",
-    2.0
-   ],
    "ahill": [
     "Hill",
     6.25
+   ],
+   "chart": [
+    "Hart",
+    2.0
    ]
   }
  },
@@ -389,7 +389,7 @@
   "abbr": "SJS",
   "color": "#05535D",
   "cap_total": 101.99,
-  "cap_space": 3.62,
+  "cap_space": 3.65,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -768,9 +768,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 2.0,
+   "away": 6.25,
    "home": 3.0,
-   "take": "Hart ($2.00M, projected starter) vs Nedeljkovic ($3.00M, projected starter): Nedeljkovic costs $1.00M more in the crease."
+   "take": "Hill ($6.25M, projected starter) vs Nedeljkovic ($3.00M, projected starter): Hill costs $3.25M more in the crease."
   }
  ],
  "notes": [
@@ -799,14 +799,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 25, 10:15 PM ET",
- "lineup_checked": "2026-12-25T22:15-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Sat Dec 26, 10:00 AM ET",
+ "lineup_checked": "2026-12-26T10:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "VGK: Hill now in net (was Hart)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-26T10:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-26T16:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

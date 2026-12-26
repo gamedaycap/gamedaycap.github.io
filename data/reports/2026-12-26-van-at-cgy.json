@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$1.10M vs $7.50M",
-   "sub": "Merilainen vs Wolf"
+   "value": "$1.10M vs $1.35M",
+   "sub": "Merilainen vs Cooley"
   },
   {
    "label": "Not dressed, VAN",
@@ -36,7 +36,7 @@
   "abbr": "VAN",
   "color": "#07346F",
   "cap_total": 89.61,
-  "cap_space": 25.85,
+  "cap_space": 26.09,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -414,7 +414,7 @@
   "abbr": "CGY",
   "color": "#E03A3E",
   "cap_total": 90.73,
-  "cap_space": 23.84,
+  "cap_space": 24.06,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -635,16 +635,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Wolf",
-      "full": "Dustin Wolf",
-      "cap": 7.5,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "dwolf",
-      "note": "projected starter"
-     },
-     {
       "n": "Cooley",
       "full": "Devin Cooley",
       "cap": 1.35,
@@ -652,6 +642,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "dcooley",
+      "note": "projected starter"
+     },
+     {
+      "n": "Wolf",
+      "full": "Dustin Wolf",
+      "cap": 7.5,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dwolf",
       "note": "backup"
      }
     ],
@@ -686,7 +686,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
-  "_starter": "Wolf",
+  "_starter": "Cooley",
   "_starter_status": null,
   "_dfo_upd": "2026-12-23T18:42:34.376Z",
   "_dressed": {
@@ -762,13 +762,13 @@
     "Pachal",
     1.188
    ],
-   "dwolf": [
-    "Wolf",
-    7.5
-   ],
    "dcooley": [
     "Cooley",
     1.35
+   ],
+   "dwolf": [
+    "Wolf",
+    7.5
    ]
   }
  },
@@ -788,8 +788,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 1.1,
-   "home": 7.5,
-   "take": "Merilainen ($1.10M, projected starter) vs Wolf ($7.50M, projected starter): Wolf costs $6.40M more in the crease."
+   "home": 1.35,
+   "take": "Merilainen ($1.10M, projected starter) vs Cooley ($1.35M, projected starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -818,14 +818,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Dec 25, 10:15 PM ET",
- "lineup_checked": "2026-12-25T22:15-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Sat Dec 26, 10:00 AM ET",
+ "lineup_checked": "2026-12-26T10:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "CGY: Cooley now in net (was Wolf)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-26T10:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-26T16:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
