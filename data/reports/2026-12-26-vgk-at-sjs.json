@@ -4,7 +4,7 @@
  "nhl_id": 2026020611,
  "away_nick": "Golden Knights",
  "home_nick": "Sharks",
- "headline": "Golden Knights dress $19.93M more than the Sharks tonight",
+ "headline": "Golden Knights dress $19.15M more than the Sharks tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "10:00 PM ET",
  "venue": "SAP Center at San Jose",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$22.78M",
-   "sub": "VGK $28.00M vs SJS $5.22M"
+   "value": "$25.95M",
+   "sub": "VGK $28.00M vs SJS $2.05M"
   },
   {
    "label": "In net",
@@ -23,12 +23,12 @@
   {
    "label": "Not dressed, VGK",
    "value": "$12.64M",
-   "sub": "Howden, Olofsson, Andersson"
+   "sub": "Kmec, Howden, Olofsson, Andersson"
   },
   {
    "label": "Not dressed, SJS",
-   "value": "$6.55M",
-   "sub": "Dellandrea, Allan, Chernyshov, Musty"
+   "value": "$5.78M",
+   "sub": "Lund, Allan, Chernyshov, Musty"
   }
  ],
  "away": {
@@ -282,6 +282,11 @@
   ],
   "injuries": [
    {
+    "n": "Kmec",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
     "n": "Howden",
     "status": "IR",
     "cap": 2.5
@@ -393,26 +398,27 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 74.16,
-  "fwd": 39.64,
+  "dressed_total": 74.94,
+  "fwd": 40.42,
   "def": 30.37,
   "goalies": 4.15,
-  "avg_skater": 3.89,
+  "avg_skater": 3.93,
   "top_paid": "Nurse $9.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:51 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 1:53 PM ET (via Max Miller)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Graf",
-      "full": "Collin Graf",
-      "cap": 4.25,
+      "n": "Stenberg",
+      "full": "Ivar Stenberg",
+      "cap": 1.075,
       "yrs": "3 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "cgraf"
+      "key": "istenberg",
+      "note": "game-time decision"
      },
      {
       "n": "Celebrini",
@@ -433,7 +439,7 @@
       "key": "wsmith"
      }
     ],
-    "total": 5.22
+    "total": 2.05
    },
    {
     "label": "L2",
@@ -481,26 +487,25 @@
       "key": "mmarchment"
      },
      {
-      "n": "Misa",
-      "full": "Michael Misa",
-      "cap": 0.986,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "mmisa",
-      "note": "game-time decision"
+      "n": "Gaudette",
+      "full": "Adam Gaudette",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "agaudette"
      },
      {
-      "n": "Lund",
-      "full": "Cameron Lund",
-      "cap": 0.942,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
+      "n": "Graf",
+      "full": "Collin Graf",
+      "cap": 4.25,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
       "kind": "RFA",
-      "key": "clund"
+      "key": "cgraf"
      }
     ],
-    "total": 8.68
+    "total": 13.0
    },
    {
     "label": "L4",
@@ -524,16 +529,16 @@
       "key": "zostapchuk"
      },
      {
-      "n": "Gaudette",
-      "full": "Adam Gaudette",
-      "cap": 2.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Dellandrea",
+      "full": "Ty Dellandrea",
+      "cap": 1.625,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "agaudette"
+      "key": "tdellandrea"
      }
     ],
-    "total": 7.99
+    "total": 7.62
    },
    {
     "label": "D1",
@@ -636,9 +641,9 @@
   ],
   "injuries": [
    {
-    "n": "Dellandrea",
+    "n": "Lund",
     "status": "Healthy scratch (projected)",
-    "cap": 1.625
+    "cap": 0.942
    },
    {
     "n": "Allan",
@@ -661,19 +666,19 @@
     "cap": 2.0
    },
    {
-    "n": "Stenberg",
+    "n": "Misa",
     "status": "Day-to-day",
-    "cap": 1.075
+    "cap": 0.986
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:51:03.937Z",
+  "_dfo_upd": "2026-12-26T18:53:01.651Z",
   "_dressed": {
-   "cgraf": [
-    "Graf",
-    4.25
+   "istenberg": [
+    "Stenberg",
+    1.075
    ],
    "mcelebrini": [
     "Celebrini",
@@ -699,13 +704,13 @@
     "Marchment",
     6.75
    ],
-   "mmisa": [
-    "Misa",
-    0.986
+   "agaudette": [
+    "Gaudette",
+    2.0
    ],
-   "clund": [
-    "Lund",
-    0.942
+   "cgraf": [
+    "Graf",
+    4.25
    ],
    "bgoodrow": [
     "Goodrow",
@@ -715,9 +720,9 @@
     "Ostapchuk",
     2.35
    ],
-   "agaudette": [
-    "Gaudette",
-    2.0
+   "tdellandrea": [
+    "Dellandrea",
+    1.625
    ],
    "dnurse": [
     "Nurse",
@@ -757,8 +762,8 @@
   {
    "label": "Top line vs top line",
    "away": 28.0,
-   "home": 5.22,
-   "take": "Golden Knights' top line costs $22.78M more; Sharks need theirs to outplay the price tag."
+   "home": 2.05,
+   "take": "Golden Knights' top line costs $25.95M more; Sharks need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -778,7 +783,7 @@
   "Bargain in a top spot: Connelly (VGK) plays L2 for $0.97M.",
   "Contracts ending this season: Stone (VGK, $9.50M, UFA), Karlsson (VGK, $5.90M, UFA), Lavoie (VGK, $0.90M, RFA), Bowman (VGK, $0.91M, RFA), Rondbjerg (VGK, $0.85M, UFA).",
   "VGK's injured or out players carry $12.64M in cap hit (Howden, Olofsson, Andersson).",
-  "SJS's injured or out players carry $6.55M in cap hit (Dellandrea, Chernyshov, Musty, Askarov, Stenberg)."
+  "SJS's injured or out players carry $5.78M in cap hit (Lund, Chernyshov, Musty, Askarov, Misa)."
  ],
  "sources": [
   {
@@ -799,13 +804,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 10:00 AM ET",
- "lineup_checked": "2026-12-26T10:00-05:00",
+ "generated": "Updated Sat Dec 26, 2:00 PM ET",
+ "lineup_checked": "2026-12-26T14:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [
-  "VGK: Hill now in net (was Hart)"
+  "VGK: Hill now in net (was Hart)",
+  "SJS: Stenberg ($1.07M), Dellandrea ($1.62M) in; Misa ($0.99M), Lund ($0.94M) out"
  ],
  "_ai": false,
  "code_v": 4,

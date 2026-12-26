@@ -4,7 +4,7 @@
  "nhl_id": 2026020608,
  "away_nick": "Jets",
  "home_nick": "Wild",
- "headline": "Wild dress $12.96M more than the Jets tonight",
+ "headline": "Wild dress $20.28M more than the Jets tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "7:00 PM ET",
  "venue": "Grand Casino Arena",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, WPG",
-   "value": "$9.49M",
-   "sub": "Gregor, Bauer, Bjugstad, DeMelo"
+   "value": "$17.65M",
+   "sub": "Koepke, Fleury, Bjugstad, Vilardi"
   },
   {
    "label": "Not dressed, MIN",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 84.43,
-  "fwd": 54.97,
-  "def": 24.8,
+  "dressed_total": 77.11,
+  "fwd": 47.73,
+  "def": 24.72,
   "goalies": 4.66,
-  "avg_skater": 4.43,
+  "avg_skater": 4.02,
   "top_paid": "Connor $12.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 12:14 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 1:04 PM ET (via Mitchell Clinton)",
   "lines": [
    {
     "label": "L1",
@@ -104,28 +104,28 @@
       "key": "mbarron"
      },
      {
-      "n": "Vilardi",
-      "full": "Gabriel Vilardi",
-      "cap": 7.5,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "gvilardi"
+      "n": "Mercer",
+      "full": "Dawson Mercer",
+      "cap": 4.0,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dmercer"
      }
     ],
-    "total": 15.35
+    "total": 11.85
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "Iafallo",
-      "full": "Alex Iafallo",
-      "cap": 3.667,
-      "yrs": "2 yrs, UFA",
+      "n": "Rosen",
+      "full": "Isak Rosen",
+      "cap": 0.925,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "aiafallo"
+      "kind": "RFA",
+      "key": "irosen"
      },
      {
       "n": "Lowry",
@@ -137,28 +137,28 @@
       "key": "alowry"
      },
      {
-      "n": "Mercer",
-      "full": "Dawson Mercer",
-      "cap": 4.0,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "dmercer"
+      "n": "Iafallo",
+      "full": "Alex Iafallo",
+      "cap": 3.667,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "aiafallo"
      }
     ],
-    "total": 12.67
+    "total": 9.59
    },
    {
     "label": "L4",
     "players": [
      {
-      "n": "Koepke",
-      "full": "Cole Koepke",
-      "cap": 1.45,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Gregor",
+      "full": "Noah Gregor",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "ckoepke"
+      "key": "ngregor"
      },
      {
       "n": "Namestnikov",
@@ -170,16 +170,16 @@
       "key": "vnamestnikov"
      },
      {
-      "n": "Rosen",
-      "full": "Isak Rosen",
-      "cap": 0.925,
+      "n": "Bauer",
+      "full": "Tyrel Bauer",
+      "cap": 0.875,
       "yrs": "2 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "irosen"
+      "key": "tbauer"
      }
     ],
-    "total": 5.38
+    "total": 4.72
    },
    {
     "label": "D1",
@@ -194,16 +194,16 @@
       "key": "jmorrissey"
      },
      {
-      "n": "Ferraro",
-      "full": "Mario Ferraro",
-      "cap": 4.0,
-      "yrs": "3 yrs, UFA",
+      "n": "Salomonsson",
+      "full": "Elias Salomonsson",
+      "cap": 0.865,
+      "yrs": null,
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mferraro"
+      "kind": "RFA",
+      "key": "esalomonsson"
      }
     ],
-    "total": 10.25
+    "total": 7.12
    },
    {
     "label": "D2",
@@ -233,13 +233,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Fleury",
-      "full": "Haydn Fleury",
-      "cap": 0.95,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Ferraro",
+      "full": "Mario Ferraro",
+      "cap": 4.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "hfleury"
+      "key": "mferraro"
      },
      {
       "n": "Thrun",
@@ -251,7 +251,7 @@
       "key": "hthrun"
      }
     ],
-    "total": 1.8
+    "total": 4.85
    },
    {
     "label": "G",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "DiVincentiis",
@@ -282,19 +282,24 @@
   ],
   "injuries": [
    {
-    "n": "Gregor",
+    "n": "Koepke",
     "status": "Healthy scratch (projected)",
-    "cap": null
+    "cap": 1.45
    },
    {
-    "n": "Bauer",
+    "n": "Fleury",
     "status": "Healthy scratch (projected)",
-    "cap": 0.875
+    "cap": 0.95
    },
    {
     "n": "Bjugstad",
     "status": "IR",
     "cap": 1.75
+   },
+   {
+    "n": "Vilardi",
+    "status": "IR",
+    "cap": 7.5
    },
    {
     "n": "DeMelo",
@@ -303,19 +308,14 @@
    },
    {
     "n": "Daws",
-    "status": "Day-to-day",
+    "status": "IR",
     "cap": 1.1
-   },
-   {
-    "n": "Salomonsson",
-    "status": "Day-to-day",
-    "cap": 0.865
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Skinner",
-  "_starter_status": "Likely",
-  "_dfo_upd": "2026-12-26T17:14:45.314Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-26T18:04:44.356Z",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -337,41 +337,41 @@
     "Barron",
     1.85
    ],
-   "gvilardi": [
-    "Vilardi",
-    7.5
-   ],
-   "aiafallo": [
-    "Iafallo",
-    3.667
-   ],
-   "alowry": [
-    "Lowry",
-    5.0
-   ],
    "dmercer": [
     "Mercer",
     4.0
-   ],
-   "ckoepke": [
-    "Koepke",
-    1.45
-   ],
-   "vnamestnikov": [
-    "Namestnikov",
-    3.0
    ],
    "irosen": [
     "Rosen",
     0.925
    ],
+   "alowry": [
+    "Lowry",
+    5.0
+   ],
+   "aiafallo": [
+    "Iafallo",
+    3.667
+   ],
+   "ngregor": [
+    "Gregor",
+    0.85
+   ],
+   "vnamestnikov": [
+    "Namestnikov",
+    3.0
+   ],
+   "tbauer": [
+    "Bauer",
+    0.875
+   ],
    "jmorrissey": [
     "Morrissey",
     6.25
    ],
-   "mferraro": [
-    "Ferraro",
-    4.0
+   "esalomonsson": [
+    "Salomonsson",
+    0.865
    ],
    "dsamberg": [
     "Samberg",
@@ -381,9 +381,9 @@
     "Pionk",
     7.0
    ],
-   "hfleury": [
-    "Fleury",
-    0.95
+   "mferraro": [
+    "Ferraro",
+    4.0
    ],
    "hthrun": [
     "Thrun",
@@ -761,22 +761,22 @@
   },
   {
    "label": "Top pair vs top pair",
-   "away": 10.25,
+   "away": 7.12,
    "home": 15.43,
-   "take": "Wild' top pair costs $5.18M more; Jets need theirs to outplay the price tag."
+   "take": "Wild' top pair costs $8.31M more; Jets need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.75,
    "home": 2.2,
-   "take": "Skinner ($3.75M, projected starter) vs Wallstedt ($2.20M, confirmed starter): Skinner costs $1.55M more in the crease."
+   "take": "Skinner ($3.75M, confirmed starter) vs Wallstedt ($2.20M, confirmed starter): Skinner costs $1.55M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Kaprizov (MIN) at $17.00M.",
-  "Bargain in a top spot: Bj\u00f6rck (WPG) plays L1 for $1.07M.",
-  "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Namestnikov (WPG, $3.00M, UFA), Fleury (WPG, $0.95M, UFA), Thrun (WPG, $0.85M, RFA).",
-  "WPG's injured or out players carry $9.49M in cap hit (Bauer, Bjugstad, DeMelo, Daws, Salomonsson).",
+  "Bargain in a top spot: Salomonsson (WPG) plays D1 for $0.86M.",
+  "Contracts ending this season: Barron (WPG, $1.85M, UFA), Mercer (WPG, $4.00M, RFA), Gregor (WPG, $0.85M, UFA), Namestnikov (WPG, $3.00M, UFA), Thrun (WPG, $0.85M, RFA).",
+  "WPG's injured or out players carry $17.65M in cap hit (Koepke, Fleury, Bjugstad, Vilardi, DeMelo, Daws).",
   "MIN's injured or out players carry $5.20M in cap hit (Kiersted, Spacek, Trenin)."
  ],
  "sources": [
@@ -798,15 +798,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 1:00 PM ET",
- "lineup_checked": "2026-12-26T13:00-05:00",
+ "generated": "Updated Sat Dec 26, 2:00 PM ET",
+ "lineup_checked": "2026-12-26T14:00-05:00",
  "lineup_checks": [
   "dfo",
   "t360",
   "t720"
  ],
  "lineup_changes": [
-  "MIN: Wallstedt confirmed as starter"
+  "MIN: Wallstedt confirmed as starter",
+  "WPG: Gregor ($0.85M), Bauer ($0.88M), Salomonsson ($0.86M) in; Vilardi ($7.50M), Koepke ($1.45M), Fleury ($0.95M) out",
+  "WPG: Skinner confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,

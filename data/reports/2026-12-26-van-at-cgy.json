@@ -4,7 +4,7 @@
  "nhl_id": 2026020609,
  "away_nick": "Canucks",
  "home_nick": "Flames",
- "headline": "Flames dress $20.23M more than the Canucks tonight",
+ "headline": "Flames dress $20.19M more than the Canucks tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "10:00 PM ET",
  "venue": "Scotiabank Saddledome",
@@ -17,13 +17,13 @@
   },
   {
    "label": "In net",
-   "value": "$1.10M vs $1.35M",
-   "sub": "Merilainen vs Cooley"
+   "value": "$1.10M vs $7.50M",
+   "sub": "Merilainen vs Wolf"
   },
   {
    "label": "Not dressed, VAN",
-   "value": "$31.82M",
-   "sub": "Bains, Brisebois, Crotty, Demko"
+   "value": "$32.63M",
+   "sub": "Reinhardt, Brisebois, Crotty, Demko"
   },
   {
    "label": "Not dressed, CGY",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 53.8,
-  "fwd": 30.92,
+  "dressed_total": 53.84,
+  "fwd": 30.96,
   "def": 17.28,
   "goalies": 5.6,
   "avg_skater": 2.68,
   "top_paid": "Boeser $7.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 10:18 AM ET (based on last game, Dec 21)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 1:37 PM ET (via Thomas Drance)",
   "lines": [
    {
     "label": "L1",
@@ -119,13 +119,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Gallagher",
-      "full": "Brendan Gallagher",
-      "cap": 6.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "bgallagher"
+      "n": "Lekkerimaki",
+      "full": "Jonathan Lekkerimaki",
+      "cap": 0.918,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jlekkerimaki"
      },
      {
       "n": "Quillan",
@@ -137,13 +137,13 @@
       "key": "jquillan"
      },
      {
-      "n": "Lekkerimaki",
-      "full": "Jonathan Lekkerimaki",
-      "cap": 0.918,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jlekkerimaki"
+      "n": "Gallagher",
+      "full": "Brendan Gallagher",
+      "cap": 6.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bgallagher"
      }
     ],
     "total": 8.27
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Reinhardt",
-      "full": "Cole Reinhardt",
-      "cap": 0.812,
-      "yrs": "1 yr, UFA",
+      "n": "Bains",
+      "full": "Arshdeep Bains",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "creinhardt"
+      "kind": "RFA",
+      "key": "abains"
      },
      {
       "n": "Wouters",
@@ -179,7 +179,7 @@
       "key": "pcotter"
      }
     ],
-    "total": 3.81
+    "total": 3.85
    },
    {
     "label": "D1",
@@ -218,16 +218,16 @@
       "key": "joleksiak"
      },
      {
-      "n": "Schenn",
-      "full": "Luke Schenn",
-      "cap": 2.25,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "lschenn"
+      "n": "Willander",
+      "full": "Tom Willander",
+      "cap": 0.973,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "twillander"
      }
     ],
-    "total": 7.25
+    "total": 5.97
    },
    {
     "label": "D3",
@@ -242,16 +242,16 @@
       "key": "kkudryavtsev"
      },
      {
-      "n": "Willander",
-      "full": "Tom Willander",
-      "cap": 0.973,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "twillander"
+      "n": "Schenn",
+      "full": "Luke Schenn",
+      "cap": 2.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "lschenn"
      }
     ],
-    "total": 1.87
+    "total": 3.15
    },
    {
     "label": "G",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "lmerilainen",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Lankinen",
@@ -282,9 +282,9 @@
   ],
   "injuries": [
    {
-    "n": "Bains",
+    "n": "Reinhardt",
     "status": "Healthy scratch (projected)",
-    "cap": null
+    "cap": 0.812
    },
    {
     "n": "Brisebois",
@@ -324,8 +324,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
   "_starter": "Merilainen",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-22T15:18:09.862Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-26T18:37:24.727Z",
   "_dressed": {
    "lohgren": [
     "Ohgren",
@@ -351,21 +351,21 @@
     "Karlsson",
     2.25
    ],
-   "bgallagher": [
-    "Gallagher",
-    6.5
+   "jlekkerimaki": [
+    "Lekkerimaki",
+    0.918
    ],
    "jquillan": [
     "Quillan",
     0.85
    ],
-   "jlekkerimaki": [
-    "Lekkerimaki",
-    0.918
+   "bgallagher": [
+    "Gallagher",
+    6.5
    ],
-   "creinhardt": [
-    "Reinhardt",
-    0.812
+   "abains": [
+    "Bains",
+    0.85
    ],
    "cwouters": [
     "Wouters",
@@ -387,17 +387,17 @@
     "Oleksiak",
     5.0
    ],
-   "lschenn": [
-    "Schenn",
-    2.25
+   "twillander": [
+    "Willander",
+    0.973
    ],
    "kkudryavtsev": [
     "Kudryavtsev",
     0.9
    ],
-   "twillander": [
-    "Willander",
-    0.973
+   "lschenn": [
+    "Schenn",
+    2.25
    ],
    "lmerilainen": [
     "Merilainen",
@@ -425,7 +425,7 @@
   "avg_skater": 3.62,
   "top_paid": "Huberdeau $10.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:42 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 1:28 PM ET (via Pat Steinberg)",
   "lines": [
    {
     "label": "L1",
@@ -572,16 +572,16 @@
       "key": "jmiddleton"
      },
      {
-      "n": "Whitecloud",
-      "full": "Zach Whitecloud",
-      "cap": 2.75,
-      "yrs": "2 yrs, UFA",
+      "n": "Nemec",
+      "full": "Simon Nemec",
+      "cap": 7.25,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "zwhitecloud"
+      "key": "snemec"
      }
     ],
-    "total": 7.1
+    "total": 11.6
    },
    {
     "label": "D2",
@@ -596,16 +596,16 @@
       "key": "jhanley"
      },
      {
-      "n": "Nemec",
-      "full": "Simon Nemec",
-      "cap": 7.25,
-      "yrs": "5 yrs, UFA",
+      "n": "Whitecloud",
+      "full": "Zach Whitecloud",
+      "cap": 2.75,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "snemec"
+      "key": "zwhitecloud"
      }
     ],
-    "total": 9.0
+    "total": 4.5
    },
    {
     "label": "D3",
@@ -635,16 +635,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Cooley",
-      "full": "Devin Cooley",
-      "cap": 1.35,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "dcooley",
-      "note": "projected starter"
-     },
-     {
       "n": "Wolf",
       "full": "Dustin Wolf",
       "cap": 7.5,
@@ -652,6 +642,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "dwolf",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Cooley",
+      "full": "Devin Cooley",
+      "cap": 1.35,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dcooley",
       "note": "backup"
      }
     ],
@@ -686,9 +686,9 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
-  "_starter": "Cooley",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:42:34.376Z",
+  "_starter": "Wolf",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-26T18:28:35.668Z",
   "_dressed": {
    "jhuberdeau": [
     "Huberdeau",
@@ -742,17 +742,17 @@
     "Middleton",
     4.35
    ],
-   "zwhitecloud": [
-    "Whitecloud",
-    2.75
+   "snemec": [
+    "Nemec",
+    7.25
    ],
    "jhanley": [
     "Hanley",
     1.75
    ],
-   "snemec": [
-    "Nemec",
-    7.25
+   "zwhitecloud": [
+    "Whitecloud",
+    2.75
    ],
    "ykuznetsov": [
     "Kuznetsov",
@@ -762,13 +762,13 @@
     "Pachal",
     1.188
    ],
-   "dcooley": [
-    "Cooley",
-    1.35
-   ],
    "dwolf": [
     "Wolf",
     7.5
+   ],
+   "dcooley": [
+    "Cooley",
+    1.35
    ]
   }
  },
@@ -782,21 +782,21 @@
   {
    "label": "Top pair vs top pair",
    "away": 8.16,
-   "home": 7.1,
-   "take": "Canucks' top pair costs $1.06M more; Flames need theirs to outplay the price tag."
+   "home": 11.6,
+   "take": "Flames' top pair costs $3.44M more; Canucks need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.1,
-   "home": 1.35,
-   "take": "Merilainen ($1.10M, projected starter) vs Cooley ($1.35M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "home": 7.5,
+   "take": "Merilainen ($1.10M, likely starter) vs Wolf ($7.50M, confirmed starter): Wolf costs $6.40M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Huberdeau (CGY) at $10.50M.",
   "Bargain in a top spot: Ohgren (VAN) plays L1 for $0.89M.",
-  "Contracts ending this season: O'Connor (VAN, $2.50M, UFA), Mueller (VAN, $0.94M, RFA), Gallagher (VAN, $6.50M, UFA), Quillan (VAN, $0.85M, RFA), Reinhardt (VAN, $0.81M, UFA).",
-  "VAN's injured or out players carry $31.82M in cap hit (Crotty, Demko, Chytil, Buium, DeBrusk, E. Pettersson).",
+  "Contracts ending this season: O'Connor (VAN, $2.50M, UFA), Mueller (VAN, $0.94M, RFA), Quillan (VAN, $0.85M, RFA), Gallagher (VAN, $6.50M, UFA), Bains (VAN, $0.85M, RFA).",
+  "VAN's injured or out players carry $32.63M in cap hit (Reinhardt, Crotty, Demko, Chytil, Buium, DeBrusk, E. Pettersson).",
   "CGY's injured or out players carry $8.18M in cap hit (Englund, Bahl, Othmann, Parekh)."
  ],
  "sources": [
@@ -818,13 +818,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 10:00 AM ET",
- "lineup_checked": "2026-12-26T10:00-05:00",
+ "generated": "Updated Sat Dec 26, 2:00 PM ET",
+ "lineup_checked": "2026-12-26T14:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [
-  "CGY: Cooley now in net (was Wolf)"
+  "CGY: Cooley now in net (was Wolf)",
+  "VAN: Bains ($0.85M) in; Reinhardt ($0.81M) out",
+  "CGY: Wolf now in net (was Cooley)"
  ],
  "_ai": false,
  "code_v": 4,

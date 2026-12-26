@@ -2792,6 +2792,10 @@
 }
 },
 "VAN": {
+"abains": {
+"cap": 0.85,
+"n": "Arshdeep Bains"
+},
 "bboeser": {
 "cap": 7.25,
 "n": "Brock Boeser"
@@ -3083,6 +3087,10 @@
 "ndaws": {
 "cap": 1.1,
 "n": "Nico Daws"
+},
+"ngregor": {
+"cap": 0.85,
+"n": "Noah Gregor"
 },
 "npionk": {
 "cap": 7.0,
