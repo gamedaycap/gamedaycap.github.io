@@ -265,7 +265,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "avasilevskiy",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Hildeby",
@@ -310,7 +310,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Vasilevskiy",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dfo_upd": "2026-12-26T15:38:32.047Z",
   "_dressed": {
    "ggoncalves": [
@@ -794,10 +794,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 12:00 PM ET",
- "lineup_checked": "2026-12-26T12:00-05:00",
+ "generated": "Updated Sat Dec 26, 3:00 PM ET",
+ "lineup_checked": "2026-12-26T15:00-05:00",
  "lineup_checks": [
   "dfo",
+  "t180",
   "t360",
   "t720"
  ],
@@ -808,7 +809,7 @@
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-26T15:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-26T16:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }

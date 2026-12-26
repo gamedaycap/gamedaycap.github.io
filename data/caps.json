@@ -620,6 +620,10 @@
 "cap": 6.25,
 "n": "Bowen Byram"
 },
+"cbedard": {
+"cap": 15.0,
+"n": "Connor Bedard"
+},
 "csmith": {
 "cap": 3.0,
 "n": "Cole Smith"
@@ -655,6 +659,10 @@
 "omoore": {
 "cap": 0.942,
 "n": "Oliver Moore"
+},
+"pkane": {
+"cap": 8.0,
+"n": "Patrick Kane"
 },
 "rdonato": {
 "cap": 4.0,
@@ -2004,6 +2012,10 @@
 "cap": 1.5,
 "n": "David Jiricek"
 },
+"dvladar": {
+"cap": 3.35,
+"n": "Dan Vladar"
+},
 "eportillo": {
 "cap": 0.833,
 "n": "Erik Portillo"
@@ -2031,6 +2043,10 @@
 "ncates": {
 "cap": 4.0,
 "n": "Noah Cates"
+},
+"ngrebenkin": {
+"cap": 1.1,
+"n": "Nikita Grebenkin"
 },
 "nseeler": {
 "cap": 2.7,
