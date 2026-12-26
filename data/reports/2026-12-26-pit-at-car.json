@@ -816,6 +816,7 @@
  "lineup_checked": "2026-12-26T13:00-05:00",
  "lineup_checks": [
   "dfo",
+  "t180",
   "t360",
   "t720"
  ],
