@@ -1,0 +1,806 @@
+{
+ "id": "2026-12-26-cbj-at-wsh",
+ "puck_drop": "2026-12-26T20:00:00-05:00",
+ "nhl_id": 2026020605,
+ "away_nick": "Blue Jackets",
+ "home_nick": "Capitals",
+ "headline": "Capitals dress $4.11M more than the Blue Jackets tonight",
+ "date": "Sat, Dec 26, 2026",
+ "time": "8:00 PM ET",
+ "venue": "Capital One Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$8.00M",
+   "sub": "CBJ $10.41M vs WSH $18.41M"
+  },
+  {
+   "label": "In net",
+   "value": "$5.00M vs $5.85M",
+   "sub": "Greaves vs Thompson"
+  },
+  {
+   "label": "Not dressed, CBJ",
+   "value": "$18.50M",
+   "sub": "Lomberg, Gudbranson, Olivier, Fantilli"
+  },
+  {
+   "label": "Not dressed, WSH",
+   "value": "$17.60M",
+   "sub": "Frank, St. Ivany, Chychrun, Jenner"
+  }
+ ],
+ "away": {
+  "name": "Columbus Blue Jackets",
+  "abbr": "CBJ",
+  "color": "#00285C",
+  "cap_total": 103.66,
+  "cap_space": 0.89,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 82.16,
+  "fwd": 45.89,
+  "def": 30.32,
+  "goalies": 5.95,
+  "avg_skater": 4.23,
+  "top_paid": "Werenski $9.58M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 23, 1:37 PM ET (based on last game, Dec 22)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Knies",
+      "full": "Matthew Knies",
+      "cap": 7.75,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mknies"
+     },
+     {
+      "n": "Del Bel Belluz",
+      "full": "Luca Del Bel Belluz",
+      "cap": 0.86,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "ldelbelbelluz"
+     },
+     {
+      "n": "Johnson",
+      "full": "Kent Johnson",
+      "cap": 1.8,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "kjohnson"
+     }
+    ],
+    "total": 10.41
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Sillinger",
+      "full": "Cole Sillinger",
+      "cap": 4.625,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "csillinger"
+     },
+     {
+      "n": "Coyle",
+      "full": "Charlie Coyle",
+      "cap": 6.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ccoyle"
+     },
+     {
+      "n": "Nichushkin",
+      "full": "Valeri Nichushkin",
+      "cap": 6.125,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vnichushkin"
+     }
+    ],
+    "total": 16.75
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Voronkov",
+      "full": "Dmitri Voronkov",
+      "cap": 4.175,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "dvoronkov"
+     },
+     {
+      "n": "Monahan",
+      "full": "Sean Monahan",
+      "cap": 5.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "smonahan"
+     },
+     {
+      "n": "Garland",
+      "full": "Conor Garland",
+      "cap": 6.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cgarland"
+     }
+    ],
+    "total": 15.68
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Pyyhtia",
+      "full": "Mikael Pyyhtia",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mpyyhtia"
+     },
+     {
+      "n": "Lundestrom",
+      "full": "Isac Lundestrom",
+      "cap": 1.3,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ilundestrom"
+     },
+     {
+      "n": "Williams",
+      "full": "Jack Williams",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jwilliams"
+     }
+    ],
+    "total": 3.05
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Werenski",
+      "full": "Zach Werenski",
+      "cap": 9.583,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "zwerenski"
+     },
+     {
+      "n": "Severson",
+      "full": "Damon Severson",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dseverson"
+     }
+    ],
+    "total": 15.83
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Provorov",
+      "full": "Ivan Provorov",
+      "cap": 8.5,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "iprovorov"
+     },
+     {
+      "n": "Mateychuk",
+      "full": "Denton Mateychuk",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dmateychuk"
+     }
+    ],
+    "total": 9.39
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Christiansen",
+      "full": "Jake Christiansen",
+      "cap": 0.975,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jchristiansen"
+     },
+     {
+      "n": "Fabbro",
+      "full": "Dante Fabbro",
+      "cap": 4.125,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dfabbro"
+     }
+    ],
+    "total": 5.1
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Greaves",
+      "full": "Jet Greaves",
+      "cap": 5.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jgreaves",
+      "note": "projected starter"
+     },
+     {
+      "n": "Talbot",
+      "full": "Cam Talbot",
+      "cap": 0.95,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ctalbot",
+      "note": "backup"
+     }
+    ],
+    "total": 5.95
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Lomberg",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
+    "n": "Gudbranson",
+    "status": "Healthy scratch (projected)",
+    "cap": 1.75
+   },
+   {
+    "n": "Olivier",
+    "status": "IR",
+    "cap": 3.0
+   },
+   {
+    "n": "Fantilli",
+    "status": "Day-to-day",
+    "cap": 13.75
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
+  "_starter": "Greaves",
+  "_starter_status": null,
+  "_dfo_upd": "2026-12-23T18:37:30.368Z",
+  "_dressed": {
+   "mknies": [
+    "Knies",
+    7.75
+   ],
+   "ldelbelbelluz": [
+    "Del Bel Belluz",
+    0.86
+   ],
+   "kjohnson": [
+    "Johnson",
+    1.8
+   ],
+   "csillinger": [
+    "Sillinger",
+    4.625
+   ],
+   "ccoyle": [
+    "Coyle",
+    6.0
+   ],
+   "vnichushkin": [
+    "Nichushkin",
+    6.125
+   ],
+   "dvoronkov": [
+    "Voronkov",
+    4.175
+   ],
+   "smonahan": [
+    "Monahan",
+    5.5
+   ],
+   "cgarland": [
+    "Garland",
+    6.0
+   ],
+   "mpyyhtia": [
+    "Pyyhtia",
+    0.875
+   ],
+   "ilundestrom": [
+    "Lundestrom",
+    1.3
+   ],
+   "jwilliams": [
+    "Williams",
+    0.875
+   ],
+   "zwerenski": [
+    "Werenski",
+    9.583
+   ],
+   "dseverson": [
+    "Severson",
+    6.25
+   ],
+   "iprovorov": [
+    "Provorov",
+    8.5
+   ],
+   "dmateychuk": [
+    "Mateychuk",
+    0.887
+   ],
+   "jchristiansen": [
+    "Christiansen",
+    0.975
+   ],
+   "dfabbro": [
+    "Fabbro",
+    4.125
+   ],
+   "jgreaves": [
+    "Greaves",
+    5.0
+   ],
+   "ctalbot": [
+    "Talbot",
+    0.95
+   ]
+  }
+ },
+ "home": {
+  "name": "Washington Capitals",
+  "abbr": "WSH",
+  "color": "#CF132B",
+  "cap_total": 104.17,
+  "cap_space": 0.15,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 86.27,
+  "fwd": 52.67,
+  "def": 24.75,
+  "goalies": 8.85,
+  "avg_skater": 4.3,
+  "top_paid": "Tuch $10.50M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 10:10 AM ET (based on last game, Dec 21)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "A. Protas",
+      "full": "Aliaksei Protas",
+      "cap": 3.375,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "aprotas"
+     },
+     {
+      "n": "Dubois",
+      "full": "Pierre-Luc Dubois",
+      "cap": 8.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "pdubois"
+     },
+     {
+      "n": "Wilson",
+      "full": "Tom Wilson",
+      "cap": 6.54,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "twilson"
+     }
+    ],
+    "total": 18.41
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Leonard",
+      "full": "Ryan Leonard",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "rleonard"
+     },
+     {
+      "n": "I. Protas",
+      "full": "Ilya Protas",
+      "cap": 0.932,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "iprotas"
+     },
+     {
+      "n": "Tuch",
+      "full": "Alex Tuch",
+      "cap": 10.5,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "atuch"
+     }
+    ],
+    "total": 12.38
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Beauvillier",
+      "full": "Anthony Beauvillier",
+      "cap": 2.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "abeauvillier"
+     },
+     {
+      "n": "Strome",
+      "full": "Dylan Strome",
+      "cap": 5.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dstrome"
+     },
+     {
+      "n": "Kyrou",
+      "full": "Jordan Kyrou",
+      "cap": 8.125,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jkyrou"
+     }
+    ],
+    "total": 15.88
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Ovechkin",
+      "full": "Alex Ovechkin",
+      "cap": 4.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "aovechkin"
+     },
+     {
+      "n": "Sourdif",
+      "full": "Justin Sourdif",
+      "cap": 0.825,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jsourdif"
+     },
+     {
+      "n": "Miroshnichenko",
+      "full": "Ivan Miroshnichenko",
+      "cap": 0.925,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "imiroshnichenko"
+     }
+    ],
+    "total": 6.0
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Sandin",
+      "full": "Rasmus Sandin",
+      "cap": 4.6,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rsandin"
+     },
+     {
+      "n": "Roy",
+      "full": "Matt Roy",
+      "cap": 5.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mroy"
+     }
+    ],
+    "total": 10.35
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Fehervary",
+      "full": "Martin Fehervary",
+      "cap": 6.0,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mfehervary"
+     },
+     {
+      "n": "Desharnais",
+      "full": "Vincent Desharnais",
+      "cap": 4.2,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vdesharnais"
+     }
+    ],
+    "total": 10.2
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Hutson",
+      "full": "Cole Hutson",
+      "cap": 0.952,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "chutson"
+     },
+     {
+      "n": "Liljegren",
+      "full": "Timothy Liljegren",
+      "cap": 3.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tliljegren"
+     }
+    ],
+    "total": 4.2
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Thompson",
+      "full": "Logan Thompson",
+      "cap": 5.85,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lthompson",
+      "note": "projected starter"
+     },
+     {
+      "n": "Lindgren",
+      "full": "Charlie Lindgren",
+      "cap": 3.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "clindgren",
+      "note": "backup"
+     }
+    ],
+    "total": 8.85
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Frank",
+    "status": "Healthy scratch (projected)",
+    "cap": 2.0
+   },
+   {
+    "n": "St. Ivany",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
+   },
+   {
+    "n": "Chychrun",
+    "status": "IR",
+    "cap": 9.0
+   },
+   {
+    "n": "Jenner",
+    "status": "Out",
+    "cap": 5.75
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
+  "_starter": "Thompson",
+  "_starter_status": null,
+  "_dfo_upd": "2026-12-22T15:10:09.961Z",
+  "_dressed": {
+   "aprotas": [
+    "A. Protas",
+    3.375
+   ],
+   "pdubois": [
+    "Dubois",
+    8.5
+   ],
+   "twilson": [
+    "Wilson",
+    6.54
+   ],
+   "rleonard": [
+    "Leonard",
+    0.95
+   ],
+   "iprotas": [
+    "I. Protas",
+    0.932
+   ],
+   "atuch": [
+    "Tuch",
+    10.5
+   ],
+   "abeauvillier": [
+    "Beauvillier",
+    2.75
+   ],
+   "dstrome": [
+    "Strome",
+    5.0
+   ],
+   "jkyrou": [
+    "Kyrou",
+    8.125
+   ],
+   "aovechkin": [
+    "Ovechkin",
+    4.25
+   ],
+   "jsourdif": [
+    "Sourdif",
+    0.825
+   ],
+   "imiroshnichenko": [
+    "Miroshnichenko",
+    0.925
+   ],
+   "rsandin": [
+    "Sandin",
+    4.6
+   ],
+   "mroy": [
+    "Roy",
+    5.75
+   ],
+   "mfehervary": [
+    "Fehervary",
+    6.0
+   ],
+   "vdesharnais": [
+    "Desharnais",
+    4.2
+   ],
+   "chutson": [
+    "Hutson",
+    0.952
+   ],
+   "tliljegren": [
+    "Liljegren",
+    3.25
+   ],
+   "lthompson": [
+    "Thompson",
+    5.85
+   ],
+   "clindgren": [
+    "Lindgren",
+    3.0
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 10.41,
+   "home": 18.41,
+   "take": "Capitals' top line costs $8.00M more; Blue Jackets need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 15.83,
+   "home": 10.35,
+   "take": "Blue Jackets' top pair costs $5.48M more; Capitals need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 5.0,
+   "home": 5.85,
+   "take": "Greaves ($5.00M, projected starter) vs Thompson ($5.85M, projected starter): Thompson costs $0.85M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Tuch (WSH) at $10.50M.",
+  "Bargain in a top spot: Del Bel Belluz (CBJ) plays L1 for $0.86M.",
+  "Contracts ending this season: Johnson (CBJ, $1.80M, RFA), Voronkov (CBJ, $4.17M, RFA), Lundestrom (CBJ, $1.30M, UFA), Christiansen (CBJ, $0.97M, UFA), Talbot (CBJ, $0.95M, UFA).",
+  "CBJ's injured or out players carry $18.50M in cap hit (Gudbranson, Olivier, Fantilli).",
+  "WSH's injured or out players carry $17.60M in cap hit (Frank, St. Ivany, Chychrun, Jenner)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Columbus Blue Jackets lines",
+   "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Washington Capitals lines",
+   "url": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020605"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Dec 25, 8:00 PM ET",
+ "lineup_checked": "2026-12-25T20:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "code_v": 4,
+ "next_check": {
+  "at": "2026-12-26T08:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
