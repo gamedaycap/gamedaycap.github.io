@@ -1,6 +1,6 @@
 {
  "version": 9,
- "fetched": "2026-12-26T03:15+00:00",
+ "fetched": "2026-12-26T09:15+00:00",
  "season": "20262027",
  "teams": {
   "EDM": {
@@ -1694,7 +1694,7 @@
     "gaa": 3.099631,
     "gsax": -1.5,
     "xga": 12.5,
-    "gsax_rk": 38,
+    "gsax_rk": 39,
     "sv_rk": 26
    },
    {
@@ -1777,7 +1777,7 @@
     "gaa": 3.488679,
     "gsax": -3.1,
     "xga": 73.9,
-    "gsax_rk": 48,
+    "gsax_rk": 47,
     "sv_rk": 52
    },
    {
@@ -1882,7 +1882,7 @@
     "gaa": 3.167907,
     "gsax": -8.3,
     "xga": 54.7,
-    "gsax_rk": 65,
+    "gsax_rk": 66,
     "sv_rk": 39
    },
    {
@@ -1893,7 +1893,7 @@
     "gaa": 2.692224,
     "gsax": -1.5,
     "xga": 36.5,
-    "gsax_rk": 37,
+    "gsax_rk": 38,
     "sv_rk": 21
    },
    {
@@ -1976,7 +1976,7 @@
     "gaa": 3.244347,
     "gsax": -8.3,
     "xga": 36.7,
-    "gsax_rk": 66,
+    "gsax_rk": 65,
     "sv_rk": 54
    },
    {
@@ -2022,7 +2022,7 @@
     "gaa": 3.679806,
     "gsax": -3.1,
     "xga": 28.9,
-    "gsax_rk": 47,
+    "gsax_rk": 48,
     "sv_rk": 61
    },
    {
@@ -2081,7 +2081,7 @@
     "gaa": 3.106662,
     "gsax": -1.6,
     "xga": 48.4,
-    "gsax_rk": 41,
+    "gsax_rk": 40,
     "sv_rk": 33
    }
   ],
@@ -2140,7 +2140,7 @@
     "gaa": 2.980441,
     "gsax": -1.6,
     "xga": 30.4,
-    "gsax_rk": 40,
+    "gsax_rk": 41,
     "sv_rk": 47
    }
   ],
@@ -2317,7 +2317,7 @@
     "gaa": 1.0,
     "gsax": -1.5,
     "xga": 15.5,
-    "gsax_rk": 39,
+    "gsax_rk": 37,
     "sv_rk": 64
    }
   ]
@@ -2330,6 +2330,11 @@
     "s": "Boston Hockey Now"
    },
    {
+    "t": "Game Preview: Islanders at Bruins",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0Z5MEp5QXp0aUhVOXZta0o5RjRrUHVGRHBrYnRsaGlQLTl4MmhCSjk0Vks5VmZUalNPVU5uemkwbThpaUhCaEtiM2Foc05YeGkxMHBiTzFoaWxDeDZRbjVfZHIwWVA1OEJTdENqcDZiNHpJQzVVUjdyMVhOOW1zT0ZmaEhPdw?oc=5",
+    "s": "NHL.com"
+   },
+   {
     "t": "Boston Bruins -Should they prioritize making the playoffs or build for the long run-",
     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcmRERGVFWVl3Tl9NcU9uaXFtV2FyR3JZM25pU09HaE5GaEt5dDYtdHVSUXlDYnJwLU1TNmdOSmZkU2VkeG5CLUxReEtqTUZ4bk9sYXRWZWFIekhGeVFYSzF5c2ptbEdFWG9iUnlreGhTdWdfTUJYOEE0VnN2bkxSMHhEd2RXS1prU1BuRlVIR3JkOGxPRjY4LVNYcw?oc=5",
     "s": "Yahoo Sports"
@@ -2338,11 +2343,6 @@
     "t": "Bruins Suddenly Ditch Recent Trade Acquisition For Contract Termination",
     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVpLc1J4MnVFV0Y2NEpXOTZyY0taY3lCOFZuYlMycGtjOTNsN29wNDdDMk50NFdpU24zbUV5OXd2TVdWaFVvdUg0QV9nanJ0Zl9CaWlzNHFETjR4ZzJCZDFWRS1uY3paOHRMSVMycUhOU3FZeU1kYUdEYmNfM3o4TE95Q1V5Wk5sMmZKd2R5OUY?oc=5",
     "s": "Yahoo Sports"
-   },
-   {
-    "t": "Game Preview: Islanders at Bruins",
-    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0Z5MEp5QXp0aUhVOXZta0o5RjRrUHVGRHBrYnRsaGlQLTl4MmhCSjk0Vks5VmZUalNPVU5uemkwbThpaUhCaEtiM2Foc05YeGkxMHBiTzFoaWxDeDZRbjVfZHIwWVA1OEJTdENqcDZiNHpJQzVVUjdyMVhOOW1zT0ZmaEhPdw?oc=5",
-    "s": "NHL.com"
    }
   ],
   "BUF": [
@@ -2350,6 +2350,11 @@
     "t": "NHL insider floats a surprise goalie trade that would hurt the Buffalo Sabres",
     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUXJpOEktZW5pelZ3aExFWlZmM2VabFc1Z0xkUUxROTByT2ZaUHp0QmpfVDdBeDROYlRoUXNUNDNEbU1zbzh0X1hKbk9GOWNpSldXQ2t4N1RwLTRicHB3UTF2RGt1MnN2T1pTcU5XekRfbF80bFJlMWt0ZWFUS1B4bGpnNFBXQm5OVUN5czNKRndaT2R3ZWhTV05DM3JUWk0yTUlucXFOdm8zSFFIWEp2Ym8zSQ?oc=5",
     "s": "Sabre Noise"
+   },
+   {
+    "t": "Devils Game 39, Holiday Return: Lines & How to Watch at Sabres",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFFNN2ZvMEVoRnV1YVIwR1hxRzVpcmZHOXc2TUFHOWZKNnhQaHNxQ0F4Mm1pUm55NmhwY3RfTjBKZ2pFUkx5RGRtQ2lBbnZyZjZPN2JyV2puVWdzRnl4UUJHNjFhb1lBODJvc0JqWm1HM28yYkdGMXNMNXhyXzF1Z1pBa1pkM2RlR0Q0VmVR?oc=5",
+    "s": "New Jersey Hockey Now"
    },
    {
     "t": "Sabres GM confirms extension talks with breakout winger",
@@ -2360,23 +2365,18 @@
     "t": "Buffalo Sabres top line quietly became the most dangerous trio in hockey",
     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0RDZzhZcDl2R2ItMlByRU03UDRkODN1YnhGbWJXRXhZU19kUUtfZnpQcTRFOThzVE4wRjY3Z3djRDMtMklMd1RaM0NBOHdDZUtFb2p5dmNjXzQ4SWY5X0t3S2hqZEpSYkxid0JDREx1THFPSkNZZHFRc0k5MDNSRERBOUgxbnpDcWdBd01raG9aVzNwaHZxck9ZUFVzdXZiX3F0Q0F2a2dENmh2?oc=5",
     "s": "Sabre Noise"
-   },
-   {
-    "t": "WA-BUF-UPL-Is he big part of the Buffalo Sabres\u2019 future",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pUV8xckRQT2JPeW12eF9HSFNiTGlOVDUyak1nZzdaVkREeGNGMDBWWGdzRkhNeEgzRmhqRXQ3VDdxTWdDUUhNRXJadHRISG5TdjdCRUNwR3pCZ01oRDZwZk9CbHY0YXNtOU13SWs3WGtLa3ZTMXFJZnpzM213Sk0?oc=5",
-    "s": "Yahoo Sports"
    }
   ],
   "CAR": [
    {
-    "t": "Hurricanes, Penguins return from holiday break seeking momentum",
-    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0OWk4cUdCSnNqR2FxT2dlOUdEY1FOejRmTFIzMTNtT3VhaGI3LXRrN182QWRwRmN1WmEwZTRIdG9GaTF1c2dnZURtbzhUWWd0QzJvVTFySjhpNnhHLVc1WEJTRm5WMkFGUEZUaExJc2Q?oc=5",
-    "s": "Tri-City Herald"
-   },
-   {
     "t": "Hurricanes Trade Pitch Lands $92 Million Maple Leafs Star in Alexander Nikishin Blockbuster",
     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ3NOcEJ3S2J5SG1SNzNfdGhCaC1jb3JGM2pjdzJIYl9PMUJqUkd0cUVla25IbGgxS2ZLT3hheml5dTdBLVhCb0tQQXA1cmxiUFlmckt5SGswekRZYUVibUFjdWItYUJMRkJrRlMwNERpR3c4OFM1N0JHcl8xQS1BU3dBbTJKTTVmWE5XYlpmNUE0dWloWUlHZThHZ3JpZUdhT1BNMDF0VHAwN1daVjNmSFVlUmUwdw?oc=5",
     "s": "Heavy.com"
+   },
+   {
+    "t": "Hurricanes, Penguins return from holiday break seeking momentum",
+    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0OWk4cUdCSnNqR2FxT2dlOUdEY1FOejRmTFIzMTNtT3VhaGI3LXRrN182QWRwRmN1WmEwZTRIdG9GaTF1c2dnZURtbzhUWWd0QzJvVTFySjhpNnhHLVc1WEJTRm5WMkFGUEZUaExJc2Q?oc=5",
+    "s": "Tri-City Herald"
    },
    {
     "t": "Carolina Hurricanes\u2019 $3 Million Skater is Emerging as Top NHL Trade Candidate",
@@ -2391,6 +2391,11 @@
   ],
   "CBJ": [
    {
+    "t": "Game Preview: | Columbus Blue Jackets",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZUZscXhjZXdESE1TQzNLMjUyaV9peHFmXzMxSV9qNi11OTNwRGZ0dHR5OUd4OXdtT00zWUNKM2RGWGc4cTYzcXA3Nkw3SWR0VG5POVh0aTFEbHJWZU5mdC1jU3FESW8?oc=5",
+    "s": "NHL.com"
+   },
+   {
     "t": "Dmitri Voronkov Trade Request: What Comes After Dec. 28",
     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0FucDZZTnRMRkZCRmhCUWhuOG44VmQtckVNenhreGJaQUpIdGdSX2FXaFZxcjZYOXM1MU5YYWhCREVtZ0NYcXlZS2VTM3NKRFJVMDU4RkJhUGR1Y2VWX1FpQ25CdHhXU05kWGtoa2dGMnl3bmxqTU4zWGxONUtFSkVHTV9WeGhZMHBNdEdOQk92S1ladU92N1pwVXJQZk0t?oc=5",
     "s": "Inside The Rink"
@@ -2404,11 +2409,6 @@
     "t": "Blue Jackets Coaching Staff Hoping Dmitri Voronkov Has Avoided A Long-Term Injury",
     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLWJ4WC1DbnlLcF9nZFBmYnp1ejZlWk5lZVFZY3o3d2FlSEY4OVZaYWtsd3poTklyZWQ2cVZudHNYMlBDbEIwRC1oMnQtUDlKYzUwekhJLVl0TUtBSEVvc1R2UVA2VDh6Z2xIeWlOR29ZRHB3YldWZEdmN3BrRk9YVkxrekpkOEI1dEZSLVMzVHE0TXRGLTNTNXZIVzVoU2NsUGQ4eVdBcTA3cktBWDV5QkZvT2xVdnhGUHVtcjA2UWZHVGJ2QlZMTWJhUlZUVVBFTXJiTlFiV05zeGtqS0E?oc=5",
     "s": "The Hockey News"
-   },
-   {
-    "t": "Kent Johnson December 26 Preview vs. the Capitals",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQU1hRDRCLVVkNUVUYXZlX2lsRVVoQ0ExRmRubTEteGR2NlFmejFZUjZuVEllM0xnRzFFUjdTUUREM09TSGx3WXVtckxiOGRVZXRGamhwV3FhaEZRUExxcGloZjJ6MkFYLS1YYXFpZXUzekVSMDJ1a19lWUc0azRHY3J2b0tDS1hsS09KR2Fvcnl5eWdtVVhvblhQSWVsdnBpT0NiTVlfRXA2ZG1vUXVfVQ?oc=5",
-    "s": "NewsBreak: Local News & Alerts"
    }
   ],
   "CGY": [
@@ -2428,16 +2428,16 @@
     "s": "Calgary Herald"
    },
    {
-    "t": "Vote For The Boys!",
-    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tdEtTM21WRk92SUJ6bFd1SmY5QmVFOWIwSUxpaWdsOFJ2R3V5TVdMc2lBODFZT3p3SDdNVWtzZGc2U3FOTnZHUFFwSTFuMkY4RzFFbjhCdVVKelBSWUt3NGg3VFFJR0tGYU5SY1JCTzlrRW1SSldUQTRlcw?oc=5",
-    "s": "NHL.com"
+    "t": "Former Calgary Flames forward Sean Monahan struggling immensely this season",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11NzBzZ0x3OFN3VHBMU2VSVUNNQzZ5aUxhdGE5RHd0NXV5bkN6by1XdzR3M1pLclU1eW9mMjFMRnJ0d2MwSVJFeGczUDVIWm52aG4zSjcwdE1NMjItSnpRLVdpTkhzcjVidVRwMVZ0S3ZhVUZnY1NheXJ0U0RuTW8?oc=5",
+    "s": "Daily Hive"
    }
   ],
   "DET": [
    {
     "t": "NHL rumors: Red Wings make 3 goalies available amid Michal Postava\u2019s breakout",
-    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM2FSekZxaDl1U3h5T0t6dlFHeWNHY0hCaTJmcVpmTzJkUUdDV1dNZDRBSkVJMkJNMHdyZlM1VFREQ29lOFBpOVMyWC1JRll3VlB1REl5T1hXcmxXTzdwZDc3YzlrR24wYTROaHBoa2lDVDZzejJ1S0R3VnNjTXRmLQ?oc=5",
-    "s": "Yahoo Sports"
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQczhpQWs3VTdkeDd1U1NRUEppdE9XaXFfdDV4aXFneC1VMzJ0a1RxQUNzaVdseVYydzUzYjFsX2Q0TkZ0akJXekpLUkRTN3JvS2tUMkdtVi12ZXE5QjBQN25CVGdkRUZzX3B5a01hLWR0WTZjVHpORzUwTWw3OG04SERHUW1tZXNEV0FvQzduaDVmTWFUam9xem9iQ3NVUE54a3pfbjM2YjdSUFBWT19GZGp2aHREb1VUR3poTlhn?oc=5",
+    "s": "ClutchPoints"
    },
    {
     "t": "Why JP Hurlbert Is Best Red Wings Christmas Present for Future of Franchise",
@@ -2457,8 +2457,8 @@
   ],
   "FLA": [
    {
-    "t": "Jake Guentzel December 26 Preview vs. the Panthers",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcU90aHdvb3k5NnZhcGdCenNpX2pyQVJNeUl3cV85Z3NLSFRyTHFuWEpjVGs4SG9QSVIzWTdiaW5BV3RHMTZPNVhwN243bWpESUNuSnFvNHNOS0lvWUhUZGdhb2haV2hkdml3UTdjenB6bU85SU85MHZXZkRQVFRSdldCTURFM0JiRV9rNHdMZGFFaDRsT21SeV85d1c?oc=5",
+    "t": "John Carlson December 26 Preview vs. the Panthers",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT241WE1lNGpsTFlqQjdKWG5EUnEzOTgzQ3JLU21vRVNqSmRtOHl3Nmp6eUNKNDlVMWV2YnFIUW8wenVZQ3llV0N1bkdoVHFCcW03aUF1THNUM1FjTFpWUlNheFZKeDRocUd5WmtrUmVsY2o0bEJMa0FxenhCT0NtV1hiVnB5SW1GbS0tQmZBTHRiM1RjRE5OcC1UUQ?oc=5",
     "s": "95.7 WDAE"
    },
    {
@@ -2472,9 +2472,9 @@
     "s": "Florida Hockey Now"
    },
    {
-    "t": "Florida faces Tampa Bay in Atlantic Division action",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVVUOW9ZdTNYcUd4RGhoMVJFMHZPbXpxYXV6d2U4cThXNUwzZDNQTGFTQjQ0TEJqQi1YcGxRR3JUbDdKSzRqQjduSGxENmJ3YmVOek1KcWo0TWpJSENtd1d5dk9NclUtMzNLaHRuRDhqUmdsdWRiTFFjUkxFblZEcDZCX0NSd195RTMtMTlZSThmaG81?oc=5",
-    "s": "FOX Sports"
+    "t": "Florida Panthers in Heat of Battle for the Atlantic Division at Christmas",
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWldKdmpRbDJtV1YtaF9rYUYwaUlHclFfM01fT1BvWGppNUpQR2hVV0FrQW5HMzd5WGJQRVBqTzYxa0t4QkZqRHFQODJlSzN1eUN2d0I2cEtKSm8tY3o2bDJVWFdsbXgxUDk2VjhjWGl1UzFTQnR5MFFnZnJxYjNMV0FUM1dEWlNRdzNnTHA5MTgtd0Q0M0lJNDFDeGdxRi1od3lR?oc=5",
+    "s": "Florida Hockey Now"
    }
   ],
   "LAK": [
@@ -2484,26 +2484,26 @@
     "s": "San Gabriel Valley Tribune"
    },
    {
+    "t": "Adrian Kempe December 26 Preview vs. the Mammoth",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzZMRnVEVEZjcm5oNDVXNGV3QjlxMm5ST2VmRGpRb29BQ0YyRm14dlI5M09EY0txOGpSYmstVGdHUjRSQ0prdlpjQ01UMHZpZVl3UjZTNkdCQlpvcENWcXV1VG5GNVRYc19QYm5tcmttcDFEWklYRHh1TFh2Y0g0LW10ZmFxRVBXWHpGQmVuanVwdkxkNVZiWXkyOA?oc=5",
+    "s": "San Diego Sports 760"
+   },
+   {
     "t": "Should the Kings\u2019 George get extended look?",
     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXdlRDUyN2ItVC1LYVRnX1YxdjFRZmt2TDRfejJXSXE0Y1NsSi05ME5ycWVRUkV0R2tGazBvY2dBeGRWVE9mazkwVTBSRW1VWHVqUDFhWUhWWmNza25TT1cyTWFpbXFCME8tU1U0RVk1WGRJRXNYRkhrOHpFS1dPU0otRndvY1lH?oc=5",
     "s": "Los Angeles Sports Nation"
    },
    {
-    "t": "Utah Mammoth @ Los Angeles Kings: Live game updates, stats, play-by-play",
-    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YTVFuSmpWRk83dHZtMnJDYVdZVGRDdUdmeW9hQ3VOU1pSUGhJRnZWZnQ1NHJ1NXllak1wOXRab1ZraEdZYlNGYUlOTFg0a01PX2hELTdrWWx4M2pCTUdheXhkLTFSaFhjaVFSNTBvaGp6LWw3ZS1fSlNKVQ?oc=5",
-    "s": "Yahoo Sports"
-   },
-   {
-    "t": "Kempe has hat trick, Kings score season-high nine goals against Wild",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzlheUdWcTFoSmpqVlJCVTd0ckFYcDUtb3dFMEZ3eVZRYWQxNGtVYXRfYmVZUWFYX1NnM3NDZjV2bDd2MG1ZMXplRlpJX3R5M2pHSW4tVHdDMW9VYTVyZUtsaXhvekc4SGdJdGVYLU1UVjU3NFRzYU4xZWkzbldXR2k0SjE4THJlUUlqUE13?oc=5",
-    "s": "NHL.com"
+    "t": "NHL roundup: Adrian Kempe\u2019s hat trick propels Kings past Wild",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWUyeUdYbno3enYzdWE3VFI3LWRCem1qQnRnVDNxUGluTDdsSUI1SlhWZHpIcTlTOGVsZlBIMjRSb2xwaVlxZlBpWlgtUGtFQWZPc1g2ak4tWGNvcVo3X3JSZW50TS1CZ2hDUVRnTl9Nank3TEt2eWg3SDE4ZDRzc2wwWVpNZ21MekkzOEM4b2lyRktKaWRmNA?oc=5",
+    "s": "Field Level Media"
    }
   ],
   "MIN": [
    {
-    "t": "Bobby Brink Shouldn't Be Part Of A Deadline Trade Package",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFRXT2U1Y1dNYmlMQnRVOWpERHNkSFFac3JlcFJZWjQzZTJyWURpUnZlNXpRY05wdk85TWRhUnBxMEhRTXYzbmotYTVLaDFDaEw0WFRyYjNNZXJtWkVVTHVEdEJoajl4bi1KdGhJWWNNYl9aN2U0ZWM1Wm16S3JxZjhKdG9SU1pKRU1OaEwxZTFfZVlONzZJdUVpeHBFT2FUNk9JS1Y0QVdpNjJhVG1aa3NXMGc1TUsweGFPMw?oc=5",
-    "s": "Hockey Wilderness"
+    "t": "Why the Minnesota Wild Should Keep Charlie Stramel at the Trade Deadline",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGtMX1Nza1lqbFlhQS1rRnJ4SzFjc19JMWJSeWVSSXVQTWJISHVzdjBIVlBCeE9YSm9kNDFqY0RLeUdMNWxfOFNjR2NYTkFsQWc3YU05bzlkVTJuUzA4U0UyMTB6S3NlOE1Eb3V5NlBRTW53MXgzVkhKLXQ5OTlCeEZTVGRBcU1kNkZqOHROaklyM2FucW5Bd1NPM2xZbVJR?oc=5",
+    "s": "Inside The Rink"
    },
    {
     "t": "Why NHL stars suddenly want to make the Minnesota Wild their destination",
@@ -2511,39 +2511,44 @@
     "s": "Gone Puck Wild"
    },
    {
-    "t": "Why the Minnesota Wild Should Keep Charlie Stramel at the Trade Deadline",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGtMX1Nza1lqbFlhQS1rRnJ4SzFjc19JMWJSeWVSSXVQTWJISHVzdjBIVlBCeE9YSm9kNDFqY0RLeUdMNWxfOFNjR2NYTkFsQWc3YU05bzlkVTJuUzA4U0UyMTB6S3NlOE1Eb3V5NlBRTW53MXgzVkhKLXQ5OTlCeEZTVGRBcU1kNkZqOHROaklyM2FucW5Bd1NPM2xZbVJR?oc=5",
-    "s": "Inside The Rink"
+    "t": "Bobby Brink Shouldn't Be Part Of A Deadline Trade Package",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFRXT2U1Y1dNYmlMQnRVOWpERHNkSFFac3JlcFJZWjQzZTJyWURpUnZlNXpRY05wdk85TWRhUnBxMEhRTXYzbmotYTVLaDFDaEw0WFRyYjNNZXJtWkVVTHVEdEJoajl4bi1KdGhJWWNNYl9aN2U0ZWM1Wm16S3JxZjhKdG9SU1pKRU1OaEwxZTFfZVlONzZJdUVpeHBFT2FUNk9JS1Y0QVdpNjJhVG1aa3NXMGc1TUsweGFPMw?oc=5",
+    "s": "Hockey Wilderness"
    },
    {
-    "t": "Quinn Hughes\u2019 Future Has Three Paths, One Surprises Even Insiders",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnNpTFVMQ3ROUEVhbTlIaXNYX2g4RW94cFIxZVRlYTZNSk9kd0IwTFltby1FOThmamlQeTd5Mko1NjdpckpvUTlyb1E2blhUc1habndxTEEzTHBvNm9Dem42TkkxNEF4QW9YQUp4bnVUSERvcE81NXJOMVdJd2lWaGQ5bTBBTkVUZ25kWE9xTWRTbWczbmhZUkF4dw?oc=5",
-    "s": "Heavy.com"
+    "t": "Wild vs. Wolves: Start Time, TV & Preview, Jan. 2, 2027",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaDBaSGpBdE5fSzVmcVVzN3JZanU2RkI0bi1MemgxSlU3T1BXRzlXWURCX2h4TDEyR2xwU0lWanZHbk12NS1kZGxvNkU5blcxbnVGS3UtVEFPdnNMMnItUTRlQXA4dnRnNlNlMzRDbzhwMVk2bTZLaUVPWWFPQ1otTk1n?oc=5",
+    "s": "Inside The Rink"
    }
   ],
   "MTL": [
-   {
-    "t": "Canadiens Lines & Starting Goalie | Montreal Hockey Now",
-    "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jVmJFTkhUZ0FFX0ZaZjBnTjhhSVRYRkRxSUUwQzY5NGhBTDRJMWhXdFozNGppY0dkNDFFdzQ4UGMySExKbHZjMUpWb2hZWnFOVXAzMmFVeW40WHM5Y21NSQ?oc=5",
-    "s": "Sportsnaut"
-   },
    {
     "t": "Maple Leafs vs. Canadiens: Start Time, TV & Preview, Dec. 26, 2026",
     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWThZc3pjRi1FUzNXQ095Nmg4WXRLcmtBUDcyYUthcEh5ZFlMYkRveDRsbHVOU29fSkpJWm9aaWpaMTNtVV9RNnhicFY5MnZ6Y3FFWEJhSGlJbG1xcmtjVU9lWGd3alFwS0ZWNWJ3SWhMX05aTFI1aGlhWUFSby1RS2hiVXB4SE51YW4xa0NNUWg1b0E?oc=5",
     "s": "Inside The Rink"
    },
    {
-    "t": "Complete Guide to Montreal Canadiens Prospect Alexis Cournoyer: Scouting Report, Stats and Development",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTlE3T2VuNm95ZnUzR0RSUUQtbWdycTdhc1dqWnQ0TUJsY3NQMnJlbzE1eEg1TmNDTXdQbTNaU2s3X3NURURob3Vid3VQakpOQ2xkeTdQQzJPUkVReHFZUUVBaEhIdktwOGVJVXozYmh2WWpVZy1vQ0xWUEU1Y0ZjQ2N6RS1mVm16Zm1qc2Jmb3d2VktkdjItWGU1MWxJZzRBbWlneERkVmRTdlpkZ3EtTHBGWDVLNzBVaXVxYzkzemtyTm45d3c?oc=5",
+    "t": "Complete Guide to Montreal Canadiens Prospect Quentin Miller: Scouting Report, Stats and Development",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXVyVDI5ZGxRam1xMVlNRjJkT2dDY0dVR19XdjB6WWc0QVRGWEtvNVYwcVdhMFQ3Y1A0LVNpSmI5dXZCUHZHTzFGanBWYVU1aUJZMzdQLXdqNDVaWEhGcmhNbm1fcEpKSDZOc0NxQVFvYXJiMG5NR3paNk42M2VrSGJxbTFRVnpDYndCTE9BWHVTakZKWXk4RjNsdldvZFpPY1EwUEx4NTBYV3RPSERZbmgySFpsYk1udk5rZzFxNzV0NVk?oc=5",
     "s": "Inside The Rink"
    },
    {
     "t": "Two tough lineup decisions the Montreal Canadiens must make against Maple Leafs",
     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkN1V1M0UzJnbFlvZXFFVVBCbXNTdmttLTByMXZrODhZTjI0RHluUmJXM1U3UjJ6cC1HS3N0T0JaVjFKbFZpZzloeWRpZHNQdmJfSEREMWxfZTJmV056VU9jeTl1SW5lQ2VyU2s1RldHNTRVVEhQSjFUY0VwM21od0QzTnBCLTllRVJjbzdNVEV0Rkxkcm4xeURRNVlQQmlzczVOVjNPZFdaM1JRczV4N3JSQjVqSnJ2UGc?oc=5",
     "s": "A Winning Habit"
+   },
+   {
+    "t": "Jakub Dobes delivers a unique Christmas gift to Ivan Demidov and his family",
+    "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KN3N2c2RFaGxwdUlkdUJSRE5NZzdIWFZUbVRWUDV2UkZUaFJ0bGNMdnB0MzFPaFoyOHF6SFdwdU9yd2lYMWpvM3hEZVVRSG5tQ0taT3hkR3pNLW9PMmNwNw?oc=5",
+    "s": "Markerzone.com"
    }
   ],
   "NJD": [
+   {
+    "t": "Devils Game 39, Holiday Return: Lines & How to Watch at Sabres",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFFNN2ZvMEVoRnV1YVIwR1hxRzVpcmZHOXc2TUFHOWZKNnhQaHNxQ0F4Mm1pUm55NmhwY3RfTjBKZ2pFUkx5RGRtQ2lBbnZyZjZPN2JyV2puVWdzRnl4UUJHNjFhb1lBODJvc0JqWm1HM28yYkdGMXNMNXhyXzF1Z1pBa1pkM2RlR0Q0VmVR?oc=5",
+    "s": "New Jersey Hockey Now"
+   },
    {
     "t": "Should the New Jersey Devils Move on From Amadeus Lombardi in 2027?",
     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXQtZkxQeTFweGV0V0JEdnBnTjFSWmJLRXVubmpJMldDRnprc1lUaDNtczNyZFBUM1ZPdUhVbVV3ZXRPYngwdzNNVWJhTFdBV29vQTdDbGdLNVlRXzVIa3Q2MWNWNUsxTHFabmtHeG95Z1ZpdXZORVNFNU51SUNOelJFYjJhaEl1WjczdVdFV2VvRW1TRnFhaVppN0V2RGlLeFpMb1NuZXdYSDFhYXJvcWhKMGstdndWOVBPbUQyODJ2dWFVSmFiVUJHUEdMdw?oc=5",
@@ -2555,11 +2560,6 @@
     "s": "The Hockey News"
    },
    {
-    "t": "Why Sheldon Keefe Believes Things Are Beginning To Even Out For The Devils",
-    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0JVWE5SZXphdUFVa2M0eVpTbkkweWotWVhKZFZndjM3aE9tb0dIZEdRVnA5cE5rcnkzbFR0dVRqVWZuYVVzM2kxbzY5clRpUjVwMXNybzlCWlBkTWl3d0Zuakp1U3g1N29kQW5HbjNxZ0hfWER6aFVCNlg3WVI3ZTJKeFpMYkRyV0E0cHpoOA?oc=5",
-    "s": "Yahoo Sports"
-   },
-   {
     "t": "Dear Santa: What the New Jersey Devils Need After the Break",
     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53V2RVYXVHRG9IMjlXelplUXhZbmlMQ2JSSmhtRHhSNUpqbjI0XzVhbHN0bHlYamxEQlpCa3JOTU5XR2dYZW1RX0tRSUFRNDR5WUhnS3lEV2lGbll1NUJDVVI1MEFuYlRCMjF0cV9mZm5EY2VnWjJ3Z0UxNFVCOW8?oc=5",
     "s": "AOL.com"
@@ -2567,24 +2567,24 @@
   ],
   "NSH": [
    {
-    "t": "Detroit Red Wings @ Nashville Predators: Live game updates, stats, play-by-play",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1U1UWJZak1jNlR4Q2R5LVYtXzItc2dsaWVBMERjeFRRRkFfVE5acG0tSVRRLXprOWpHQmZFd1JGR3VUdmllbGx6VFhZMWJXaGpCY25NczhVZkNMQWp5YjlyekVaQnY2dTkzTTJHRHI3NVZ2dXF4UFFjTm0zZmpDUEI0S1c?oc=5",
-    "s": "Yahoo Sports"
-   },
-   {
-    "t": "Predators want to be better at home when they take on Jets",
-    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcW5nUnYzOEt2dUk5S0U2cTNSSkNOd0o5ZnEwODVIa0VsQnRJaFBoVmFIVDFWTlpNTVU2SDdiMERyNmFYdXNFYl9XWVRBYzlra0lBVDZEcUtxeXNvekFxdU5kdENfOUFxZVRBRzRfOWlSTXJQTjRSbEExOG10LWcxTGY1X1JXeklnQ2xUV0txbU4zZTVWWkcw?oc=5",
-    "s": "Field Level Media"
-   },
-   {
-    "t": "Predators have NHL-high 7 prospects at 2026 World Junior Championship",
-    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56ZFNsRkQ5bVRmN1NiU3M2eV9vaXhtQ2UwalVxOEhtZzh1cmJCbUd0ZXpHSjZ2RE96ZUR0d3BGMDg2QTRNemdSaWVEUDNqUVNJaGFsLVJrbV9kZ2U0aEl3cjl3ZFhHVFhHTFVXUmFUMko?oc=5",
+    "t": "2027 World Junior Championship Group A preview",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnlRV2RMTlFZRUlpWkRKSzVtaHBxRmp1cTdxanBzT29xdEFaNDhfS1FXRWh0ZmozUHRySUhfRk5QcXN2V3B2Y2VCcTJKeUtVMFpYTEF4ZlpwMUJQbkNsbW1RZER3WjFXSVNobHFaaDJHaVp1cnlvLTNNMjlQYzdvUUQzNGtfWVJLX1FzNXNiYTV1OGdodDhXRERwQ2VORy1sVkItcVdn?oc=5",
     "s": "NHL.com"
    },
    {
-    "t": "Scheifele scores only goal in shootout in 1,000th NHL game, Jets top Predators",
-    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXZqaUZhUWFua3NmS21yLW1yNmVNNk1sNUFUUHJySWhNYWg4TWxVaExES2ZXWnRwQnZFbWJRSUZVcHU3OWhaOFBhcS1BTjdTSjFxV3hHaWhBNE1BSHUtemR4OGFxUlViN002b2JLcm5NdHRHY1M2NkdDRWVyVmk4Wml3Sll1LUFUSmt4aExwTQ?oc=5",
-    "s": "NHL.com"
+    "t": "How the Protect College Sports Act Will Affect the Nashville Predators",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZkhPTHFvR0Qway14a0Jpd1dSNnZNUnEwMjJRM3U2OGlGY1dNU1dfX1FVSFhpamZXckFSNW85Tm9zME0zTWdhTUdZZk16OVk4VURXZXhiM0d3ZnA5Y3BmQ3BGWTd5SnVWZXpsS05kWEdPdzJHdTJSZzBDSW5rVlNnQkJkUXN1SlJ4RFBsM09WVHQwZjNSQTYzRmZjUko5VEw0aXpNcXJiWFZrSTVkYjJPTmNGYmM?oc=5",
+    "s": "Sports Illustrated"
+   },
+   {
+    "t": "Why Do the Predators Look More at Home on the Road?",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGpSQVk3OUQ0Y1ZjZWVneXU2eU1mWUFkN3NPSWdtZEYwQVA3c2phdFo5RkFvX2c4NTYyVjVOLWN5S1FnZHN0NndITjZibUJsbF9Xb1hTeGY3ekJGaWFqNW5KbjBVeW5VX1ZlLTk5MnljckRCMWQyX3BPNm55b1JTSDhoZXV0cGs?oc=5",
+    "s": "Sports Illustrated"
+   },
+   {
+    "t": "Why The Stretch of Games After the Holiday Break Might Make or Break the Predators' Season",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1NfSGJWV29GZS1DWGdSOUpLclc2eTBnSGpqYkdwc2luRFpmNWJaTzE5QlZrUDlXNG1pQ0hid1NvRWRjdzlrczB1WVJZNWhDSzh5VmViQ01mdWJ0NC1fSlVISUxmdmRyZl9MVFAtekI0S0xHVEhRZFZtSzJUZXRKTjdDZXNvb2xmemJmLUp2Vy12d29IVW42bm4zdU5qWFZsU2ZGNjJRb1M1UQ?oc=5",
+    "s": "Sports Illustrated"
    }
   ],
   "NYI": [
@@ -2599,9 +2599,9 @@
     "s": "Yahoo Sports"
    },
    {
-    "t": "NHL Rumors: Insider claims Oilers wanted to interview Peter DeBoer before Islanders hire",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTkVUM2RkbUMxcVhURWM0SVRBNkYtVWpCb0FOZms2aG5sY0diNU16TV9lYlJpd3hmUUZ2UDFOQTNzWWZVNDJxaGdmVmczZ0VuZDlhZ0JESDQtdkttUU1SdGVFRjZXU2V0X0U3MWdDZmphajVLZFJuOERtVjFPTk0tOHRJV0Vzdm95RlBVdlF3?oc=5",
-    "s": "Yahoo Sports"
+    "t": "GLOBAL OPPORTUNITY: New York Islanders Prospects AIM to SHINE at World Juniors\u2014A Look at the Future",
+    "u": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPQ3B5NWdDa0FXaklsV01nd1d2NnB4WVZhaG5CMDZGTjVtQVVFdzZBMUVzNmR1c3Y3VWh2VWJyRHMtRXo3RXlpTWF1NU52TUlVeU5XeEIzQmthZW1GUlk1OW5qYlRlR296Zk1EUllKaWwwSHdWUXQyYWR2ZElZY2FmS0lnTGctdlhNRXptWHRsYThrZVJWS0Q0X1pnMGs0TEdPb0JwVHA4VGpDRXo4SWhraWNfQ3VWSTBtbjRHaTVQSi11OVhIU0N3SmozWDNoMDZZendPek82SUE2S2lsTzlxaXY0VlFkeFc3Zkk5bGs4bjZaSVNHODJoZlY3Q0FxeWpqZDdIdDVZUzVqTHJvZjNpZU5nWlpnQ0tiaEd2UjhpTGJFMmVrWWdIUjF2TElrUWx6SXZjRHl3?oc=5",
+    "s": "WHAS11"
    },
    {
     "t": "Islanders Christmas Mailbag: Does Finley Make Eiserman Expendable? Plus DeAngelo\u2019s Future & Trade Talk",
@@ -2616,8 +2616,8 @@
     "s": "Tri-City Herald"
    },
    {
-    "t": "Penguins Gifts and Who Made the Naughty List",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcE96MXBMS3YxTm8yT0xCanZfbEJISnB5OHc2WjBnOWhCOE5VN3NSVnNCQUZNQzlKOWxxQ1RMUDhyc2laaF85NVU2SzZkNnhBNkIweFU3aEJvVEdIV3BCYnVTUnJfYmZIOHBfN2c5WnFUT1VnMC1NRUdSUmlBZi1UWUkwX3NpUlAxX2JkUg?oc=5",
+    "t": "Dan\u2019s Daily: Superstar Trade Talk; Draft Prospects to Watch; Penguins Pressure",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVFJJaGNTYkhvd2RrV28tQjVXaVRqUE45TUhfZ0VGLUxZbXNRUTFSbWxVQktzeG1VdEJWWEctV3FzUTZsZm4xYUx2ZEo3em9FLXpzVmlvTS0wZjJzWmZ1Nm1HdlZMUEZzbHRub0Z0cXhjQWFCTUhGTzlaYWJGZ1MxalE2VnM0Sm9uVVR1aDB5eHJLSG56SFZVYlRlVVB6SlVaRF8yMEx5a05OblBIbFBZaQ?oc=5",
     "s": "Pittsburgh Hockey Now"
    },
    {
@@ -2626,12 +2626,17 @@
     "s": "Yahoo Sports"
    },
    {
-    "t": "Pittsburgh Penguins biggest disappointments, surprises at the holiday break",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTE1XzJKdlRsOUpvMkt3MExyVXpVMFNBeTdJekJsRlZzQkMzWVBnR1ZxeHFHbmV0SkZCSS1ZbmQ2NFhydXhTUGh6WTZLMmI0OTI1S3ZZX0dPUEl3ckVfQU82RFA5eDc5R09BZlFPM1hsV3NjZTNmcW5RbUdraXFtU3pWbWRyekQtSlc2TnpLZVlSVlZsVmlRWEZLT1YxRXo5ZzRqRWp1MVFYMEdMZ1ZHdDJaSmE?oc=5",
-    "s": "PensBurgh"
+    "t": "Penguins Gifts and Who Made the Naughty List",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcE96MXBMS3YxTm8yT0xCanZfbEJISnB5OHc2WjBnOWhCOE5VN3NSVnNCQUZNQzlKOWxxQ1RMUDhyc2laaF85NVU2SzZkNnhBNkIweFU3aEJvVEdIV3BCYnVTUnJfYmZIOHBfN2c5WnFUT1VnMC1NRUdSUmlBZi1UWUkwX3NpUlAxX2JkUg?oc=5",
+    "s": "Pittsburgh Hockey Now"
    }
   ],
   "SJS": [
+   {
+    "t": "Morning Skate Report: Dec. 26, 2026",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FNjdRbVc2b0FNb29yV2FxVGpranBJQ1dQUTQtNlh2TUtpM1R0Uy1Ha1d6aXpGamJyWTgwSVFEbnM2dlVaQXdxMW1nMWtaMDdwbFFocU1ZZTZaM2pxUnVZLTlNNEpFbklRNzFhUkxBUXpCVExqVFVMaWNFZw?oc=5",
+    "s": "NHL.com"
+   },
    {
     "t": "Three Sharks keys to making the playoffs after last season\u2019s late collapse",
     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ3puNnJ4Z2dGMUlMeWl3UHBRNk9mRVFSWXdLaFhlN0d0X3hEX1hRc3VOcGhsa1lxUEducFdacU5XYngyTTNHSXkxUUc5UVNBa1RFOG1sUi03ZkYydFdOTURpYWlPdmdqdm1kSzQ4RTRJUks1QzlNTWZCS0NpSlA4VEVFcnVkbkhrZHh0Rw?oc=5",
@@ -2645,11 +2650,6 @@
    {
     "t": "Sharks Locker Room: Stenberg & Misa Injury Updates, Kraken Don\u2019t Like Trouba\u2019s Art",
     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQckJtUXlid21aMV9ta2p2TkJla1p3b2JtNy14eTJ2Wlh4ZUwyRzEtNU45TlFjc0FienN1b0RhREZwdEI3U0pEZHJnLW9zSUIxU0tYelFBRGZ0RGZfUTJCOHlwOXJQNmVoZlFlZnlqVGNrNXZ0U2ZlaWMwaUxhWXctRTNoWkk2Zw?oc=5",
-    "s": "San Jose Hockey Now"
-   },
-   {
-    "t": "Sharks Injuries: Stenberg Last-Minute Scratch, Misa Leaves Game",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUZ5dUZFeU0zREw5WUk4ZWRpRzRINW81WGVlVWxZQmlfdkN2MUtFZ3QzZkh5V0RaTjVFbzdjV2JhODU2aHFNdzlEWlFDVXlteUI5Z3BzdzAwNXlRaEthay1udENvWDB1cDkxZjNHaUUzZzUyQXZMTW9McFVoRTZlY1JTc2hGOWRIX0Z6cTJENmxrc28tTUhTWUZxWW9DX0dnZHc?oc=5",
     "s": "San Jose Hockey Now"
    }
   ],
@@ -2670,34 +2670,39 @@
     "s": "Sports Illustrated"
    },
    {
-    "t": "Florida faces Tampa Bay in Atlantic Division action",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVVUOW9ZdTNYcUd4RGhoMVJFMHZPbXpxYXV6d2U4cThXNUwzZDNQTGFTQjQ0TEJqQi1YcGxRR3JUbDdKSzRqQjduSGxENmJ3YmVOek1KcWo0TWpJSENtd1d5dk9NclUtMzNLaHRuRDhqUmdsdWRiTFFjUkxFblZEcDZCX0NSd195RTMtMTlZSThmaG81?oc=5",
-    "s": "FOX Sports"
+    "t": "Tampa Bay Lightning Community Hero: Major General Larry Martin",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVl9XM1VxemVxendYVS1ZRVVxWlQ3UjZYUXExN2FfcDY5QkVlb1YzSnFGOHgwRkNTbHdPRktRbTJCQ0o4SWIxams2NE1tSldqN2ZOMGxoaE9lWHhDLTNpaDFHLXhKR05XWmpqT29COVZKaWFPYnZmODhBUkdUcFlyRTd3aFItcGY1cjNXWE01aVpPM3hxVVNLYUxGZjg3d0I3LUh0MktWbmYzT1FycnF1Zmc2TEQyMFg0ZmlDeGFvRTk?oc=5",
+    "s": "Tampa Bay 28"
    }
   ],
   "TOR": [
+   {
+    "t": "Maple Leafs explore major trade options involving Morgan Rielly",
+    "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93dzNpUFRscWlUQXdjMkFyaHFCZExFdDdvWW5hM0RSUTlhdFpQcE05YlJLcVpOZ2F6eENBc3hpZThEbVZUbWVsTi1Kcm9lay1La25INS11dFNxMlJtS1I4Sw?oc=5",
+    "s": "Markerzone.com"
+   },
    {
     "t": "Which non-core Leafs would have trade value in a sell-off?",
     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdTBNUVZUa0tPUUI0amFTTkpyajBQWi1yelhsUzF4VkJzbVZzVjQzQUhPOVI5Z2Y1NnI1S2JoMGhYUlNUal84eFRweWExZFA1SkVXUHViLU0xNm90Qm1PeDEyOTFnX1hvcHp6c3hOa0FObGhlV1FBaUs5X1QzX2dfNnpOaURFcFZ6QWU4ZE5UcTQyUzE5U0k0bHBUZFVJSjlwT0p2a0xNbGdTaWhGOWhtdEZlMmNZVmc?oc=5",
     "s": "Daily Faceoff"
    },
    {
-    "t": "NHL On Tap: Canadiens' six-game point streak on line against Maple Leafs",
-    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dUUtQUlWbWdSanRSVzlzOW9EWWhhUzJRQVFsUnZ6RnBiZVVWVHpQRjJjUWJueEV6TGRfNHk5S3BZRmVXQ0FYeTNEWEhTYmdieHRTWEFHampCeThHQVdYSWsxcG1OWTRzNm1PUUx3Z1dHMmN1c2c?oc=5",
-    "s": "NHL.com"
+    "t": "Bruins Linked to Maple Leafs\u2019 Star Winger in Recent Trade Rumors",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV09FbVVnX0VEcmRRMGxrUFNQaWhfQXRNOU9rSkpCUmVGMmdvYkxneWRoRFZBVlo0SVQ4RUlFNnlsVkhnVzVfbnhMWUVCWExKQkpjZE5zcEhtRFZKdTNJT1FvOG1yQmhPY21iczhIUVc2STBPTVJjUVl3N3dyZ1lGdmtQb2tIbmpuSG1rOG4xUkNaOFRzbExrcGQ2YXp5Mi1tRTl2Y2VodHBVUTg?oc=5",
+    "s": "Boston Hockey Now"
    },
    {
     "t": "Hurricanes Trade Pitch Lands $92 Million Maple Leafs Star in Alexander Nikishin Blockbuster",
     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ3NOcEJ3S2J5SG1SNzNfdGhCaC1jb3JGM2pjdzJIYl9PMUJqUkd0cUVla25IbGgxS2ZLT3hheml5dTdBLVhCb0tQQXA1cmxiUFlmckt5SGswekRZYUVibUFjdWItYUJMRkJrRlMwNERpR3c4OFM1N0JHcl8xQS1BU3dBbTJKTTVmWE5XYlpmNUE0dWloWUlHZThHZ3JpZUdhT1BNMDF0VHAwN1daVjNmSFVlUmUwdw?oc=5",
     "s": "Heavy.com"
-   },
-   {
-    "t": "Bruins Linked to Maple Leafs\u2019 Star Winger in Recent Trade Rumors",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV09FbVVnX0VEcmRRMGxrUFNQaWhfQXRNOU9rSkpCUmVGMmdvYkxneWRoRFZBVlo0SVQ4RUlFNnlsVkhnVzVfbnhMWUVCWExKQkpjZE5zcEhtRFZKdTNJT1FvOG1yQmhPY21iczhIUVc2STBPTVJjUVl3N3dyZ1lGdmtQb2tIbmpuSG1rOG4xUkNaOFRzbExrcGQ2YXp5Mi1tRTl2Y2VodHBVUTg?oc=5",
-    "s": "Boston Hockey Now"
    }
   ],
   "UTA": [
+   {
+    "t": "Adrian Kempe December 26 Preview vs. the Mammoth",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzZMRnVEVEZjcm5oNDVXNGV3QjlxMm5ST2VmRGpRb29BQ0YyRm14dlI5M09EY0txOGpSYmstVGdHUjRSQ0prdlpjQ01UMHZpZVl3UjZTNkdCQlpvcENWcXV1VG5GNVRYc19QYm5tcmttcDFEWklYRHh1TFh2Y0g0LW10ZmFxRVBXWHpGQmVuanVwdkxkNVZiWXkyOA?oc=5",
+    "s": "San Diego Sports 760"
+   },
    {
     "t": "SPOTLIGHT: Utah Mammoth\u2019s Caleb Denoyer Set to SHINE\u2014Why World Juniors MATTER More",
     "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWGZCZzVhQVpSR2R3ZmtpMEh5VDlMVFkyQkFuZG00a0x4eG1oTEQtVWo4UnB1NXEwWkVMVk9fV0Y4RDdodFlfSHIxRjI2Z1g3MHJLY1NCOVM3dVVpQzd3dWZ2WlhaVXI2UjFlY1otMXU4bXZNMGpkTlpWWXJ6OEtScl9zSGVDcEZLOGdTZVc1Unh1Z2NaNGRURHY0cG9nODJENms1Qmt4MGNMVy1hZGk4emFsN1ZkUzVEUHNQQkhCUHhsODFBSGplTEU0Mi1aV2lFZVNialJpSXdrT1A1MlY2YzJJZ2hvS2lTRDdyaGRUZmRRR3JYOFRZTVlXN1NPUDVwTXhaREppdTdickNqMXpKbDhMSzlnMGFC?oc=5",
@@ -2709,14 +2714,9 @@
     "s": "Yahoo Sports"
    },
    {
-    "t": "Unborn child killed, mother critically injured while helping another driver on I-15 in Provo",
-    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM0xoeHNkMGNvR1FNbkV2dnNTclp4bDRISlE4TWF0TGFRLWpQOUw0YzUtdEtPN1dpS05qTXVXc1RtNy1rTHVobFBtZVpKRzh1RWwzazE4T2pnLV9Idm5KUG9MUW5FTldGaEU2ck5mNzVOYkZ0czhXNW56d19zTjlaR09ZeklOVC1QWndpeXpaLUJpSmdiTDZoQXRVSDVRblB3MFB2UTJ0QjlRRzh6ZXRlQTcyR0NlU2hwSUZPc2UtZ1BWQW1RMXhZcE5yOGFwNjBwbkQ5bFg3alVwSk80UDlqc0RkOVdCdTN1NFZMQXVmNV8ySW0ta28zVGN3bHk?oc=5",
-    "s": "KSL Sports"
-   },
-   {
-    "t": "Utah Mammoth @ Los Angeles Kings: Live game updates, stats, play-by-play",
-    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YTVFuSmpWRk83dHZtMnJDYVdZVGRDdUdmeW9hQ3VOU1pSUGhJRnZWZnQ1NHJ1NXllak1wOXRab1ZraEdZYlNGYUlOTFg0a01PX2hELTdrWWx4M2pCTUdheXhkLTFSaFhjaVFSNTBvaGp6LWw3ZS1fSlNKVQ?oc=5",
-    "s": "Yahoo Sports"
+    "t": "Trocheck can\u2019t wait for Winter Classic with Mammoth against Avalanche",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkxCRk1ZMG9IMlNQLUpKSFpxMGtVa1ZDWlVrbjdraXlaTHBFZGxrVTE3UV9saDZQNVJMdGVoWVNBd1JRMlRjbGZmWmZHQVVaSU9STXlOT19IT0tuRTFzSTlXRWxPOFViVWwxU2MwWTZ0OFJXVHRrSkJSMkxkMndpY1pQTEN2M2w1U3dCNmxpVWhwR1RYaXlfZUx3REhMZ1UyMHpXTkNuY3NUVEo4TmpETkUxNFVoVVk?oc=5",
+    "s": "NHL.com"
    }
   ],
   "VAN": [
@@ -2726,9 +2726,9 @@
     "s": "NHL.com"
    },
    {
-    "t": "'The Guys Are Sticking Together': Why Brendan Gallagher Is Confident The Vancouver Canucks Will Continue To Improve This Season",
-    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbzRFNTVCOHBpVS15VmIySlQ4Z19Td3BONHpDb01nLWRScERPcnptaWY1NEpITTdDeDJtVW1jZ2U5LWlhSU5tVnhXZmM1bXFIOXNNeElnZ1R4eVRMaWRRU01LRVRyaUVBbC0zTXBJSXpoT3l0WEtlNjZvQUVEeVB6TzM4azNnUzFsTWdxb1hPY0Q?oc=5",
-    "s": "Yahoo Sports"
+    "t": "Canucks Encouraged Cootes To Return To World Junior Championship",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUWF0X0I1dTg1WGxnTzZiODZDLUd1LVlOelZsNmZ3c1RvTGZfbGdqdUtRSzFnSkdPbUJHcjFtOUp4WXBBNlMzSEV6T0JWX2RQU2g0NXVJUDM4ai10MUF0QzBud2V5MG5LU2VVU3ZLZWJqMlctNmZVLWVHM2hvNXdmQlpmSXNHVWVFTWNuWllDQmNtUFpFTDV5cjA1WmZMdDNJMmVnT0FWQ1JKdTJrX2lsU25ZZlFMNGI1aXY2b054Yw?oc=5",
+    "s": "The Hockey News"
    },
    {
     "t": "A new report says Vancouver is moving faster than expected toward a brighter future...",
@@ -2736,12 +2736,17 @@
     "s": "Markerzone.com"
    },
    {
-    "t": "Abbotsford Canucks At The 30-Game Mark: What The Team Has Done Well And What Needs To Improve In 2027",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcGFNRmRaX0dUSlJIMm9ORGUtX1VZNmRnRGRkS0FkNjZ6NFlYQkJSdEVid2dDMHhwU2lvSGhvelAtWkhvSkVZQkR0aTBhLTRCTzlTMXhnWUNkeE51T0VVUm5KR0pkSXpxTVd4VlhKU004R0IzVE5pUlc5VVVaYWFLRHZ6RXoxU1MtWG5RWA?oc=5",
-    "s": "Yahoo Sports"
+    "t": "'The Guys Are Sticking Together': Why Brendan Gallagher Is Confident The Vancouver Canucks Will Continue To Improve This Season",
+    "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNY1dhTE1lcGhhaU1IWFFUNmEyV0VyYkN5ODNRUzZDSW5fQ2JJbUZWUFlKQkRhdXo4Um0yalJDdmVhTkplZEc2VTVlM3Ffd3NiYl9aYktVRFBfSjFpWGhXLTJaejIzamVzeGgwd2hxYzdxQ2FnNnRMeV9JRnY3NEpNd1ZRR19SM0oyRGJqMW5jOTJLRVROU19NUC1Cak4xRE9EUW1CVTVKZmVsQkVtUHZXcVZJdmZUMnZJZWduaThtMDVqT3FRd3ZVSXMya0FPUGtHZXVac1ZjU0p4M1VaVng5WHplRHVrbGw5NXdGOUgxcGVaNkhoWWxLSE5zbG5vTlFtd0h6ekhvY0g1cWty?oc=5",
+    "s": "The Hockey News"
    }
   ],
   "VGK": [
+   {
+    "t": "Morning Skate Report: Dec. 26, 2026",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FNjdRbVc2b0FNb29yV2FxVGpranBJQ1dQUTQtNlh2TUtpM1R0Uy1Ha1d6aXpGamJyWTgwSVFEbnM2dlVaQXdxMW1nMWtaMDdwbFFocU1ZZTZaM2pxUnVZLTlNNEpFbklRNzFhUkxBUXpCVExqVFVMaWNFZw?oc=5",
+    "s": "NHL.com"
+   },
    {
     "t": "Vegas Golden Knights @ San Jose Sharks: Live game updates, stats, play-by-play",
     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYklBY0Vnb0Z3VFBGNkpyMEtfU2d6SUw4SXk5cWM5cjR3NzFzT1dKM1RoRnFFbm94VnItNTZuSzg2Y3RnbmVaMElFLTh1cUJseV9YTDBSRUVFYXVsRXlNaTdzMjFBZExmN05nNld6RDhLXzJPY0JkSWZlMHJlc3FnSTNTaw?oc=5",
@@ -2756,32 +2761,27 @@
     "t": "Vegas Golden Knights announce new jerseys for 2027-28 season",
     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzZlSFNvdE9kR3JVSkxzQkdCRzlfV1FDUHNTSnp5YlEzYXJnc2tmX3pXZlVHWV9INTF4SDg2NTZhN0FFOXJHd2xHUUwzOUtTemY5RWFRTFdzR2M0UVI2cTNUMllJSWczMk15c25adU1DU3lQNkhwZ0hTU2ZOX2VQT0ZPRU91ZzVjbGE0VXZFZFd4ODBZeHVWd0JKRXh2dWFSZDNzRHA4aFpqaTNwYkdJUUZyNHfSAboBQVVfeXFMUDI2MHl4N3hYVktxLVBISzNDdDhrQXZPLW96ZV9HMG5XeERmcDJnNDlFbS13UHVHQ0FFR1dTMGtkZVgzM2RmSEgydGRVdnFnYU94V0VWSTZiMnpHbEdpbk9FRi1EZzdGT1NNLXdJT1hrXzRJaGFKV000c1dLV0x0eUw2SFhvWEk0X3E0eTdSMnJaTlJoQmN1RXhVNGUyX1J1ZmFVYzlvV2N6SjdaUjhGVFAxMUVKbFBjYnVB?oc=5",
     "s": "KLAS 8 News Now"
-   },
-   {
-    "t": "Mitch Marner, Golden Knights down Hurricanes in Cup Final rematch",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFVxVWh1UThveWpEVDNCOFBCNXFHSG5haDlyWFBqVVN0Zy1tTFIwaFVEMGptVVlJZ2JhZldySlFTWWpuZ0ZBdWQzdHpXd21Ib1Z1QkcydXVaX0d0N2l4Z21FZlNNdWlZVHNfM25DR0tKa1o4ZFM4VXp4N3Q1ZDJaQnlOWmJTc3g4ZE9BSWRUNnZXQVA5UVBJc0VZNkxqdzA?oc=5",
-    "s": "Field Level Media"
    }
   ],
   "WPG": [
-   {
-    "t": "Barron grateful for contract extension in Winnipeg",
-    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMS1ZNVVJTmNjUzlOaEhLeHJtaVI0dUxvRkRkS1Q1NGNlcnlJS294R2ZudmpKdU9McVJYM0M3NWRxaVZGUzVzOHM3c1NiRVZ6al9vaW1mYWxKV09RUHNJWHFKSFpnYnNBZURlOTJFZkRuMUU4d1lCRzNrVVBCX3lYTlJRRGN3aW8?oc=5",
-    "s": "NHL.com"
-   },
    {
     "t": "Why a 1972 Jersey From the Winnipeg Jets Sold for Over $120,000",
     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WYkNHZmhYNVpkSGMxTjJGeUtueHlNMkZ0aEJmbkFkSElGTFdqbGZzQWZwSjhYWlVrYUZjQm5aRFZvZk94WFQ1dFBMTlJzajA4Nno5cjgzVG1BWmlyNS05VWx2S2dEV2U1UGV5UEFjLXI3WHoyNWMzVWFNZEVOQQ?oc=5",
     "s": "AOL.com"
    },
    {
-    "t": "Winnipeg Jets @ Minnesota Wild: Live game updates, stats, play-by-play",
-    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53Y0ZEOEVjeTdueHRtdHdtVUZUeFQzQTdncm9vUTg3blRzVEtwSlJ4U3NvWEZJc2FaMlZQc0wtZ010RHZSSUFuNHBCVktSelB0eWxDLVUxd0I3Y29FX1JiYUJfR2hrdy1ySWlvbUdRbkdrb2M4bHc3SQ?oc=5",
-    "s": "Yahoo Sports"
+    "t": "Jets vs. Wild: Start Time, TV & Preview, Dec. 26, 2026",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnZ2SE1vRFA3Q2RUUThVbG1hZzJsdFR6bjJMeXNTaVlqVWVTOGwxanhkWG5BY0FXVnp4dzl5TkNWVUtTRDZCTnF5cUh6SW42QkFVMldVVWZUcUk2WVpuMkwwNVVZRGxDVW1QQldieEZWWDNvcmluajBpQnFOQnc1QjJGMA?oc=5",
+    "s": "Inside The Rink"
    },
    {
-    "t": "Predators want to be better at home when they take on Jets",
-    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcW5nUnYzOEt2dUk5S0U2cTNSSkNOd0o5ZnEwODVIa0VsQnRJaFBoVmFIVDFWTlpNTVU2SDdiMERyNmFYdXNFYl9XWVRBYzlra0lBVDZEcUtxeXNvekFxdU5kdENfOUFxZVRBRzRfOWlSTXJQTjRSbEExOG10LWcxTGY1X1JXeklnQ2xUV0txbU4zZTVWWkcw?oc=5",
+    "t": "Ranking the 25 Greatest Jets of the 2.0 Era: Nos. 5\u20131",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWlEcl9hM1E0dGxUUll0UG9hMTlPY25Hbk1KQUtKOXRnTnJqaWFtSmo0VVF0M2RocmtjT3NzeHdTSzE5X05RM2xQQnE1ZnF2b2xvWnNnVW1wR2xMS3k3V0tXYVNzQnNmejBsWDhob05Lc1E0ejAwRGc3NU1WMW1PNWVxZjY0bkQzd1JacjU1ekFBTVN3UkZr?oc=5",
+    "s": "Sportsnaut"
+   },
+   {
+    "t": "Mark Scheifele out to build on milestone as Jets battle rival Wild",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWTdBTnpDMzJqYTY2dlQzcnctZm9sbjVHTW5CaExmVXpYcTRNTlVBSzNrcTlUN1drSzZPTmRZUEs3dVlQeXl2UXUwS2tPQk9PeU80Sm52SUxwVkhSMklhMGRIVFhFZkJwNnhXaHdvOVEwY2NTTEVPam9EaHlic1gtQktqZGw2SXlxUjdTTUJmMk5taGY2VzdxTDdtb0wzLWZkcFE?oc=5",
     "s": "Field Level Media"
    }
   ],
