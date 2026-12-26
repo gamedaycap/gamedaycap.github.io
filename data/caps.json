@@ -1004,6 +1004,10 @@
 "cap": 0.85,
 "n": "Alex Formenton"
 },
+"aregula": {
+"cap": 0.85,
+"n": "Alec Regula"
+},
 "cdach": {
 "cap": 1.2,
 "n": "Colton Dach"
@@ -1023,6 +1027,14 @@
 "ebouchard": {
 "cap": 10.5,
 "n": "Evan Bouchard"
+},
+"fandersen": {
+"cap": 1.0,
+"n": "Frederik Andersen"
+},
+"fhallander": {
+"cap": 0.85,
+"n": "Filip Hallander"
 },
 "jbrazeau": {
 "cap": 1.5,
@@ -1091,6 +1103,10 @@
 "vpodkolzin": {
 "cap": 2.95,
 "n": "Vasily Podkolzin"
+},
+"zhyman": {
+"cap": 5.5,
+"n": "Zach Hyman"
 }
 },
 "FLA": {
