@@ -1,0 +1,812 @@
+{
+ "id": "2026-12-26-vgk-at-sjs",
+ "puck_drop": "2026-12-26T22:00:00-05:00",
+ "nhl_id": 2026020611,
+ "away_nick": "Golden Knights",
+ "home_nick": "Sharks",
+ "headline": "Golden Knights dress $19.93M more than the Sharks tonight",
+ "date": "Sat, Dec 26, 2026",
+ "time": "10:00 PM ET",
+ "venue": "SAP Center at San Jose",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$22.78M",
+   "sub": "VGK $28.00M vs SJS $5.22M"
+  },
+  {
+   "label": "In net",
+   "value": "$2.00M vs $3.00M",
+   "sub": "Hart vs Nedeljkovic"
+  },
+  {
+   "label": "Not dressed, VGK",
+   "value": "$12.64M",
+   "sub": "Howden, Olofsson, Andersson"
+  },
+  {
+   "label": "Not dressed, SJS",
+   "value": "$6.55M",
+   "sub": "Dellandrea, Allan, Chernyshov, Musty"
+  }
+ ],
+ "away": {
+  "name": "Vegas Golden Knights",
+  "abbr": "VGK",
+  "color": "#010101",
+  "cap_total": 113.54,
+  "cap_space": 1.65,
+  "ltir": "n/a",
+  "roster": "22/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 94.09,
+  "fwd": 61.54,
+  "def": 24.3,
+  "goalies": 8.25,
+  "avg_skater": 4.77,
+  "top_paid": "Eichel $13.50M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 23, 1:52 PM ET (based on last game, Dec 22)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Barbashev",
+      "full": "Ivan Barbashev",
+      "cap": 5.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ibarbashev"
+     },
+     {
+      "n": "Eichel",
+      "full": "Jack Eichel",
+      "cap": 13.5,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jeichel"
+     },
+     {
+      "n": "Stone",
+      "full": "Mark Stone",
+      "cap": 9.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mstone"
+     }
+    ],
+    "total": 28.0
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Connelly",
+      "full": "Trevor Connelly",
+      "cap": 0.974,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "tconnelly"
+     },
+     {
+      "n": "Karlsson",
+      "full": "William Karlsson",
+      "cap": 5.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "wkarlsson"
+     },
+     {
+      "n": "Marner",
+      "full": "Mitch Marner",
+      "cap": 12.0,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mmarner"
+     }
+    ],
+    "total": 18.87
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Lavoie",
+      "full": "Raphael Lavoie",
+      "cap": 0.9,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "rlavoie"
+     },
+     {
+      "n": "Hertl",
+      "full": "Tomas Hertl",
+      "cap": 8.137,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "thertl"
+     },
+     {
+      "n": "Bowman",
+      "full": "Braeden Bowman",
+      "cap": 0.912,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bbowman"
+     }
+    ],
+    "total": 9.95
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Rondbjerg",
+      "full": "Jonas Rondbjerg",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jrondbjerg"
+     },
+     {
+      "n": "Dowd",
+      "full": "Nic Dowd",
+      "cap": 3.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ndowd"
+     },
+     {
+      "n": "Gatcomb",
+      "full": "Marc Gatcomb",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mgatcomb"
+     }
+    ],
+    "total": 4.72
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "McNabb",
+      "full": "Brayden McNabb",
+      "cap": 3.65,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmcnabb"
+     },
+     {
+      "n": "Theodore",
+      "full": "Shea Theodore",
+      "cap": 7.425,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "stheodore"
+     }
+    ],
+    "total": 11.07
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Lauzon",
+      "full": "Jeremy Lauzon",
+      "cap": 4.0,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jlauzon"
+     },
+     {
+      "n": "Hanifin",
+      "full": "Noah Hanifin",
+      "cap": 7.35,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nhanifin"
+     }
+    ],
+    "total": 11.35
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Wotherspoon",
+      "full": "Parker Wotherspoon",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pwotherspoon"
+     },
+     {
+      "n": "Coghlan",
+      "full": "Dylan Coghlan",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dcoghlan"
+     }
+    ],
+    "total": 1.88
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Hart",
+      "full": "Carter Hart",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "chart",
+      "note": "projected starter"
+     },
+     {
+      "n": "Hill",
+      "full": "Adin Hill",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ahill",
+      "note": "backup"
+     }
+    ],
+    "total": 8.25
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Howden",
+    "status": "IR",
+    "cap": 2.5
+   },
+   {
+    "n": "Olofsson",
+    "status": "Day-to-day",
+    "cap": 1.638
+   },
+   {
+    "n": "Andersson",
+    "status": "Day-to-day",
+    "cap": 8.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
+  "_starter": "Hart",
+  "_starter_status": null,
+  "_dfo_upd": "2026-12-23T18:52:58.290Z",
+  "_dressed": {
+   "ibarbashev": [
+    "Barbashev",
+    5.0
+   ],
+   "jeichel": [
+    "Eichel",
+    13.5
+   ],
+   "mstone": [
+    "Stone",
+    9.5
+   ],
+   "tconnelly": [
+    "Connelly",
+    0.974
+   ],
+   "wkarlsson": [
+    "Karlsson",
+    5.9
+   ],
+   "mmarner": [
+    "Marner",
+    12.0
+   ],
+   "rlavoie": [
+    "Lavoie",
+    0.9
+   ],
+   "thertl": [
+    "Hertl",
+    8.137
+   ],
+   "bbowman": [
+    "Bowman",
+    0.912
+   ],
+   "jrondbjerg": [
+    "Rondbjerg",
+    0.85
+   ],
+   "ndowd": [
+    "Dowd",
+    3.0
+   ],
+   "mgatcomb": [
+    "Gatcomb",
+    0.875
+   ],
+   "bmcnabb": [
+    "McNabb",
+    3.65
+   ],
+   "stheodore": [
+    "Theodore",
+    7.425
+   ],
+   "jlauzon": [
+    "Lauzon",
+    4.0
+   ],
+   "nhanifin": [
+    "Hanifin",
+    7.35
+   ],
+   "pwotherspoon": [
+    "Wotherspoon",
+    1.0
+   ],
+   "dcoghlan": [
+    "Coghlan",
+    0.875
+   ],
+   "chart": [
+    "Hart",
+    2.0
+   ],
+   "ahill": [
+    "Hill",
+    6.25
+   ]
+  }
+ },
+ "home": {
+  "name": "San Jose Sharks",
+  "abbr": "SJS",
+  "color": "#05535D",
+  "cap_total": 101.99,
+  "cap_space": 3.62,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 74.16,
+  "fwd": 39.64,
+  "def": 30.37,
+  "goalies": 4.15,
+  "avg_skater": 3.89,
+  "top_paid": "Nurse $9.25M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 23, 1:51 PM ET (based on last game, Dec 22)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Graf",
+      "full": "Collin Graf",
+      "cap": 4.25,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "cgraf"
+     },
+     {
+      "n": "Celebrini",
+      "full": "Macklin Celebrini",
+      "cap": 0.975,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mcelebrini"
+     },
+     {
+      "n": "Smith",
+      "full": "Will Smith",
+      "cap": null,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": null,
+      "key": "wsmith"
+     }
+    ],
+    "total": 5.22
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Toffoli",
+      "full": "Tyler Toffoli",
+      "cap": 6.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ttoffoli"
+     },
+     {
+      "n": "Wennberg",
+      "full": "Alexander Wennberg",
+      "cap": 6.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "awennberg"
+     },
+     {
+      "n": "Sherwood",
+      "full": "Kiefer Sherwood",
+      "cap": 5.75,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ksherwood"
+     }
+    ],
+    "total": 17.75
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Marchment",
+      "full": "Mason Marchment",
+      "cap": 6.75,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mmarchment"
+     },
+     {
+      "n": "Misa",
+      "full": "Michael Misa",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mmisa",
+      "note": "game-time decision"
+     },
+     {
+      "n": "Lund",
+      "full": "Cameron Lund",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "clund"
+     }
+    ],
+    "total": 8.68
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Goodrow",
+      "full": "Barclay Goodrow",
+      "cap": 3.642,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bgoodrow"
+     },
+     {
+      "n": "Ostapchuk",
+      "full": "Zack Ostapchuk",
+      "cap": 2.35,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "zostapchuk"
+     },
+     {
+      "n": "Gaudette",
+      "full": "Adam Gaudette",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "agaudette"
+     }
+    ],
+    "total": 7.99
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Nurse",
+      "full": "Darnell Nurse",
+      "cap": 9.25,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dnurse"
+     },
+     {
+      "n": "Kesselring",
+      "full": "Michael Kesselring",
+      "cap": 4.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mkesselring"
+     }
+    ],
+    "total": 13.75
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Dickinson",
+      "full": "Sam Dickinson",
+      "cap": 0.954,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "sdickinson"
+     },
+     {
+      "n": "Trouba",
+      "full": "Jacob Trouba",
+      "cap": 8.25,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jtrouba"
+     }
+    ],
+    "total": 9.2
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Orlov",
+      "full": "Dmitry Orlov",
+      "cap": 6.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "dorlov"
+     },
+     {
+      "n": "Cagnoni",
+      "full": "Luca Cagnoni",
+      "cap": 0.92,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "lcagnoni"
+     }
+    ],
+    "total": 7.42
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Nedeljkovic",
+      "full": "Alex Nedeljkovic",
+      "cap": 3.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "anedeljkovic",
+      "note": "projected starter"
+     },
+     {
+      "n": "Comrie",
+      "full": "Eric Comrie",
+      "cap": 1.15,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ecomrie",
+      "note": "backup"
+     }
+    ],
+    "total": 4.15
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Dellandrea",
+    "status": "Healthy scratch (projected)",
+    "cap": 1.625
+   },
+   {
+    "n": "Allan",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
+    "n": "Chernyshov",
+    "status": "IR",
+    "cap": 0.945
+   },
+   {
+    "n": "Musty",
+    "status": "IR",
+    "cap": 0.909
+   },
+   {
+    "n": "Askarov",
+    "status": "IR",
+    "cap": 2.0
+   },
+   {
+    "n": "Stenberg",
+    "status": "Day-to-day",
+    "cap": 1.075
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
+  "_starter": "Nedeljkovic",
+  "_starter_status": null,
+  "_dfo_upd": "2026-12-23T18:51:03.937Z",
+  "_dressed": {
+   "cgraf": [
+    "Graf",
+    4.25
+   ],
+   "mcelebrini": [
+    "Celebrini",
+    0.975
+   ],
+   "wsmith": [
+    "Smith",
+    null
+   ],
+   "ttoffoli": [
+    "Toffoli",
+    6.0
+   ],
+   "awennberg": [
+    "Wennberg",
+    6.0
+   ],
+   "ksherwood": [
+    "Sherwood",
+    5.75
+   ],
+   "mmarchment": [
+    "Marchment",
+    6.75
+   ],
+   "mmisa": [
+    "Misa",
+    0.986
+   ],
+   "clund": [
+    "Lund",
+    0.942
+   ],
+   "bgoodrow": [
+    "Goodrow",
+    3.642
+   ],
+   "zostapchuk": [
+    "Ostapchuk",
+    2.35
+   ],
+   "agaudette": [
+    "Gaudette",
+    2.0
+   ],
+   "dnurse": [
+    "Nurse",
+    9.25
+   ],
+   "mkesselring": [
+    "Kesselring",
+    4.5
+   ],
+   "sdickinson": [
+    "Dickinson",
+    0.954
+   ],
+   "jtrouba": [
+    "Trouba",
+    8.25
+   ],
+   "dorlov": [
+    "Orlov",
+    6.5
+   ],
+   "lcagnoni": [
+    "Cagnoni",
+    0.92
+   ],
+   "anedeljkovic": [
+    "Nedeljkovic",
+    3.0
+   ],
+   "ecomrie": [
+    "Comrie",
+    1.15
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 28.0,
+   "home": 5.22,
+   "take": "Golden Knights' top line costs $22.78M more; Sharks need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 11.07,
+   "home": 13.75,
+   "take": "Sharks' top pair costs $2.68M more; Golden Knights need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 2.0,
+   "home": 3.0,
+   "take": "Hart ($2.00M, projected starter) vs Nedeljkovic ($3.00M, projected starter): Nedeljkovic costs $1.00M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Eichel (VGK) at $13.50M.",
+  "Bargain in a top spot: Connelly (VGK) plays L2 for $0.97M.",
+  "Contracts ending this season: Stone (VGK, $9.50M, UFA), Karlsson (VGK, $5.90M, UFA), Lavoie (VGK, $0.90M, RFA), Bowman (VGK, $0.91M, RFA), Rondbjerg (VGK, $0.85M, UFA).",
+  "VGK's injured or out players carry $12.64M in cap hit (Howden, Olofsson, Andersson).",
+  "SJS's injured or out players carry $6.55M in cap hit (Dellandrea, Chernyshov, Musty, Askarov, Stenberg)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Vegas Golden Knights lines",
+   "url": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: San Jose Sharks lines",
+   "url": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020611"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Dec 25, 10:15 PM ET",
+ "lineup_checked": "2026-12-25T22:15-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "code_v": 4,
+ "next_check": {
+  "at": "2026-12-26T10:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}

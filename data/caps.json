@@ -2754,6 +2754,10 @@
 "cap": 1.0,
 "n": "Liam O'Brien"
 },
+"mcarcone": {
+"cap": 1.75,
+"n": "Michael Carcone"
+},
 "msergachev": {
 "cap": 8.5,
 "n": "Mikhail Sergachev"
@@ -2824,9 +2828,17 @@
 "cap": 11.6,
 "n": "Elias Pettersson"
 },
+"fchytil": {
+"cap": 4.438,
+"n": "Filip Chytil"
+},
 "fhronek": {
 "cap": 7.25,
 "n": "Filip Hronek"
+},
+"jdebrusk": {
+"cap": 5.5,
+"n": "Jake DeBrusk"
 },
 "jlekkerimaki": {
 "cap": 0.918,
@@ -2872,6 +2884,10 @@
 "cap": 2.15,
 "n": "Paul Cotter"
 },
+"tdemko": {
+"cap": 8.5,
+"n": "Thatcher Demko"
+},
 "tmueller": {
 "cap": 0.945,
 "n": "Ty Mueller"
@@ -2879,6 +2895,10 @@
 "twillander": {
 "cap": 0.973,
 "n": "Tom Willander"
+},
+"zbuium": {
+"cap": 0.967,
+"n": "Zeev Buium"
 }
 },
 "VGK": {

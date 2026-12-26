@@ -1,0 +1,831 @@
+{
+ "id": "2026-12-26-van-at-cgy",
+ "puck_drop": "2026-12-26T22:00:00-05:00",
+ "nhl_id": 2026020609,
+ "away_nick": "Canucks",
+ "home_nick": "Flames",
+ "headline": "Flames dress $20.23M more than the Canucks tonight",
+ "date": "Sat, Dec 26, 2026",
+ "time": "10:00 PM ET",
+ "venue": "Scotiabank Saddledome",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$0.81M",
+   "sub": "VAN $13.14M vs CGY $13.95M"
+  },
+  {
+   "label": "In net",
+   "value": "$1.10M vs $7.50M",
+   "sub": "Merilainen vs Wolf"
+  },
+  {
+   "label": "Not dressed, VAN",
+   "value": "$31.82M",
+   "sub": "Bains, Brisebois, Crotty, Demko"
+  },
+  {
+   "label": "Not dressed, CGY",
+   "value": "$8.18M",
+   "sub": "Tsyplakov, Englund, Bahl, Othmann"
+  }
+ ],
+ "away": {
+  "name": "Vancouver Canucks",
+  "abbr": "VAN",
+  "color": "#07346F",
+  "cap_total": 89.61,
+  "cap_space": 25.85,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 53.8,
+  "fwd": 30.92,
+  "def": 17.28,
+  "goalies": 5.6,
+  "avg_skater": 2.68,
+  "top_paid": "Boeser $7.25M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 22, 10:18 AM ET (based on last game, Dec 21)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Ohgren",
+      "full": "Liam Ohgren",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "lohgren"
+     },
+     {
+      "n": "Rossi",
+      "full": "Marco Rossi",
+      "cap": 5.0,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mrossi"
+     },
+     {
+      "n": "Boeser",
+      "full": "Brock Boeser",
+      "cap": 7.25,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bboeser"
+     }
+    ],
+    "total": 13.14
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "O'Connor",
+      "full": "Drew O'Connor",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "doconnor"
+     },
+     {
+      "n": "Mueller",
+      "full": "Ty Mueller",
+      "cap": 0.945,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "tmueller"
+     },
+     {
+      "n": "Karlsson",
+      "full": "Linus Karlsson",
+      "cap": 2.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lkarlsson"
+     }
+    ],
+    "total": 5.7
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Gallagher",
+      "full": "Brendan Gallagher",
+      "cap": 6.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bgallagher"
+     },
+     {
+      "n": "Quillan",
+      "full": "Jacob Quillan",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jquillan"
+     },
+     {
+      "n": "Lekkerimaki",
+      "full": "Jonathan Lekkerimaki",
+      "cap": 0.918,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jlekkerimaki"
+     }
+    ],
+    "total": 8.27
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Reinhardt",
+      "full": "Cole Reinhardt",
+      "cap": 0.812,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "creinhardt"
+     },
+     {
+      "n": "Wouters",
+      "full": "Chase Wouters",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "cwouters"
+     },
+     {
+      "n": "Cotter",
+      "full": "Paul Cotter",
+      "cap": 2.15,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pcotter"
+     }
+    ],
+    "total": 3.81
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "E. Nils Pettersson",
+      "full": "Elias Nils Pettersson",
+      "cap": 0.913,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "enilspettersson"
+     },
+     {
+      "n": "Hronek",
+      "full": "Filip Hronek",
+      "cap": 7.25,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fhronek"
+     }
+    ],
+    "total": 8.16
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Oleksiak",
+      "full": "Jamie Oleksiak",
+      "cap": 5.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "joleksiak"
+     },
+     {
+      "n": "Schenn",
+      "full": "Luke Schenn",
+      "cap": 2.25,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "lschenn"
+     }
+    ],
+    "total": 7.25
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Kudryavtsev",
+      "full": "Kirill Kudryavtsev",
+      "cap": 0.9,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "kkudryavtsev"
+     },
+     {
+      "n": "Willander",
+      "full": "Tom Willander",
+      "cap": 0.973,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "twillander"
+     }
+    ],
+    "total": 1.87
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Merilainen",
+      "full": "Leevi Merilainen",
+      "cap": 1.1,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "lmerilainen",
+      "note": "projected starter"
+     },
+     {
+      "n": "Lankinen",
+      "full": "Kevin Lankinen",
+      "cap": 4.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "klankinen",
+      "note": "backup"
+     }
+    ],
+    "total": 5.6
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Bains",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
+    "n": "Brisebois",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
+    "n": "Crotty",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.812
+   },
+   {
+    "n": "Demko",
+    "status": "IR",
+    "cap": 8.5
+   },
+   {
+    "n": "Chytil",
+    "status": "IR",
+    "cap": 4.438
+   },
+   {
+    "n": "Buium",
+    "status": "IR",
+    "cap": 0.967
+   },
+   {
+    "n": "DeBrusk",
+    "status": "IR",
+    "cap": 5.5
+   },
+   {
+    "n": "E. Pettersson",
+    "status": "Out",
+    "cap": 11.6
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
+  "_starter": "Merilainen",
+  "_starter_status": null,
+  "_dfo_upd": "2026-12-22T15:18:09.862Z",
+  "_dressed": {
+   "lohgren": [
+    "Ohgren",
+    0.887
+   ],
+   "mrossi": [
+    "Rossi",
+    5.0
+   ],
+   "bboeser": [
+    "Boeser",
+    7.25
+   ],
+   "doconnor": [
+    "O'Connor",
+    2.5
+   ],
+   "tmueller": [
+    "Mueller",
+    0.945
+   ],
+   "lkarlsson": [
+    "Karlsson",
+    2.25
+   ],
+   "bgallagher": [
+    "Gallagher",
+    6.5
+   ],
+   "jquillan": [
+    "Quillan",
+    0.85
+   ],
+   "jlekkerimaki": [
+    "Lekkerimaki",
+    0.918
+   ],
+   "creinhardt": [
+    "Reinhardt",
+    0.812
+   ],
+   "cwouters": [
+    "Wouters",
+    0.85
+   ],
+   "pcotter": [
+    "Cotter",
+    2.15
+   ],
+   "enilspettersson": [
+    "E. Nils Pettersson",
+    0.913
+   ],
+   "fhronek": [
+    "Hronek",
+    7.25
+   ],
+   "joleksiak": [
+    "Oleksiak",
+    5.0
+   ],
+   "lschenn": [
+    "Schenn",
+    2.25
+   ],
+   "kkudryavtsev": [
+    "Kudryavtsev",
+    0.9
+   ],
+   "twillander": [
+    "Willander",
+    0.973
+   ],
+   "lmerilainen": [
+    "Merilainen",
+    1.1
+   ],
+   "klankinen": [
+    "Lankinen",
+    4.5
+   ]
+  }
+ },
+ "home": {
+  "name": "Calgary Flames",
+  "abbr": "CGY",
+  "color": "#E03A3E",
+  "cap_total": 90.73,
+  "cap_space": 23.84,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 74.03,
+  "fwd": 47.08,
+  "def": 18.1,
+  "goalies": 8.85,
+  "avg_skater": 3.62,
+  "top_paid": "Huberdeau $10.50M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Dec 23, 1:42 PM ET (based on last game, Dec 22)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Huberdeau",
+      "full": "Jonathan Huberdeau",
+      "cap": 10.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jhuberdeau"
+     },
+     {
+      "n": "Pospisil",
+      "full": "Martin Pospisil",
+      "cap": 2.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mpospisil"
+     },
+     {
+      "n": "Gridin",
+      "full": "Matvei Gridin",
+      "cap": 0.954,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mgridin"
+     }
+    ],
+    "total": 13.95
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Farabee",
+      "full": "Joel Farabee",
+      "cap": 5.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jfarabee"
+     },
+     {
+      "n": "Frost",
+      "full": "Morgan Frost",
+      "cap": 4.375,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mfrost"
+     },
+     {
+      "n": "Suniev",
+      "full": "Aydar Suniev",
+      "cap": 0.923,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "asuniev"
+     }
+    ],
+    "total": 10.3
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Sharangovich",
+      "full": "Yegor Sharangovich",
+      "cap": 5.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ysharangovich"
+     },
+     {
+      "n": "Backlund",
+      "full": "Mikael Backlund",
+      "cap": 3.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mbacklund"
+     },
+     {
+      "n": "Coronato",
+      "full": "Matt Coronato",
+      "cap": 6.5,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mcoronato"
+     }
+    ],
+    "total": 15.5
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Strome",
+      "full": "Ryan Strome",
+      "cap": 5.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "rstrome"
+     },
+     {
+      "n": "Castagna",
+      "full": "Jonathan Castagna",
+      "cap": 1.075,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jcastagna"
+     },
+     {
+      "n": "Klapka",
+      "full": "Adam Klapka",
+      "cap": 1.25,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "aklapka"
+     }
+    ],
+    "total": 7.33
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Middleton",
+      "full": "Jacob Middleton",
+      "cap": 4.35,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmiddleton"
+     },
+     {
+      "n": "Whitecloud",
+      "full": "Zach Whitecloud",
+      "cap": 2.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "zwhitecloud"
+     }
+    ],
+    "total": 7.1
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Hanley",
+      "full": "Joel Hanley",
+      "cap": 1.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jhanley"
+     },
+     {
+      "n": "Nemec",
+      "full": "Simon Nemec",
+      "cap": 7.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "snemec"
+     }
+    ],
+    "total": 9.0
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Kuznetsov",
+      "full": "Yan Kuznetsov",
+      "cap": 0.812,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ykuznetsov"
+     },
+     {
+      "n": "Pachal",
+      "full": "Brayden Pachal",
+      "cap": 1.188,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bpachal"
+     }
+    ],
+    "total": 2.0
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Wolf",
+      "full": "Dustin Wolf",
+      "cap": 7.5,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dwolf",
+      "note": "projected starter"
+     },
+     {
+      "n": "Cooley",
+      "full": "Devin Cooley",
+      "cap": 1.35,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dcooley",
+      "note": "backup"
+     }
+    ],
+    "total": 8.85
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Tsyplakov",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
+    "n": "Englund",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.9
+   },
+   {
+    "n": "Bahl",
+    "status": "IR",
+    "cap": 5.35
+   },
+   {
+    "n": "Othmann",
+    "status": "Day-to-day",
+    "cap": 0.975
+   },
+   {
+    "n": "Parekh",
+    "status": "Day-to-day",
+    "cap": 0.954
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
+  "_starter": "Wolf",
+  "_starter_status": null,
+  "_dfo_upd": "2026-12-23T18:42:34.376Z",
+  "_dressed": {
+   "jhuberdeau": [
+    "Huberdeau",
+    10.5
+   ],
+   "mpospisil": [
+    "Pospisil",
+    2.5
+   ],
+   "mgridin": [
+    "Gridin",
+    0.954
+   ],
+   "jfarabee": [
+    "Farabee",
+    5.0
+   ],
+   "mfrost": [
+    "Frost",
+    4.375
+   ],
+   "asuniev": [
+    "Suniev",
+    0.923
+   ],
+   "ysharangovich": [
+    "Sharangovich",
+    5.75
+   ],
+   "mbacklund": [
+    "Backlund",
+    3.25
+   ],
+   "mcoronato": [
+    "Coronato",
+    6.5
+   ],
+   "rstrome": [
+    "Strome",
+    5.0
+   ],
+   "jcastagna": [
+    "Castagna",
+    1.075
+   ],
+   "aklapka": [
+    "Klapka",
+    1.25
+   ],
+   "jmiddleton": [
+    "Middleton",
+    4.35
+   ],
+   "zwhitecloud": [
+    "Whitecloud",
+    2.75
+   ],
+   "jhanley": [
+    "Hanley",
+    1.75
+   ],
+   "snemec": [
+    "Nemec",
+    7.25
+   ],
+   "ykuznetsov": [
+    "Kuznetsov",
+    0.812
+   ],
+   "bpachal": [
+    "Pachal",
+    1.188
+   ],
+   "dwolf": [
+    "Wolf",
+    7.5
+   ],
+   "dcooley": [
+    "Cooley",
+    1.35
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 13.14,
+   "home": 13.95,
+   "take": "Flames' top line costs $0.81M more; Canucks need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 8.16,
+   "home": 7.1,
+   "take": "Canucks' top pair costs $1.06M more; Flames need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 1.1,
+   "home": 7.5,
+   "take": "Merilainen ($1.10M, projected starter) vs Wolf ($7.50M, projected starter): Wolf costs $6.40M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Huberdeau (CGY) at $10.50M.",
+  "Bargain in a top spot: Ohgren (VAN) plays L1 for $0.89M.",
+  "Contracts ending this season: O'Connor (VAN, $2.50M, UFA), Mueller (VAN, $0.94M, RFA), Gallagher (VAN, $6.50M, UFA), Quillan (VAN, $0.85M, RFA), Reinhardt (VAN, $0.81M, UFA).",
+  "VAN's injured or out players carry $31.82M in cap hit (Crotty, Demko, Chytil, Buium, DeBrusk, E. Pettersson).",
+  "CGY's injured or out players carry $8.18M in cap hit (Englund, Bahl, Othmann, Parekh)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Vancouver Canucks lines",
+   "url": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Calgary Flames lines",
+   "url": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020609"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Dec 25, 10:15 PM ET",
+ "lineup_checked": "2026-12-25T22:15-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "code_v": 4,
+ "next_check": {
+  "at": "2026-12-26T10:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
