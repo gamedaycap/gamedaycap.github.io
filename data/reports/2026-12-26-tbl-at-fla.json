@@ -36,7 +36,7 @@
   "abbr": "TBL",
   "color": "#013E7D",
   "cap_total": 102.05,
-  "cap_space": 3.5,
+  "cap_space": 3.53,
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -792,14 +792,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Dec 25, 6:00 PM ET",
- "lineup_checked": "2026-12-25T18:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sat Dec 26, 6:00 AM ET",
+ "lineup_checked": "2026-12-26T06:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-26T06:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-26T12:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
