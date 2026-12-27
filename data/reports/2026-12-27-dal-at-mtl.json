@@ -4,7 +4,7 @@
  "nhl_id": 2026020615,
  "away_nick": "Stars",
  "home_nick": "Canadiens",
- "headline": "Canadiens dress $14.58M more than the Stars tonight",
+ "headline": "Canadiens dress $0.08M more than the Stars tonight",
  "date": "Sun, Dec 27, 2026",
  "time": "7:00 PM ET",
  "venue": "Centre Bell",
@@ -12,13 +12,13 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$2.00M",
-   "sub": "DAL $21.32M vs MTL $23.32M"
+   "value": "$3.09M",
+   "sub": "DAL $21.32M vs MTL $18.23M"
   },
   {
    "label": "In net",
-   "value": "$8.25M vs $0.96M",
-   "sub": "Oettinger vs Dobes"
+   "value": "$8.25M vs $0.95M",
+   "sub": "Oettinger vs Fowler"
   },
   {
    "label": "Not dressed, DAL",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, MTL",
-   "value": "$1.79M",
-   "sub": "Beck, Guhle, Demidov"
+   "value": "$16.30M",
+   "sub": "Larkin, Slafkovsk\u00fd, Guhle"
   }
  ],
  "away": {
@@ -406,14 +406,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 90.98,
-  "fwd": 58.56,
+  "dressed_total": 76.48,
+  "fwd": 44.06,
   "def": 30.51,
   "goalies": 1.91,
-  "avg_skater": 4.95,
+  "avg_skater": 4.14,
   "top_paid": "Dobson $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 6:56 PM ET (via Montreal Canadiens)",
+  "lineup_source": "Daily Faceoff, updated Dec 27, 10:23 AM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -437,16 +437,16 @@
       "key": "nsuzuki"
      },
      {
-      "n": "Slafkovsky",
-      "full": "Juraj Slafkovsky",
-      "cap": 7.6,
-      "yrs": "7 yrs, UFA",
+      "n": "Texier",
+      "full": "Alexandre Texier",
+      "cap": 2.5,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jslafkovsky"
+      "key": "atexier"
      }
     ],
-    "total": 23.32
+    "total": 18.23
    },
    {
     "label": "L2",
@@ -461,15 +461,6 @@
       "key": "anewhook"
      },
      {
-      "n": "Larkin",
-      "full": "Dylan Larkin",
-      "cap": 8.7,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "dlarkin"
-     },
-     {
       "n": "Kapanen",
       "full": "Oliver Kapanen",
       "cap": 0.943,
@@ -477,9 +468,19 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "okapanen"
+     },
+     {
+      "n": "Demidov",
+      "full": "Ivan Demidov",
+      "cap": 0.941,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "idemidov",
+      "note": "game-time decision"
      }
     ],
-    "total": 12.54
+    "total": 4.78
    },
    {
     "label": "L3",
@@ -536,16 +537,16 @@
       "key": "pdanault"
      },
      {
-      "n": "Texier",
-      "full": "Alexandre Texier",
-      "cap": 2.5,
-      "yrs": "2 yrs, UFA",
+      "n": "Beck",
+      "full": "Owen Beck",
+      "cap": 0.853,
+      "yrs": null,
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "atexier"
+      "kind": "RFA",
+      "key": "obeck"
      }
     ],
-    "total": 12.2
+    "total": 10.55
    },
    {
     "label": "D1",
@@ -623,16 +624,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Dobes",
-      "full": "Jakub Dobes",
-      "cap": 0.965,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "jdobes",
-      "note": "projected starter"
-     },
-     {
       "n": "Fowler",
       "full": "Jacob Fowler",
       "cap": 0.946,
@@ -640,6 +631,16 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "jfowler",
+      "note": "projected starter"
+     },
+     {
+      "n": "Dobes",
+      "full": "Jakub Dobes",
+      "cap": 0.965,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jdobes",
       "note": "backup"
      }
     ],
@@ -648,25 +649,25 @@
   ],
   "injuries": [
    {
-    "n": "Beck",
+    "n": "Larkin",
     "status": "Healthy scratch (projected)",
-    "cap": 0.853
+    "cap": 8.7
+   },
+   {
+    "n": "Slafkovsk\u00fd",
+    "status": "Healthy scratch (projected)",
+    "cap": 7.6
    },
    {
     "n": "Guhle",
     "status": "Healthy scratch (projected)",
     "cap": null
-   },
-   {
-    "n": "Demidov",
-    "status": "Out",
-    "cap": 0.941
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
-  "_starter": "Dobes",
+  "_starter": "Fowler",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-26T23:56:47.189Z",
+  "_dfo_upd": "2026-12-27T15:23:21.212Z",
   "_dressed": {
    "ccaufield": [
     "Caufield",
@@ -676,21 +677,21 @@
     "Suzuki",
     7.875
    ],
-   "jslafkovsky": [
-    "Slafkovsky",
-    7.6
+   "atexier": [
+    "Texier",
+    2.5
    ],
    "anewhook": [
     "Newhook",
     2.9
    ],
-   "dlarkin": [
-    "Larkin",
-    8.7
-   ],
    "okapanen": [
     "Kapanen",
     0.943
+   ],
+   "idemidov": [
+    "Demidov",
+    0.941
    ],
    "ckreider": [
     "Kreider",
@@ -712,9 +713,9 @@
     "Danault",
     5.5
    ],
-   "atexier": [
-    "Texier",
-    2.5
+   "obeck": [
+    "Beck",
+    0.853
    ],
    "mmatheson": [
     "Matheson",
@@ -740,13 +741,13 @@
     "Carrier",
     3.75
    ],
-   "jdobes": [
-    "Dobes",
-    0.965
-   ],
    "jfowler": [
     "Fowler",
     0.946
+   ],
+   "jdobes": [
+    "Dobes",
+    0.965
    ]
   }
  },
@@ -754,8 +755,8 @@
   {
    "label": "Top line vs top line",
    "away": 21.32,
-   "home": 23.32,
-   "take": "Canadiens' top line costs $2.00M more; Stars need theirs to outplay the price tag."
+   "home": 18.23,
+   "take": "Stars' top line costs $3.09M more; Canadiens need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -766,8 +767,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 8.25,
-   "home": 0.965,
-   "take": "Oettinger ($8.25M, projected starter) vs Dobes ($0.96M, projected starter): Oettinger costs $7.29M more in the crease."
+   "home": 0.946,
+   "take": "Oettinger ($8.25M, projected starter) vs Fowler ($0.95M, projected starter): Oettinger costs $7.30M more in the crease."
   }
  ],
  "notes": [
@@ -775,7 +776,7 @@
   "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
   "Contracts ending this season: Robertson (DAL, $12.00M, UFA), Benn (DAL, $0.85M, UFA), Kiviranta (DAL, $1.00M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA).",
   "DAL's injured or out players carry $31.96M in cap hit (D. Hryckowian, Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa).",
-  "MTL's injured or out players carry $1.79M in cap hit (Beck, Demidov)."
+  "MTL's injured or out players carry $16.30M in cap hit (Larkin, Slafkovsk\u00fd)."
  ],
  "sources": [
   {
@@ -796,12 +797,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 7:00 AM ET",
- "lineup_checked": "2026-12-27T07:00-05:00",
+ "generated": "Updated Sun Dec 27, 11:00 AM ET",
+ "lineup_checked": "2026-12-27T11:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "MTL: Demidov ($0.94M), Beck ($0.85M) in; Slafkovsky ($7.60M), Larkin ($8.70M) out",
+  "MTL: Fowler now in net (was Dobes)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {

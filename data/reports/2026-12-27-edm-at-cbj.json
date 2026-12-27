@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "dlevi",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Jarry",
@@ -324,7 +324,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
   "_starter": "Levi",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-27T01:51:16.974Z",
   "_dressed": {
    "vpodkolzin": [
@@ -425,7 +425,7 @@
   "avg_skater": 4.07,
   "top_paid": "Werenski $9.58M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:37 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 27, 10:36 AM ET (based on last game, Dec 26)",
   "lines": [
    {
     "label": "L1",
@@ -683,7 +683,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
   "_starter": "Greaves",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:37:30.368Z",
+  "_dfo_upd": "2026-12-27T15:36:37.867Z",
   "_dressed": {
    "mknies": [
     "Knies",
@@ -784,7 +784,7 @@
    "label": "Goalie vs goalie",
    "away": 0.812,
    "home": 5.0,
-   "take": "Levi ($0.81M, projected starter) vs Greaves ($5.00M, projected starter): Greaves costs $4.19M more in the crease."
+   "take": "Levi ($0.81M, confirmed starter) vs Greaves ($5.00M, projected starter): Greaves costs $4.19M more in the crease."
   }
  ],
  "notes": [
@@ -813,13 +813,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 6:00 AM ET",
- "lineup_checked": "2026-12-27T06:00-05:00",
+ "generated": "Updated Sun Dec 27, 11:00 AM ET",
+ "lineup_checked": "2026-12-27T11:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [
-  "CBJ: Lomberg ($1.30M) in; Voronkov ($4.17M) out"
+  "CBJ: Lomberg ($1.30M) in; Voronkov ($4.17M) out",
+  "EDM: Levi confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
