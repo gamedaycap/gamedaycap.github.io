@@ -47,7 +47,7 @@
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 11:47 AM ET (via Andrew Wilimek)",
+  "lineup_source": "Daily Faceoff, updated Dec 27, 11:49 AM ET (via Andrew Wilimek)",
   "lines": [
    {
     "label": "L1",
@@ -305,7 +305,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations",
   "_starter": "Ullmark",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-26T16:47:24.913Z",
+  "_dfo_upd": "2026-12-27T16:49:44.132Z",
   "_dressed": {
    "aburakovsky": [
     "Burakovsky",
@@ -813,9 +813,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 7:00 AM ET",
- "lineup_checked": "2026-12-27T07:00-05:00",
+ "generated": "Updated Sun Dec 27, 12:00 PM ET",
+ "lineup_checked": "2026-12-27T12:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [],
