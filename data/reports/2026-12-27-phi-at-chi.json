@@ -35,10 +35,10 @@
   "name": "Philadelphia Flyers",
   "abbr": "PHI",
   "color": "#c36133",
-  "cap_total": 92.17,
-  "cap_space": 21.45,
+  "cap_total": 92.7,
+  "cap_space": 20.68,
   "ltir": "n/a",
-  "roster": "22/23 active",
+  "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
   "dressed_total": 75.21,
   "fwd": 45.43,
@@ -396,7 +396,7 @@
   "abbr": "CHI",
   "color": "#E3263A",
   "cap_total": 101.71,
-  "cap_space": 4.16,
+  "cap_space": 4.2,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -801,14 +801,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 3:00 PM ET",
- "lineup_checked": "2026-12-26T15:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sun Dec 27, 3:00 AM ET",
+ "lineup_checked": "2026-12-27T03:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-27T03:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-27T09:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
