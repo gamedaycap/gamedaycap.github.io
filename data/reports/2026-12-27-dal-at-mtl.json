@@ -4,7 +4,7 @@
  "nhl_id": 2026020615,
  "away_nick": "Stars",
  "home_nick": "Canadiens",
- "headline": "Canadiens dress $0.08M more than the Stars tonight",
+ "headline": "Canadiens dress $11.07M more than the Stars tonight",
  "date": "Sun, Dec 27, 2026",
  "time": "7:00 PM ET",
  "venue": "Centre Bell",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$3.09M",
-   "sub": "DAL $21.32M vs MTL $18.23M"
+   "value": "$7.91M",
+   "sub": "DAL $10.32M vs MTL $18.23M"
   },
   {
    "label": "In net",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$31.96M",
-   "sub": "D. Hryckowian, Seminoff, Burroughs, Capobianco"
+   "value": "$42.95M",
+   "sub": "Seminoff, Burroughs, Capobianco, Halverson"
   },
   {
    "label": "Not dressed, MTL",
@@ -40,27 +40,26 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 76.4,
-  "fwd": 37.14,
+  "dressed_total": 65.41,
+  "fwd": 26.15,
   "def": 29.96,
   "goalies": 9.3,
-  "avg_skater": 3.95,
-  "top_paid": "Robertson $12.00M",
+  "avg_skater": 3.3,
+  "top_paid": "Harley $10.59M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 7:42 PM ET (via Robert Tiffin)",
+  "lineup_source": "Daily Faceoff, updated Dec 27, 12:29 PM ET (via DFO Projections)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Robertson",
-      "full": "Jason Robertson",
-      "cap": 12.0,
+      "n": "Kiviranta",
+      "full": "Joel Kiviranta",
+      "cap": 1.0,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "jrobertson",
-      "note": "game-time decision"
+      "key": "jkiviranta"
      },
      {
       "n": "Hintz",
@@ -81,7 +80,7 @@
       "key": "ahyry"
      }
     ],
-    "total": 21.32
+    "total": 10.32
    },
    {
     "label": "L2",
@@ -120,13 +119,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Kiviranta",
-      "full": "Joel Kiviranta",
-      "cap": 1.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jkiviranta"
+      "n": "D. Hryckowian",
+      "full": "Dylan Hryckowian",
+      "cap": 1.014,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dhryckowian"
      },
      {
       "n": "Steel",
@@ -147,7 +146,7 @@
       "key": "dperron"
      }
     ],
-    "total": 3.95
+    "total": 3.96
    },
    {
     "label": "L4",
@@ -256,7 +255,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "joettinger",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "DeSmith",
@@ -273,11 +272,6 @@
    }
   ],
   "injuries": [
-   {
-    "n": "D. Hryckowian",
-    "status": "Healthy scratch (projected)",
-    "cap": 1.014
-   },
    {
     "n": "Seminoff",
     "status": "Healthy scratch (projected)",
@@ -317,16 +311,21 @@
     "n": "Faksa",
     "status": "IR",
     "cap": 2.0
+   },
+   {
+    "n": "Robertson",
+    "status": "Day-to-day",
+    "cap": 12.0
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
   "_starter": "Oettinger",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-23T00:42:35.346Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-27T17:29:20.816Z",
   "_dressed": {
-   "jrobertson": [
-    "Robertson",
-    12.0
+   "jkiviranta": [
+    "Kiviranta",
+    1.0
    ],
    "rhintz": [
     "Hintz",
@@ -348,9 +347,9 @@
     "Benn",
     0.85
    ],
-   "jkiviranta": [
-    "Kiviranta",
-    1.0
+   "dhryckowian": [
+    "D. Hryckowian",
+    1.014
    ],
    "ssteel": [
     "Steel",
@@ -763,9 +762,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 21.32,
+   "away": 10.32,
    "home": 18.23,
-   "take": "Stars' top line costs $3.09M more; Canadiens need theirs to outplay the price tag."
+   "take": "Canadiens' top line costs $7.91M more; Stars need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -777,14 +776,14 @@
    "label": "Goalie vs goalie",
    "away": 8.25,
    "home": 0.946,
-   "take": "Oettinger ($8.25M, projected starter) vs Fowler ($0.95M, projected starter): Oettinger costs $7.30M more in the crease."
+   "take": "Oettinger ($8.25M, confirmed starter) vs Fowler ($0.95M, projected starter): Oettinger costs $7.30M more in the crease."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Robertson (DAL) at $12.00M.",
+  "Biggest cap hit in the game: Harley (DAL) at $10.59M.",
   "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
-  "Contracts ending this season: Robertson (DAL, $12.00M, UFA), Benn (DAL, $0.85M, UFA), Kiviranta (DAL, $1.00M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA).",
-  "DAL's injured or out players carry $31.96M in cap hit (D. Hryckowian, Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa).",
+  "Contracts ending this season: Kiviranta (DAL, $1.00M, UFA), Benn (DAL, $0.85M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA), Back (DAL, $0.82M, UFA).",
+  "DAL's injured or out players carry $42.95M in cap hit (Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa, Robertson).",
   "MTL's injured or out players carry $17.24M in cap hit (Demidov, Slafkovsky, Larkin)."
  ],
  "sources": [
@@ -806,8 +805,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 11:36 AM ET",
- "lineup_checked": "2026-12-27T11:36-05:00",
+ "generated": "Updated Sun Dec 27, 12:30 PM ET",
+ "lineup_checked": "2026-12-27T12:30-05:00",
  "lineup_checks": [
   "dfo",
   "t720"
@@ -815,7 +814,9 @@
  "lineup_changes": [
   "MTL: Demidov ($0.94M), Beck ($0.85M) in; Slafkovsky ($7.60M), Larkin ($8.70M) out",
   "MTL: Fowler now in net (was Dobes)",
-  "MTL: F. Xhekaj ($0.94M) in; Demidov ($0.94M) out"
+  "MTL: F. Xhekaj ($0.94M) in; Demidov ($0.94M) out",
+  "DAL: D. Hryckowian ($1.01M) in; Robertson ($12.00M) out",
+  "DAL: Oettinger confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
