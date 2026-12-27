@@ -4,11 +4,11 @@
  "nhl_id": 2026020602,
  "away_nick": "Islanders",
  "home_nick": "Bruins",
- "headline": "Bruins dress $12.71M more than the Islanders tonight",
+ "headline": "Boston dresses $4.46M more than New York Islanders tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "7:00 PM ET",
  "venue": "TD Garden",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for S. Zajicek (BOS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, BOS",
-   "value": "$26.05M",
-   "sub": "Kuraly, Harris, Zajicek, E. Lindholm"
+   "value": "$34.30M",
+   "sub": "Swayman, Kuraly, Harris, E. Lindholm"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 3.71,
   "avg_skater": 3.15,
   "top_paid": "Barzal $9.15M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 11:49 AM ET (via Russ Macias)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -283,7 +283,7 @@
   "injuries": [
    {
     "n": "Engvall",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 3.0
    },
    {
@@ -325,7 +325,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
   "_starter": "Varlamov",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-26T16:49:14.035Z",
+  "_dfo_upd": "2026-12-26T23:40:48.005Z",
   "_dressed": {
    "sholmstrom": [
     "Holmstrom",
@@ -418,14 +418,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.18,
+  "dressed_total": 64.93,
   "fwd": 44.41,
   "def": 19.71,
-  "goalies": 9.06,
-  "avg_skater": 3.56,
+  "goalies": 0.81,
+  "avg_skater": 3.37,
   "top_paid": "Pastrnak $11.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 10:41 AM ET (via Russ Macias)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -560,16 +560,30 @@
     "total": 5.82
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "S. Zajicek",
+      "full": "S. Zajicek",
+      "cap": null,
+      "yrs": null,
+      "key": "szajicek",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
+   },
+   {
     "label": "D1",
     "players": [
      {
-      "n": "Lohrei",
-      "full": "Mason Lohrei",
-      "cap": 3.2,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mlohrei"
+      "n": "Aspirot",
+      "full": "Jonathan Aspirot",
+      "cap": 0.887,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jaspirot"
      },
      {
       "n": "McAvoy",
@@ -581,10 +595,34 @@
       "key": "cmcavoy"
      }
     ],
-    "total": 12.7
+    "total": 10.39
    },
    {
     "label": "D2",
+    "players": [
+     {
+      "n": "Lohrei",
+      "full": "Mason Lohrei",
+      "cap": 3.2,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mlohrei"
+     },
+     {
+      "n": "Jokiharju",
+      "full": "Henri Jokiharju",
+      "cap": 3.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "hjokiharju"
+     }
+    ],
+    "total": 6.2
+   },
+   {
+    "label": "D3",
     "players": [
      {
       "n": "Brunet",
@@ -608,30 +646,6 @@
     "total": 3.12
    },
    {
-    "label": "D3",
-    "players": [
-     {
-      "n": "Aspirot",
-      "full": "Jonathan Aspirot",
-      "cap": 0.887,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jaspirot"
-     },
-     {
-      "n": "Jokiharju",
-      "full": "Henri Jokiharju",
-      "cap": 3.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "hjokiharju"
-     }
-    ],
-    "total": 3.89
-   },
-   {
     "label": "G",
     "players": [
      {
@@ -643,36 +657,26 @@
       "kind": "UFA",
       "key": "mdipietro",
       "note": "confirmed starter"
-     },
-     {
-      "n": "Swayman",
-      "full": "Jeremy Swayman",
-      "cap": 8.25,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jswayman",
-      "note": "backup"
      }
     ],
-    "total": 9.06
+    "total": 0.81
    }
   ],
   "injuries": [
    {
+    "n": "Swayman",
+    "status": "Not dressed",
+    "cap": 8.25
+   },
+   {
     "n": "Kuraly",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.85
    },
    {
     "n": "Harris",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
-   },
-   {
-    "n": "Zajicek",
-    "status": "Healthy scratch (projected)",
-    "cap": null
    },
    {
     "n": "E. Lindholm",
@@ -686,19 +690,19 @@
    },
    {
     "n": "H. Lindholm",
-    "status": "Day-to-day",
+    "status": "IR",
     "cap": 6.5
    },
    {
     "n": "Borgen",
-    "status": "Day-to-day",
+    "status": "IR",
     "cap": 4.1
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
   "_starter": "DiPietro",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-26T15:41:48.451Z",
+  "_dfo_upd": "2026-12-26T23:39:28.487Z",
   "_dressed": {
    "mgeekie": [
     "Geekie",
@@ -748,13 +752,25 @@
     "Kastelic",
     1.567
    ],
-   "mlohrei": [
-    "Lohrei",
-    3.2
+   "szajicek": [
+    "S. Zajicek",
+    null
+   ],
+   "jaspirot": [
+    "Aspirot",
+    0.887
    ],
    "cmcavoy": [
     "McAvoy",
     9.5
+   ],
+   "mlohrei": [
+    "Lohrei",
+    3.2
+   ],
+   "hjokiharju": [
+    "Jokiharju",
+    3.0
    ],
    "fbrunet": [
     "Brunet",
@@ -764,21 +780,9 @@
     "Clifton",
     2.25
    ],
-   "jaspirot": [
-    "Aspirot",
-    0.887
-   ],
-   "hjokiharju": [
-    "Jokiharju",
-    3.0
-   ],
    "mdipietro": [
     "DiPietro",
     0.812
-   ],
-   "jswayman": [
-    "Swayman",
-    8.25
    ]
   }
  },
@@ -787,27 +791,26 @@
    "label": "Top line vs top line",
    "away": 18.77,
    "home": 21.5,
-   "take": "Bruins' top line costs $2.73M more; Islanders need theirs to outplay the price tag."
+   "take": "Boston's top line checks in at $21.50M led by Pastrnak ($11.25M), outspending New York's $18.77M first line featuring Barzal ($9.15M)."
   },
   {
    "label": "Top pair vs top pair",
    "away": 2.49,
-   "home": 12.7,
-   "take": "Bruins' top pair costs $10.21M more; Islanders need theirs to outplay the price tag."
+   "home": 10.39,
+   "take": "The Bruins dominate the top pairing matchup at $10.39M behind McAvoy ($9.50M) against the Islanders' $2.49M duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.75,
    "home": 0.812,
-   "take": "Varlamov ($2.75M, confirmed starter) vs DiPietro ($0.81M, confirmed starter): Varlamov costs $1.94M more in the crease."
+   "take": "In net, New York starts veteran Varlamov ($2.75M) while Boston turns to DiPietro at just $0.81M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Pastrnak (BOS) at $11.25M.",
-  "Bargain in a top spot: Minten (BOS) plays L2 for $0.88M.",
-  "Contracts ending this season: Holmstrom (NYI, $3.62M, RFA), Palat (NYI, $6.00M, UFA), Heineman (NYI, $1.10M, RFA), Maccelli (NYI, $2.25M, RFA), MacLean (NYI, $0.85M, UFA).",
-  "NYI's injured or out players carry $41.25M in cap hit (Engvall, Romanov, Palmieri, Pulock, Duclair, Horvat, Chaffee, Sorokin).",
-  "BOS's injured or out players carry $26.05M in cap hit (Kuraly, Harris, E. Lindholm, Zadorov, H. Lindholm, Borgen)."
+  "Boston has major stars sitting out, including Swayman ($8.25M) and Elias Lindholm ($7.75M).",
+  "The Islanders are missing significant firepower with Horvat ($8.50M) and Sorokin ($8.25M) both sidelined day-to-day.",
+  "Pastrnak is the highest-paid skater on the ice tonight at an $11.25M hit for the Bruins.",
+  "New York relies on a bargain top defensive pair of Stanley ($1.50M) and Schaefer ($0.99M)."
  ],
  "sources": [
   {
@@ -827,11 +830,12 @@
    "url": "https://www.nhl.com/gamecenter/2026020602"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 6:30 PM ET",
- "lineup_checked": "2026-12-26T18:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sat Dec 26, 7:15 PM ET",
+ "lineup_checked": "2026-12-26T19:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -842,12 +846,10 @@
   "BOS: Ivan ($0.85M) in; Kuraly ($1.85M) out",
   "BOS: DiPietro now in net (was Swayman)",
   "NYI: DeAngelo ($4.50M) in; Engvall ($3.00M) out",
-  "NYI: Varlamov confirmed as starter"
+  "NYI: Varlamov confirmed as starter",
+  "BOS: S. Zajicek (unconfirmed) in; Swayman ($8.25M) out"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-26T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

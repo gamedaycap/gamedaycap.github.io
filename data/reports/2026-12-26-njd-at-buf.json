@@ -4,11 +4,11 @@
  "nhl_id": 2026020603,
  "away_nick": "Devils",
  "home_nick": "Sabres",
- "headline": "Devils dress $12.95M more than the Sabres tonight",
+ "headline": "New Jersey dresses $12.95M more than Buffalo tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "7:00 PM ET",
  "venue": "KeyBank Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -46,8 +46,8 @@
   "goalies": 9.9,
   "avg_skater": 4.57,
   "top_paid": "L. Hughes $9.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 1:32 PM ET (via Amanda Stein)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -283,7 +283,7 @@
   "injuries": [
    {
     "n": "Steeves",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
@@ -305,7 +305,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Hellebuyck",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-26T18:32:03.164Z",
+  "_dfo_upd": "2026-12-26T23:51:10.498Z",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -404,8 +404,8 @@
   "goalies": 2.35,
   "avg_skater": 4.27,
   "top_paid": "Dahlin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 10:57 AM ET (via Paul Hamilton)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -622,7 +622,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "cellis",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lyon",
@@ -641,7 +641,7 @@
   "injuries": [
    {
     "n": "Crevier",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.9
    },
    {
@@ -677,8 +677,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Ellis",
-  "_starter_status": "Likely",
-  "_dfo_upd": "2026-12-26T15:57:11.017Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-26T23:40:19.155Z",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -767,27 +767,26 @@
    "label": "Top line vs top line",
    "away": 24.68,
    "home": 21.59,
-   "take": "Devils' top line costs $3.09M more; Sabres need theirs to outplay the price tag."
+   "take": "New Jersey's top line costs $24.68M, outpacing Buffalo's first trio at $21.59M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 12.4,
    "home": 14.1,
-   "take": "Sabres' top pair costs $1.70M more; Devils need theirs to outplay the price tag."
+   "take": "Buffalo holds the edge on the top defense pairing, dressing $14.10M compared to New Jersey's $12.40M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 8.098,
    "home": 0.85,
-   "take": "Hellebuyck ($8.10M, confirmed starter) vs Ellis ($0.85M, likely starter): Hellebuyck costs $7.25M more in the crease."
+   "take": "New Jersey commits $9.90M in net, while Buffalo rolls out a $2.35M tandem led by starter Ellis at $0.85M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Dahlin (BUF) at $11.00M.",
-  "Bargain in a top spot: Helenius (BUF) plays L2 for $0.95M.",
-  "Contracts ending this season: Hischier (NJD, $7.25M, UFA), Evangelista (NJD, $3.00M, RFA), Boqvist (NJD, $1.50M, UFA), Rodrigues (NJD, $3.08M, UFA), Noesen (NJD, $2.75M, UFA).",
-  "NJD's injured or out players carry $12.00M in cap hit (Kovacevic, Pesce, Glass).",
-  "BUF's injured or out players carry $17.31M in cap hit (Crevier, Grzelcyk, Samuelsson, Zucker, Ostlund, Kulich, Luukkonen)."
+  "Buffalo has key contributors sidelined, with both Zucker ($4.75M) and Luukkonen ($4.75M) unavailable.",
+  "New Jersey is missing regular blueliners as Pesce ($5.50M) and Kovacevic ($4.00M) sit on injured reserve.",
+  "Devils second-line center Hischier ($7.25M) is on an expiring contract with one year remaining.",
+  "Buffalo deploys third-line center Norris at $7.95M, while New Jersey carries Mantha on the fourth line at $4.75M."
  ],
  "sources": [
   {
@@ -807,11 +806,12 @@
    "url": "https://www.nhl.com/gamecenter/2026020603"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 6:30 PM ET",
- "lineup_checked": "2026-12-26T18:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sat Dec 26, 7:15 PM ET",
+ "lineup_checked": "2026-12-26T19:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -820,12 +820,10 @@
  ],
  "lineup_changes": [
   "NJD: Hellebuyck confirmed as starter",
-  "NJD: Noesen ($2.75M) in; Glass ($2.50M) out"
+  "NJD: Noesen ($2.75M) in; Glass ($2.50M) out",
+  "BUF: Ellis confirmed as starter"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-26T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
