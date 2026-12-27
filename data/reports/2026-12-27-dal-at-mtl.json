@@ -4,7 +4,7 @@
  "nhl_id": 2026020615,
  "away_nick": "Stars",
  "home_nick": "Canadiens",
- "headline": "Canadiens dress $11.07M more than the Stars tonight",
+ "headline": "Canadiens dress $11.27M more than the Stars tonight",
  "date": "Sun, Dec 27, 2026",
  "time": "7:00 PM ET",
  "venue": "Centre Bell",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$42.95M",
-   "sub": "Seminoff, Burroughs, Capobianco, Halverson"
+   "value": "$44.00M",
+   "sub": "Seminoff, Burroughs, Capobianco, Duchene"
   },
   {
    "label": "Not dressed, MTL",
@@ -40,10 +40,10 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 65.41,
+  "dressed_total": 65.21,
   "fwd": 26.15,
   "def": 29.96,
-  "goalies": 9.3,
+  "goalies": 9.1,
   "avg_skater": 3.3,
   "top_paid": "Harley $10.59M",
   "lineup_status": "Projected",
@@ -258,17 +258,17 @@
       "note": "confirmed starter"
      },
      {
-      "n": "DeSmith",
-      "full": "Casey DeSmith",
-      "cap": 1.05,
+      "n": "Halverson",
+      "full": "Brandon Halverson",
+      "cap": 0.85,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "cdesmith",
+      "key": "bhalverson",
       "note": "backup"
      }
     ],
-    "total": 9.3
+    "total": 9.1
    }
   ],
   "injuries": [
@@ -286,11 +286,6 @@
     "n": "Capobianco",
     "status": "Healthy scratch (projected)",
     "cap": 0.875
-   },
-   {
-    "n": "Halverson",
-    "status": "Healthy scratch (projected)",
-    "cap": null
    },
    {
     "n": "Duchene",
@@ -316,6 +311,11 @@
     "n": "Robertson",
     "status": "Day-to-day",
     "cap": 12.0
+   },
+   {
+    "n": "DeSmith",
+    "status": "Out",
+    "cap": 1.05
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
@@ -395,9 +395,9 @@
     "Oettinger",
     8.25
    ],
-   "cdesmith": [
-    "DeSmith",
-    1.05
+   "bhalverson": [
+    "Halverson",
+    0.85
    ]
   }
  },
@@ -783,7 +783,7 @@
   "Biggest cap hit in the game: Harley (DAL) at $10.59M.",
   "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
   "Contracts ending this season: Kiviranta (DAL, $1.00M, UFA), Benn (DAL, $0.85M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA), Back (DAL, $0.82M, UFA).",
-  "DAL's injured or out players carry $42.95M in cap hit (Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa, Robertson).",
+  "DAL's injured or out players carry $44.00M in cap hit (Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa, Robertson, DeSmith).",
   "MTL's injured or out players carry $17.24M in cap hit (Demidov, Slafkovsky, Larkin)."
  ],
  "sources": [
@@ -805,10 +805,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 12:30 PM ET",
- "lineup_checked": "2026-12-27T12:30-05:00",
+ "generated": "Updated Sun Dec 27, 1:00 PM ET",
+ "lineup_checked": "2026-12-27T13:00-05:00",
  "lineup_checks": [
   "dfo",
+  "t360",
   "t720"
  ],
  "lineup_changes": [
@@ -816,12 +817,13 @@
   "MTL: Fowler now in net (was Dobes)",
   "MTL: F. Xhekaj ($0.94M) in; Demidov ($0.94M) out",
   "DAL: D. Hryckowian ($1.01M) in; Robertson ($12.00M) out",
-  "DAL: Oettinger confirmed as starter"
+  "DAL: Oettinger confirmed as starter",
+  "DAL: Halverson ($0.85M) in; DeSmith ($1.05M) out"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-27T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-27T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

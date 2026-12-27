@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.81M vs $8.10M",
-   "sub": "DiPietro vs Hellebuyck"
+   "value": "$0.81M vs $1.80M",
+   "sub": "DiPietro vs Allen"
   },
   {
    "label": "Not dressed, BOS",
@@ -630,16 +630,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hellebuyck",
-      "full": "Connor Hellebuyck",
-      "cap": 8.098,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "chellebuyck",
-      "note": "projected starter"
-     },
-     {
       "n": "Allen",
       "full": "Jake Allen",
       "cap": 1.8,
@@ -647,6 +637,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jallen",
+      "note": "projected starter"
+     },
+     {
+      "n": "Hellebuyck",
+      "full": "Connor Hellebuyck",
+      "cap": 8.098,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "chellebuyck",
       "note": "backup"
      }
     ],
@@ -676,7 +676,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
-  "_starter": "Hellebuyck",
+  "_starter": "Allen",
   "_starter_status": null,
   "_dfo_upd": "2026-12-26T23:51:10.498Z",
   "_dressed": {
@@ -752,13 +752,13 @@
     "Dillon",
     4.0
    ],
-   "chellebuyck": [
-    "Hellebuyck",
-    8.098
-   ],
    "jallen": [
     "Allen",
     1.8
+   ],
+   "chellebuyck": [
+    "Hellebuyck",
+    8.098
    ]
   }
  },
@@ -778,8 +778,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 0.812,
-   "home": 8.098,
-   "take": "DiPietro ($0.81M, projected starter) vs Hellebuyck ($8.10M, projected starter): Hellebuyck costs $7.29M more in the crease."
+   "home": 1.8,
+   "take": "DiPietro ($0.81M, projected starter) vs Allen ($1.80M, projected starter): Allen costs $0.99M more in the crease."
   }
  ],
  "notes": [
@@ -808,16 +808,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 7:00 AM ET",
- "lineup_checked": "2026-12-27T07:00-05:00",
+ "generated": "Updated Sun Dec 27, 1:00 PM ET",
+ "lineup_checked": "2026-12-27T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "NJD: Allen now in net (was Hellebuyck)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-27T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-27T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
