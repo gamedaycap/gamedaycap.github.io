@@ -394,7 +394,7 @@
   "abbr": "ANA",
   "color": "#000000",
   "cap_total": 103.54,
-  "cap_space": 1.19,
+  "cap_space": 1.2,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -405,7 +405,7 @@
   "avg_skater": 4.35,
   "top_paid": "Carlsson $18.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 2:07 PM ET (via Zach Dooley)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 9:49 PM ET (via Zach Cavanagh)",
   "lines": [
    {
     "label": "L1",
@@ -668,7 +668,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
   "_starter": "Husso",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-26T19:07:23.683Z",
+  "_dfo_upd": "2026-12-27T02:49:47.052Z",
   "_dressed": {
    "nnesterenko": [
     "Nesterenko",
@@ -798,14 +798,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 8:00 PM ET",
- "lineup_checked": "2026-12-26T20:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sun Dec 27, 8:00 AM ET",
+ "lineup_checked": "2026-12-27T08:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-27T08:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-27T14:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
