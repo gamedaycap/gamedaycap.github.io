@@ -419,7 +419,7 @@
   "abbr": "STL",
   "color": "#0172B8",
   "cap_total": 101.74,
-  "cap_space": 4.1,
+  "cap_space": 4.14,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -430,7 +430,7 @@
   "avg_skater": 4.5,
   "top_paid": "Thomas $8.12M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:25 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 8:51 PM ET (via Lou Korac)",
   "lines": [
    {
     "label": "L1",
@@ -535,13 +535,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Johnston",
-      "full": "Ross Johnston",
-      "cap": 2.0,
-      "yrs": "3 yrs, UFA",
+      "n": "Toropchenko",
+      "full": "Alexey Toropchenko",
+      "cap": 2.5,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "rjohnston"
+      "key": "atoropchenko"
      },
      {
       "n": "Suter",
@@ -553,13 +553,13 @@
       "key": "psuter"
      },
      {
-      "n": "Toropchenko",
-      "full": "Alexey Toropchenko",
-      "cap": 2.5,
-      "yrs": "2 yrs, UFA",
+      "n": "Johnston",
+      "full": "Ross Johnston",
+      "cap": 2.0,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "atoropchenko"
+      "key": "rjohnston"
      }
     ],
     "total": 8.62
@@ -688,7 +688,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
   "_starter": "Hofer",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:25:33.919Z",
+  "_dfo_upd": "2026-12-27T01:51:57.714Z",
   "_dressed": {
    "jneighbours": [
     "Neighbours",
@@ -726,17 +726,17 @@
     "Berggren",
     2.0
    ],
-   "rjohnston": [
-    "Johnston",
-    2.0
+   "atoropchenko": [
+    "Toropchenko",
+    2.5
    ],
    "psuter": [
     "Suter",
     4.125
    ],
-   "atoropchenko": [
-    "Toropchenko",
-    2.5
+   "rjohnston": [
+    "Johnston",
+    2.0
    ],
    "pbroberg": [
     "Broberg",
@@ -818,14 +818,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 5:00 PM ET",
- "lineup_checked": "2026-12-26T17:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Sun Dec 27, 5:00 AM ET",
+ "lineup_checked": "2026-12-27T05:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-27T05:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-27T11:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
