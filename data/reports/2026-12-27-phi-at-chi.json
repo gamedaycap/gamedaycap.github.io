@@ -4,11 +4,11 @@
  "nhl_id": 2026020612,
  "away_nick": "Flyers",
  "home_nick": "Blackhawks",
- "headline": "Flyers dress $19.43M more than the Blackhawks today",
+ "headline": "Flyers dress $19.03M more than the Blackhawks today",
  "date": "Sun, Dec 27, 2026",
  "time": "3:00 PM ET",
  "venue": "United Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, CHI",
-   "value": "$26.10M",
-   "sub": "Boucher, Greenway, Korchinski, Byram"
+   "value": "$25.70M",
+   "sub": "Boucher, Mangiapane, Korchinski, Byram"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 7.02,
   "avg_skater": 4.07,
   "top_paid": "Zegras $9.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 8:23 AM ET (via Jackie Spiegel)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -283,17 +283,17 @@
   "injuries": [
    {
     "n": "Bunting",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.215
    },
    {
     "n": "Bonk",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.909
    },
    {
     "n": "Jiricek",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.5
    },
    {
@@ -310,7 +310,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Woll",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-27T13:23:45.239Z",
+  "_dfo_upd": "2026-12-27T19:38:59.759Z",
   "_dressed": {
    "tzegras": [
     "Zegras",
@@ -403,14 +403,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 60.77,
-  "fwd": 40.9,
+  "dressed_total": 61.17,
+  "fwd": 41.3,
   "def": 13.16,
   "goalies": 6.71,
-  "avg_skater": 3.0,
+  "avg_skater": 3.03,
   "top_paid": "Kane $8.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 8:27 AM ET (via Scott Powers)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -533,16 +533,16 @@
       "key": "lglendening"
      },
      {
-      "n": "Mangiapane",
-      "full": "Andrew Mangiapane",
-      "cap": 3.6,
+      "n": "Greenway",
+      "full": "Jordan Greenway",
+      "cap": 4.0,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "amangiapane"
+      "key": "jgreenway"
      }
     ],
-    "total": 7.45
+    "total": 7.85
    },
    {
     "label": "D1",
@@ -627,7 +627,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sknight",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Commesso",
@@ -646,17 +646,17 @@
   "injuries": [
    {
     "n": "Boucher",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
-    "n": "Greenway",
-    "status": "Healthy scratch (projected)",
-    "cap": 4.0
+    "n": "Mangiapane",
+    "status": "Healthy scratch",
+    "cap": 3.6
    },
    {
     "n": "Korchinski",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -672,8 +672,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
   "_starter": "Knight",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-27T13:27:13.350Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-27T19:38:01.202Z",
   "_dressed": {
    "afrondell": [
     "Frondell",
@@ -719,9 +719,9 @@
     "Glendening",
     0.85
    ],
-   "amangiapane": [
-    "Mangiapane",
-    3.6
+   "jgreenway": [
+    "Greenway",
+    4.0
    ],
    "avlasic": [
     "Vlasic",
@@ -774,7 +774,7 @@
    "label": "Goalie vs goalie",
    "away": 3.667,
    "home": 5.833,
-   "take": "Woll ($3.67M, confirmed starter) vs Knight ($5.83M, projected starter): Knight costs $2.17M more in the crease."
+   "take": "Woll ($3.67M, confirmed starter) vs Knight ($5.83M, confirmed starter): Knight costs $2.17M more in the crease."
   }
  ],
  "notes": [
@@ -782,7 +782,7 @@
   "Bargain in a top spot: Barkey (PHI) plays L2 for $0.93M.",
   "Contracts ending this season: Foerster (PHI, $3.75M, RFA), Barkey (PHI, $0.93M, RFA), Michkov (PHI, $0.95M, RFA), Ristolainen (PHI, $5.10M, UFA), Benoit (PHI, $1.35M, UFA).",
   "PHI's injured or out players carry $10.92M in cap hit (Bunting, Bonk, Jiricek, Grebenkin, Tippett).",
-  "CHI's injured or out players carry $26.10M in cap hit (Boucher, Greenway, Byram, Bedard)."
+  "CHI's injured or out players carry $25.70M in cap hit (Boucher, Mangiapane, Byram, Bedard)."
  ],
  "sources": [
   {
@@ -803,10 +803,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 2:30 PM ET",
- "lineup_checked": "2026-12-27T14:30-05:00",
+ "generated": "Updated Sun Dec 27, 3:15 PM ET",
+ "lineup_checked": "2026-12-27T15:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -817,12 +818,11 @@
   "PHI: Bump ($0.97M), Michkov ($0.95M), Seeler ($2.70M) in; Bunting ($1.22M), Bonk ($0.91M) out",
   "CHI: Knight now in net (was Commesso)",
   "PHI: Vladar ($3.35M) in; Kolosov ($0.85M) out",
-  "PHI: Woll confirmed as starter"
+  "PHI: Woll confirmed as starter",
+  "CHI: Greenway ($4.00M) in; Mangiapane ($3.60M) out",
+  "CHI: Knight confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-27T15:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
