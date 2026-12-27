@@ -4,11 +4,11 @@
  "nhl_id": 2026020612,
  "away_nick": "Flyers",
  "home_nick": "Blackhawks",
- "headline": "Flyers dress $14.44M more than the Blackhawks today",
+ "headline": "Flyers dress $16.93M more than the Blackhawks today",
  "date": "Sun, Dec 27, 2026",
  "time": "3:00 PM ET",
  "venue": "United Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: PHI lineup lists only 11 forwards and 6 defensemen, so its dressed total may be low. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -17,13 +17,13 @@
   },
   {
    "label": "In net",
-   "value": "$3.67M vs $0.88M",
-   "sub": "Woll vs Commesso"
+   "value": "$3.67M vs $5.83M",
+   "sub": "Woll vs Knight"
   },
   {
    "label": "Not dressed, PHI",
-   "value": "$15.80M",
-   "sub": "Bump, Jiricek, Seeler, Grebenkin"
+   "value": "$14.27M",
+   "sub": "Bunting, Bonk, Jiricek, Grebenkin"
   },
   {
    "label": "Not dressed, CHI",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 75.21,
-  "fwd": 45.43,
-  "def": 25.26,
+  "dressed_total": 77.7,
+  "fwd": 46.13,
+  "def": 27.05,
   "goalies": 4.52,
-  "avg_skater": 4.16,
+  "avg_skater": 4.07,
   "top_paid": "Zegras $9.12M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 10:16 AM ET (based on last game, Dec 21)",
+  "lineup_source": "Daily Faceoff, updated Dec 27, 8:23 AM ET (via Jackie Spiegel)",
   "lines": [
    {
     "label": "L1",
@@ -119,13 +119,46 @@
     "label": "L3",
     "players": [
      {
-      "n": "Bunting",
-      "full": "Michael Bunting",
-      "cap": 1.215,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Bump",
+      "full": "Alex Bump",
+      "cap": 0.973,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "abump"
+     },
+     {
+      "n": "Cates",
+      "full": "Noah Cates",
+      "cap": 4.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "mbunting"
+      "key": "ncates"
+     },
+     {
+      "n": "Michkov",
+      "full": "Matvei Michkov",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mmichkov"
+     }
+    ],
+    "total": 5.92
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Martone",
+      "full": "Porter Martone",
+      "cap": 0.978,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "pmartone"
      },
      {
       "n": "Couturier",
@@ -146,31 +179,7 @@
       "key": "nacciari"
      }
     ],
-    "total": 11.77
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
-      "n": "Cates",
-      "full": "Noah Cates",
-      "cap": 4.0,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ncates"
-     },
-     {
-      "n": "Martone",
-      "full": "Porter Martone",
-      "cap": 0.978,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "pmartone"
-     }
-    ],
-    "total": 4.98
+    "total": 11.53
    },
    {
     "label": "D1",
@@ -224,6 +233,15 @@
     "label": "D3",
     "players": [
      {
+      "n": "Seeler",
+      "full": "Nick Seeler",
+      "cap": 2.7,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nseeler"
+     },
+     {
       "n": "York",
       "full": "Cam York",
       "cap": 5.15,
@@ -231,18 +249,9 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "cyork"
-     },
-     {
-      "n": "Bonk",
-      "full": "Oliver Bonk",
-      "cap": 0.909,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "obonk"
      }
     ],
-    "total": 6.06
+    "total": 7.85
    },
    {
     "label": "G",
@@ -273,19 +282,19 @@
   ],
   "injuries": [
    {
-    "n": "Bump",
+    "n": "Bunting",
     "status": "Healthy scratch (projected)",
-    "cap": null
+    "cap": 1.215
+   },
+   {
+    "n": "Bonk",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.909
    },
    {
     "n": "Jiricek",
     "status": "Healthy scratch (projected)",
     "cap": 1.5
-   },
-   {
-    "n": "Seeler",
-    "status": "Healthy scratch (projected)",
-    "cap": 2.7
    },
    {
     "n": "Grebenkin",
@@ -299,19 +308,14 @@
    },
    {
     "n": "Tippett",
-    "status": "Day-to-day",
+    "status": "Out",
     "cap": 6.2
-   },
-   {
-    "n": "Michkov",
-    "status": "Day-to-day",
-    "cap": 0.95
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Woll",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-22T15:16:36.579Z",
+  "_dfo_upd": "2026-12-27T13:23:45.239Z",
   "_dressed": {
    "tzegras": [
     "Zegras",
@@ -337,9 +341,21 @@
     "Knuble",
     0.98
    ],
-   "mbunting": [
-    "Bunting",
-    1.215
+   "abump": [
+    "Bump",
+    0.973
+   ],
+   "ncates": [
+    "Cates",
+    4.0
+   ],
+   "mmichkov": [
+    "Michkov",
+    0.95
+   ],
+   "pmartone": [
+    "Martone",
+    0.978
    ],
    "scouturier": [
     "Couturier",
@@ -348,14 +364,6 @@
    "nacciari": [
     "Acciari",
     2.8
-   ],
-   "ncates": [
-    "Cates",
-    4.0
-   ],
-   "pmartone": [
-    "Martone",
-    0.978
    ],
    "tsanheim": [
     "Sanheim",
@@ -373,13 +381,13 @@
     "Drysdale",
     6.5
    ],
+   "nseeler": [
+    "Seeler",
+    2.7
+   ],
    "cyork": [
     "York",
     5.15
-   ],
-   "obonk": [
-    "Bonk",
-    0.909
    ],
    "jwoll": [
     "Woll",
@@ -407,7 +415,7 @@
   "avg_skater": 3.0,
   "top_paid": "Kane $8.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 1:31 PM ET (via Scott Powers)",
+  "lineup_source": "Daily Faceoff, updated Dec 27, 8:27 AM ET (via Scott Powers)",
   "lines": [
    {
     "label": "L1",
@@ -470,8 +478,7 @@
       "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "pkane",
-      "note": "game-time decision"
+      "key": "pkane"
      }
     ],
     "total": 15.54
@@ -618,16 +625,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Commesso",
-      "full": "Drew Commesso",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dcommesso",
-      "note": "projected starter"
-     },
-     {
       "n": "Knight",
       "full": "Spencer Knight",
       "cap": 5.833,
@@ -635,6 +632,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sknight",
+      "note": "projected starter"
+     },
+     {
+      "n": "Commesso",
+      "full": "Drew Commesso",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dcommesso",
       "note": "backup"
      }
     ],
@@ -669,9 +676,9 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
-  "_starter": "Commesso",
+  "_starter": "Knight",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-26T18:31:00.925Z",
+  "_dfo_upd": "2026-12-27T13:27:13.350Z",
   "_dressed": {
    "afrondell": [
     "Frondell",
@@ -745,13 +752,13 @@
     "Levshunov",
     0.975
    ],
-   "dcommesso": [
-    "Commesso",
-    0.875
-   ],
    "sknight": [
     "Knight",
     5.833
+   ],
+   "dcommesso": [
+    "Commesso",
+    0.875
    ]
   }
  },
@@ -771,15 +778,15 @@
   {
    "label": "Goalie vs goalie",
    "away": 3.667,
-   "home": 0.875,
-   "take": "Woll ($3.67M, projected starter) vs Commesso ($0.88M, projected starter): Woll costs $2.79M more in the crease."
+   "home": 5.833,
+   "take": "Woll ($3.67M, projected starter) vs Knight ($5.83M, projected starter): Knight costs $2.17M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Zegras (PHI) at $9.12M.",
   "Bargain in a top spot: Barkey (PHI) plays L2 for $0.93M.",
-  "Contracts ending this season: Foerster (PHI, $3.75M, RFA), Barkey (PHI, $0.93M, RFA), Bunting (PHI, $1.22M, UFA), Ristolainen (PHI, $5.10M, UFA), Benoit (PHI, $1.35M, UFA).",
-  "PHI's injured or out players carry $15.80M in cap hit (Jiricek, Seeler, Grebenkin, Vladar, Tippett, Michkov).",
+  "Contracts ending this season: Foerster (PHI, $3.75M, RFA), Barkey (PHI, $0.93M, RFA), Michkov (PHI, $0.95M, RFA), Ristolainen (PHI, $5.10M, UFA), Benoit (PHI, $1.35M, UFA).",
+  "PHI's injured or out players carry $14.27M in cap hit (Bunting, Bonk, Jiricek, Grebenkin, Vladar, Tippett).",
   "CHI's injured or out players carry $26.10M in cap hit (Boucher, Greenway, Byram, Bedard)."
  ],
  "sources": [
@@ -801,12 +808,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 3:00 AM ET",
- "lineup_checked": "2026-12-27T03:00-05:00",
+ "generated": "Updated Sun Dec 27, 8:30 AM ET",
+ "lineup_checked": "2026-12-27T08:30-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "PHI: Bump ($0.97M), Michkov ($0.95M), Seeler ($2.70M) in; Bunting ($1.22M), Bonk ($0.91M) out",
+  "CHI: Knight now in net (was Commesso)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {

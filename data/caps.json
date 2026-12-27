@@ -2024,6 +2024,10 @@
 }
 },
 "PHI": {
+"abump": {
+"cap": 0.973,
+"n": "Alex Bump"
+},
 "akolosov": {
 "cap": 0.85,
 "n": "Aleksei Kolosov"
