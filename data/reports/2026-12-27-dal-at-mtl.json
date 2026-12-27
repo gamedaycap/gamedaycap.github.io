@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, MTL",
-   "value": "$16.30M",
-   "sub": "Larkin, Slafkovsk\u00fd, Guhle"
+   "value": "$17.24M",
+   "sub": "Guhle, Demidov, Slafkovsky, Larkin"
   }
  ],
  "away": {
@@ -294,6 +294,11 @@
     "cap": 0.875
    },
    {
+    "n": "Halverson",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
     "n": "Duchene",
     "status": "IR",
     "cap": 4.5
@@ -413,7 +418,7 @@
   "avg_skater": 4.14,
   "top_paid": "Dobson $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 10:23 AM ET (projected)",
+  "lineup_source": "Daily Faceoff, updated Dec 27, 11:30 AM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -470,17 +475,16 @@
       "key": "okapanen"
      },
      {
-      "n": "Demidov",
-      "full": "Ivan Demidov",
-      "cap": 0.941,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "idemidov",
-      "note": "game-time decision"
+      "n": "Bolduc",
+      "full": "Zack Bolduc",
+      "cap": 4.2,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "zbolduc"
      }
     ],
-    "total": 4.78
+    "total": 8.04
    },
    {
     "label": "L3",
@@ -519,13 +523,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Bolduc",
-      "full": "Zack Bolduc",
-      "cap": 4.2,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "zbolduc"
+      "n": "F. Xhekaj",
+      "full": "Florian Xhekaj",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "fxhekaj"
      },
      {
       "n": "Danault",
@@ -546,7 +550,7 @@
       "key": "obeck"
      }
     ],
-    "total": 10.55
+    "total": 7.29
    },
    {
     "label": "D1",
@@ -600,7 +604,7 @@
     "label": "D3",
     "players": [
      {
-      "n": "Xhekaj",
+      "n": "A. Xhekaj",
       "full": "Arber Xhekaj",
       "cap": 1.5,
       "yrs": "1 yr, RFA",
@@ -649,25 +653,30 @@
   ],
   "injuries": [
    {
-    "n": "Larkin",
-    "status": "Healthy scratch (projected)",
-    "cap": 8.7
-   },
-   {
-    "n": "Slafkovsk\u00fd",
-    "status": "Healthy scratch (projected)",
-    "cap": 7.6
-   },
-   {
     "n": "Guhle",
     "status": "Healthy scratch (projected)",
     "cap": null
+   },
+   {
+    "n": "Demidov",
+    "status": "Out",
+    "cap": 0.941
+   },
+   {
+    "n": "Slafkovsky",
+    "status": "Out",
+    "cap": 7.6
+   },
+   {
+    "n": "Larkin",
+    "status": "Out",
+    "cap": 8.7
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
   "_starter": "Fowler",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-27T15:23:21.212Z",
+  "_dfo_upd": "2026-12-27T16:30:36.933Z",
   "_dressed": {
    "ccaufield": [
     "Caufield",
@@ -689,9 +698,9 @@
     "Kapanen",
     0.943
    ],
-   "idemidov": [
-    "Demidov",
-    0.941
+   "zbolduc": [
+    "Bolduc",
+    4.2
    ],
    "ckreider": [
     "Kreider",
@@ -705,9 +714,9 @@
     "Anderson",
     5.5
    ],
-   "zbolduc": [
-    "Bolduc",
-    4.2
+   "fxhekaj": [
+    "F. Xhekaj",
+    0.942
    ],
    "pdanault": [
     "Danault",
@@ -734,7 +743,7 @@
     0.909
    ],
    "axhekaj": [
-    "Xhekaj",
+    "A. Xhekaj",
     1.5
    ],
    "acarrier": [
@@ -776,7 +785,7 @@
   "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
   "Contracts ending this season: Robertson (DAL, $12.00M, UFA), Benn (DAL, $0.85M, UFA), Kiviranta (DAL, $1.00M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA).",
   "DAL's injured or out players carry $31.96M in cap hit (D. Hryckowian, Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa).",
-  "MTL's injured or out players carry $16.30M in cap hit (Larkin, Slafkovsk\u00fd)."
+  "MTL's injured or out players carry $17.24M in cap hit (Demidov, Slafkovsky, Larkin)."
  ],
  "sources": [
   {
@@ -797,15 +806,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 11:00 AM ET",
- "lineup_checked": "2026-12-27T11:00-05:00",
+ "generated": "Updated Sun Dec 27, 11:36 AM ET",
+ "lineup_checked": "2026-12-27T11:36-05:00",
  "lineup_checks": [
   "dfo",
   "t720"
  ],
  "lineup_changes": [
   "MTL: Demidov ($0.94M), Beck ($0.85M) in; Slafkovsky ($7.60M), Larkin ($8.70M) out",
-  "MTL: Fowler now in net (was Dobes)"
+  "MTL: Fowler now in net (was Dobes)",
+  "MTL: F. Xhekaj ($0.94M) in; Demidov ($0.94M) out"
  ],
  "_ai": false,
  "code_v": 4,
