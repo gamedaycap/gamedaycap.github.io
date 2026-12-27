@@ -4,7 +4,7 @@
  "nhl_id": 2026020613,
  "away_nick": "Oilers",
  "home_nick": "Blue Jackets",
- "headline": "Edmonton dresses $2.45M more than Columbus tonight",
+ "headline": "Oilers dress $5.33M more than the Blue Jackets tonight",
  "date": "Sun, Dec 27, 2026",
  "time": "6:00 PM ET",
  "venue": "Nationwide Arena",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, CBJ",
-   "value": "$18.50M",
-   "sub": "Lomberg, Gudbranson, Olivier, Fantilli"
+   "value": "$22.68M",
+   "sub": "Gudbranson, Olivier, Fantilli, Voronkov"
   }
  ],
  "away": {
@@ -36,7 +36,7 @@
   "abbr": "EDM",
   "color": "#003777",
   "cap_total": 102.85,
-  "cap_space": 2.11,
+  "cap_space": 2.13,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -47,7 +47,7 @@
   "avg_skater": 4.36,
   "top_paid": "Draisaitl $14.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:43 AM ET (based on last game, Dec 20)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 8:51 PM ET (via Bob Stauffer)",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Brazeau",
-      "full": "Justin Brazeau",
-      "cap": 1.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jbrazeau"
+      "n": "Savoie",
+      "full": "Matthew Savoie",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "msavoie"
      },
      {
       "n": "Michaels",
@@ -170,13 +170,13 @@
       "key": "omichaels"
      },
      {
-      "n": "Savoie",
-      "full": "Matthew Savoie",
-      "cap": 0.887,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "msavoie"
+      "n": "Brazeau",
+      "full": "Justin Brazeau",
+      "cap": 1.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jbrazeau"
      }
     ],
     "total": 3.29
@@ -233,15 +233,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Emberson",
-      "full": "Ty Emberson",
-      "cap": 1.3,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "temberson"
-     },
-     {
       "n": "Walman",
       "full": "Jake Walman",
       "cap": 7.0,
@@ -249,6 +240,15 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jwalman"
+     },
+     {
+      "n": "Emberson",
+      "full": "Ty Emberson",
+      "cap": 1.3,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "temberson"
      }
     ],
     "total": 8.3
@@ -325,7 +325,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
   "_starter": "Levi",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-21T15:43:08.827Z",
+  "_dfo_upd": "2026-12-27T01:51:16.974Z",
   "_dressed": {
    "vpodkolzin": [
     "Podkolzin",
@@ -363,17 +363,17 @@
     "Joseph",
     1.0
    ],
-   "jbrazeau": [
-    "Brazeau",
-    1.5
+   "msavoie": [
+    "Savoie",
+    0.887
    ],
    "omichaels": [
     "Michaels",
     0.9
    ],
-   "msavoie": [
-    "Savoie",
-    0.887
+   "jbrazeau": [
+    "Brazeau",
+    1.5
    ],
    "mekholm": [
     "Ekholm",
@@ -391,13 +391,13 @@
     "Murphy",
     4.1
    ],
-   "temberson": [
-    "Emberson",
-    1.3
-   ],
    "jwalman": [
     "Walman",
     7.0
+   ],
+   "temberson": [
+    "Emberson",
+    1.3
    ],
    "dlevi": [
     "Levi",
@@ -418,11 +418,11 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 82.16,
-  "fwd": 45.89,
+  "dressed_total": 79.28,
+  "fwd": 43.01,
   "def": 30.32,
   "goalies": 5.95,
-  "avg_skater": 4.23,
+  "avg_skater": 4.07,
   "top_paid": "Werenski $9.58M",
   "lineup_status": "Projected",
   "lineup_source": "Daily Faceoff, updated Dec 23, 1:37 PM ET (based on last game, Dec 22)",
@@ -497,13 +497,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Voronkov",
-      "full": "Dmitri Voronkov",
-      "cap": 4.175,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "dvoronkov"
+      "n": "Lomberg",
+      "full": "Ryan Lomberg",
+      "cap": 1.3,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rlomberg"
      },
      {
       "n": "Monahan",
@@ -524,7 +524,7 @@
       "key": "cgarland"
      }
     ],
-    "total": 15.68
+    "total": 12.8
    },
    {
     "label": "L4",
@@ -660,11 +660,6 @@
   ],
   "injuries": [
    {
-    "n": "Lomberg",
-    "status": "Healthy scratch (projected)",
-    "cap": null
-   },
-   {
     "n": "Gudbranson",
     "status": "Healthy scratch (projected)",
     "cap": 1.75
@@ -678,6 +673,11 @@
     "n": "Fantilli",
     "status": "Day-to-day",
     "cap": 13.75
+   },
+   {
+    "n": "Voronkov",
+    "status": "Out",
+    "cap": 4.175
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
@@ -709,9 +709,9 @@
     "Nichushkin",
     6.125
    ],
-   "dvoronkov": [
-    "Voronkov",
-    4.175
+   "rlomberg": [
+    "Lomberg",
+    1.3
    ],
    "smonahan": [
     "Monahan",
@@ -772,26 +772,27 @@
    "label": "Top line vs top line",
    "away": 29.45,
    "home": 10.41,
-   "take": "Edmonton's top line commands $29.45M led by McDavid and Draisaitl, completely overshadowing Columbus's $10.41M first unit."
+   "take": "Oilers' top line costs $19.04M more; Blue Jackets need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 14.5,
    "home": 15.83,
-   "take": "Columbus invests $15.83M in its top defensive pairing of Werenski and Severson, topping Edmonton's $14.50M duo."
+   "take": "Blue Jackets' top pair costs $1.33M more; Oilers need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.812,
    "home": 5.0,
-   "take": "In net, Columbus turns to $5.00M starter Greaves, while Edmonton counters with Levi at just $0.81M."
+   "take": "Levi ($0.81M, projected starter) vs Greaves ($5.00M, projected starter): Greaves costs $4.19M more in the crease."
   }
  ],
  "notes": [
-  "Columbus has $13.75M sitting out with Fantilli listed as day-to-day.",
-  "Edmonton scratches $3.85M forward Frederic while $5.50M winger Hyman sits out day-to-day.",
-  "Walman carries a heavy $7.00M hit while skating on Edmonton's third defensive pairing.",
-  "Projected starting goalie Levi is a major bargain for Edmonton at $0.81M on an expiring contract."
+  "Biggest cap hit in the game: Draisaitl (EDM) at $14.00M.",
+  "Bargain in a top spot: Del Bel Belluz (CBJ) plays L1 for $0.86M.",
+  "Contracts ending this season: Kapanen (EDM, $2.60M, UFA), Formenton (EDM, $0.85M, UFA), Joseph (EDM, $1.00M, UFA), Brazeau (EDM, $1.50M, UFA), Emberson (EDM, $1.30M, UFA).",
+  "EDM's injured or out players carry $14.65M in cap hit (Frederic, Jones, Mukhamadullin, Regula, Andersen, Hyman, Hallander).",
+  "CBJ's injured or out players carry $22.68M in cap hit (Gudbranson, Olivier, Fantilli, Voronkov)."
  ],
  "sources": [
   {
@@ -811,15 +812,19 @@
    "url": "https://www.nhl.com/gamecenter/2026020613"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Sat Dec 26, 6:00 PM ET",
- "lineup_checked": "2026-12-26T18:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
- "_ai": true,
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Sun Dec 27, 6:00 AM ET",
+ "lineup_checked": "2026-12-27T06:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "CBJ: Lomberg ($1.30M) in; Voronkov ($4.17M) out"
+ ],
+ "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-27T06:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-27T12:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
