@@ -4,7 +4,7 @@
  "nhl_id": 2026020610,
  "away_nick": "Mammoth",
  "home_nick": "Kings",
- "headline": "Mammoth dress $9.47M more than the Kings tonight",
+ "headline": "Mammoth dress $2.61M more than the Kings tonight",
  "date": "Sat, Dec 26, 2026",
  "time": "10:00 PM ET",
  "venue": "Crypto.com Arena",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$4.96M",
-   "sub": "UTA $20.77M vs LAK $25.73M"
+   "value": "$6.28M",
+   "sub": "UTA $19.45M vs LAK $25.73M"
   },
   {
    "label": "In net",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, LAK",
-   "value": "$18.50M",
-   "sub": "Helenius, Ceci, Kuemper, Fiala"
+   "value": "$11.62M",
+   "sub": "Helenius, Perry, Ceci, Kuemper"
   }
  ],
  "away": {
@@ -40,18 +40,27 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 93.5,
-  "fwd": 62.13,
+  "dressed_total": 93.51,
+  "fwd": 62.14,
   "def": 24.62,
   "goalies": 6.75,
   "avg_skater": 4.82,
   "top_paid": "Cooley $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 22, 10:17 AM ET (based on last game, Dec 21)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 9:37 PM ET (via Utah Mammoth)",
   "lines": [
    {
     "label": "L1",
     "players": [
+     {
+      "n": "Keller",
+      "full": "Clayton Keller",
+      "cap": 7.15,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ckeller"
+     },
      {
       "n": "Schmaltz",
       "full": "Nick Schmaltz",
@@ -62,25 +71,16 @@
       "key": "nschmaltz"
      },
      {
-      "n": "Trocheck",
-      "full": "Vincent Trocheck",
-      "cap": 5.625,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Crouse",
+      "full": "Lawson Crouse",
+      "cap": 4.3,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "vtrocheck"
-     },
-     {
-      "n": "Keller",
-      "full": "Clayton Keller",
-      "cap": 7.15,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ckeller"
+      "key": "lcrouse"
      }
     ],
-    "total": 20.77
+    "total": 19.45
    },
    {
     "label": "L2",
@@ -119,6 +119,39 @@
     "label": "L3",
     "players": [
      {
+      "n": "Borikov",
+      "full": "Yegor Borikov",
+      "cap": 0.995,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "yborikov"
+     },
+     {
+      "n": "Trocheck",
+      "full": "Vincent Trocheck",
+      "cap": 5.625,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vtrocheck"
+     },
+     {
+      "n": "Yamamoto",
+      "full": "Kailer Yamamoto",
+      "cap": 1.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kyamamoto"
+     }
+    ],
+    "total": 8.37
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
       "n": "McBain",
       "full": "Jack McBain",
       "cap": 4.25,
@@ -137,30 +170,6 @@
       "key": "bhayton"
      },
      {
-      "n": "Crouse",
-      "full": "Lawson Crouse",
-      "cap": 4.3,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "lcrouse"
-     }
-    ],
-    "total": 13.32
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
-      "n": "Borikov",
-      "full": "Yegor Borikov",
-      "cap": 0.995,
-      "yrs": "3 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "yborikov"
-     },
-     {
       "n": "Stenlund",
       "full": "Kevin Stenlund",
       "cap": 2.75,
@@ -168,18 +177,9 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "kstenlund"
-     },
-     {
-      "n": "Yamamoto",
-      "full": "Kailer Yamamoto",
-      "cap": 1.75,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "kyamamoto"
      }
     ],
-    "total": 5.5
+    "total": 11.78
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "kvejmelka",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Cossa",
@@ -309,20 +309,20 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
   "_starter": "Vejmelka",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-22T15:17:23.480Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-27T02:37:07.567Z",
   "_dressed": {
+   "ckeller": [
+    "Keller",
+    7.15
+   ],
    "nschmaltz": [
     "Schmaltz",
     8.0
    ],
-   "vtrocheck": [
-    "Trocheck",
-    5.625
-   ],
-   "ckeller": [
-    "Keller",
-    7.15
+   "lcrouse": [
+    "Crouse",
+    4.3
    ],
    "alee": [
     "Lee",
@@ -336,6 +336,18 @@
     "Guenther",
     7.143
    ],
+   "yborikov": [
+    "Borikov",
+    0.995
+   ],
+   "vtrocheck": [
+    "Trocheck",
+    5.625
+   ],
+   "kyamamoto": [
+    "Yamamoto",
+    1.75
+   ],
    "jmcbain": [
     "McBain",
     4.25
@@ -344,21 +356,9 @@
     "Hayton",
     4.775
    ],
-   "lcrouse": [
-    "Crouse",
-    4.3
-   ],
-   "yborikov": [
-    "Borikov",
-    0.995
-   ],
    "kstenlund": [
     "Stenlund",
     2.75
-   ],
-   "kyamamoto": [
-    "Yamamoto",
-    1.75
    ],
    "msergachev": [
     "Sergachev",
@@ -403,14 +403,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 84.03,
-  "fwd": 49.48,
+  "dressed_total": 90.9,
+  "fwd": 56.35,
   "def": 31.37,
   "goalies": 3.18,
-  "avg_skater": 4.49,
+  "avg_skater": 4.87,
   "top_paid": "Panarin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 23, 1:49 PM ET (based on last game, Dec 22)",
+  "lineup_source": "Daily Faceoff, updated Dec 26, 9:38 PM ET (via Zach Dooley)",
   "lines": [
    {
     "label": "L1",
@@ -449,13 +449,13 @@
     "label": "L2",
     "players": [
      {
-      "n": "Zuccarello",
-      "full": "Mats Zuccarello",
-      "cap": 1.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Fiala",
+      "full": "Kevin Fiala",
+      "cap": 7.875,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "mzuccarello"
+      "key": "kfiala"
      },
      {
       "n": "Byfield",
@@ -467,16 +467,16 @@
       "key": "qbyfield"
      },
      {
-      "n": "Armia",
-      "full": "Joel Armia",
-      "cap": 2.5,
+      "n": "Zuccarello",
+      "full": "Mats Zuccarello",
+      "cap": 1.0,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "jarmia"
+      "key": "mzuccarello"
      }
     ],
-    "total": 9.75
+    "total": 15.12
    },
    {
     "label": "L3",
@@ -500,16 +500,16 @@
       "key": "ehaula"
      },
      {
-      "n": "Perry",
-      "full": "Corey Perry",
-      "cap": 1.0,
+      "n": "Armia",
+      "full": "Joel Armia",
+      "cap": 2.5,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "cperry"
+      "key": "jarmia"
      }
     ],
-    "total": 8.8
+    "total": 10.3
    },
    {
     "label": "L4",
@@ -627,7 +627,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "aforsberg",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "George",
@@ -650,6 +650,11 @@
     "cap": 0.875
    },
    {
+    "n": "Perry",
+    "status": "Healthy scratch (projected)",
+    "cap": 1.0
+   },
+   {
     "n": "Ceci",
     "status": "Healthy scratch (projected)",
     "cap": 4.5
@@ -658,17 +663,12 @@
     "n": "Kuemper",
     "status": "Day-to-day",
     "cap": 5.25
-   },
-   {
-    "n": "Fiala",
-    "status": "Day-to-day",
-    "cap": 7.875
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
   "_starter": "Forsberg",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-23T18:49:10.999Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-27T02:38:38.571Z",
   "_dressed": {
    "apanarin": [
     "Panarin",
@@ -682,17 +682,17 @@
     "Kempe",
     10.625
    ],
-   "mzuccarello": [
-    "Zuccarello",
-    1.0
+   "kfiala": [
+    "Fiala",
+    7.875
    ],
    "qbyfield": [
     "Byfield",
     6.25
    ],
-   "jarmia": [
-    "Armia",
-    2.5
+   "mzuccarello": [
+    "Zuccarello",
+    1.0
    ],
    "tmoore": [
     "Moore",
@@ -702,9 +702,9 @@
     "Haula",
     3.6
    ],
-   "cperry": [
-    "Perry",
-    1.0
+   "jarmia": [
+    "Armia",
+    2.5
    ],
    "alee": [
     "Lee",
@@ -755,9 +755,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 20.77,
+   "away": 19.45,
    "home": 25.73,
-   "take": "Kings' top line costs $4.96M more; Mammoth need theirs to outplay the price tag."
+   "take": "Kings' top line costs $6.28M more; Mammoth need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -769,15 +769,15 @@
    "label": "Goalie vs goalie",
    "away": 4.75,
    "home": 2.25,
-   "take": "Vejmelka ($4.75M, projected starter) vs Forsberg ($2.25M, projected starter): Vejmelka costs $2.50M more in the crease."
+   "take": "Vejmelka ($4.75M, confirmed starter) vs Forsberg ($2.25M, confirmed starter): Vejmelka costs $2.50M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Panarin (LAK) at $11.00M.",
   "Bargain in a top spot: Peeke (UTA) plays D1 for $1.00M.",
-  "Contracts ending this season: Hayton (UTA, $4.78M, UFA), Crouse (UTA, $4.30M, UFA), Stenlund (UTA, $2.75M, UFA), Peeke (UTA, $1.00M, UFA), Marino (UTA, $4.40M, UFA).",
+  "Contracts ending this season: Crouse (UTA, $4.30M, UFA), Hayton (UTA, $4.78M, UFA), Stenlund (UTA, $2.75M, UFA), Peeke (UTA, $1.00M, UFA), Marino (UTA, $4.40M, UFA).",
   "UTA's injured or out players carry $3.62M in cap hit (O'Brien, Jones, Carcone).",
-  "LAK's injured or out players carry $18.50M in cap hit (Helenius, Ceci, Kuemper, Fiala)."
+  "LAK's injured or out players carry $11.62M in cap hit (Helenius, Perry, Ceci, Kuemper)."
  ],
  "sources": [
   {
@@ -798,16 +798,21 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Dec 26, 9:30 PM ET",
- "lineup_checked": "2026-12-26T21:30-05:00",
+ "generated": "Updated Sat Dec 26, 9:41 PM ET",
+ "lineup_checked": "2026-12-26T21:41-05:00",
  "lineup_checks": [
+  "dfo",
   "t180",
   "t20",
   "t360",
   "t720",
   "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "UTA: Vejmelka confirmed as starter",
+  "LAK: Fiala ($7.88M) in; Perry ($1.00M) out",
+  "LAK: Forsberg confirmed as starter"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
