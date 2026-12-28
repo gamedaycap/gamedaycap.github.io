@@ -4,7 +4,7 @@
  "nhl_id": 2026020623,
  "away_nick": "Lightning",
  "home_nick": "Hurricanes",
- "headline": "Lightning dress $5.48M more than the Hurricanes tonight",
+ "headline": "Hurricanes dress $0.14M more than the Lightning tonight",
  "date": "Mon, Dec 28, 2026",
  "time": "7:00 PM ET",
  "venue": "Lenovo Center",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, TBL",
-   "value": "$6.53M",
-   "sub": "Mercuri, Lilleberg, Holmberg, Geekie"
+   "value": "$13.06M",
+   "sub": "Holmberg, Geekie, Lilleberg, Gourde"
   },
   {
    "label": "Not dressed, CAR",
@@ -40,11 +40,11 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 95.66,
-  "fwd": 59.02,
+  "dressed_total": 90.04,
+  "fwd": 53.4,
   "def": 26.3,
   "goalies": 10.34,
-  "avg_skater": 4.74,
+  "avg_skater": 4.43,
   "top_paid": "Point $9.50M",
   "lineup_status": "Projected",
   "lineup_source": "Daily Faceoff, updated Dec 27, 10:27 AM ET (based on last game, Dec 26)",
@@ -86,16 +86,6 @@
     "label": "L2",
     "players": [
      {
-      "n": "Hagel",
-      "full": "Brandon Hagel",
-      "cap": 6.5,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "bhagel",
-      "note": "game-time decision"
-     },
-     {
       "n": "Cirelli",
       "full": "Anthony Cirelli",
       "cap": 6.25,
@@ -103,6 +93,15 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "acirelli"
+     },
+     {
+      "n": "James",
+      "full": "Dominic James",
+      "cap": 0.91,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "djames"
      },
      {
       "n": "Guentzel",
@@ -114,7 +113,7 @@
       "key": "jguentzel"
      }
     ],
-    "total": 21.75
+    "total": 16.16
    },
    {
     "label": "L3",
@@ -162,14 +161,13 @@
       "key": "jviel"
      },
      {
-      "n": "O'Reilly",
-      "full": "Sam O'Reilly",
-      "cap": 0.936,
+      "n": "Mercuri",
+      "full": "Lucas Mercuri",
+      "cap": 0.914,
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "soreilly",
-      "note": "game-time decision"
+      "key": "lmercuri"
      },
      {
       "n": "Sabourin",
@@ -181,7 +179,7 @@
       "key": "ssabourin"
      }
     ],
-    "total": 4.29
+    "total": 4.26
    },
    {
     "label": "D1",
@@ -284,16 +282,6 @@
   ],
   "injuries": [
    {
-    "n": "Mercuri",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.914
-   },
-   {
-    "n": "Lilleberg",
-    "status": "IR",
-    "cap": 0.85
-   },
-   {
     "n": "Holmberg",
     "status": "IR",
     "cap": 1.55
@@ -304,9 +292,24 @@
     "cap": 0.887
    },
    {
+    "n": "Lilleberg",
+    "status": "IR",
+    "cap": 0.85
+   },
+   {
     "n": "Gourde",
-    "status": "Day-to-day",
+    "status": "Out",
     "cap": 2.333
+   },
+   {
+    "n": "O'Reilly",
+    "status": "Out",
+    "cap": 0.936
+   },
+   {
+    "n": "Hagel",
+    "status": "Day-to-day",
+    "cap": 6.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
@@ -326,13 +329,13 @@
     "Kucherov",
     9.5
    ],
-   "bhagel": [
-    "Hagel",
-    6.5
-   ],
    "acirelli": [
     "Cirelli",
     6.25
+   ],
+   "djames": [
+    "James",
+    0.91
    ],
    "jguentzel": [
     "Guentzel",
@@ -354,9 +357,9 @@
     "Viel",
     2.5
    ],
-   "soreilly": [
-    "O'Reilly",
-    0.936
+   "lmercuri": [
+    "Mercuri",
+    0.914
    ],
    "ssabourin": [
     "Sabourin",
@@ -771,9 +774,9 @@
  ],
  "notes": [
   "Biggest cap hit in the game: Aho (CAR) at $9.75M.",
-  "Bargain in a top spot: Goncalves (TBL) plays L1 for $1.20M.",
-  "Contracts ending this season: Goncalves (TBL, $1.20M, RFA), Kucherov (TBL, $9.50M, ufa), Girgensons (TBL, $0.93M, UFA), O'Reilly (TBL, $0.94M, RFA), Sabourin (TBL, $0.85M, UFA).",
-  "TBL's injured or out players carry $6.53M in cap hit (Mercuri, Lilleberg, Holmberg, Geekie, Gourde)."
+  "Bargain in a top spot: James (TBL) plays L2 for $0.91M.",
+  "Contracts ending this season: Goncalves (TBL, $1.20M, RFA), Kucherov (TBL, $9.50M, ufa), James (TBL, $0.91M, RFA), Girgensons (TBL, $0.93M, UFA), Mercuri (TBL, $0.91M, RFA).",
+  "TBL's injured or out players carry $13.06M in cap hit (Holmberg, Geekie, Lilleberg, Gourde, O'Reilly, Hagel)."
  ],
  "sources": [
   {
@@ -794,17 +797,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 1:00 PM ET",
- "lineup_checked": "2026-12-28T13:00-05:00",
+ "generated": "Updated Mon Dec 28, 4:00 PM ET",
+ "lineup_checked": "2026-12-28T16:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "TBL: James ($0.91M), Mercuri ($0.91M) in; Hagel ($6.50M), O'Reilly ($0.94M) out"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-28T16:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-28T17:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
