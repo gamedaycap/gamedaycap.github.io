@@ -4,11 +4,11 @@
  "nhl_id": 2026020618,
  "away_nick": "Avalanche",
  "home_nick": "Ducks",
- "headline": "Avalanche dress $4.80M more than the Ducks tonight",
+ "headline": "Avalanche dress $5.05M more than the Ducks tonight",
  "date": "Sun, Dec 27, 2026",
  "time": "8:00 PM ET",
  "venue": "Honda Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, COL",
-   "value": "$12.80M",
-   "sub": "Juulsen, Manson, Blackwood, O'Connor"
+   "value": "$12.55M",
+   "sub": "Reilly, Manson, Blackwood, O'Connor"
   },
   {
    "label": "Not dressed, ANA",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 91.81,
+  "dressed_total": 92.06,
   "fwd": 61.13,
-  "def": 27.2,
+  "def": 27.45,
   "goalies": 3.48,
-  "avg_skater": 4.91,
+  "avg_skater": 4.92,
   "top_paid": "MacKinnon $12.60M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 21, 10:44 AM ET (based on last game, Dec 20)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -233,13 +233,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "Reilly",
-      "full": "Mike Reilly",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Juulsen",
+      "full": "Noah Juulsen",
+      "cap": 1.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "mreilly"
+      "key": "njuulsen"
      },
      {
       "n": "Burns",
@@ -251,7 +251,7 @@
       "key": "bburns"
      }
     ],
-    "total": 1.7
+    "total": 1.95
    },
    {
     "label": "G",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "swedgewood",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Nabokov",
@@ -282,9 +282,9 @@
   ],
   "injuries": [
    {
-    "n": "Juulsen",
-    "status": "Healthy scratch (projected)",
-    "cap": 1.1
+    "n": "Reilly",
+    "status": "Healthy scratch",
+    "cap": 0.85
    },
    {
     "n": "Manson",
@@ -304,8 +304,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
   "_starter": "Wedgewood",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-21T15:44:57.178Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-28T00:58:16.064Z",
   "_dressed": {
    "alehkonen": [
     "Lehkonen",
@@ -371,9 +371,9 @@
     "Malinski",
     4.75
    ],
-   "mreilly": [
-    "Reilly",
-    0.85
+   "njuulsen": [
+    "Juulsen",
+    1.1
    ],
    "bburns": [
     "Burns",
@@ -404,8 +404,8 @@
   "goalies": 8.7,
   "avg_skater": 4.35,
   "top_paid": "Carlsson $18.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 9:49 PM ET (via Zach Cavanagh)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -622,7 +622,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "vhusso",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Dostal",
@@ -641,12 +641,12 @@
   "injuries": [
    {
     "n": "Vatrano",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 4.571
    },
    {
     "n": "Hinds",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -667,8 +667,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
   "_starter": "Husso",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-27T02:49:47.052Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-28T00:36:50.720Z",
   "_dressed": {
    "nnesterenko": [
     "Nesterenko",
@@ -769,14 +769,14 @@
    "label": "Goalie vs goalie",
    "away": 2.5,
    "home": 2.2,
-   "take": "Wedgewood ($2.50M, projected starter) vs Husso ($2.20M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Wedgewood ($2.50M, confirmed starter) vs Husso ($2.20M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Carlsson (ANA) at $18.00M.",
   "Bargain in a top spot: Nesterenko (ANA) plays L1 for $0.84M.",
-  "Contracts ending this season: Lehkonen (COL, $4.50M, UFA), Hughes (COL, $0.95M, RFA), Roy (COL, $3.00M, UFA), Makar (COL, $9.00M, UFA), Reilly (COL, $0.85M, UFA).",
-  "COL's injured or out players carry $12.80M in cap hit (Juulsen, Manson, Blackwood, O'Connor).",
+  "Contracts ending this season: Lehkonen (COL, $4.50M, UFA), Hughes (COL, $0.95M, RFA), Roy (COL, $3.00M, UFA), Makar (COL, $9.00M, UFA), Burns (COL, $0.85M, UFA).",
+  "COL's injured or out players carry $12.55M in cap hit (Reilly, Manson, Blackwood, O'Connor).",
   "ANA's injured or out players carry $14.23M in cap hit (Vatrano, Washe, Terry, Malott)."
  ],
  "sources": [
@@ -798,20 +798,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 7:30 PM ET",
- "lineup_checked": "2026-12-27T19:30-05:00",
+ "generated": "Updated Sun Dec 27, 8:15 PM ET",
+ "lineup_checked": "2026-12-27T20:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
   "t720",
   "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "COL: Juulsen ($1.10M) in; Reilly ($0.85M) out",
+  "COL: Wedgewood confirmed as starter",
+  "ANA: Husso confirmed as starter"
+ ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-27T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
