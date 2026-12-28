@@ -4,11 +4,11 @@
  "nhl_id": 2026020619,
  "away_nick": "Golden Knights",
  "home_nick": "Wild",
- "headline": "Minnesota dresses $1.91M more than Vegas tonight",
+ "headline": "Wild dress $1.90M more than the Golden Knights today",
  "date": "Mon, Dec 28, 2026",
  "time": "2:00 PM ET",
  "venue": "Grand Casino Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -46,8 +46,8 @@
   "goalies": 8.25,
   "avg_skater": 4.77,
   "top_paid": "Eichel $13.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 10:24 AM ET (based on last game, Dec 26)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "chart",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Hill",
@@ -283,7 +283,7 @@
   "injuries": [
    {
     "n": "Kmec",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -304,8 +304,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
   "_starter": "Hart",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-27T15:24:59.651Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-28T19:00:07.600Z",
   "_dressed": {
    "ibarbashev": [
     "Barbashev",
@@ -398,14 +398,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 96.0,
-  "fwd": 52.72,
+  "dressed_total": 95.99,
+  "fwd": 52.71,
   "def": 34.28,
   "goalies": 9.0,
   "avg_skater": 4.83,
   "top_paid": "Kaprizov $17.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 12:59 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -444,39 +444,6 @@
     "label": "L2",
     "players": [
      {
-      "n": "Shabanov",
-      "full": "Maxim Shabanov",
-      "cap": 1.6,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "mshabanov"
-     },
-     {
-      "n": "Hartman",
-      "full": "Ryan Hartman",
-      "cap": 4.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "rhartman"
-     },
-     {
-      "n": "Brink",
-      "full": "Bobby Brink",
-      "cap": 2.75,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "bbrink"
-     }
-    ],
-    "total": 8.35
-   },
-   {
-    "label": "L3",
-    "players": [
-     {
       "n": "Coleman",
       "full": "Blake Coleman",
       "cap": 4.9,
@@ -495,19 +462,19 @@
       "key": "dyurov"
      },
      {
-      "n": "Lorenz",
-      "full": "Rieger Lorenz",
-      "cap": 1.014,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
+      "n": "Shabanov",
+      "full": "Maxim Shabanov",
+      "cap": 1.6,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
       "kind": "RFA",
-      "key": "rlorenz"
+      "key": "mshabanov"
      }
     ],
-    "total": 6.89
+    "total": 7.47
    },
    {
-    "label": "L4",
+    "label": "L3",
     "players": [
      {
       "n": "M. Foligno",
@@ -516,8 +483,7 @@
       "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "mfoligno",
-      "note": "game-time decision"
+      "key": "mfoligno"
      },
      {
       "n": "McCarron",
@@ -529,6 +495,39 @@
       "key": "mmccarron"
      },
      {
+      "n": "Brink",
+      "full": "Bobby Brink",
+      "cap": 2.75,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bbrink"
+     }
+    ],
+    "total": 10.08
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Lorenz",
+      "full": "Rieger Lorenz",
+      "cap": 1.014,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "rlorenz"
+     },
+     {
+      "n": "Hartman",
+      "full": "Ryan Hartman",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "rhartman"
+     },
+     {
       "n": "N. Foligno",
       "full": "Nick Foligno",
       "cap": 0.9,
@@ -538,7 +537,7 @@
       "key": "nfoligno"
      }
     ],
-    "total": 8.23
+    "total": 5.91
    },
    {
     "label": "D1",
@@ -642,12 +641,12 @@
   "injuries": [
    {
     "n": "Sturm",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 2.0
    },
    {
     "n": "Spacek",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
@@ -657,14 +656,14 @@
    },
    {
     "n": "Bogosian",
-    "status": "Day-to-day",
+    "status": "Out",
     "cap": 1.25
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
   "_starter": "Gustavsson",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-28T17:59:26.134Z",
+  "_dfo_upd": "2026-12-28T18:40:26.910Z",
   "_dressed": {
    "kkaprizov": [
     "Kaprizov",
@@ -678,18 +677,6 @@
     "Boldy",
     7.0
    ],
-   "mshabanov": [
-    "Shabanov",
-    1.6
-   ],
-   "rhartman": [
-    "Hartman",
-    4.0
-   ],
-   "bbrink": [
-    "Brink",
-    2.75
-   ],
    "bcoleman": [
     "Coleman",
     4.9
@@ -698,9 +685,9 @@
     "Yurov",
     0.973
    ],
-   "rlorenz": [
-    "Lorenz",
-    1.014
+   "mshabanov": [
+    "Shabanov",
+    1.6
    ],
    "mfoligno": [
     "M. Foligno",
@@ -709,6 +696,18 @@
    "mmccarron": [
     "McCarron",
     3.333
+   ],
+   "bbrink": [
+    "Brink",
+    2.75
+   ],
+   "rlorenz": [
+    "Lorenz",
+    1.014
+   ],
+   "rhartman": [
+    "Hartman",
+    4.0
    ],
    "nfoligno": [
     "N. Foligno",
@@ -753,26 +752,27 @@
    "label": "Top line vs top line",
    "away": 28.0,
    "home": 29.25,
-   "take": "Minnesota's top line of Kaprizov, Boldy, and Eriksson Ek costs $29.25M, edging out Vegas's $28.00M first line of Eichel, Stone, and Barbashev."
+   "take": "Wild' top line costs $1.25M more; Golden Knights need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.07,
    "home": 15.43,
-   "take": "Minnesota's top defensive pair of Hughes and Spurgeon totals $15.43M, outpacing the $11.07M top unit of McNabb and Theodore for Vegas."
+   "take": "Wild' top pair costs $4.36M more; Golden Knights need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 6.8,
-   "take": "Between the pipes, Minnesota dresses a $9.00M tandem led by starter Gustavsson at $6.80M, while Vegas counters with an $8.25M duo starting Hart at $2.00M."
+   "take": "Hart ($2.00M, confirmed starter) vs Gustavsson ($6.80M, confirmed starter): Gustavsson costs $4.80M more in the crease."
   }
  ],
  "notes": [
-  "Kaprizov is the highest-paid player dressed in the game at $17.00M.",
-  "Vegas has $8.50M sidelined on defense with Andersson listed as day-to-day.",
-  "Stone is playing on an expiring contract for Vegas with a $9.50M hit.",
-  "Minnesota is missing Trenin and his $3.50M salary, as he is ruled out tonight."
+  "Biggest cap hit in the game: Kaprizov (MIN) at $17.00M.",
+  "Bargain in a top spot: Yurov (MIN) plays L2 for $0.97M.",
+  "Contracts ending this season: Stone (VGK, $9.50M, UFA), Karlsson (VGK, $5.90M, UFA), Lavoie (VGK, $0.90M, RFA), Bowman (VGK, $0.91M, RFA), Rondbjerg (VGK, $0.85M, UFA).",
+  "VGK's injured or out players carry $12.64M in cap hit (Howden, Olofsson, Andersson).",
+  "MIN's injured or out players carry $7.60M in cap hit (Sturm, Spacek, Trenin, Bogosian)."
  ],
  "sources": [
   {
@@ -792,11 +792,12 @@
    "url": "https://www.nhl.com/gamecenter/2026020619"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Mon Dec 28, 1:30 PM ET",
- "lineup_checked": "2026-12-28T13:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Mon Dec 28, 2:15 PM ET",
+ "lineup_checked": "2026-12-28T14:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -805,12 +806,10 @@
  ],
  "lineup_changes": [
   "VGK: Hart now in net (was Hill)",
-  "MIN: Lorenz ($1.01M) in; Sturm ($2.00M) out"
+  "MIN: Lorenz ($1.01M) in; Sturm ($2.00M) out",
+  "VGK: Hart confirmed as starter"
  ],
- "_ai": true,
+ "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-28T14:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
