@@ -157,6 +157,20 @@ html,body{overflow-x:clip}
 .ms .r .m .tip{border-bottom-color:rgba(255,255,255,.6)}
 .ms .r.sr .sec{font-family:"Barlow Condensed",sans-serif;font-size:21px;font-weight:700;letter-spacing:.04em;color:var(--ink);padding:22px 0 8px}
 .ms .r{border-top:0!important}.ms .r>.a,.ms .r>.h{border-top:1px solid var(--line)}.ms .r.sr>div{border-top:0}
+.ms{max-width:820px}
+.ms .r,.ms .hd{grid-template-columns:230px minmax(0,1fr) minmax(0,1fr)}
+.ms .r>.m,.ms .hd>div:nth-child(2){order:-1;text-align:left;align-items:flex-start;justify-content:center;padding-left:16px;padding-right:10px}
+.ms .hd>div:nth-child(2){justify-content:flex-start;align-items:flex-end}
+.ms .r .a,.ms .r .h{align-items:center;padding-left:8px;padding-right:8px}
+.ms .hd .ha,.ms .hd .hh{justify-content:center;padding-left:8px;padding-right:8px}
+.ms .r .a>.pt,.ms .r .h>.pt{margin:0 auto;padding:0}
+.ms .r.sr .m{justify-content:flex-end;padding-left:16px}
+.ms .r.sr .m .sec{color:#fff;padding:22px 0 8px}
+.ms .r.tp>.m{justify-content:flex-start;padding-top:8px}
+.ms .r>.m,.ms .hd>div:nth-child(2){box-shadow:0 1px 0 var(--mid),0 -1px 0 var(--mid)}
+.ms .r.sr .m .sec{white-space:nowrap}
+@media(max-width:600px){.ms .r.sr .m .sec{white-space:normal;font-size:15px;letter-spacing:.01em;line-height:1.1}}
+@media(max-width:600px){.ms .r,.ms .hd{grid-template-columns:104px minmax(0,1fr) minmax(0,1fr)}.ms .r>.m,.ms .hd>div:nth-child(2){padding-left:8px;padding-right:6px}.ms .r .a,.ms .r .h,.ms .hd .ha,.ms .hd .hh{padding-left:4px;padding-right:4px}}
 .news2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:10px}
 .news2 h3{font-size:22px;margin-bottom:6px}.news2 .nw a{display:block;margin:6px 0;color:var(--ink);line-height:1.35}.news2 .nw a .k{color:var(--mute);font-size:13px;margin-left:4px}
 .news2 .nw a.more{margin-top:10px;font-size:14px;font-weight:600;text-decoration:none;color:var(--blue)}
@@ -279,7 +293,7 @@ const rc=(n,x)=>`<span class="rk">${n?ord(n)+(x?' '+x:''):''}</span>`;
 const cv=s=>{s=String(s);const i=s.indexOf('<span class="rk"');return i<0?s:`<span class="cv"><span class="v">${s.slice(0,i)}</span>${s.slice(i)}</span>`};
 const row=(m,av,hv,an,hn,hi)=>{let aw='',hw='';if(hi!=null&&an!=null&&hn!=null&&an!==hn){const ab=hi?an>hn:an<hn;aw=ab?' win':'';hw=ab?'':' win'}
  return `<div class="r"><div class="a${aw}">${cv(av)}</div><div class="m">${lab(m)}</div><div class="h${hw}">${cv(hv)}</div></div>`};
-const sec=s=>`<div class="r sr"><div class="sec">${s}</div><div class="m"></div><div></div></div>`;
+const sec=s=>`<div class="r sr"><div></div><div class="m"><div class="sec">${s}</div></div><div></div></div>`;
 const G=t=>{const g=(t.lines||[]).find(l=>l.label==='G');return g&&g.players[0]?g.players[0]:null};
 const gl=(ab,p)=>{if(!p)return null;const last=String(p.n).replace(/^[A-Z]\.\s*/,'').toLowerCase();return ((S.goalies||{})[ab]||[]).find(x=>x.n.toLowerCase()===last)||null};
 const ga=G(D.away),gh=G(D.home),Ga=gl(a,ga)||{},Gh=gl(h,gh)||{};
