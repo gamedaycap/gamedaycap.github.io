@@ -4,7 +4,7 @@
  "nhl_id": 2026020621,
  "away_nick": "Predators",
  "home_nick": "Panthers",
- "headline": "Panthers dress $23.12M more than the Predators tonight",
+ "headline": "Panthers dress $23.20M more than the Predators tonight",
  "date": "Mon, Dec 28, 2026",
  "time": "7:00 PM ET",
  "venue": "Amerant Bank Arena",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$7.74M vs $6.00M",
-   "sub": "Saros vs Markstrom"
+   "value": "$7.74M vs $2.00M",
+   "sub": "Saros vs Schmid"
   },
   {
    "label": "Not dressed, NSH",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, FLA",
-   "value": "$1.83M",
-   "sub": "Vilmanis, Gudas, Gadjovich"
+   "value": "$1.75M",
+   "sub": "Imama, Gudas, Gadjovich"
   }
  ],
  "away": {
@@ -393,14 +393,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 105.08,
-  "fwd": 68.68,
+  "dressed_total": 105.16,
+  "fwd": 68.76,
   "def": 28.4,
   "goalies": 8.0,
-  "avg_skater": 5.39,
+  "avg_skater": 5.4,
   "top_paid": "Barkov $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 10:29 AM ET (based on last game, Dec 26)",
+  "lineup_source": "Daily Faceoff, updated Dec 28, 11:50 AM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -505,13 +505,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Imama",
-      "full": "Bokondji Imama",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
+      "n": "Vilmanis",
+      "full": "Sandis Vilmanis",
+      "cap": 0.93,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "bimama"
+      "kind": "RFA",
+      "key": "svilmanis"
      },
      {
       "n": "Eller",
@@ -532,7 +532,7 @@
       "key": "ghathaway"
      }
     ],
-    "total": 4.1
+    "total": 4.18
    },
    {
     "label": "D1",
@@ -610,16 +610,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Markstrom",
-      "full": "Jacob Markstrom",
-      "cap": 6.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jmarkstrom",
-      "note": "projected starter"
-     },
-     {
       "n": "Schmid",
       "full": "Akira Schmid",
       "cap": 2.0,
@@ -627,6 +617,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "aschmid",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Markstrom",
+      "full": "Jacob Markstrom",
+      "cap": 6.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmarkstrom",
       "note": "backup"
      }
     ],
@@ -635,9 +635,9 @@
   ],
   "injuries": [
    {
-    "n": "Vilmanis",
+    "n": "Imama",
     "status": "Healthy scratch (projected)",
-    "cap": 0.93
+    "cap": 0.85
    },
    {
     "n": "Gudas",
@@ -651,9 +651,9 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
-  "_starter": "Markstrom",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-27T15:29:02.397Z",
+  "_starter": "Schmid",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-28T16:50:04.389Z",
   "_dressed": {
    "btkachuk": [
     "B. Tkachuk",
@@ -691,9 +691,9 @@
     "Marchand",
     5.25
    ],
-   "bimama": [
-    "Imama",
-    0.85
+   "svilmanis": [
+    "Vilmanis",
+    0.93
    ],
    "leller": [
     "Eller",
@@ -727,13 +727,13 @@
     "Kulikov",
     1.18
    ],
-   "jmarkstrom": [
-    "Markstrom",
-    6.0
-   ],
    "aschmid": [
     "Schmid",
     2.0
+   ],
+   "jmarkstrom": [
+    "Markstrom",
+    6.0
    ]
   }
  },
@@ -753,8 +753,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 7.74,
-   "home": 6.0,
-   "take": "Saros ($7.74M, projected starter) vs Markstrom ($6.00M, projected starter): Saros costs $1.74M more in the crease."
+   "home": 2.0,
+   "take": "Saros ($7.74M, projected starter) vs Schmid ($2.00M, confirmed starter): Saros costs $5.74M more in the crease."
   }
  ],
  "notes": [
@@ -762,7 +762,7 @@
   "Bargain in a top spot: Wilsby (NSH) plays D1 for $0.85M.",
   "Contracts ending this season: O'Reilly (NSH, $4.50M, UFA), Niederreiter (NSH, $4.00M, UFA), Colton (NSH, $4.00M, UFA), Edstrom (NSH, $0.97M, RFA), Wilsby (NSH, $0.85M, RFA).",
   "NSH's injured or out players carry $8.25M in cap hit (Perbix, Bourque).",
-  "FLA's injured or out players carry $1.83M in cap hit (Vilmanis, Gadjovich)."
+  "FLA's injured or out players carry $1.75M in cap hit (Imama, Gadjovich)."
  ],
  "sources": [
   {
@@ -783,12 +783,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 7:00 AM ET",
- "lineup_checked": "2026-12-28T07:00-05:00",
+ "generated": "Updated Mon Dec 28, 12:00 PM ET",
+ "lineup_checked": "2026-12-28T12:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "FLA: Vilmanis ($0.93M) in; Imama ($0.85M) out",
+  "FLA: Schmid now in net (was Markstrom)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {

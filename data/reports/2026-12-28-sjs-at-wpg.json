@@ -4,7 +4,7 @@
  "nhl_id": 2026020624,
  "away_nick": "Sharks",
  "home_nick": "Jets",
- "headline": "Jets dress $2.17M more than the Sharks tonight",
+ "headline": "Jets dress $4.67M more than the Sharks tonight",
  "date": "Mon, Dec 28, 2026",
  "time": "7:00 PM ET",
  "venue": "Canada Life Centre",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, WPG",
-   "value": "$17.65M",
-   "sub": "Koepke, Fleury, Bjugstad, Vilardi"
+   "value": "$15.15M",
+   "sub": "Namestnikov, Fleury, Thrun, Bjugstad"
   }
  ],
  "away": {
@@ -408,14 +408,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 77.11,
-  "fwd": 47.73,
-  "def": 24.72,
+  "dressed_total": 79.61,
+  "fwd": 46.18,
+  "def": 28.77,
   "goalies": 4.66,
-  "avg_skater": 4.02,
+  "avg_skater": 4.16,
   "top_paid": "Connor $12.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 10:30 AM ET (based on last game, Dec 26)",
+  "lineup_source": "Daily Faceoff, updated Dec 28, 11:49 AM ET (via Mitchell Clinton)",
   "lines": [
    {
     "label": "L1",
@@ -520,6 +520,15 @@
     "label": "L4",
     "players": [
      {
+      "n": "Koepke",
+      "full": "Cole Koepke",
+      "cap": 1.45,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ckoepke"
+     },
+     {
       "n": "Gregor",
       "full": "Noah Gregor",
       "cap": 0.85,
@@ -527,15 +536,6 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "ngregor"
-     },
-     {
-      "n": "Namestnikov",
-      "full": "Vladislav Namestnikov",
-      "cap": 3.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "vnamestnikov"
      },
      {
       "n": "Bauer",
@@ -547,7 +547,7 @@
       "key": "tbauer"
      }
     ],
-    "total": 4.72
+    "total": 3.17
    },
    {
     "label": "D1",
@@ -610,16 +610,16 @@
       "key": "mferraro"
      },
      {
-      "n": "Thrun",
-      "full": "Henry Thrun",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "hthrun"
+      "n": "DeMelo",
+      "full": "Dylan DeMelo",
+      "cap": 4.9,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ddemelo"
      }
     ],
-    "total": 4.85
+    "total": 8.9
    },
    {
     "label": "G",
@@ -632,7 +632,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "DiVincentiis",
@@ -650,14 +650,19 @@
   ],
   "injuries": [
    {
-    "n": "Koepke",
+    "n": "Namestnikov",
     "status": "Healthy scratch (projected)",
-    "cap": 1.45
+    "cap": 3.0
    },
    {
     "n": "Fleury",
     "status": "Healthy scratch (projected)",
     "cap": 0.95
+   },
+   {
+    "n": "Thrun",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
    },
    {
     "n": "Bjugstad",
@@ -670,11 +675,6 @@
     "cap": 7.5
    },
    {
-    "n": "DeMelo",
-    "status": "IR",
-    "cap": 4.9
-   },
-   {
     "n": "Daws",
     "status": "IR",
     "cap": 1.1
@@ -682,8 +682,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Skinner",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-27T15:30:47.625Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-28T16:49:22.351Z",
   "_dressed": {
    "kconnor": [
     "Connor",
@@ -721,13 +721,13 @@
     "Iafallo",
     3.667
    ],
+   "ckoepke": [
+    "Koepke",
+    1.45
+   ],
    "ngregor": [
     "Gregor",
     0.85
-   ],
-   "vnamestnikov": [
-    "Namestnikov",
-    3.0
    ],
    "tbauer": [
     "Bauer",
@@ -753,9 +753,9 @@
     "Ferraro",
     4.0
    ],
-   "hthrun": [
-    "Thrun",
-    0.85
+   "ddemelo": [
+    "DeMelo",
+    4.9
    ],
    "sskinner": [
     "Skinner",
@@ -784,7 +784,7 @@
    "label": "Goalie vs goalie",
    "away": 3.0,
    "home": 3.75,
-   "take": "Nedeljkovic ($3.00M, projected starter) vs Skinner ($3.75M, projected starter): Skinner costs $0.75M more in the crease."
+   "take": "Nedeljkovic ($3.00M, projected starter) vs Skinner ($3.75M, confirmed starter): Skinner costs $0.75M more in the crease."
   }
  ],
  "notes": [
@@ -792,7 +792,7 @@
   "Bargain in a top spot: Salomonsson (WPG) plays D1 for $0.86M.",
   "Contracts ending this season: Celebrini (SJS, $0.97M, RFA), Gaudette (SJS, $2.00M, UFA), Goodrow (SJS, $3.64M, UFA), Cagnoni (SJS, $0.92M, RFA), Dickinson (SJS, $0.95M, RFA).",
   "SJS's injured or out players carry $5.78M in cap hit (Lund, Chernyshov, Musty, Askarov, Misa).",
-  "WPG's injured or out players carry $17.65M in cap hit (Koepke, Fleury, Bjugstad, Vilardi, DeMelo, Daws)."
+  "WPG's injured or out players carry $15.15M in cap hit (Namestnikov, Fleury, Thrun, Bjugstad, Vilardi, Daws)."
  ],
  "sources": [
   {
@@ -813,12 +813,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 7:00 AM ET",
- "lineup_checked": "2026-12-28T07:00-05:00",
+ "generated": "Updated Mon Dec 28, 12:00 PM ET",
+ "lineup_checked": "2026-12-28T12:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "WPG: Koepke ($1.45M), DeMelo ($4.90M) in; Namestnikov ($3.00M), Thrun ($0.85M) out",
+  "WPG: Skinner confirmed as starter"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
