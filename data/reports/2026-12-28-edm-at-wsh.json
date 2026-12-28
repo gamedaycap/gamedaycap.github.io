@@ -644,7 +644,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lthompson",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lindgren",
@@ -684,7 +684,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Thompson",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-28T20:02:46.302Z",
   "_dressed": {
    "aprotas": [
@@ -774,26 +774,26 @@
    "label": "Top line vs top line",
    "away": 29.45,
    "home": 18.41,
-   "take": "Edmonton's top line totals $29.45M, outspending Washington's $18.41M first line by $11.04M."
+   "take": "Edmonton's top trio of McDavid, Draisaitl, and Podkolzin totals $29.45M, outspending Washington's $18.41M top line by $11.04M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 14.5,
    "home": 10.35,
-   "take": "On defense, Edmonton's top pair checks in at $14.50M compared to $10.35M for Washington's top unit, a $4.15M edge."
+   "take": "On the back end, Edmonton's top defense pairing of Ekholm and Bouchard costs $14.50M compared to $10.35M for Washington's Sandin and Roy."
   },
   {
    "label": "Goalie vs goalie",
    "away": 5.375,
    "home": 5.85,
-   "take": "Between the pipes, Washington commits $8.85M to its goalie tandem versus $6.19M for Edmonton, a difference of $2.66M."
+   "take": "Washington commits $8.85M to its goaltending tandem featuring starter Thompson ($5.85M), dressing $2.66M more between the pipes than Edmonton's $6.19M duo."
   }
  ],
  "notes": [
-  "Draisaitl is the highest-paid player dressed at $14.00M, while Tuch tops Washington at $10.50M.",
-  "Walman carries a significant $7.00M hit on Edmonton's third defensive pairing.",
-  "Injuries keep real money off the ice, with Hyman ($5.50M) out for Edmonton and Jenner ($5.75M) sidelined for Washington.",
-  "Both teams scratch seven-figure depth, including Frederic ($3.85M) for Edmonton and Liljegren ($3.25M) for Washington."
+  "Edmonton carries high-priced depth on its third defense pair, where Walman commands a $7.00M salary.",
+  "Ovechkin skates on Washington's third line on an expiring contract at $4.25M.",
+  "Edmonton has significant cash sitting out, with Hyman ($5.50M) day-to-day and Frederic ($3.85M) as a projected healthy scratch.",
+  "Washington is without Jenner ($5.75M) due to injury, while Liljegren ($3.25M) is a projected healthy scratch."
  ],
  "sources": [
   {
@@ -814,23 +814,25 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Mon Dec 28, 5:21 PM ET",
- "lineup_checked": "2026-12-28T17:21-05:00",
+ "generated": "Updated Mon Dec 28, 6:30 PM ET",
+ "lineup_checked": "2026-12-28T18:30-05:00",
  "lineup_checks": [
   "dfo",
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
  ],
  "lineup_changes": [
   "EDM: Jarry now in net (was Levi)",
-  "WSH: Chychrun ($9.00M) in; Liljegren ($3.25M) out"
+  "WSH: Chychrun ($9.00M) in; Liljegren ($3.25M) out",
+  "WSH: Thompson confirmed as starter"
  ],
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-28T18:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2026-12-28T19:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
