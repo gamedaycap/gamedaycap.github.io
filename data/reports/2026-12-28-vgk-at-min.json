@@ -393,10 +393,10 @@
   "name": "Minnesota Wild",
   "abbr": "MIN",
   "color": "#025736",
-  "cap_total": 102.73,
-  "cap_space": 2.67,
+  "cap_total": 103.28,
+  "cap_space": 1.69,
   "ltir": "n/a",
-  "roster": "22/23 active",
+  "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
   "dressed_total": 96.99,
   "fwd": 53.71,
@@ -789,14 +789,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 2:00 PM ET",
- "lineup_checked": "2026-12-27T14:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Mon Dec 28, 2:00 AM ET",
+ "lineup_checked": "2026-12-28T02:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-28T02:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-28T08:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
