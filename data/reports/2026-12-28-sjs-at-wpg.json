@@ -4,7 +4,7 @@
  "nhl_id": 2026020624,
  "away_nick": "Sharks",
  "home_nick": "Jets",
- "headline": "Jets dress $4.67M more than the Sharks tonight",
+ "headline": "Jets dress $6.08M more than the Sharks tonight",
  "date": "Mon, Dec 28, 2026",
  "time": "7:00 PM ET",
  "venue": "Canada Life Centre",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, SJS",
-   "value": "$5.78M",
-   "sub": "Lund, Allan, Chernyshov, Musty"
+   "value": "$7.19M",
+   "sub": "Giles, Allan, Chernyshov, Musty"
   },
   {
    "label": "Not dressed, WPG",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 74.94,
-  "fwd": 40.42,
+  "dressed_total": 73.53,
+  "fwd": 39.01,
   "def": 30.37,
   "goalies": 4.15,
-  "avg_skater": 3.93,
+  "avg_skater": 3.85,
   "top_paid": "Nurse $9.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 10:26 AM ET (based on last game, Dec 26)",
+  "lineup_source": "Daily Faceoff, updated Dec 28, 2:52 PM ET (via Sheng Peng)",
   "lines": [
    {
     "label": "L1",
@@ -161,15 +161,6 @@
       "key": "bgoodrow"
      },
      {
-      "n": "Ostapchuk",
-      "full": "Zack Ostapchuk",
-      "cap": 2.35,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "zostapchuk"
-     },
-     {
       "n": "Dellandrea",
       "full": "Ty Dellandrea",
       "cap": 1.625,
@@ -177,9 +168,18 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "tdellandrea"
+     },
+     {
+      "n": "Lund",
+      "full": "Cameron Lund",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "clund"
      }
     ],
-    "total": 7.62
+    "total": 6.21
    },
    {
     "label": "D1",
@@ -282,9 +282,9 @@
   ],
   "injuries": [
    {
-    "n": "Lund",
+    "n": "Giles",
     "status": "Healthy scratch (projected)",
-    "cap": 0.942
+    "cap": null
    },
    {
     "n": "Allan",
@@ -307,6 +307,11 @@
     "cap": 2.0
    },
    {
+    "n": "Ostapchuk",
+    "status": "IR",
+    "cap": 2.35
+   },
+   {
     "n": "Misa",
     "status": "Day-to-day",
     "cap": 0.986
@@ -315,7 +320,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-27T15:26:20.035Z",
+  "_dfo_upd": "2026-12-28T19:52:58.412Z",
   "_dressed": {
    "istenberg": [
     "Stenberg",
@@ -357,13 +362,13 @@
     "Goodrow",
     3.642
    ],
-   "zostapchuk": [
-    "Ostapchuk",
-    2.35
-   ],
    "tdellandrea": [
     "Dellandrea",
     1.625
+   ],
+   "clund": [
+    "Lund",
+    0.942
    ],
    "dnurse": [
     "Nurse",
@@ -790,8 +795,8 @@
  "notes": [
   "Biggest cap hit in the game: Connor (WPG) at $12.00M.",
   "Bargain in a top spot: Salomonsson (WPG) plays D1 for $0.86M.",
-  "Contracts ending this season: Celebrini (SJS, $0.97M, RFA), Gaudette (SJS, $2.00M, UFA), Goodrow (SJS, $3.64M, UFA), Cagnoni (SJS, $0.92M, RFA), Dickinson (SJS, $0.95M, RFA).",
-  "SJS's injured or out players carry $5.78M in cap hit (Lund, Chernyshov, Musty, Askarov, Misa).",
+  "Contracts ending this season: Celebrini (SJS, $0.97M, RFA), Gaudette (SJS, $2.00M, UFA), Goodrow (SJS, $3.64M, UFA), Lund (SJS, $0.94M, RFA), Cagnoni (SJS, $0.92M, RFA).",
+  "SJS's injured or out players carry $7.19M in cap hit (Chernyshov, Musty, Askarov, Ostapchuk, Misa).",
   "WPG's injured or out players carry $15.15M in cap hit (Namestnikov, Fleury, Thrun, Bjugstad, Vilardi, Daws)."
  ],
  "sources": [
@@ -813,8 +818,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 1:00 PM ET",
- "lineup_checked": "2026-12-28T13:00-05:00",
+ "generated": "Updated Mon Dec 28, 3:00 PM ET",
+ "lineup_checked": "2026-12-28T15:00-05:00",
  "lineup_checks": [
   "dfo",
   "t360",
@@ -823,7 +828,8 @@
  "lineup_changes": [
   "WPG: Koepke ($1.45M), DeMelo ($4.90M) in; Namestnikov ($3.00M), Thrun ($0.85M) out",
   "WPG: Skinner confirmed as starter",
-  "SJS: Nedeljkovic confirmed as starter"
+  "SJS: Nedeljkovic confirmed as starter",
+  "SJS: Lund ($0.94M) in; Ostapchuk ($2.35M) out"
  ],
  "_ai": false,
  "code_v": 4,
