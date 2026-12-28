@@ -818,13 +818,14 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 4:00 PM ET",
- "lineup_checked": "2026-12-28T16:00-05:00",
+ "generated": "Updated Mon Dec 28, 5:21 PM ET",
+ "lineup_checked": "2026-12-28T17:21-05:00",
  "lineup_checks": [
   "dfo",
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "WPG: Koepke ($1.45M), DeMelo ($4.90M) in; Namestnikov ($3.00M), Thrun ($0.85M) out",
@@ -835,7 +836,7 @@
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-28T17:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-28T18:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
