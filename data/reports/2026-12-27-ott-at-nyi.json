@@ -4,11 +4,11 @@
  "nhl_id": 2026020617,
  "away_nick": "Senators",
  "home_nick": "Islanders",
- "headline": "Senators dress $27.23M more than the Islanders tonight",
+ "headline": "Senators dress $28.73M more than the Islanders tonight",
  "date": "Sun, Dec 27, 2026",
  "time": "7:00 PM ET",
  "venue": "UBS Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, NYI",
-   "value": "$41.25M",
-   "sub": "Engvall, Romanov, Palmieri, Pulock"
+   "value": "$42.75M",
+   "sub": "DeAngelo, Romanov, Palmieri, Pulock"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 10.45,
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 11:49 AM ET (via Andrew Wilimek)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -283,12 +283,12 @@
   "injuries": [
    {
     "n": "Hodgson",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
     "n": "Yakemchuk",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -398,14 +398,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 60.47,
-  "fwd": 43.27,
+  "dressed_total": 58.97,
+  "fwd": 41.77,
   "def": 13.49,
   "goalies": 3.71,
-  "avg_skater": 3.15,
+  "avg_skater": 3.07,
   "top_paid": "Barzal $9.15M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 6:40 PM ET (via Russ Macias)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -528,16 +528,16 @@
       "key": "ccizikas"
      },
      {
-      "n": "DeAngelo",
-      "full": "Tony DeAngelo",
-      "cap": 4.5,
-      "yrs": "2 yrs, UFA",
+      "n": "Engvall",
+      "full": "Pierre Engvall",
+      "cap": 3.0,
+      "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "tdeangelo"
+      "key": "pengvall"
      }
     ],
-    "total": 7.85
+    "total": 6.35
    },
    {
     "label": "D1",
@@ -640,9 +640,9 @@
   ],
   "injuries": [
    {
-    "n": "Engvall",
-    "status": "Healthy scratch (projected)",
-    "cap": 3.0
+    "n": "DeAngelo",
+    "status": "Healthy scratch",
+    "cap": 4.5
    },
    {
     "n": "Romanov",
@@ -683,7 +683,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
   "_starter": "Varlamov",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-26T23:40:48.005Z",
+  "_dfo_upd": "2026-12-27T23:38:32.731Z",
   "_dressed": {
    "sholmstrom": [
     "Holmstrom",
@@ -729,9 +729,9 @@
     "Cizikas",
     2.5
    ],
-   "tdeangelo": [
-    "DeAngelo",
-    4.5
+   "pengvall": [
+    "Engvall",
+    3.0
    ],
    "lstanley": [
     "Stanley",
@@ -792,7 +792,7 @@
   "Bargain in a top spot: Tomasino (OTT) plays L2 for $0.90M.",
   "Contracts ending this season: Burakovsky (OTT, $5.50M, UFA), Tomasino (OTT, $0.90M, RFA), Batherson (OTT, $4.97M, UFA), Amadio (OTT, $2.60M, UFA), Giroux (OTT, $2.00M, UFA).",
   "OTT's injured or out players carry $9.95M in cap hit (Hodgson, Eklund, Foegele).",
-  "NYI's injured or out players carry $41.25M in cap hit (Engvall, Romanov, Palmieri, Pulock, Duclair, Horvat, Chaffee, Sorokin)."
+  "NYI's injured or out players carry $42.75M in cap hit (DeAngelo, Romanov, Palmieri, Pulock, Duclair, Horvat, Chaffee, Sorokin)."
  ],
  "sources": [
   {
@@ -813,10 +813,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 6:30 PM ET",
- "lineup_checked": "2026-12-27T18:30-05:00",
+ "generated": "Updated Sun Dec 27, 7:15 PM ET",
+ "lineup_checked": "2026-12-27T19:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -825,12 +826,10 @@
  ],
  "lineup_changes": [
   "OTT: Ullmark confirmed as starter",
-  "NYI: Varlamov confirmed as starter"
+  "NYI: Varlamov confirmed as starter",
+  "NYI: Engvall ($3.00M) in; DeAngelo ($4.50M) out"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-27T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

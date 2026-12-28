@@ -4,11 +4,11 @@
  "nhl_id": 2026020616,
  "away_nick": "Bruins",
  "home_nick": "Devils",
- "headline": "Devils dress $18.93M more than the Bruins tonight",
+ "headline": "Devils dress $26.33M more than the Bruins tonight",
  "date": "Sun, Dec 27, 2026",
  "time": "7:00 PM ET",
  "venue": "Prudential Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, BOS",
-   "value": "$26.05M",
-   "sub": "Kuraly, Harris, Zajicek, E. Lindholm"
+   "value": "$34.30M",
+   "sub": "Kuraly, Harris, E. Lindholm, Zadorov"
   },
   {
    "label": "Not dressed, NJD",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.18,
+  "dressed_total": 65.78,
   "fwd": 44.41,
   "def": 19.71,
-  "goalies": 9.06,
+  "goalies": 1.66,
   "avg_skater": 3.56,
   "top_paid": "Pastrnak $11.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 6:39 PM ET (via Russ Macias)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -267,34 +267,29 @@
       "note": "confirmed starter"
      },
      {
-      "n": "Swayman",
-      "full": "Jeremy Swayman",
-      "cap": 8.25,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jswayman",
+      "n": "Zajicek",
+      "full": "Simon Zajicek",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "szajicek",
       "note": "backup"
      }
     ],
-    "total": 9.06
+    "total": 1.66
    }
   ],
   "injuries": [
    {
     "n": "Kuraly",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.85
    },
    {
     "n": "Harris",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
-   },
-   {
-    "n": "Zajicek",
-    "status": "Healthy scratch (projected)",
-    "cap": null
    },
    {
     "n": "E. Lindholm",
@@ -315,12 +310,17 @@
     "n": "Borgen",
     "status": "IR",
     "cap": 4.1
+   },
+   {
+    "n": "Swayman",
+    "status": "Day-to-day",
+    "cap": 8.25
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
   "_starter": "DiPietro",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-26T23:39:28.487Z",
+  "_dfo_upd": "2026-12-27T23:37:48.232Z",
   "_dressed": {
    "mgeekie": [
     "Geekie",
@@ -398,9 +398,9 @@
     "DiPietro",
     0.812
    ],
-   "jswayman": [
-    "Swayman",
-    8.25
+   "szajicek": [
+    "Zajicek",
+    0.85
    ]
   }
  },
@@ -419,8 +419,8 @@
   "goalies": 9.9,
   "avg_skater": 4.57,
   "top_paid": "L. Hughes $9.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 26, 6:51 PM ET (via Kristy Flannery)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -656,7 +656,7 @@
   "injuries": [
    {
     "n": "Steeves",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
@@ -678,7 +678,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Allen",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-26T23:51:10.498Z",
+  "_dfo_upd": "2026-12-27T23:49:35.968Z",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -786,7 +786,7 @@
   "Biggest cap hit in the game: Pastrnak (BOS) at $11.25M.",
   "Bargain in a top spot: Minten (BOS) plays L2 for $0.88M.",
   "Contracts ending this season: Zacha (BOS, $4.75M, UFA), Mittelstadt (BOS, $5.75M, UFA), Khusnutdinov (BOS, $0.93M, RFA), Poitras (BOS, $0.85M, RFA), Ivan (BOS, $0.85M, RFA).",
-  "BOS's injured or out players carry $26.05M in cap hit (Kuraly, Harris, E. Lindholm, Zadorov, H. Lindholm, Borgen).",
+  "BOS's injured or out players carry $34.30M in cap hit (Kuraly, Harris, E. Lindholm, Zadorov, H. Lindholm, Borgen, Swayman).",
   "NJD's injured or out players carry $12.85M in cap hit (Steeves, Kovacevic, Pesce, Glass)."
  ],
  "sources": [
@@ -808,9 +808,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 6:30 PM ET",
- "lineup_checked": "2026-12-27T18:30-05:00",
+ "generated": "Updated Sun Dec 27, 7:15 PM ET",
+ "lineup_checked": "2026-12-27T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -820,12 +821,10 @@
  "lineup_changes": [
   "NJD: Allen now in net (was Hellebuyck)",
   "NJD: Allen confirmed as starter",
-  "BOS: DiPietro confirmed as starter"
+  "BOS: DiPietro confirmed as starter",
+  "BOS: Zajicek ($0.85M) in; Swayman ($8.25M) out"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-27T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
