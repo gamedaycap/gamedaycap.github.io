@@ -4,7 +4,7 @@
  "nhl_id": 2026020625,
  "away_nick": "Kings",
  "home_nick": "Canucks",
- "headline": "Kings dress $37.01M more than the Canucks tonight",
+ "headline": "Los Angeles dresses $37.39M more than Vancouver tonight",
  "date": "Mon, Dec 28, 2026",
  "time": "9:30 PM ET",
  "venue": "Rogers Arena",
@@ -17,18 +17,18 @@
   },
   {
    "label": "In net",
-   "value": "$2.25M vs $1.10M",
-   "sub": "Forsberg vs Merilainen"
+   "value": "$2.25M vs $4.50M",
+   "sub": "Forsberg vs Lankinen"
   },
   {
    "label": "Not dressed, LAK",
-   "value": "$11.62M",
-   "sub": "Helenius, Perry, Ceci, Kuemper"
+   "value": "$11.25M",
+   "sub": "Helenius, Perry, Kirsanov, Kuemper"
   },
   {
    "label": "Not dressed, VAN",
    "value": "$33.48M",
-   "sub": "Brisebois, Crotty, Demko, Chytil"
+   "sub": "Thomas, Brisebois, Crotty, Demko"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 90.9,
+  "dressed_total": 91.28,
   "fwd": 56.35,
-  "def": 31.37,
+  "def": 31.75,
   "goalies": 3.18,
-  "avg_skater": 4.87,
+  "avg_skater": 4.89,
   "top_paid": "Panarin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 10:28 AM ET (based on last game, Dec 26)",
+  "lineup_source": "Daily Faceoff, updated Dec 28, 3:20 PM ET (via Zach Dooley)",
   "lines": [
    {
     "label": "L1",
@@ -134,7 +134,8 @@
       "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "ehaula"
+      "key": "ehaula",
+      "note": "game-time decision"
      },
      {
       "n": "Armia",
@@ -209,13 +210,13 @@
     "label": "D2",
     "players": [
      {
-      "n": "Edmundson",
-      "full": "Joel Edmundson",
-      "cap": 3.85,
+      "n": "Dumoulin",
+      "full": "Brian Dumoulin",
+      "cap": 4.0,
       "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jedmundson"
+      "key": "bdumoulin"
      },
      {
       "n": "Doughty",
@@ -227,32 +228,31 @@
       "key": "ddoughty"
      }
     ],
-    "total": 14.85
+    "total": 15.0
    },
    {
     "label": "D3",
     "players": [
      {
-      "n": "Anderson",
-      "full": "Mikey Anderson",
-      "cap": 4.125,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "manderson",
-      "note": "game-time decision"
-     },
-     {
-      "n": "Dumoulin",
-      "full": "Brian Dumoulin",
-      "cap": 4.0,
+      "n": "Edmundson",
+      "full": "Joel Edmundson",
+      "cap": 3.85,
       "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "bdumoulin"
+      "key": "jedmundson"
+     },
+     {
+      "n": "Ceci",
+      "full": "Cody Ceci",
+      "cap": 4.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cceci"
      }
     ],
-    "total": 8.12
+    "total": 8.35
    },
    {
     "label": "G",
@@ -265,7 +265,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "aforsberg",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "George",
@@ -293,20 +293,25 @@
     "cap": 1.0
    },
    {
-    "n": "Ceci",
+    "n": "Kirsanov",
     "status": "Healthy scratch (projected)",
-    "cap": 4.5
+    "cap": null
    },
    {
     "n": "Kuemper",
-    "status": "Day-to-day",
+    "status": "Out",
     "cap": 5.25
+   },
+   {
+    "n": "Anderson",
+    "status": "IR",
+    "cap": 4.125
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
   "_starter": "Forsberg",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-27T15:28:13.506Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-28T20:20:02.341Z",
   "_dressed": {
    "apanarin": [
     "Panarin",
@@ -364,21 +369,21 @@
     "Clarke",
     7.4
    ],
-   "jedmundson": [
-    "Edmundson",
-    3.85
+   "bdumoulin": [
+    "Dumoulin",
+    4.0
    ],
    "ddoughty": [
     "Doughty",
     11.0
    ],
-   "manderson": [
-    "Anderson",
-    4.125
+   "jedmundson": [
+    "Edmundson",
+    3.85
    ],
-   "bdumoulin": [
-    "Dumoulin",
-    4.0
+   "cceci": [
+    "Ceci",
+    4.5
    ],
    "aforsberg": [
     "Forsberg",
@@ -478,13 +483,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Lekkerimaki",
-      "full": "Jonathan Lekkerimaki",
-      "cap": 0.918,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jlekkerimaki"
+      "n": "Fix-Wolansky",
+      "full": "Trey Fix-Wolansky",
+      "cap": 0.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "tfixwolansky"
      },
      {
       "n": "Quillan",
@@ -496,13 +501,13 @@
       "key": "jquillan"
      },
      {
-      "n": "Fix-Wolansky",
-      "full": "Trey Fix-Wolansky",
-      "cap": 0.9,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "tfixwolansky"
+      "n": "Lekkerimaki",
+      "full": "Jonathan Lekkerimaki",
+      "cap": 0.918,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jlekkerimaki"
      }
     ],
     "total": 2.67
@@ -616,16 +621,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Merilainen",
-      "full": "Leevi Merilainen",
-      "cap": 1.1,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "lmerilainen",
-      "note": "projected starter"
-     },
-     {
       "n": "Lankinen",
       "full": "Kevin Lankinen",
       "cap": 4.5,
@@ -633,6 +628,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "klankinen",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Merilainen",
+      "full": "Leevi Merilainen",
+      "cap": 1.1,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "lmerilainen",
       "note": "backup"
      }
     ],
@@ -640,6 +645,11 @@
    }
   ],
   "injuries": [
+   {
+    "n": "Thomas",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
    {
     "n": "Brisebois",
     "status": "Healthy scratch (projected)",
@@ -687,8 +697,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
-  "_starter": "Merilainen",
-  "_starter_status": null,
+  "_starter": "Lankinen",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-27T20:32:05.462Z",
   "_dressed": {
    "lohgren": [
@@ -715,17 +725,17 @@
     "Karlsson",
     2.25
    ],
-   "jlekkerimaki": [
-    "Lekkerimaki",
-    0.918
+   "tfixwolansky": [
+    "Fix-Wolansky",
+    0.9
    ],
    "jquillan": [
     "Quillan",
     0.85
    ],
-   "tfixwolansky": [
-    "Fix-Wolansky",
-    0.9
+   "jlekkerimaki": [
+    "Lekkerimaki",
+    0.918
    ],
    "pcotter": [
     "Cotter",
@@ -763,13 +773,13 @@
     "Schenn",
     2.25
    ],
-   "lmerilainen": [
-    "Merilainen",
-    1.1
-   ],
    "klankinen": [
     "Lankinen",
     4.5
+   ],
+   "lmerilainen": [
+    "Merilainen",
+    1.1
    ]
   }
  },
@@ -778,27 +788,26 @@
    "label": "Top line vs top line",
    "away": 25.73,
    "home": 13.14,
-   "take": "Kings' top line costs $12.59M more; Canucks need theirs to outplay the price tag."
+   "take": "Los Angeles commits $25.73M to its top forward line of Panarin, Laferriere, and Kempe, easily outpacing Vancouver's $13.14M trio."
   },
   {
    "label": "Top pair vs top pair",
    "away": 8.4,
    "home": 8.16,
-   "take": "Within $0.24M of each other: an even top pair in dollars."
+   "take": "On defense, Gustafsson and Clarke give the Kings an $8.40M top pair compared to $8.16M for Vancouver's Pettersson and Hronek."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.25,
-   "home": 1.1,
-   "take": "Forsberg ($2.25M, projected starter) vs Merilainen ($1.10M, projected starter): Forsberg costs $1.15M more in the crease."
+   "home": 4.5,
+   "take": "Vancouver spends more between the pipes, dressing $5.60M in goalies compared to $3.18M for Los Angeles."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Panarin (LAK) at $11.00M.",
-  "Bargain in a top spot: Ohgren (VAN) plays L1 for $0.89M.",
-  "Contracts ending this season: Zuccarello (LAK, $1.00M, UFA), Armia (LAK, $2.50M, UFA), Lee (LAK, $0.85M, RFA), Turcotte (LAK, $0.85M, RFA), Gustafsson (LAK, $1.00M, UFA).",
-  "LAK's injured or out players carry $11.62M in cap hit (Helenius, Perry, Ceci, Kuemper).",
-  "VAN's injured or out players carry $33.48M in cap hit (Crotty, Demko, Chytil, Buium, DeBrusk, E. Pettersson, Bains, Reinhardt)."
+  "Vancouver has major money sitting out on IR, including E. Pettersson at $11.60M, Demko at $8.50M, and DeBrusk at $5.50M.",
+  "Gallagher carries an expiring $6.50M contract while skating on the Canucks' fourth line.",
+  "Doughty is in the final year of his contract with an $11.00M hit on the Kings' blue line.",
+  "Los Angeles has goaltender Kuemper sitting out with a $5.25M cap charge."
  ],
  "sources": [
   {
@@ -818,17 +827,21 @@
    "url": "https://www.nhl.com/gamecenter/2026020625"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 9:30 AM ET",
- "lineup_checked": "2026-12-28T09:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Mon Dec 28, 3:30 PM ET",
+ "lineup_checked": "2026-12-28T15:30-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
- "_ai": false,
+ "lineup_changes": [
+  "LAK: Ceci ($4.50M) in; Anderson ($4.12M) out",
+  "VAN: Lankinen now in net (was Merilainen)"
+ ],
+ "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-28T15:30:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-28T18:30:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

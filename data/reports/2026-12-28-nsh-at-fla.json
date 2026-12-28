@@ -47,7 +47,7 @@
   "avg_skater": 4.05,
   "top_paid": "Josi $9.06M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 12:27 PM ET (via Nick Kieser)",
+  "lineup_source": "Daily Faceoff, updated Dec 28, 3:13 PM ET (via Nick Kieser)",
   "lines": [
    {
     "label": "L1",
@@ -293,14 +293,14 @@
    },
    {
     "n": "Bourque",
-    "status": "Day-to-day",
+    "status": "Out",
     "cap": 5.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
   "_starter": "Saros",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-27T17:27:10.459Z",
+  "_dfo_upd": "2026-12-28T20:13:31.403Z",
   "_dressed": {
    "sstamkos": [
     "Stamkos",
@@ -783,8 +783,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 1:00 PM ET",
- "lineup_checked": "2026-12-28T13:00-05:00",
+ "generated": "Updated Mon Dec 28, 3:30 PM ET",
+ "lineup_checked": "2026-12-28T15:30-05:00",
  "lineup_checks": [
   "dfo",
   "t360",
