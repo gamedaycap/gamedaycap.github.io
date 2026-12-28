@@ -36,7 +36,7 @@
   "abbr": "LAK",
   "color": "#000000",
   "cap_total": 103.01,
-  "cap_space": 1.81,
+  "cap_space": 1.82,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -394,8 +394,8 @@
   "name": "Vancouver Canucks",
   "abbr": "VAN",
   "color": "#07346F",
-  "cap_total": 89.61,
-  "cap_space": 26.34,
+  "cap_total": 90.1,
+  "cap_space": 25.69,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -819,14 +819,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sun Dec 27, 9:30 PM ET",
- "lineup_checked": "2026-12-27T21:30-05:00",
- "lineup_checks": [],
+ "generated": "Updated Mon Dec 28, 9:30 AM ET",
+ "lineup_checked": "2026-12-28T09:30-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-28T09:30:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-28T15:30:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
