@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "mpostava",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Tarasov",
@@ -309,7 +309,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
   "_starter": "Postava",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-27T15:33:59.894Z",
   "_dressed": {
    "adebrincat": [
@@ -624,7 +624,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "cellis",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Lyon",
@@ -679,7 +679,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Ellis",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dfo_upd": "2026-12-27T17:07:59.728Z",
   "_dressed": {
    "zbenson": [
@@ -781,7 +781,7 @@
    "label": "Goalie vs goalie",
    "away": 0.975,
    "home": 0.85,
-   "take": "Postava ($0.97M, projected starter) vs Ellis ($0.85M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Postava ($0.97M, confirmed starter) vs Ellis ($0.85M, likely starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -810,16 +810,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 7:00 AM ET",
- "lineup_checked": "2026-12-28T07:00-05:00",
+ "generated": "Updated Mon Dec 28, 1:00 PM ET",
+ "lineup_checked": "2026-12-28T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "DET: Postava confirmed as starter"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-28T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-28T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "anedeljkovic",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Comrie",
@@ -314,7 +314,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-27T15:26:20.035Z",
   "_dressed": {
    "istenberg": [
@@ -784,7 +784,7 @@
    "label": "Goalie vs goalie",
    "away": 3.0,
    "home": 3.75,
-   "take": "Nedeljkovic ($3.00M, projected starter) vs Skinner ($3.75M, confirmed starter): Skinner costs $0.75M more in the crease."
+   "take": "Nedeljkovic ($3.00M, confirmed starter) vs Skinner ($3.75M, confirmed starter): Skinner costs $0.75M more in the crease."
   }
  ],
  "notes": [
@@ -813,20 +813,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 12:00 PM ET",
- "lineup_checked": "2026-12-28T12:00-05:00",
+ "generated": "Updated Mon Dec 28, 1:00 PM ET",
+ "lineup_checked": "2026-12-28T13:00-05:00",
  "lineup_checks": [
   "dfo",
+  "t360",
   "t720"
  ],
  "lineup_changes": [
   "WPG: Koepke ($1.45M), DeMelo ($4.90M) in; Namestnikov ($3.00M), Thrun ($0.85M) out",
-  "WPG: Skinner confirmed as starter"
+  "WPG: Skinner confirmed as starter",
+  "SJS: Nedeljkovic confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-28T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-28T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

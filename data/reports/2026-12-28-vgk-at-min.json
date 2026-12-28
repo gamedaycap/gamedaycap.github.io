@@ -4,7 +4,7 @@
  "nhl_id": 2026020619,
  "away_nick": "Golden Knights",
  "home_nick": "Wild",
- "headline": "Wild dress $2.90M more than the Golden Knights today",
+ "headline": "Minnesota dresses $1.91M more than Vegas tonight",
  "date": "Mon, Dec 28, 2026",
  "time": "2:00 PM ET",
  "venue": "Grand Casino Arena",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, MIN",
-   "value": "$5.60M",
-   "sub": "Spacek, Trenin, Bogosian"
+   "value": "$7.60M",
+   "sub": "Sturm, Spacek, Trenin, Bogosian"
   }
  ],
  "away": {
@@ -398,14 +398,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 96.99,
-  "fwd": 53.71,
+  "dressed_total": 96.0,
+  "fwd": 52.72,
   "def": 34.28,
   "goalies": 9.0,
-  "avg_skater": 4.89,
+  "avg_skater": 4.83,
   "top_paid": "Kaprizov $17.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 1:48 PM ET (based on last game, Dec 26)",
+  "lineup_source": "Daily Faceoff, updated Dec 28, 12:59 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -495,16 +495,16 @@
       "key": "dyurov"
      },
      {
-      "n": "McCarron",
-      "full": "Michael McCarron",
-      "cap": 3.333,
-      "yrs": "6 yrs, UFA",
+      "n": "Lorenz",
+      "full": "Rieger Lorenz",
+      "cap": 1.014,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mmccarron"
+      "kind": "RFA",
+      "key": "rlorenz"
      }
     ],
-    "total": 9.21
+    "total": 6.89
    },
    {
     "label": "L4",
@@ -520,13 +520,13 @@
       "note": "game-time decision"
      },
      {
-      "n": "Sturm",
-      "full": "Nico Sturm",
-      "cap": 2.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "McCarron",
+      "full": "Michael McCarron",
+      "cap": 3.333,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "nsturm"
+      "key": "mmccarron"
      },
      {
       "n": "N. Foligno",
@@ -538,7 +538,7 @@
       "key": "nfoligno"
      }
     ],
-    "total": 6.9
+    "total": 8.23
    },
    {
     "label": "D1",
@@ -641,6 +641,11 @@
   ],
   "injuries": [
    {
+    "n": "Sturm",
+    "status": "Healthy scratch (projected)",
+    "cap": 2.0
+   },
+   {
     "n": "Spacek",
     "status": "Healthy scratch (projected)",
     "cap": 0.85
@@ -659,7 +664,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
   "_starter": "Gustavsson",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-27T18:48:27.406Z",
+  "_dfo_upd": "2026-12-28T17:59:26.134Z",
   "_dressed": {
    "kkaprizov": [
     "Kaprizov",
@@ -693,17 +698,17 @@
     "Yurov",
     0.973
    ],
-   "mmccarron": [
-    "McCarron",
-    3.333
+   "rlorenz": [
+    "Lorenz",
+    1.014
    ],
    "mfoligno": [
     "M. Foligno",
     4.0
    ],
-   "nsturm": [
-    "Sturm",
-    2.0
+   "mmccarron": [
+    "McCarron",
+    3.333
    ],
    "nfoligno": [
     "N. Foligno",
@@ -748,27 +753,26 @@
    "label": "Top line vs top line",
    "away": 28.0,
    "home": 29.25,
-   "take": "Wild' top line costs $1.25M more; Golden Knights need theirs to outplay the price tag."
+   "take": "Minnesota's top line of Kaprizov, Boldy, and Eriksson Ek costs $29.25M, edging out Vegas's $28.00M first line of Eichel, Stone, and Barbashev."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.07,
    "home": 15.43,
-   "take": "Wild' top pair costs $4.36M more; Golden Knights need theirs to outplay the price tag."
+   "take": "Minnesota's top defensive pair of Hughes and Spurgeon totals $15.43M, outpacing the $11.07M top unit of McNabb and Theodore for Vegas."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.0,
    "home": 6.8,
-   "take": "Hart ($2.00M, projected starter) vs Gustavsson ($6.80M, confirmed starter): Gustavsson costs $4.80M more in the crease."
+   "take": "Between the pipes, Minnesota dresses a $9.00M tandem led by starter Gustavsson at $6.80M, while Vegas counters with an $8.25M duo starting Hart at $2.00M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Kaprizov (MIN) at $17.00M.",
-  "Bargain in a top spot: Connelly (VGK) plays L2 for $0.97M.",
-  "Contracts ending this season: Stone (VGK, $9.50M, UFA), Karlsson (VGK, $5.90M, UFA), Lavoie (VGK, $0.90M, RFA), Bowman (VGK, $0.91M, RFA), Rondbjerg (VGK, $0.85M, UFA).",
-  "VGK's injured or out players carry $12.64M in cap hit (Howden, Olofsson, Andersson).",
-  "MIN's injured or out players carry $5.60M in cap hit (Spacek, Trenin, Bogosian)."
+  "Kaprizov is the highest-paid player dressed in the game at $17.00M.",
+  "Vegas has $8.50M sidelined on defense with Andersson listed as day-to-day.",
+  "Stone is playing on an expiring contract for Vegas with a $9.50M hit.",
+  "Minnesota is missing Trenin and his $3.50M salary, as he is ruled out tonight."
  ],
  "sources": [
   {
@@ -788,22 +792,24 @@
    "url": "https://www.nhl.com/gamecenter/2026020619"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 11:00 AM ET",
- "lineup_checked": "2026-12-28T11:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Mon Dec 28, 1:00 PM ET",
+ "lineup_checked": "2026-12-28T13:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t180",
   "t360",
   "t720",
   "t90"
  ],
  "lineup_changes": [
-  "VGK: Hart now in net (was Hill)"
+  "VGK: Hart now in net (was Hill)",
+  "MIN: Lorenz ($1.01M) in; Sturm ($2.00M) out"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-28T12:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-28T13:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
