@@ -4,7 +4,7 @@
  "nhl_id": 2026020633,
  "away_nick": "Blues",
  "home_nick": "Avalanche",
- "headline": "Colorado dresses $1.65M more than St. Louis tonight",
+ "headline": "Colorado dresses $4.50M more than St. Louis tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "9:00 PM ET",
  "venue": "Ball Arena",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$3.40M vs $0.97M",
-   "sub": "Hofer vs Nabokov"
+   "value": "$3.40M vs $2.50M",
+   "sub": "Hofer vs Wedgewood"
   },
   {
    "label": "Not dressed, STL",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, COL",
-   "value": "$12.55M",
-   "sub": "Reilly, Manson, Blackwood, O'Connor"
+   "value": "$9.70M",
+   "sub": "Juulsen, Reilly, Blackwood, O'Connor"
   }
  ],
  "away": {
@@ -47,7 +47,7 @@
   "avg_skater": 4.5,
   "top_paid": "Thomas $8.12M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 2:10 PM ET (via Lou Korac)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 1:08 PM ET (via Chris Pinkert)",
   "lines": [
    {
     "label": "L1",
@@ -300,7 +300,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
   "_starter": "Hofer",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-28T19:10:20.180Z",
+  "_dfo_upd": "2026-12-29T18:08:51.137Z",
   "_dressed": {
    "jneighbours": [
     "Neighbours",
@@ -393,11 +393,11 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 92.06,
+  "dressed_total": 94.91,
   "fwd": 61.13,
-  "def": 27.45,
+  "def": 30.3,
   "goalies": 3.48,
-  "avg_skater": 4.92,
+  "avg_skater": 5.08,
   "top_paid": "MacKinnon $12.60M",
   "lineup_status": "Projected",
   "lineup_source": "Daily Faceoff, updated Dec 28, 2:55 PM ET (via @HockeyMtnHighCO)",
@@ -586,15 +586,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Juulsen",
-      "full": "Noah Juulsen",
-      "cap": 1.1,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "njuulsen"
-     },
-     {
       "n": "Burns",
       "full": "Brent Burns",
       "cap": 0.85,
@@ -602,23 +593,22 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "bburns"
+     },
+     {
+      "n": "Manson",
+      "full": "Josh Manson",
+      "cap": 3.95,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmanson"
      }
     ],
-    "total": 1.95
+    "total": 4.8
    },
    {
     "label": "G",
     "players": [
-     {
-      "n": "Nabokov",
-      "full": "Ilya Nabokov",
-      "cap": 0.975,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "inabokov",
-      "note": "projected starter"
-     },
      {
       "n": "Wedgewood",
       "full": "Scott Wedgewood",
@@ -627,6 +617,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "swedgewood",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Nabokov",
+      "full": "Ilya Nabokov",
+      "cap": 0.975,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "inabokov",
       "note": "backup"
      }
     ],
@@ -635,14 +635,14 @@
   ],
   "injuries": [
    {
+    "n": "Juulsen",
+    "status": "Healthy scratch (projected)",
+    "cap": 1.1
+   },
+   {
     "n": "Reilly",
     "status": "Healthy scratch (projected)",
     "cap": 0.85
-   },
-   {
-    "n": "Manson",
-    "status": "IR",
-    "cap": 3.95
    },
    {
     "n": "Blackwood",
@@ -656,8 +656,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
-  "_starter": "Nabokov",
-  "_starter_status": null,
+  "_starter": "Wedgewood",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-28T19:55:06.550Z",
   "_dressed": {
    "alehkonen": [
@@ -724,21 +724,21 @@
     "Malinski",
     4.75
    ],
-   "njuulsen": [
-    "Juulsen",
-    1.1
-   ],
    "bburns": [
     "Burns",
     0.85
    ],
-   "inabokov": [
-    "Nabokov",
-    0.975
+   "jmanson": [
+    "Manson",
+    3.95
    ],
    "swedgewood": [
     "Wedgewood",
     2.5
+   ],
+   "inabokov": [
+    "Nabokov",
+    0.975
    ]
   }
  },
@@ -747,26 +747,26 @@
    "label": "Top line vs top line",
    "away": 12.82,
    "home": 28.6,
-   "take": "Colorado's top line costs $28.60M, more than doubling the $12.82M St. Louis commits to its first unit."
+   "take": "Colorado's top trio of MacKinnon, Necas, and Lehkonen totals $28.60M compared to $12.82M for the Blues' first line."
   },
   {
    "label": "Top pair vs top pair",
    "away": 14.5,
    "home": 13.5,
-   "take": "On the top defensive pairing, the Blues dress $14.50M with Broberg and Parayko compared to Colorado's $13.50M duo."
+   "take": "St. Louis holds the edge on the top defensive pairing, where Broberg and Parayko earn $14.50M against $13.50M for Kulak and Makar."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.4,
-   "home": 0.975,
-   "take": "Between the pipes, St. Louis dresses $9.40M in goaltending compared to just $3.48M for Colorado's tandem."
+   "home": 2.5,
+   "take": "In goal, St. Louis turns to projected starter Hofer at $3.40M while Colorado counters with confirmed starter Wedgewood at $2.50M."
   }
  ],
  "notes": [
-  "Makar carries a $9.00M cap hit for Colorado in the final year of his contract.",
-  "St. Louis features a heavily paid third line totaling $16.70M, led by Buchnevich at $8.00M and Holloway at $7.75M.",
-  "Colorado is missing significant money on the sidelines with Blackwood at $5.25M and Manson at $3.95M not dressed.",
-  "Blues backup goaltender Binnington represents a $6.00M cap hit in the final year of his deal."
+  "Colorado has $7.75M sitting out tonight between injured netminder Blackwood at $5.25M and forward O'Connor at $2.50M.",
+  "St. Louis backup goalie Binnington carries a $6.00M tag in the final year of his contract.",
+  "Avalanche superstar defenseman Makar is on an expiring deal carrying a $9.00M price tag.",
+  "Snuggerud provides entry-level value on the Blues' top line at just $0.95M."
  ],
  "sources": [
   {
@@ -787,13 +787,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 29, 9:00 AM ET",
- "lineup_checked": "2026-12-29T09:00-05:00",
+ "generated": "Updated Tue Dec 29, 1:30 PM ET",
+ "lineup_checked": "2026-12-29T13:30-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [
-  "COL: Nabokov now in net (was Wedgewood)"
+  "COL: Nabokov now in net (was Wedgewood)",
+  "COL: Manson ($3.95M) in; Juulsen ($1.10M) out",
+  "COL: Wedgewood now in net (was Nabokov)"
  ],
  "_ai": true,
  "code_v": 4,
