@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$3.00M vs $1.35M",
-   "sub": "Nedeljkovic vs Cooley"
+   "value": "$3.00M vs $7.50M",
+   "sub": "Nedeljkovic vs Wolf"
   },
   {
    "label": "Not dressed, SJS",
@@ -35,8 +35,8 @@
   "name": "San Jose Sharks",
   "abbr": "SJS",
   "color": "#05535D",
-  "cap_total": 101.99,
-  "cap_space": 3.72,
+  "cap_total": 101.94,
+  "cap_space": 3.83,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -399,7 +399,7 @@
   "abbr": "CGY",
   "color": "#E03A3E",
   "cap_total": 90.73,
-  "cap_space": 24.52,
+  "cap_space": 24.76,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -621,16 +621,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Cooley",
-      "full": "Devin Cooley",
-      "cap": 1.35,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "dcooley",
-      "note": "projected starter"
-     },
-     {
       "n": "Wolf",
       "full": "Dustin Wolf",
       "cap": 7.5,
@@ -638,6 +628,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "dwolf",
+      "note": "projected starter"
+     },
+     {
+      "n": "Cooley",
+      "full": "Devin Cooley",
+      "cap": 1.35,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "dcooley",
       "note": "backup"
      }
     ],
@@ -672,7 +672,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
-  "_starter": "Cooley",
+  "_starter": "Wolf",
   "_starter_status": null,
   "_dfo_upd": "2026-12-28T19:06:29.903Z",
   "_dressed": {
@@ -748,13 +748,13 @@
     "Parekh",
     0.954
    ],
-   "dcooley": [
-    "Cooley",
-    1.35
-   ],
    "dwolf": [
     "Wolf",
     7.5
+   ],
+   "dcooley": [
+    "Cooley",
+    1.35
    ]
   }
  },
@@ -774,8 +774,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 3.0,
-   "home": 1.35,
-   "take": "Nedeljkovic ($3.00M, projected starter) vs Cooley ($1.35M, projected starter): Nedeljkovic costs $1.65M more in the crease."
+   "home": 7.5,
+   "take": "Nedeljkovic ($3.00M, projected starter) vs Wolf ($7.50M, projected starter): Wolf costs $4.50M more in the crease."
   }
  ],
  "notes": [
@@ -804,14 +804,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 8:00 PM ET",
- "lineup_checked": "2026-12-28T20:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 29, 8:00 AM ET",
+ "lineup_checked": "2026-12-29T08:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "CGY: Wolf now in net (was Cooley)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-29T08:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-29T14:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
