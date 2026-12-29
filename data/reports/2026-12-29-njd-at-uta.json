@@ -4,7 +4,7 @@
  "nhl_id": 2026020634,
  "away_nick": "Devils",
  "home_nick": "Mammoth",
- "headline": "Mammoth dress $1.41M more than the Devils tonight",
+ "headline": "Mammoth dress $4.79M more than the Devils tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "9:00 PM ET",
  "venue": "Delta Center",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$5.23M",
-   "sub": "NJD $24.68M vs UTA $19.45M"
+   "value": "$0.35M",
+   "sub": "NJD $19.80M vs UTA $19.45M"
   },
   {
    "label": "In net",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, NJD",
-   "value": "$12.85M",
-   "sub": "Steeves, Kovacevic, Pesce, Glass"
+   "value": "$16.23M",
+   "sub": "Lombardi, Steeves, Pesce, L. Hughes"
   },
   {
    "label": "Not dressed, UTA",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 92.11,
-  "fwd": 54.14,
-  "def": 28.07,
+  "dressed_total": 88.73,
+  "fwd": 55.75,
+  "def": 23.08,
   "goalies": 9.9,
-  "avg_skater": 4.57,
-  "top_paid": "L. Hughes $9.00M",
+  "avg_skater": 4.38,
+  "top_paid": "Hamilton $9.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 10:15 AM ET (based on last game, Dec 27)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 2:24 PM ET (via Amanda Stein)",
   "lines": [
    {
     "label": "L1",
@@ -71,16 +71,16 @@
       "key": "jhughes"
      },
      {
-      "n": "Bratt",
-      "full": "Jesper Bratt",
-      "cap": 7.875,
-      "yrs": "5 yrs, UFA",
+      "n": "Brown",
+      "full": "Connor Brown",
+      "cap": 3.0,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jbratt"
+      "key": "cbrown"
      }
     ],
-    "total": 24.68
+    "total": 19.8
    },
    {
     "label": "L2",
@@ -128,25 +128,25 @@
       "key": "jboqvist"
      },
      {
-      "n": "Rodrigues",
-      "full": "Evan Rodrigues",
-      "cap": 3.075,
+      "n": "Glass",
+      "full": "Cody Glass",
+      "cap": 2.5,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "erodrigues"
+      "key": "cglass"
      },
      {
-      "n": "Brown",
-      "full": "Connor Brown",
-      "cap": 3.0,
-      "yrs": "3 yrs, UFA",
+      "n": "Bratt",
+      "full": "Jesper Bratt",
+      "cap": 7.875,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "cbrown"
+      "key": "jbratt"
      }
     ],
-    "total": 7.58
+    "total": 11.88
    },
    {
     "label": "L4",
@@ -161,13 +161,13 @@
       "key": "amantha"
      },
      {
-      "n": "Lombardi",
-      "full": "Amadeus Lombardi",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "alombardi"
+      "n": "Rodrigues",
+      "full": "Evan Rodrigues",
+      "cap": 3.075,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "erodrigues"
      },
      {
       "n": "Noesen",
@@ -179,7 +179,7 @@
       "key": "snoesen"
      }
     ],
-    "total": 8.38
+    "total": 10.57
    },
    {
     "label": "D1",
@@ -194,13 +194,13 @@
       "key": "jsiegenthaler"
      },
      {
-      "n": "L. Hughes",
-      "full": "Luke Hughes",
+      "n": "Hamilton",
+      "full": "Dougie Hamilton",
       "cap": 9.0,
-      "yrs": "6 yrs, UFA",
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "lhughes"
+      "key": "dhamilton"
      }
     ],
     "total": 12.4
@@ -218,16 +218,17 @@
       "key": "asilaev"
      },
      {
-      "n": "Hamilton",
-      "full": "Dougie Hamilton",
-      "cap": 9.0,
-      "yrs": "2 yrs, UFA",
+      "n": "Kovacevic",
+      "full": "Johnathan Kovacevic",
+      "cap": 4.0,
+      "yrs": "4 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "dhamilton"
+      "key": "jkovacevic",
+      "note": "game-time decision"
      }
     ],
-    "total": 10.07
+    "total": 5.08
    },
    {
     "label": "D3",
@@ -264,7 +265,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "chellebuyck",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Allen",
@@ -282,14 +283,14 @@
   ],
   "injuries": [
    {
+    "n": "Lombardi",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.875
+   },
+   {
     "n": "Steeves",
     "status": "Healthy scratch (projected)",
     "cap": 0.85
-   },
-   {
-    "n": "Kovacevic",
-    "status": "IR",
-    "cap": 4.0
    },
    {
     "n": "Pesce",
@@ -297,15 +298,15 @@
     "cap": 5.5
    },
    {
-    "n": "Glass",
+    "n": "L. Hughes",
     "status": "Day-to-day",
-    "cap": 2.5
+    "cap": 9.0
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Hellebuyck",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-28T15:15:23.335Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-29T19:24:26.374Z",
   "_dressed": {
    "tmeier": [
     "Meier",
@@ -315,9 +316,9 @@
     "J. Hughes",
     8.0
    ],
-   "jbratt": [
-    "Bratt",
-    7.875
+   "cbrown": [
+    "Brown",
+    3.0
    ],
    "agritsyuk": [
     "Gritsyuk",
@@ -335,21 +336,21 @@
     "Boqvist",
     1.5
    ],
-   "erodrigues": [
-    "Rodrigues",
-    3.075
+   "cglass": [
+    "Glass",
+    2.5
    ],
-   "cbrown": [
-    "Brown",
-    3.0
+   "jbratt": [
+    "Bratt",
+    7.875
    ],
    "amantha": [
     "Mantha",
     4.75
    ],
-   "alombardi": [
-    "Lombardi",
-    0.875
+   "erodrigues": [
+    "Rodrigues",
+    3.075
    ],
    "snoesen": [
     "Noesen",
@@ -359,17 +360,17 @@
     "Siegenthaler",
     3.4
    ],
-   "lhughes": [
-    "L. Hughes",
+   "dhamilton": [
+    "Hamilton",
     9.0
    ],
    "asilaev": [
     "Silaev",
     1.075
    ],
-   "dhamilton": [
-    "Hamilton",
-    9.0
+   "jkovacevic": [
+    "Kovacevic",
+    4.0
    ],
    "dchisholm": [
     "Chisholm",
@@ -622,7 +623,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "kvejmelka",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Cossa",
@@ -667,7 +668,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
   "_starter": "Vejmelka",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-28T19:09:36.974Z",
   "_dressed": {
    "ckeller": [
@@ -755,9 +756,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 24.68,
+   "away": 19.8,
    "home": 19.45,
-   "take": "Devils' top line costs $5.23M more; Mammoth need theirs to outplay the price tag."
+   "take": "Within $0.35M of each other: an even top line in dollars."
   },
   {
    "label": "Top pair vs top pair",
@@ -769,14 +770,14 @@
    "label": "Goalie vs goalie",
    "away": 8.098,
    "home": 4.75,
-   "take": "Hellebuyck ($8.10M, projected starter) vs Vejmelka ($4.75M, projected starter): Hellebuyck costs $3.35M more in the crease."
+   "take": "Hellebuyck ($8.10M, likely starter) vs Vejmelka ($4.75M, confirmed starter): Hellebuyck costs $3.35M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Cooley (UTA) at $10.00M.",
-  "Bargain in a top spot: Evangelista (NJD) plays L2 for $3.00M.",
-  "Contracts ending this season: Hischier (NJD, $7.25M, UFA), Evangelista (NJD, $3.00M, RFA), Boqvist (NJD, $1.50M, UFA), Rodrigues (NJD, $3.08M, UFA), Noesen (NJD, $2.75M, UFA).",
-  "NJD's injured or out players carry $12.85M in cap hit (Steeves, Kovacevic, Pesce, Glass).",
+  "Bargain in a top spot: Brown (NJD) plays L1 for $3.00M.",
+  "Contracts ending this season: Hischier (NJD, $7.25M, UFA), Evangelista (NJD, $3.00M, RFA), Boqvist (NJD, $1.50M, UFA), Glass (NJD, $2.50M, UFA), Rodrigues (NJD, $3.08M, UFA).",
+  "NJD's injured or out players carry $16.23M in cap hit (Lombardi, Steeves, Pesce, L. Hughes).",
   "UTA's injured or out players carry $3.62M in cap hit (Borikov, Jones, Carcone)."
  ],
  "sources": [
@@ -798,13 +799,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 9:00 AM ET",
- "lineup_checked": "2026-12-29T09:00-05:00",
+ "generated": "Updated Tue Dec 29, 2:30 PM ET",
+ "lineup_checked": "2026-12-29T14:30-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [
-  "NJD: Hellebuyck now in net (was Allen)"
+  "NJD: Hellebuyck now in net (was Allen)",
+  "NJD: Glass ($2.50M), Kovacevic ($4.00M) in; Lombardi ($0.88M), L. Hughes ($9.00M) out",
+  "UTA: Vejmelka confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
