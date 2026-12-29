@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$2.00M vs $0.94M",
-   "sub": "Kochetkov vs Murashov"
+   "value": "$1.90M vs $0.94M",
+   "sub": "Bussi vs Murashov"
   },
   {
    "label": "Not dressed, CAR",
@@ -28,7 +28,7 @@
   {
    "label": "Not dressed, PIT",
    "value": "$25.70M",
-   "sub": "Gustafsson, Lapierre, Blankenburg, Pietila"
+   "sub": "Lapierre, Blankenburg, Graves, Chinakhov"
   }
  ],
  "away": {
@@ -47,7 +47,7 @@
   "avg_skater": 4.79,
   "top_paid": "Aho $9.75M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 6:43 PM ET (via Walt Ruff)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 9:54 AM ET (based on last game, Dec 28)",
   "lines": [
    {
     "label": "L1",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Kochetkov",
-      "full": "Pyotr Kochetkov",
-      "cap": 2.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "pkochetkov",
-      "note": "projected starter"
-     },
-     {
       "n": "Bussi",
       "full": "Brandon Bussi",
       "cap": 1.9,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "bbussi",
+      "note": "likely starter"
+     },
+     {
+      "n": "Kochetkov",
+      "full": "Pyotr Kochetkov",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pkochetkov",
       "note": "backup"
      }
     ],
@@ -298,9 +298,9 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
-  "_starter": "Kochetkov",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-28T23:43:23.264Z",
+  "_starter": "Bussi",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-29T14:54:27.553Z",
   "_dressed": {
    "wcarrier": [
     "Carrier",
@@ -374,13 +374,13 @@
     "Nikishin",
     3.0
    ],
-   "pkochetkov": [
-    "Kochetkov",
-    2.0
-   ],
    "bbussi": [
     "Bussi",
     1.9
+   ],
+   "pkochetkov": [
+    "Kochetkov",
+    2.0
    ]
   }
  },
@@ -620,7 +620,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "smurashov",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Silovs",
@@ -638,11 +638,6 @@
   ],
   "injuries": [
    {
-    "n": "Gustafsson",
-    "status": "Healthy scratch (projected)",
-    "cap": null
-   },
-   {
     "n": "Lapierre",
     "status": "Healthy scratch (projected)",
     "cap": 1.3
@@ -651,11 +646,6 @@
     "n": "Blankenburg",
     "status": "Healthy scratch (projected)",
     "cap": 1.4
-   },
-   {
-    "n": "Pietila",
-    "status": "Healthy scratch (projected)",
-    "cap": null
    },
    {
     "n": "Graves",
@@ -685,7 +675,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
   "_starter": "Murashov",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dfo_upd": "2026-12-28T16:43:38.970Z",
   "_dressed": {
    "nrobertson": [
@@ -785,9 +775,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 2.0,
+   "away": 1.9,
    "home": 0.936,
-   "take": "Kochetkov ($2.00M, projected starter) vs Murashov ($0.94M, projected starter): Kochetkov costs $1.06M more in the crease."
+   "take": "Bussi ($1.90M, likely starter) vs Murashov ($0.94M, likely starter): Bussi costs $0.96M more in the crease."
   }
  ],
  "notes": [
@@ -815,12 +805,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 7:00 AM ET",
- "lineup_checked": "2026-12-29T07:00-05:00",
+ "generated": "Updated Tue Dec 29, 11:00 AM ET",
+ "lineup_checked": "2026-12-29T11:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "CAR: Bussi now in net (was Kochetkov)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {

@@ -4,7 +4,7 @@
  "nhl_id": 2026020627,
  "away_nick": "Stars",
  "home_nick": "Senators",
- "headline": "Senators dress $22.49M more than the Stars tonight",
+ "headline": "Senators dress $22.44M more than the Stars tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "7:00 PM ET",
  "venue": "Canadian Tire Centre",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$10.63M",
-   "sub": "DAL $10.32M vs OTT $20.95M"
+   "value": "$9.41M",
+   "sub": "DAL $10.32M vs OTT $19.73M"
   },
   {
    "label": "In net",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, OTT",
-   "value": "$9.95M",
-   "sub": "Hodgson, Yakemchuk, Eklund, Foegele"
+   "value": "$10.00M",
+   "sub": "Tomasino, Yakemchuk, Eklund, Foegele"
   }
  ],
  "away": {
@@ -410,26 +410,26 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 87.7,
-  "fwd": 49.12,
+  "dressed_total": 87.65,
+  "fwd": 49.07,
   "def": 28.13,
   "goalies": 10.45,
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 10:16 AM ET (based on last game, Dec 27)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 10:56 AM ET (via Andrew Wilimek)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Burakovsky",
-      "full": "Andre Burakovsky",
-      "cap": 5.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Zetterlund",
+      "full": "Fabian Zetterlund",
+      "cap": 4.275,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "aburakovsky"
+      "key": "fzetterlund"
      },
      {
       "n": "St\u00fctzle",
@@ -450,19 +450,19 @@
       "key": "dcozens"
      }
     ],
-    "total": 20.95
+    "total": 19.73
    },
    {
     "label": "L2",
     "players": [
      {
-      "n": "Tomasino",
-      "full": "Philip Tomasino",
-      "cap": 0.9,
-      "yrs": "1 yr, RFA",
+      "n": "Burakovsky",
+      "full": "Andre Burakovsky",
+      "cap": 5.5,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ptomasino"
+      "kind": "UFA",
+      "key": "aburakovsky"
      },
      {
       "n": "Pinto",
@@ -483,7 +483,7 @@
       "key": "dbatherson"
      }
     ],
-    "total": 13.38
+    "total": 17.98
    },
    {
     "label": "L3",
@@ -540,16 +540,16 @@
       "key": "shalliday"
      },
      {
-      "n": "Zetterlund",
-      "full": "Fabian Zetterlund",
-      "cap": 4.275,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Hodgson",
+      "full": "Hayden Hodgson",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "fzetterlund"
+      "key": "hhodgson"
      }
     ],
-    "total": 6.94
+    "total": 3.51
    },
    {
     "label": "D1",
@@ -634,7 +634,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lullmark",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Ersson",
@@ -652,9 +652,9 @@
   ],
   "injuries": [
    {
-    "n": "Hodgson",
+    "n": "Tomasino",
     "status": "Healthy scratch (projected)",
-    "cap": 0.85
+    "cap": 0.9
    },
    {
     "n": "Yakemchuk",
@@ -674,12 +674,12 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations",
   "_starter": "Ullmark",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-28T15:16:03.774Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-29T15:56:44.949Z",
   "_dressed": {
-   "aburakovsky": [
-    "Burakovsky",
-    5.5
+   "fzetterlund": [
+    "Zetterlund",
+    4.275
    ],
    "tstutzle": [
     "St\u00fctzle",
@@ -689,9 +689,9 @@
     "Cozens",
     7.1
    ],
-   "ptomasino": [
-    "Tomasino",
-    0.9
+   "aburakovsky": [
+    "Burakovsky",
+    5.5
    ],
    "spinto": [
     "Pinto",
@@ -721,9 +721,9 @@
     "Halliday",
     1.075
    ],
-   "fzetterlund": [
-    "Zetterlund",
-    4.275
+   "hhodgson": [
+    "Hodgson",
+    0.85
    ],
    "jsanderson": [
     "Sanderson",
@@ -763,8 +763,8 @@
   {
    "label": "Top line vs top line",
    "away": 10.32,
-   "home": 20.95,
-   "take": "Senators' top line costs $10.63M more; Stars need theirs to outplay the price tag."
+   "home": 19.73,
+   "take": "Senators' top line costs $9.41M more; Stars need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -776,7 +776,7 @@
    "label": "Goalie vs goalie",
    "away": 8.25,
    "home": 8.25,
-   "take": "Oettinger ($8.25M, projected starter) vs Ullmark ($8.25M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Oettinger ($8.25M, projected starter) vs Ullmark ($8.25M, likely starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -784,7 +784,7 @@
   "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
   "Contracts ending this season: Kiviranta (DAL, $1.00M, UFA), Benn (DAL, $0.85M, UFA), Back (DAL, $0.82M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA).",
   "DAL's injured or out players carry $44.00M in cap hit (Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa, Robertson, DeSmith).",
-  "OTT's injured or out players carry $9.95M in cap hit (Hodgson, Eklund, Foegele)."
+  "OTT's injured or out players carry $10.00M in cap hit (Tomasino, Eklund, Foegele)."
  ],
  "sources": [
   {
@@ -805,12 +805,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 7:00 AM ET",
- "lineup_checked": "2026-12-29T07:00-05:00",
+ "generated": "Updated Tue Dec 29, 11:00 AM ET",
+ "lineup_checked": "2026-12-29T11:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "OTT: Hodgson ($0.85M) in; Tomasino ($0.90M) out"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {

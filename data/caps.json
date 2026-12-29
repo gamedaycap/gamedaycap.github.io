@@ -943,8 +943,8 @@
 "n": "Alex DeBrincat"
 },
 "ajohansson": {
-"cap": 0.97,
-"n": "Anton Johansson"
+"cap": 1.125,
+"n": "Albert Johansson"
 },
 "bchiarot": {
 "cap": 3.85,
@@ -2633,6 +2633,10 @@
 "msogaard": {
 "cap": 0.85,
 "n": "Mads Sogaard"
+},
+"nabruzzese": {
+"cap": 0.85,
+"n": "Nick Abruzzese"
 },
 "nkucherov": {
 "cap": 9.5,
