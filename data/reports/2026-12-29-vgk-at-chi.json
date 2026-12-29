@@ -12,13 +12,13 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$20.44M",
-   "sub": "VGK $28.00M vs CHI $7.56M"
+   "value": "$18.91M",
+   "sub": "VGK $26.47M vs CHI $7.56M"
   },
   {
    "label": "In net",
-   "value": "$2.00M vs $5.83M",
-   "sub": "Hart vs Knight"
+   "value": "$6.25M vs $5.83M",
+   "sub": "Hill vs Knight"
   },
   {
    "label": "Not dressed, VGK",
@@ -47,43 +47,10 @@
   "avg_skater": 4.77,
   "top_paid": "Eichel $13.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 2:00 PM ET (via @SinBinVegas)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 9:46 AM ET (based on last game, Dec 28)",
   "lines": [
    {
     "label": "L1",
-    "players": [
-     {
-      "n": "Barbashev",
-      "full": "Ivan Barbashev",
-      "cap": 5.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ibarbashev"
-     },
-     {
-      "n": "Eichel",
-      "full": "Jack Eichel",
-      "cap": 13.5,
-      "yrs": "8 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jeichel"
-     },
-     {
-      "n": "Stone",
-      "full": "Mark Stone",
-      "cap": 9.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "mstone"
-     }
-    ],
-    "total": 28.0
-   },
-   {
-    "label": "L2",
     "players": [
      {
       "n": "Connelly",
@@ -95,13 +62,13 @@
       "key": "tconnelly"
      },
      {
-      "n": "Karlsson",
-      "full": "William Karlsson",
-      "cap": 5.9,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Eichel",
+      "full": "Jack Eichel",
+      "cap": 13.5,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "wkarlsson"
+      "key": "jeichel"
      },
      {
       "n": "Marner",
@@ -113,7 +80,40 @@
       "key": "mmarner"
      }
     ],
-    "total": 18.87
+    "total": 26.47
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Barbashev",
+      "full": "Ivan Barbashev",
+      "cap": 5.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "ibarbashev"
+     },
+     {
+      "n": "Karlsson",
+      "full": "William Karlsson",
+      "cap": 5.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "wkarlsson"
+     },
+     {
+      "n": "Stone",
+      "full": "Mark Stone",
+      "cap": 9.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mstone"
+     }
+    ],
+    "total": 20.4
    },
    {
     "label": "L3",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hart",
-      "full": "Carter Hart",
-      "cap": 2.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "chart",
-      "note": "projected starter"
-     },
-     {
       "n": "Hill",
       "full": "Adin Hill",
       "cap": 6.25,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ahill",
+      "note": "projected starter"
+     },
+     {
+      "n": "Hart",
+      "full": "Carter Hart",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "chart",
       "note": "backup"
      }
     ],
@@ -303,33 +303,33 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
-  "_starter": "Hart",
+  "_starter": "Hill",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-28T19:00:07.600Z",
+  "_dfo_upd": "2026-12-29T14:46:11.075Z",
   "_dressed": {
-   "ibarbashev": [
-    "Barbashev",
-    5.0
+   "tconnelly": [
+    "Connelly",
+    0.974
    ],
    "jeichel": [
     "Eichel",
     13.5
    ],
-   "mstone": [
-    "Stone",
-    9.5
+   "mmarner": [
+    "Marner",
+    12.0
    ],
-   "tconnelly": [
-    "Connelly",
-    0.974
+   "ibarbashev": [
+    "Barbashev",
+    5.0
    ],
    "wkarlsson": [
     "Karlsson",
     5.9
    ],
-   "mmarner": [
-    "Marner",
-    12.0
+   "mstone": [
+    "Stone",
+    9.5
    ],
    "rlavoie": [
     "Lavoie",
@@ -379,13 +379,13 @@
     "Coghlan",
     0.875
    ],
-   "chart": [
-    "Hart",
-    2.0
-   ],
    "ahill": [
     "Hill",
     6.25
+   ],
+   "chart": [
+    "Hart",
+    2.0
    ]
   }
  },
@@ -624,7 +624,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sknight",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Commesso",
@@ -669,7 +669,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
   "_starter": "Knight",
-  "_starter_status": null,
+  "_starter_status": "Likely",
   "_dfo_upd": "2026-12-28T17:54:42.627Z",
   "_dressed": {
    "afrondell": [
@@ -757,9 +757,9 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 28.0,
+   "away": 26.47,
    "home": 7.56,
-   "take": "Golden Knights' top line costs $20.44M more; Blackhawks need theirs to outplay the price tag."
+   "take": "Golden Knights' top line costs $18.91M more; Blackhawks need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -769,15 +769,15 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 2.0,
+   "away": 6.25,
    "home": 5.833,
-   "take": "Hart ($2.00M, projected starter) vs Knight ($5.83M, projected starter): Knight costs $3.83M more in the crease."
+   "take": "Hill ($6.25M, projected starter) vs Knight ($5.83M, likely starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Eichel (VGK) at $13.50M.",
   "Bargain in a top spot: Moore (CHI) plays L2 for $0.94M.",
-  "Contracts ending this season: Stone (VGK, $9.50M, UFA), Karlsson (VGK, $5.90M, UFA), Lavoie (VGK, $0.90M, RFA), Bowman (VGK, $0.91M, RFA), Rondbjerg (VGK, $0.85M, UFA).",
+  "Contracts ending this season: Karlsson (VGK, $5.90M, UFA), Stone (VGK, $9.50M, UFA), Lavoie (VGK, $0.90M, RFA), Bowman (VGK, $0.91M, RFA), Rondbjerg (VGK, $0.85M, UFA).",
   "VGK's injured or out players carry $12.64M in cap hit (Howden, Olofsson, Andersson).",
   "CHI's injured or out players carry $25.70M in cap hit (Boucher, Mangiapane, Byram, Bedard)."
  ],
@@ -800,12 +800,15 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 8:00 AM ET",
- "lineup_checked": "2026-12-29T08:00-05:00",
+ "generated": "Updated Tue Dec 29, 12:00 PM ET",
+ "lineup_checked": "2026-12-29T12:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "VGK: Hill now in net (was Hart)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
