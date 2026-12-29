@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$3.75M vs $1.10M",
-   "sub": "Stolarz vs Brossoit"
+   "value": "$3.75M vs $6.50M",
+   "sub": "Stolarz vs Dostal"
   },
   {
    "label": "Not dressed, TOR",
@@ -408,8 +408,8 @@
   "name": "Anaheim Ducks",
   "abbr": "ANA",
   "color": "#000000",
-  "cap_total": 103.54,
-  "cap_space": 1.22,
+  "cap_total": 104.13,
+  "cap_space": 0.13,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -630,16 +630,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Brossoit",
-      "full": "Laurent Brossoit",
-      "cap": 1.1,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "lbrossoit",
-      "note": "projected starter"
-     },
-     {
       "n": "Dostal",
       "full": "Lukas Dostal",
       "cap": 6.5,
@@ -647,6 +637,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ldostal",
+      "note": "projected starter"
+     },
+     {
+      "n": "Brossoit",
+      "full": "Laurent Brossoit",
+      "cap": 1.1,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "lbrossoit",
       "note": "backup"
      }
     ],
@@ -686,7 +686,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
-  "_starter": "Brossoit",
+  "_starter": "Dostal",
   "_starter_status": null,
   "_dfo_upd": "2026-12-28T20:21:23.324Z",
   "_dressed": {
@@ -762,13 +762,13 @@
     "Helleson",
     1.1
    ],
-   "lbrossoit": [
-    "Brossoit",
-    1.1
-   ],
    "ldostal": [
     "Dostal",
     6.5
+   ],
+   "lbrossoit": [
+    "Brossoit",
+    1.1
    ]
   }
  },
@@ -788,8 +788,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 3.75,
-   "home": 1.1,
-   "take": "Stolarz ($3.75M, projected starter) vs Brossoit ($1.10M, projected starter): Stolarz costs $2.65M more in the crease."
+   "home": 6.5,
+   "take": "Stolarz ($3.75M, projected starter) vs Dostal ($6.50M, projected starter): Dostal costs $2.75M more in the crease."
   }
  ],
  "notes": [
@@ -818,14 +818,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 10:00 PM ET",
- "lineup_checked": "2026-12-28T22:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Tue Dec 29, 10:00 AM ET",
+ "lineup_checked": "2026-12-29T10:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "ANA: Dostal now in net (was Brossoit)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-29T10:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-29T16:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
