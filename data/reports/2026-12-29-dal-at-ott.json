@@ -4,7 +4,7 @@
  "nhl_id": 2026020627,
  "away_nick": "Stars",
  "home_nick": "Senators",
- "headline": "Senators dress $22.44M more than the Stars tonight",
+ "headline": "Senators dress $22.57M more than the Stars tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "7:00 PM ET",
  "venue": "Canadian Tire Centre",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$44.00M",
-   "sub": "Seminoff, Burroughs, Capobianco, Duchene"
+   "value": "$44.14M",
+   "sub": "D. Hryckowian, Burroughs, Capobianco, Duchene"
   },
   {
    "label": "Not dressed, OTT",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 65.21,
-  "fwd": 26.15,
+  "dressed_total": 65.08,
+  "fwd": 26.02,
   "def": 29.96,
   "goalies": 9.1,
-  "avg_skater": 3.3,
+  "avg_skater": 3.29,
   "top_paid": "Harley $10.59M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 10:10 AM ET (based on last game, Dec 27)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 12:24 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -152,15 +152,6 @@
     "label": "L4",
     "players": [
      {
-      "n": "D. Hryckowian",
-      "full": "Dylan Hryckowian",
-      "cap": 1.014,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dhryckowian"
-     },
-     {
       "n": "Blackwell",
       "full": "Colin Blackwell",
       "cap": 0.85,
@@ -168,9 +159,18 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "cblackwell"
+     },
+     {
+      "n": "Seminoff",
+      "full": "Matthew Seminoff",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mseminoff"
      }
     ],
-    "total": 1.86
+    "total": 1.73
    },
    {
     "label": "D1",
@@ -255,7 +255,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "joettinger",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Halverson",
@@ -273,9 +273,9 @@
   ],
   "injuries": [
    {
-    "n": "Seminoff",
+    "n": "D. Hryckowian",
     "status": "Healthy scratch (projected)",
-    "cap": 0.875
+    "cap": 1.014
    },
    {
     "n": "Burroughs",
@@ -320,8 +320,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
   "_starter": "Oettinger",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-28T15:10:23.417Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-29T17:24:43.851Z",
   "_dressed": {
    "jkiviranta": [
     "Kiviranta",
@@ -359,13 +359,13 @@
     "Perron",
     0.85
    ],
-   "dhryckowian": [
-    "D. Hryckowian",
-    1.014
-   ],
    "cblackwell": [
     "Blackwell",
     0.85
+   ],
+   "mseminoff": [
+    "Seminoff",
+    0.875
    ],
    "elindell": [
     "Lindell",
@@ -634,7 +634,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "lullmark",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Ersson",
@@ -674,7 +674,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations",
   "_starter": "Ullmark",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-29T15:56:44.949Z",
   "_dressed": {
    "fzetterlund": [
@@ -776,14 +776,14 @@
    "label": "Goalie vs goalie",
    "away": 8.25,
    "home": 8.25,
-   "take": "Oettinger ($8.25M, projected starter) vs Ullmark ($8.25M, likely starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Oettinger ($8.25M, confirmed starter) vs Ullmark ($8.25M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Harley (DAL) at $10.59M.",
   "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
   "Contracts ending this season: Kiviranta (DAL, $1.00M, UFA), Benn (DAL, $0.85M, UFA), Back (DAL, $0.82M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA).",
-  "DAL's injured or out players carry $44.00M in cap hit (Seminoff, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa, Robertson, DeSmith).",
+  "DAL's injured or out players carry $44.14M in cap hit (D. Hryckowian, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa, Robertson, DeSmith).",
   "OTT's injured or out players carry $10.00M in cap hit (Tomasino, Eklund, Foegele)."
  ],
  "sources": [
@@ -805,14 +805,17 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 11:00 AM ET",
- "lineup_checked": "2026-12-29T11:00-05:00",
+ "generated": "Updated Tue Dec 29, 12:30 PM ET",
+ "lineup_checked": "2026-12-29T12:30-05:00",
  "lineup_checks": [
   "dfo",
   "t720"
  ],
  "lineup_changes": [
-  "OTT: Hodgson ($0.85M) in; Tomasino ($0.90M) out"
+  "OTT: Hodgson ($0.85M) in; Tomasino ($0.90M) out",
+  "DAL: Seminoff ($0.88M) in; D. Hryckowian ($1.01M) out",
+  "DAL: Oettinger confirmed as starter",
+  "OTT: Ullmark confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
