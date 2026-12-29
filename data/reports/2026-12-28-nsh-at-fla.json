@@ -8,7 +8,7 @@
  "date": "Mon, Dec 28, 2026",
  "time": "7:00 PM ET",
  "venue": "Amerant Bank Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$7.74M vs $2.00M",
-   "sub": "Saros vs Schmid"
+   "value": "$1.25M vs $2.00M",
+   "sub": "Annunen vs Schmid"
   },
   {
    "label": "Not dressed, NSH",
@@ -46,8 +46,8 @@
   "goalies": 8.99,
   "avg_skater": 4.05,
   "top_paid": "Josi $9.06M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 3:13 PM ET (via Nick Kieser)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Saros",
-      "full": "Juuse Saros",
-      "cap": 7.74,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jsaros",
-      "note": "projected starter"
-     },
-     {
       "n": "Annunen",
       "full": "Justus Annunen",
       "cap": 1.25,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jannunen",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "Saros",
+      "full": "Juuse Saros",
+      "cap": 7.74,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jsaros",
       "note": "backup"
      }
     ],
@@ -283,12 +283,12 @@
   "injuries": [
    {
     "n": "Pinchuk",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Perbix",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 2.75
    },
    {
@@ -298,8 +298,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
-  "_starter": "Saros",
-  "_starter_status": null,
+  "_starter": "Annunen",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-28T20:13:31.403Z",
   "_dressed": {
    "sstamkos": [
@@ -374,13 +374,13 @@
     "Struble",
     1.413
    ],
-   "jsaros": [
-    "Saros",
-    7.74
-   ],
    "jannunen": [
     "Annunen",
     1.25
+   ],
+   "jsaros": [
+    "Saros",
+    7.74
    ]
   }
  },
@@ -399,8 +399,8 @@
   "goalies": 8.0,
   "avg_skater": 5.4,
   "top_paid": "Barkov $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 11:50 AM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -505,13 +505,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Vilmanis",
-      "full": "Sandis Vilmanis",
-      "cap": 0.93,
-      "yrs": "1 yr, RFA",
+      "n": "Hathaway",
+      "full": "Garnet Hathaway",
+      "cap": 2.4,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "svilmanis"
+      "kind": "UFA",
+      "key": "ghathaway"
      },
      {
       "n": "Eller",
@@ -523,13 +523,13 @@
       "key": "leller"
      },
      {
-      "n": "Hathaway",
-      "full": "Garnet Hathaway",
-      "cap": 2.4,
-      "yrs": "1 yr, UFA",
+      "n": "Vilmanis",
+      "full": "Sandis Vilmanis",
+      "cap": 0.93,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "ghathaway"
+      "kind": "RFA",
+      "key": "svilmanis"
      }
     ],
     "total": 4.18
@@ -636,12 +636,12 @@
   "injuries": [
    {
     "n": "Imama",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
     "n": "Gudas",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -653,7 +653,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
   "_starter": "Schmid",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-28T16:50:04.389Z",
+  "_dfo_upd": "2026-12-28T23:42:30.530Z",
   "_dressed": {
    "btkachuk": [
     "B. Tkachuk",
@@ -691,17 +691,17 @@
     "Marchand",
     5.25
    ],
-   "svilmanis": [
-    "Vilmanis",
-    0.93
+   "ghathaway": [
+    "Hathaway",
+    2.4
    ],
    "leller": [
     "Eller",
     0.85
    ],
-   "ghathaway": [
-    "Hathaway",
-    2.4
+   "svilmanis": [
+    "Vilmanis",
+    0.93
    ],
    "gforsling": [
     "Forsling",
@@ -752,9 +752,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 7.74,
+   "away": 1.25,
    "home": 2.0,
-   "take": "Saros ($7.74M, projected starter) vs Schmid ($2.00M, confirmed starter): Saros costs $5.74M more in the crease."
+   "take": "Annunen ($1.25M, confirmed starter) vs Schmid ($2.00M, confirmed starter): Schmid costs $0.75M more in the crease."
   }
  ],
  "notes": [
@@ -783,10 +783,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 6:30 PM ET",
- "lineup_checked": "2026-12-28T18:30-05:00",
+ "generated": "Updated Mon Dec 28, 7:15 PM ET",
+ "lineup_checked": "2026-12-28T19:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -795,12 +796,10 @@
  ],
  "lineup_changes": [
   "FLA: Vilmanis ($0.93M) in; Imama ($0.85M) out",
-  "FLA: Schmid now in net (was Markstrom)"
+  "FLA: Schmid now in net (was Markstrom)",
+  "NSH: Annunen now in net (was Saros)"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-28T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

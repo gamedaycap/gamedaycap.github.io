@@ -4,16 +4,16 @@
  "nhl_id": 2026020623,
  "away_nick": "Lightning",
  "home_nick": "Hurricanes",
- "headline": "Carolina dresses $0.14M more than Tampa Bay tonight",
+ "headline": "Hurricanes dress $0.14M more than the Lightning tonight",
  "date": "Mon, Dec 28, 2026",
  "time": "7:00 PM ET",
  "venue": "Lenovo Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$0.55M",
-   "sub": "TBL $20.20M vs CAR $19.65M"
+   "value": "$5.60M",
+   "sub": "TBL $25.25M vs CAR $19.65M"
   },
   {
    "label": "In net",
@@ -46,20 +46,20 @@
   "goalies": 10.34,
   "avg_skater": 4.43,
   "top_paid": "Point $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 10:27 AM ET (based on last game, Dec 26)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Goncalves",
-      "full": "Gage Goncalves",
-      "cap": 1.2,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ggoncalves"
+      "n": "Cirelli",
+      "full": "Anthony Cirelli",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "acirelli"
      },
      {
       "n": "Point",
@@ -80,19 +80,19 @@
       "key": "nkucherov"
      }
     ],
-    "total": 20.2
+    "total": 25.25
    },
    {
     "label": "L2",
     "players": [
      {
-      "n": "Cirelli",
-      "full": "Anthony Cirelli",
-      "cap": 6.25,
+      "n": "Guentzel",
+      "full": "Jake Guentzel",
+      "cap": 9.0,
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "acirelli"
+      "key": "jguentzel"
      },
      {
       "n": "James",
@@ -104,16 +104,16 @@
       "key": "djames"
      },
      {
-      "n": "Guentzel",
-      "full": "Jake Guentzel",
-      "cap": 9.0,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jguentzel"
+      "n": "Goncalves",
+      "full": "Gage Goncalves",
+      "cap": 1.2,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ggoncalves"
      }
     ],
-    "total": 16.16
+    "total": 11.11
    },
    {
     "label": "L3",
@@ -185,13 +185,13 @@
     "label": "D1",
     "players": [
      {
-      "n": "Moser",
-      "full": "J.J. Moser",
-      "cap": 6.75,
-      "yrs": "8 yrs, UFA",
-      "exp_this_season": false,
+      "n": "D'Astous",
+      "full": "Charle-Edouard D'Astous",
+      "cap": 0.875,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "jmoser"
+      "key": "cdastous"
      },
      {
       "n": "Carlson",
@@ -203,7 +203,7 @@
       "key": "jcarlson"
      }
     ],
-    "total": 15.25
+    "total": 9.38
    },
    {
     "label": "D2",
@@ -233,13 +233,13 @@
     "label": "D3",
     "players": [
      {
-      "n": "D'Astous",
-      "full": "Charle-Edouard D'Astous",
-      "cap": 0.875,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Moser",
+      "full": "J.J. Moser",
+      "cap": 6.75,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "cdastous"
+      "key": "jmoser"
      },
      {
       "n": "Crozier",
@@ -251,7 +251,7 @@
       "key": "mcrozier"
      }
     ],
-    "total": 1.75
+    "total": 7.62
    },
    {
     "label": "G",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "avasilevskiy",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Hildeby",
@@ -314,12 +314,12 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Vasilevskiy",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-27T15:27:46.120Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-28T23:44:58.379Z",
   "_dressed": {
-   "ggoncalves": [
-    "Goncalves",
-    1.2
+   "acirelli": [
+    "Cirelli",
+    6.25
    ],
    "bpoint": [
     "Point",
@@ -329,17 +329,17 @@
     "Kucherov",
     9.5
    ],
-   "acirelli": [
-    "Cirelli",
-    6.25
+   "jguentzel": [
+    "Guentzel",
+    9.0
    ],
    "djames": [
     "James",
     0.91
    ],
-   "jguentzel": [
-    "Guentzel",
-    9.0
+   "ggoncalves": [
+    "Goncalves",
+    1.2
    ],
    "imikheyev": [
     "Mikheyev",
@@ -365,9 +365,9 @@
     "Sabourin",
     0.85
    ],
-   "jmoser": [
-    "Moser",
-    6.75
+   "cdastous": [
+    "D'Astous",
+    0.875
    ],
    "jcarlson": [
     "Carlson",
@@ -381,9 +381,9 @@
     "Cernak",
     5.2
    ],
-   "cdastous": [
-    "D'Astous",
-    0.875
+   "jmoser": [
+    "Moser",
+    6.75
    ],
    "mcrozier": [
     "Crozier",
@@ -414,8 +414,8 @@
   "goalies": 3.9,
   "avg_skater": 4.79,
   "top_paid": "Aho $9.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 10:35 AM ET (based on last game, Dec 26)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -651,24 +651,24 @@
   "injuries": [
    {
     "n": "Deslauriers",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.875
    },
    {
     "n": "Kotkaniemi",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "V\u00e4lim\u00e4ki",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
   "_starter": "Kochetkov",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-27T15:35:37.622Z",
+  "_dfo_upd": "2026-12-28T23:43:23.264Z",
   "_dressed": {
    "wcarrier": [
     "Carrier",
@@ -755,28 +755,28 @@
  "matchups": [
   {
    "label": "Top line vs top line",
-   "away": 20.2,
+   "away": 25.25,
    "home": 19.65,
-   "take": "Tampa Bay's top line of Point, Kucherov, and Goncalves totals $20.20M, edging Carolina's $19.65M unit led by Aho."
+   "take": "Lightning' top line costs $5.60M more; Hurricanes need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
-   "away": 15.25,
+   "away": 9.38,
    "home": 9.47,
-   "take": "The Lightning invest heavily on their top defense pair, with Moser and Carlson combining for $15.25M against $9.47M for Slavin and Chatfield."
+   "take": "Within $0.09M of each other: an even top pair in dollars."
   },
   {
    "label": "Goalie vs goalie",
    "away": 9.5,
    "home": 2.0,
-   "take": "In net, Tampa Bay projected starter Vasilevskiy earns $9.50M compared to Carolina confirmed starter Kochetkov at $2.00M."
+   "take": "Vasilevskiy ($9.50M, confirmed starter) vs Kochetkov ($2.00M, confirmed starter): Vasilevskiy costs $7.50M more in the crease."
   }
  ],
  "notes": [
-  "Tampa Bay has major money out of the lineup with Hagel ($6.50M) day-to-day and Gourde ($2.33M) out.",
-  "Lightning star Kucherov is playing on an expiring contract at $9.50M.",
-  "Hurricanes starting netminder Kochetkov is entering the final year of his deal at just $2.00M.",
-  "Carolina deploys a high-priced third line featuring Ehlers ($8.50M) and Jarvis ($7.42M) for a $18.89M total."
+  "Biggest cap hit in the game: Aho (CAR) at $9.75M.",
+  "Bargain in a top spot: D'Astous (TBL) plays D1 for $0.88M.",
+  "Contracts ending this season: Kucherov (TBL, $9.50M, ufa), James (TBL, $0.91M, RFA), Goncalves (TBL, $1.20M, RFA), Girgensons (TBL, $0.93M, UFA), Mercuri (TBL, $0.91M, RFA).",
+  "TBL's injured or out players carry $13.06M in cap hit (Holmberg, Geekie, Lilleberg, Gourde, O'Reilly, Hagel)."
  ],
  "sources": [
   {
@@ -796,10 +796,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020623"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Mon Dec 28, 6:30 PM ET",
- "lineup_checked": "2026-12-28T18:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Mon Dec 28, 7:15 PM ET",
+ "lineup_checked": "2026-12-28T19:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -808,12 +809,10 @@
  ],
  "lineup_changes": [
   "TBL: James ($0.91M), Mercuri ($0.91M) in; Hagel ($6.50M), O'Reilly ($0.94M) out",
-  "CAR: Kochetkov confirmed as starter"
+  "CAR: Kochetkov confirmed as starter",
+  "TBL: Vasilevskiy confirmed as starter"
  ],
- "_ai": true,
+ "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-28T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

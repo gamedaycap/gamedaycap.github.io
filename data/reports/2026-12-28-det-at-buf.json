@@ -4,11 +4,11 @@
  "nhl_id": 2026020620,
  "away_nick": "Red Wings",
  "home_nick": "Sabres",
- "headline": "Sabres dress $6.98M more than the Red Wings tonight",
+ "headline": "Red Wings dress $0.78M more than the Sabres tonight",
  "date": "Mon, Dec 28, 2026",
  "time": "7:00 PM ET",
  "venue": "KeyBank Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: DET lineup lists only 13 forwards and 5 defensemen, so its dressed total may be low; no cap figure found for Tarasov (DET), counted as $0; no cap figure found for J.Kulich (BUF), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,13 +22,13 @@
   },
   {
    "label": "Not dressed, DET",
-   "value": "$18.15M",
-   "sub": "Gibson, Montembeault, Chiarot, Appleton"
+   "value": "$15.18M",
+   "sub": "Wallinder, Gibson, Montembeault, Appleton"
   },
   {
    "label": "Not dressed, BUF",
-   "value": "$20.47M",
-   "sub": "Polin, Crevier, Grzelcyk, Samuelsson"
+   "value": "$25.26M",
+   "sub": "Kulich, Crevier, Grzelcyk, Samuelsson"
   }
  ],
  "away": {
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 69.01,
-  "fwd": 40.52,
-  "def": 27.52,
+  "dressed_total": 71.99,
+  "fwd": 44.37,
+  "def": 26.65,
   "goalies": 0.97,
-  "avg_skater": 3.78,
+  "avg_skater": 3.95,
   "top_paid": "Edvinsson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 27, 10:33 AM ET (based on last game, Dec 26)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -182,6 +182,22 @@
     "total": 4.98
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "Chiarot",
+      "full": "Ben Chiarot",
+      "cap": 3.85,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bchiarot",
+      "note": "dressed, not in projected lines"
+     }
+    ],
+    "total": 3.85
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -233,15 +249,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Wallinder",
-      "full": "William Wallinder",
-      "cap": 0.875,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "wwallinder"
-     },
-     {
       "n": "Johansson",
       "full": "Anton Johansson",
       "cap": 0.97,
@@ -251,7 +258,7 @@
       "key": "ajohansson"
      }
     ],
-    "total": 1.84
+    "total": 0.97
    },
    {
     "label": "G",
@@ -282,19 +289,19 @@
   ],
   "injuries": [
    {
+    "n": "Wallinder",
+    "status": "Not dressed",
+    "cap": 0.875
+   },
+   {
     "n": "Gibson",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 6.4
    },
    {
     "n": "Montembeault",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
-   },
-   {
-    "n": "Chiarot",
-    "status": "Day-to-day",
-    "cap": 3.85
    },
    {
     "n": "Appleton",
@@ -360,6 +367,10 @@
     "Mazur",
     0.875
    ],
+   "bchiarot": [
+    "Chiarot",
+    3.85
+   ],
    "ajohansson": [
     "Johansson",
     0.97
@@ -375,10 +386,6 @@
    "jfaulk": [
     "Faulk",
     6.5
-   ],
-   "wwallinder": [
-    "Wallinder",
-    0.875
    ],
    "mpostava": [
     "Postava",
@@ -399,14 +406,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 75.99,
-  "fwd": 42.64,
+  "dressed_total": 71.21,
+  "fwd": 37.86,
   "def": 31.0,
   "goalies": 2.35,
-  "avg_skater": 4.09,
+  "avg_skater": 3.83,
   "top_paid": "Dahlin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 3:17 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -445,41 +452,6 @@
     "label": "L2",
     "players": [
      {
-      "n": "Zucker",
-      "full": "Jason Zucker",
-      "cap": 4.75,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jzucker",
-      "note": "game-time decision"
-     },
-     {
-      "n": "Kulich",
-      "full": "Jiri Kulich",
-      "cap": 0.887,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jkulich",
-      "note": "game-time decision"
-     },
-     {
-      "n": "Quinn",
-      "full": "Jack Quinn",
-      "cap": 3.375,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "jquinn"
-     }
-    ],
-    "total": 9.01
-   },
-   {
-    "label": "L3",
-    "players": [
-     {
       "n": "Krebs",
       "full": "Peyton Krebs",
       "cap": 4.5,
@@ -498,6 +470,21 @@
       "key": "khelenius"
      },
      {
+      "n": "Quinn",
+      "full": "Jack Quinn",
+      "cap": 3.375,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jquinn"
+     }
+    ],
+    "total": 8.83
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
       "n": "Danforth",
       "full": "Justin Danforth",
       "cap": 1.8,
@@ -505,9 +492,18 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "jdanforth"
+     },
+     {
+      "n": "Polin",
+      "full": "Jason Polin",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jpolin"
      }
     ],
-    "total": 7.25
+    "total": 2.65
    },
    {
     "label": "L4",
@@ -541,6 +537,20 @@
      }
     ],
     "total": 4.79
+   },
+   {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "J.Kulich",
+      "full": "J.Kulich",
+      "cap": null,
+      "yrs": null,
+      "key": "j",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
    },
    {
     "label": "D1",
@@ -643,13 +653,13 @@
   ],
   "injuries": [
    {
-    "n": "Polin",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.85
+    "n": "Kulich",
+    "status": "Not dressed",
+    "cap": 0.887
    },
    {
     "n": "Crevier",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.9
    },
    {
@@ -676,12 +686,17 @@
     "n": "Norris",
     "status": "Day-to-day",
     "cap": 7.95
+   },
+   {
+    "n": "Zucker",
+    "status": "Day-to-day",
+    "cap": 4.75
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Ellis",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-28T20:17:10.829Z",
+  "_dfo_upd": "2026-12-28T23:40:26.971Z",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -695,18 +710,6 @@
     "Doan",
     6.95
    ],
-   "jzucker": [
-    "Zucker",
-    4.75
-   ],
-   "jkulich": [
-    "Kulich",
-    0.887
-   ],
-   "jquinn": [
-    "Quinn",
-    3.375
-   ],
    "pkrebs": [
     "Krebs",
     4.5
@@ -715,9 +718,17 @@
     "Helenius",
     0.954
    ],
+   "jquinn": [
+    "Quinn",
+    3.375
+   ],
    "jdanforth": [
     "Danforth",
     1.8
+   ],
+   "jpolin": [
+    "Polin",
+    0.85
    ],
    "bmalenstyn": [
     "Malenstyn",
@@ -730,6 +741,10 @@
    "scarrick": [
     "Carrick",
     1.0
+   ],
+   "j": [
+    "J.Kulich",
+    null
    ],
    "ozellweger": [
     "Zellweger",
@@ -789,8 +804,8 @@
   "Biggest cap hit in the game: Dahlin (BUF) at $11.00M.",
   "Bargain in a top spot: Kasper (DET) plays L2 for $0.89M.",
   "Contracts ending this season: DeBrincat (DET, $7.88M, UFA), Finnie (DET, $0.92M, RFA), Brandsegg-Nyg\u00e5rd (DET, $0.95M, RFA), Copp (DET, $5.62M, UFA), Dach (DET, $3.60M, UFA).",
-  "DET's injured or out players carry $18.15M in cap hit (Gibson, Chiarot, Appleton, Arvidsson).",
-  "BUF's injured or out players carry $20.47M in cap hit (Polin, Crevier, Grzelcyk, Samuelsson, Ostlund, Luukkonen, Norris)."
+  "DET's injured or out players carry $15.18M in cap hit (Wallinder, Gibson, Appleton, Arvidsson).",
+  "BUF's injured or out players carry $25.26M in cap hit (Kulich, Crevier, Grzelcyk, Samuelsson, Ostlund, Luukkonen, Norris, Zucker)."
  ],
  "sources": [
   {
@@ -811,10 +826,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Mon Dec 28, 6:30 PM ET",
- "lineup_checked": "2026-12-28T18:30-05:00",
+ "generated": "Updated Mon Dec 28, 7:15 PM ET",
+ "lineup_checked": "2026-12-28T19:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -824,12 +840,11 @@
  "lineup_changes": [
   "DET: Postava confirmed as starter",
   "BUF: Zucker ($4.75M), Kulich ($0.89M) in; Norris ($7.95M), Polin ($0.85M) out",
-  "BUF: Ellis confirmed as starter"
+  "BUF: Ellis confirmed as starter",
+  "DET: Chiarot ($3.85M) in; Wallinder ($0.88M) out",
+  "BUF: Polin ($0.85M), J.Kulich (unconfirmed) in; Zucker ($4.75M), Kulich ($0.89M) out"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-28T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
