@@ -4,7 +4,7 @@
  "nhl_id": 2026020635,
  "away_nick": "Flyers",
  "home_nick": "Kraken",
- "headline": "Kraken dress $1.27M more than the Flyers tonight",
+ "headline": "Seattle dresses $4.65M more than Philadelphia tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "9:40 PM ET",
  "venue": "Climate Pledge Arena",
@@ -17,13 +17,13 @@
   },
   {
    "label": "In net",
-   "value": "$3.35M vs $5.00M",
-   "sub": "Vladar vs Daccord"
+   "value": "$3.35M vs $5.90M",
+   "sub": "Vladar vs Grubauer"
   },
   {
    "label": "Not dressed, PHI",
-   "value": "$10.92M",
-   "sub": "Bunting, Bonk, Jiricek, Grebenkin"
+   "value": "$14.30M",
+   "sub": "Acciari, Jiricek, Seeler, Grebenkin"
   },
   {
    "label": "Not dressed, SEA",
@@ -40,11 +40,11 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 80.2,
-  "fwd": 46.13,
-  "def": 27.05,
+  "dressed_total": 76.82,
+  "fwd": 44.54,
+  "def": 25.26,
   "goalies": 7.02,
-  "avg_skater": 4.07,
+  "avg_skater": 3.88,
   "top_paid": "Zegras $9.12M",
   "lineup_status": "Projected",
   "lineup_source": "Daily Faceoff, updated Dec 28, 9:58 AM ET (based on last game, Dec 27)",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Martone",
-      "full": "Porter Martone",
-      "cap": 0.978,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "pmartone"
+      "n": "Bunting",
+      "full": "Michael Bunting",
+      "cap": 1.215,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mbunting"
      },
      {
       "n": "Couturier",
@@ -170,16 +170,16 @@
       "key": "scouturier"
      },
      {
-      "n": "Acciari",
-      "full": "Noel Acciari",
-      "cap": 2.8,
-      "yrs": "2 yrs, UFA",
+      "n": "Martone",
+      "full": "Porter Martone",
+      "cap": 0.978,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "nacciari"
+      "kind": "RFA",
+      "key": "pmartone"
      }
     ],
-    "total": 11.53
+    "total": 9.94
    },
    {
     "label": "D1",
@@ -233,15 +233,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Seeler",
-      "full": "Nick Seeler",
-      "cap": 2.7,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "nseeler"
-     },
-     {
       "n": "York",
       "full": "Cam York",
       "cap": 5.15,
@@ -249,9 +240,18 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "cyork"
+     },
+     {
+      "n": "Bonk",
+      "full": "Oliver Bonk",
+      "cap": 0.909,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "obonk"
      }
     ],
-    "total": 7.85
+    "total": 6.06
    },
    {
     "label": "G",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "dvladar",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Woll",
@@ -282,19 +282,19 @@
   ],
   "injuries": [
    {
-    "n": "Bunting",
+    "n": "Acciari",
     "status": "Healthy scratch (projected)",
-    "cap": 1.215
-   },
-   {
-    "n": "Bonk",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.909
+    "cap": 2.8
    },
    {
     "n": "Jiricek",
     "status": "Healthy scratch (projected)",
     "cap": 1.5
+   },
+   {
+    "n": "Seeler",
+    "status": "Healthy scratch (projected)",
+    "cap": 2.7
    },
    {
     "n": "Grebenkin",
@@ -309,7 +309,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Vladar",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-28T14:58:47.253Z",
   "_dressed": {
    "tzegras": [
@@ -348,17 +348,17 @@
     "Michkov",
     0.95
    ],
-   "pmartone": [
-    "Martone",
-    0.978
+   "mbunting": [
+    "Bunting",
+    1.215
    ],
    "scouturier": [
     "Couturier",
     7.75
    ],
-   "nacciari": [
-    "Acciari",
-    2.8
+   "pmartone": [
+    "Martone",
+    0.978
    ],
    "tsanheim": [
     "Sanheim",
@@ -376,13 +376,13 @@
     "Drysdale",
     6.5
    ],
-   "nseeler": [
-    "Seeler",
-    2.7
-   ],
    "cyork": [
     "York",
     5.15
+   ],
+   "obonk": [
+    "Bonk",
+    0.909
    ],
    "dvladar": [
     "Vladar",
@@ -621,16 +621,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Daccord",
-      "full": "Joey Daccord",
-      "cap": 5.0,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jdaccord",
-      "note": "projected starter"
-     },
-     {
       "n": "Grubauer",
       "full": "Philipp Grubauer",
       "cap": 5.9,
@@ -638,6 +628,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pgrubauer",
+      "note": "likely starter"
+     },
+     {
+      "n": "Daccord",
+      "full": "Joey Daccord",
+      "cap": 5.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdaccord",
       "note": "backup"
      }
     ],
@@ -672,8 +672,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
-  "_starter": "Daccord",
-  "_starter_status": null,
+  "_starter": "Grubauer",
+  "_starter_status": "Likely",
   "_dfo_upd": "2026-12-28T19:08:05.913Z",
   "_dressed": {
    "kkakko": [
@@ -748,13 +748,13 @@
     "Fleury",
     0.89
    ],
-   "jdaccord": [
-    "Daccord",
-    5.0
-   ],
    "pgrubauer": [
     "Grubauer",
     5.9
+   ],
+   "jdaccord": [
+    "Daccord",
+    5.0
    ]
   }
  },
@@ -763,27 +763,26 @@
    "label": "Top line vs top line",
    "away": 23.02,
    "home": 17.17,
-   "take": "Flyers' top line costs $5.85M more; Kraken need theirs to outplay the price tag."
+   "take": "Philadelphia's top forward line carries $23.02M compared to Seattle's $17.17M trio."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.35,
    "home": 14.49,
-   "take": "Kraken' top pair costs $3.14M more; Flyers need theirs to outplay the price tag."
+   "take": "Seattle's top pairing of Dunn and Montour costs $14.49M, topping Philadelphia's $11.35M first pair."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.35,
-   "home": 5.0,
-   "take": "Vladar ($3.35M, projected starter) vs Daccord ($5.00M, projected starter): Daccord costs $1.65M more in the crease."
+   "home": 5.9,
+   "take": "Seattle dresses $10.90M in net led by likely starter Grubauer at $5.90M, while Philadelphia counters with $7.02M in goaltending behind starter Vladar at $3.35M."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Zegras (PHI) at $9.12M.",
-  "Bargain in a top spot: Barkey (PHI) plays L2 for $0.93M.",
-  "Contracts ending this season: Foerster (PHI, $3.75M, RFA), Barkey (PHI, $0.93M, RFA), Michkov (PHI, $0.95M, RFA), Ristolainen (PHI, $5.10M, UFA), Benoit (PHI, $1.35M, UFA).",
-  "PHI's injured or out players carry $10.92M in cap hit (Bunting, Bonk, Jiricek, Grebenkin, Tippett).",
-  "SEA's injured or out players carry $4.00M in cap hit (Meyers, Catton, Evans)."
+  "Philadelphia has $6.20M sitting out tonight with Tippett sidelined.",
+  "Kraken top earner Dunn is playing on an expiring $7.35M contract.",
+  "Philadelphia fourth-line center Couturier carries a $7.75M contract.",
+  "Seattle has Evans and Catton sidelined on IR representing over $3.00M in inactive money."
  ],
  "sources": [
   {
@@ -803,20 +802,24 @@
    "url": "https://www.nhl.com/gamecenter/2026020635"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 9:45 AM ET",
- "lineup_checked": "2026-12-29T09:45-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Tue Dec 29, 3:45 PM ET",
+ "lineup_checked": "2026-12-29T15:45-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
   "PHI: Vladar now in net (was Woll)",
-  "SEA: Daccord now in net (was Grubauer)"
+  "SEA: Daccord now in net (was Grubauer)",
+  "PHI: Bunting ($1.22M), Bonk ($0.91M) in; Acciari ($2.80M), Seeler ($2.70M) out",
+  "PHI: Vladar confirmed as starter",
+  "SEA: Grubauer now in net (was Daccord)"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-29T15:40:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-29T18:40:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
