@@ -4,7 +4,7 @@
  "nhl_id": 2026020631,
  "away_nick": "Golden Knights",
  "home_nick": "Blackhawks",
- "headline": "Golden Knights dress $32.92M more than the Blackhawks tonight",
+ "headline": "Golden Knights dress $37.32M more than the Blackhawks tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "8:00 PM ET",
  "venue": "United Center",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, CHI",
-   "value": "$25.70M",
-   "sub": "Boucher, Mangiapane, Korchinski, Byram"
+   "value": "$30.10M",
+   "sub": "Boucher, Korchinski, Byram, Bedard"
   }
  ],
  "away": {
@@ -398,14 +398,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 61.17,
-  "fwd": 41.3,
+  "dressed_total": 56.77,
+  "fwd": 36.9,
   "def": 13.16,
   "goalies": 6.71,
-  "avg_skater": 3.03,
-  "top_paid": "Kane $8.00M",
+  "avg_skater": 2.78,
+  "top_paid": "Nazar $6.60M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 12:54 PM ET (via Ben Pope)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 4:33 PM ET (via Ben Pope)",
   "lines": [
    {
     "label": "L1",
@@ -462,22 +462,6 @@
       "key": "fnazar"
      },
      {
-      "n": "Kane",
-      "full": "Patrick Kane",
-      "cap": 8.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "pkane",
-      "note": "game-time decision"
-     }
-    ],
-    "total": 15.54
-   },
-   {
-    "label": "L3",
-    "players": [
-     {
       "n": "Donato",
       "full": "Ryan Donato",
       "cap": 4.0,
@@ -485,6 +469,21 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "rdonato"
+     }
+    ],
+    "total": 11.54
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Greenway",
+      "full": "Jordan Greenway",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jgreenway"
      },
      {
       "n": "Greene",
@@ -502,8 +501,7 @@
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "tteravainen",
-      "note": "game-time decision"
+      "key": "tteravainen"
      }
     ],
     "total": 10.35
@@ -530,16 +528,16 @@
       "key": "lglendening"
      },
      {
-      "n": "Greenway",
-      "full": "Jordan Greenway",
-      "cap": 4.0,
+      "n": "Mangiapane",
+      "full": "Andrew Mangiapane",
+      "cap": 3.6,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "jgreenway"
+      "key": "amangiapane"
      }
     ],
-    "total": 7.85
+    "total": 7.45
    },
    {
     "label": "D1",
@@ -647,11 +645,6 @@
     "cap": 0.85
    },
    {
-    "n": "Mangiapane",
-    "status": "Healthy scratch (projected)",
-    "cap": 3.6
-   },
-   {
     "n": "Korchinski",
     "status": "Healthy scratch (projected)",
     "cap": null
@@ -665,12 +658,17 @@
     "n": "Bedard",
     "status": "Out",
     "cap": 15.0
+   },
+   {
+    "n": "Kane",
+    "status": "Day-to-day",
+    "cap": 8.0
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
   "_starter": "Knight",
   "_starter_status": "Likely",
-  "_dfo_upd": "2026-12-28T17:54:42.627Z",
+  "_dfo_upd": "2026-12-29T21:33:13.737Z",
   "_dressed": {
    "afrondell": [
     "Frondell",
@@ -692,12 +690,12 @@
     "Nazar",
     6.6
    ],
-   "pkane": [
-    "Kane",
-    8.0
-   ],
    "rdonato": [
     "Donato",
+    4.0
+   ],
+   "jgreenway": [
+    "Greenway",
     4.0
    ],
    "rgreene": [
@@ -716,9 +714,9 @@
     "Glendening",
     0.85
    ],
-   "jgreenway": [
-    "Greenway",
-    4.0
+   "amangiapane": [
+    "Mangiapane",
+    3.6
    ],
    "avlasic": [
     "Vlasic",
@@ -779,7 +777,7 @@
   "Bargain in a top spot: Moore (CHI) plays L2 for $0.94M.",
   "Contracts ending this season: Karlsson (VGK, $5.90M, UFA), Stone (VGK, $9.50M, UFA), Lavoie (VGK, $0.90M, RFA), Bowman (VGK, $0.91M, RFA), Rondbjerg (VGK, $0.85M, UFA).",
   "VGK's injured or out players carry $12.64M in cap hit (Howden, Olofsson, Andersson).",
-  "CHI's injured or out players carry $25.70M in cap hit (Boucher, Mangiapane, Byram, Bedard)."
+  "CHI's injured or out players carry $30.10M in cap hit (Boucher, Byram, Bedard, Kane)."
  ],
  "sources": [
   {
@@ -800,20 +798,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 2:00 PM ET",
- "lineup_checked": "2026-12-29T14:00-05:00",
+ "generated": "Updated Tue Dec 29, 5:00 PM ET",
+ "lineup_checked": "2026-12-29T17:00-05:00",
  "lineup_checks": [
   "dfo",
+  "t180",
   "t360",
   "t720"
  ],
  "lineup_changes": [
-  "VGK: Hill now in net (was Hart)"
+  "VGK: Hill now in net (was Hart)",
+  "CHI: Mangiapane ($3.60M) in; Kane ($8.00M) out"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-29T17:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2026-12-29T18:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
