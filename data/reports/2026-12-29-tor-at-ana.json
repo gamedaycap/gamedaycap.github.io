@@ -637,7 +637,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ldostal",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Brossoit",
@@ -687,7 +687,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
   "_starter": "Dostal",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-28T20:21:23.324Z",
   "_dressed": {
    "nnesterenko": [
@@ -789,7 +789,7 @@
    "label": "Goalie vs goalie",
    "away": 3.75,
    "home": 6.5,
-   "take": "Stolarz ($3.75M, projected starter) vs Dostal ($6.50M, projected starter): Dostal costs $2.75M more in the crease."
+   "take": "Stolarz ($3.75M, projected starter) vs Dostal ($6.50M, confirmed starter): Dostal costs $2.75M more in the crease."
   }
  ],
  "notes": [
@@ -818,18 +818,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 10:00 AM ET",
- "lineup_checked": "2026-12-29T10:00-05:00",
+ "generated": "Updated Tue Dec 29, 4:00 PM ET",
+ "lineup_checked": "2026-12-29T16:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "ANA: Dostal now in net (was Brossoit)"
+  "ANA: Dostal now in net (was Brossoit)",
+  "ANA: Dostal confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-29T16:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-29T19:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
