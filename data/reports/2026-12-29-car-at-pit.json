@@ -4,7 +4,7 @@
  "nhl_id": 2026020630,
  "away_nick": "Hurricanes",
  "home_nick": "Penguins",
- "headline": "Hurricanes dress $21.17M more than the Penguins tonight",
+ "headline": "Carolina dresses $21.17M more than Pittsburgh tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "7:00 PM ET",
  "venue": "PPG Paints Arena",
@@ -620,7 +620,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "smurashov",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Silovs",
@@ -675,7 +675,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
   "_starter": "Murashov",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-28T16:43:38.970Z",
   "_dressed": {
    "nrobertson": [
@@ -765,26 +765,26 @@
    "label": "Top line vs top line",
    "away": 19.65,
    "home": 17.07,
-   "take": "Hurricanes' top line costs $2.58M more; Penguins need theirs to outplay the price tag."
+   "take": "Carolina's top line of Carrier, Aho, and Svechnikov totals $19.65M, edging Pittsburgh's top trio at $17.07M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 9.47,
    "home": 13.03,
-   "take": "Penguins' top pair costs $3.56M more; Hurricanes need theirs to outplay the price tag."
+   "take": "Pittsburgh spends more on the top defensive pairing, dressing $13.03M led by Karlsson at $11.50M compared to Carolina's $9.47M duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.9,
    "home": 0.936,
-   "take": "Bussi ($1.90M, likely starter) vs Murashov ($0.94M, likely starter): Bussi costs $0.96M more in the crease."
+   "take": "Both teams go cheap in net, with Carolina dressing $3.90M between the pipes against Pittsburgh's $3.74M tandem."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Karlsson (PIT) at $11.50M.",
-  "Bargain in a top spot: Kindel (PIT) plays L2 for $0.99M.",
-  "Contracts ending this season: Staal (CAR, $2.98M, UFA), Martinook (CAR, $3.12M, UFA), Chatfield (CAR, $3.08M, UFA), Gostisbehere (CAR, $3.20M, UFA), Nikishin (CAR, $3.00M, RFA).",
-  "PIT's injured or out players carry $25.70M in cap hit (Lapierre, Blankenburg, Graves, Chinakhov, Rakell, Lizotte, Girard)."
+  "Karlsson is the highest-paid player dressed tonight at $11.50M on an expiring contract.",
+  "Pittsburgh has major money sidelined with Chinakhov ($6.25M), Rakell ($5.00M), Girard ($5.00M), and Graves ($4.50M) all out.",
+  "Carolina showcases deep forward spending with Ehlers ($8.50M) skating on the third line.",
+  "Crosby enters the contest on an expiring one-year contract at $8.70M."
  ],
  "sources": [
   {
@@ -804,20 +804,22 @@
    "url": "https://www.nhl.com/gamecenter/2026020630"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 11:00 AM ET",
- "lineup_checked": "2026-12-29T11:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Tue Dec 29, 1:00 PM ET",
+ "lineup_checked": "2026-12-29T13:00-05:00",
  "lineup_checks": [
   "dfo",
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "CAR: Bussi now in net (was Kochetkov)"
+  "CAR: Bussi now in net (was Kochetkov)",
+  "PIT: Murashov confirmed as starter"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-29T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-29T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
