@@ -4,7 +4,7 @@
  "nhl_id": 2026020637,
  "away_nick": "Capitals",
  "home_nick": "Islanders",
- "headline": "Capitals dress $22.58M more than the Islanders today",
+ "headline": "Capitals dress $14.33M more than the Islanders today",
  "date": "Wed, Dec 30, 2026",
  "time": "4:00 PM ET",
  "venue": "UBS Arena",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$5.85M vs $2.75M",
-   "sub": "Thompson vs Varlamov"
+   "value": "$5.85M vs $8.25M",
+   "sub": "Thompson vs Sorokin"
   },
   {
    "label": "Not dressed, WSH",
@@ -27,7 +27,7 @@
   },
   {
    "label": "Not dressed, NYI",
-   "value": "$37.45M",
+   "value": "$29.20M",
    "sub": "DeAngelo, Kessel, Romanov, Palmieri"
   }
  ],
@@ -394,14 +394,14 @@
   "abbr": "NYI",
   "color": "#00529B",
   "cap_total": 103.47,
-  "cap_space": 0.99,
+  "cap_space": 1.0,
   "ltir": "n/a",
-  "roster": "22/23 active",
+  "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 63.31,
+  "dressed_total": 71.56,
   "fwd": 41.77,
   "def": 18.79,
-  "goalies": 2.75,
+  "goalies": 11.0,
   "avg_skater": 3.36,
   "top_paid": "Barzal $9.15M",
   "lineup_status": "Projected",
@@ -616,16 +616,27 @@
     "label": "G",
     "players": [
      {
+      "n": "Sorokin",
+      "full": "Ilya Sorokin",
+      "cap": 8.25,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "isorokin",
+      "note": "likely starter"
+     },
+     {
       "n": "Varlamov",
       "full": "Semyon Varlamov",
       "cap": 2.75,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "svarlamov"
+      "key": "svarlamov",
+      "note": "backup"
      }
     ],
-    "total": 2.75
+    "total": 11.0
    }
   ],
   "injuries": [
@@ -663,15 +674,10 @@
     "n": "Chaffee",
     "status": "Day-to-day",
     "cap": 0.85
-   },
-   {
-    "n": "Sorokin",
-    "status": "Day-to-day",
-    "cap": 8.25
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
-  "_starter": "Varlamov",
+  "_starter": "Sorokin",
   "_starter_status": "Likely",
   "_dfo_upd": "2026-12-29T16:14:07.548Z",
   "_dressed": {
@@ -747,6 +753,10 @@
     "Pulock",
     6.15
    ],
+   "isorokin": [
+    "Sorokin",
+    8.25
+   ],
    "svarlamov": [
     "Varlamov",
     2.75
@@ -769,8 +779,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 5.85,
-   "home": 2.75,
-   "take": "Thompson ($5.85M, confirmed starter) vs Varlamov ($2.75M, starter): Thompson costs $3.10M more in the crease."
+   "home": 8.25,
+   "take": "Thompson ($5.85M, confirmed starter) vs Sorokin ($8.25M, likely starter): Sorokin costs $2.40M more in the crease."
   }
  ],
  "notes": [
@@ -778,7 +788,7 @@
   "Bargain in a top spot: I. Protas (WSH) plays L2 for $0.93M.",
   "Contracts ending this season: Leonard (WSH, $0.95M, RFA), I. Protas (WSH, $0.93M, RFA), Ovechkin (WSH, $4.25M, UFA), Beauvillier (WSH, $2.75M, UFA), Sourdif (WSH, $0.82M, RFA).",
   "WSH's injured or out players carry $17.98M in cap hit (Liljegren, St. Ivany, Jenner, Kyrou).",
-  "NYI's injured or out players carry $37.45M in cap hit (DeAngelo, Kessel, Romanov, Palmieri, Duclair, Horvat, Chaffee, Sorokin)."
+  "NYI's injured or out players carry $29.20M in cap hit (DeAngelo, Kessel, Romanov, Palmieri, Duclair, Horvat, Chaffee)."
  ],
  "sources": [
   {
@@ -799,14 +809,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 4:00 PM ET",
- "lineup_checked": "2026-12-29T16:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Wed Dec 30, 4:00 AM ET",
+ "lineup_checked": "2026-12-30T04:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "NYI: Sorokin ($8.25M) in",
+  "NYI: Sorokin now in net (was Varlamov)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-30T04:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-30T10:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
