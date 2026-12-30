@@ -4,11 +4,11 @@
  "nhl_id": 2026020637,
  "away_nick": "Capitals",
  "home_nick": "Islanders",
- "headline": "Capitals dress $14.33M more than the Islanders today",
+ "headline": "Capitals dress $20.46M more than the Islanders today",
  "date": "Wed, Dec 30, 2026",
  "time": "4:00 PM ET",
  "venue": "UBS Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, WSH",
-   "value": "$17.98M",
-   "sub": "Liljegren, St. Ivany, Jenner, Kyrou"
+   "value": "$11.85M",
+   "sub": "Frank, Liljegren, St. Ivany, Jenner"
   },
   {
    "label": "Not dressed, NYI",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 85.89,
-  "fwd": 46.54,
+  "dressed_total": 92.02,
+  "fwd": 52.67,
   "def": 30.5,
   "goalies": 8.85,
-  "avg_skater": 4.28,
+  "avg_skater": 4.62,
   "top_paid": "Tuch $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:53 AM ET (based on last game, Dec 28)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Frank",
-      "full": "Ethen Frank",
-      "cap": 2.0,
-      "yrs": "2 yrs, UFA",
+      "n": "Miroshnichenko",
+      "full": "Ivan Miroshnichenko",
+      "cap": 0.925,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "efrank"
+      "kind": "RFA",
+      "key": "imiroshnichenko"
      },
      {
       "n": "Sourdif",
@@ -170,16 +170,16 @@
       "key": "jsourdif"
      },
      {
-      "n": "Miroshnichenko",
-      "full": "Ivan Miroshnichenko",
-      "cap": 0.925,
-      "yrs": "2 yrs, RFA",
+      "n": "Kyrou",
+      "full": "Jordan Kyrou",
+      "cap": 8.125,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "imiroshnichenko"
+      "kind": "UFA",
+      "key": "jkyrou"
      }
     ],
-    "total": 3.75
+    "total": 9.88
    },
    {
     "label": "D1",
@@ -282,30 +282,30 @@
   ],
   "injuries": [
    {
+    "n": "Frank",
+    "status": "Healthy scratch",
+    "cap": 2.0
+   },
+   {
     "n": "Liljegren",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 3.25
    },
    {
     "n": "St. Ivany",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
     "n": "Jenner",
     "status": "Out",
     "cap": 5.75
-   },
-   {
-    "n": "Kyrou",
-    "status": "Day-to-day",
-    "cap": 8.125
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Thompson",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-29T14:53:15.347Z",
+  "_dfo_upd": "2026-12-30T20:58:07.655Z",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -343,17 +343,17 @@
     "Beauvillier",
     2.75
    ],
-   "efrank": [
-    "Frank",
-    2.0
+   "imiroshnichenko": [
+    "Miroshnichenko",
+    0.925
    ],
    "jsourdif": [
     "Sourdif",
     0.825
    ],
-   "imiroshnichenko": [
-    "Miroshnichenko",
-    0.925
+   "jkyrou": [
+    "Kyrou",
+    8.125
    ],
    "jchychrun": [
     "Chychrun",
@@ -404,8 +404,8 @@
   "goalies": 11.0,
   "avg_skater": 3.36,
   "top_paid": "Barzal $9.15M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 11:14 AM ET (via Stefen Rosner)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -641,12 +641,12 @@
   "injuries": [
    {
     "n": "DeAngelo",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 4.5
    },
    {
     "n": "Kessel",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
@@ -678,7 +678,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
   "_starter": "Sorokin",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-29T16:14:07.548Z",
+  "_dfo_upd": "2026-12-30T20:37:45.108Z",
   "_dressed": {
    "sholmstrom": [
     "Holmstrom",
@@ -786,7 +786,7 @@
   "Biggest cap hit in the game: Tuch (WSH) at $10.50M.",
   "Bargain in a top spot: I. Protas (WSH) plays L2 for $0.93M.",
   "Contracts ending this season: Leonard (WSH, $0.95M, RFA), I. Protas (WSH, $0.93M, RFA), Ovechkin (WSH, $4.25M, UFA), Beauvillier (WSH, $2.75M, UFA), Sourdif (WSH, $0.82M, RFA).",
-  "WSH's injured or out players carry $17.98M in cap hit (Liljegren, St. Ivany, Jenner, Kyrou).",
+  "WSH's injured or out players carry $11.85M in cap hit (Frank, Liljegren, St. Ivany, Jenner).",
   "NYI's injured or out players carry $29.20M in cap hit (DeAngelo, Kessel, Romanov, Palmieri, Duclair, Horvat, Chaffee)."
  ],
  "sources": [
@@ -808,9 +808,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 3:30 PM ET",
- "lineup_checked": "2026-12-30T15:30-05:00",
+ "generated": "Updated Wed Dec 30, 4:15 PM ET",
+ "lineup_checked": "2026-12-30T16:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -820,12 +821,10 @@
  "lineup_changes": [
   "NYI: Sorokin ($8.25M) in",
   "NYI: Sorokin now in net (was Varlamov)",
-  "NYI: Sorokin confirmed as starter"
+  "NYI: Sorokin confirmed as starter",
+  "WSH: Kyrou ($8.12M) in; Frank ($2.00M) out"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-30T16:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
