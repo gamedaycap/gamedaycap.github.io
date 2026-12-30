@@ -47,7 +47,7 @@
   "avg_skater": 3.92,
   "top_paid": "Dunn $7.35M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 11:01 PM ET (via Sound of Hockey)",
+  "lineup_source": "Daily Faceoff, updated Dec 30, 10:09 AM ET (based on last game, Dec 29)",
   "lines": [
    {
     "label": "L1",
@@ -310,7 +310,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
   "_starter": "Daccord",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-30T04:01:15.279Z",
+  "_dfo_upd": "2026-12-30T15:09:49.700Z",
   "_dressed": {
    "kkakko": [
     "Kakko",
@@ -410,7 +410,7 @@
   "avg_skater": 2.68,
   "top_paid": "Boeser $7.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:58 AM ET (based on last game, Dec 28)",
+  "lineup_source": "Daily Faceoff, updated Dec 30, 1:04 PM ET (via Ben Kuzma)",
   "lines": [
    {
     "label": "L1",
@@ -627,7 +627,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "lmerilainen",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Lankinen",
@@ -697,8 +697,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
   "_starter": "Merilainen",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-29T14:58:13.033Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-30T18:04:31.082Z",
   "_dressed": {
    "lohgren": [
     "Ohgren",
@@ -828,9 +828,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 9:30 AM ET",
- "lineup_checked": "2026-12-30T09:30-05:00",
+ "generated": "Updated Wed Dec 30, 1:30 PM ET",
+ "lineup_checked": "2026-12-30T13:30-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [
