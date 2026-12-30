@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$3.75M vs $2.25M",
-   "sub": "Stolarz vs Forsberg"
+   "value": "$7.00M vs $2.25M",
+   "sub": "Bobrovsky vs Forsberg"
   },
   {
    "label": "Not dressed, TOR",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Stolarz",
-      "full": "Anthony Stolarz",
-      "cap": 3.75,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "astolarz",
-      "note": "projected starter"
-     },
-     {
       "n": "Bobrovsky",
       "full": "Sergei Bobrovsky",
       "cap": 7.0,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sbobrovsky",
+      "note": "projected starter"
+     },
+     {
+      "n": "Stolarz",
+      "full": "Anthony Stolarz",
+      "cap": 3.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "astolarz",
       "note": "backup"
      }
     ],
@@ -318,7 +318,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
-  "_starter": "Stolarz",
+  "_starter": "Bobrovsky",
   "_starter_status": null,
   "_dfo_upd": "2026-12-30T02:40:03.513Z",
   "_dressed": {
@@ -394,13 +394,13 @@
     "Tanev",
     4.5
    ],
-   "astolarz": [
-    "Stolarz",
-    3.75
-   ],
    "sbobrovsky": [
     "Bobrovsky",
     7.0
+   ],
+   "astolarz": [
+    "Stolarz",
+    3.75
    ]
   }
  },
@@ -409,7 +409,7 @@
   "abbr": "LAK",
   "color": "#000000",
   "cap_total": 103.52,
-  "cap_space": 0.9,
+  "cap_space": 0.91,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -782,9 +782,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 3.75,
+   "away": 7.0,
    "home": 2.25,
-   "take": "Stolarz ($3.75M, projected starter) vs Forsberg ($2.25M, projected starter): Stolarz costs $1.50M more in the crease."
+   "take": "Bobrovsky ($7.00M, projected starter) vs Forsberg ($2.25M, projected starter): Bobrovsky costs $4.75M more in the crease."
   }
  ],
  "notes": [
@@ -813,14 +813,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 10:00 PM ET",
- "lineup_checked": "2026-12-29T22:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Wed Dec 30, 10:00 AM ET",
+ "lineup_checked": "2026-12-30T10:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "TOR: Bobrovsky now in net (was Stolarz)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-30T10:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-30T16:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
