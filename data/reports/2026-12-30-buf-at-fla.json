@@ -4,7 +4,7 @@
  "nhl_id": 2026020638,
  "away_nick": "Sabres",
  "home_nick": "Panthers",
- "headline": "Panthers dress $33.06M more than the Sabres tonight",
+ "headline": "Panthers dress $29.16M more than the Sabres tonight",
  "date": "Wed, Dec 30, 2026",
  "time": "7:00 PM ET",
  "venue": "Amerant Bank Arena",
@@ -17,13 +17,13 @@
   },
   {
    "label": "In net",
-   "value": "$0.85M vs $2.00M",
-   "sub": "Ellis vs Schmid"
+   "value": "$4.75M vs $6.00M",
+   "sub": "Luukkonen vs Markstrom"
   },
   {
    "label": "Not dressed, BUF",
-   "value": "$24.37M",
-   "sub": "Crevier, Grzelcyk, Samuelsson, Ostlund"
+   "value": "$20.47M",
+   "sub": "Crevier, Ellis, Grzelcyk, Samuelsson"
   },
   {
    "label": "Not dressed, FLA",
@@ -36,18 +36,18 @@
   "abbr": "BUF",
   "color": "#003087",
   "cap_total": 102.49,
-  "cap_space": 2.81,
+  "cap_space": 2.84,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 72.1,
+  "dressed_total": 76.0,
   "fwd": 38.75,
   "def": 31.0,
-  "goalies": 2.35,
+  "goalies": 6.25,
   "avg_skater": 3.88,
   "top_paid": "Dahlin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:49 AM ET (based on last game, Dec 28)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 11:00 PM ET (based on last game, Dec 28)",
   "lines": [
    {
     "label": "L1",
@@ -257,13 +257,13 @@
     "label": "G",
     "players": [
      {
-      "n": "Ellis",
-      "full": "Colten Ellis",
-      "cap": 0.85,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "cellis",
+      "n": "Luukkonen",
+      "full": "Ukko-Pekka Luukkonen",
+      "cap": 4.75,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "uluukkonen",
       "note": "projected starter"
      },
      {
@@ -277,7 +277,7 @@
       "note": "backup"
      }
     ],
-    "total": 2.35
+    "total": 6.25
    }
   ],
   "injuries": [
@@ -285,6 +285,11 @@
     "n": "Crevier",
     "status": "Healthy scratch (projected)",
     "cap": 0.9
+   },
+   {
+    "n": "Ellis",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
    },
    {
     "n": "Grzelcyk",
@@ -302,11 +307,6 @@
     "cap": 0.887
    },
    {
-    "n": "Luukkonen",
-    "status": "Day-to-day",
-    "cap": 4.75
-   },
-   {
     "n": "Norris",
     "status": "Day-to-day",
     "cap": 7.95
@@ -318,9 +318,9 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
-  "_starter": "Ellis",
+  "_starter": "Luukkonen",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-29T14:49:52.954Z",
+  "_dfo_upd": "2026-12-30T04:00:14.388Z",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -394,9 +394,9 @@
     "Metsa",
     0.85
    ],
-   "cellis": [
-    "Ellis",
-    0.85
+   "uluukkonen": [
+    "Luukkonen",
+    4.75
    ],
    "alyon": [
     "Lyon",
@@ -630,16 +630,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Schmid",
-      "full": "Akira Schmid",
-      "cap": 2.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "aschmid",
-      "note": "projected starter"
-     },
-     {
       "n": "Markstrom",
       "full": "Jacob Markstrom",
       "cap": 6.0,
@@ -647,6 +637,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jmarkstrom",
+      "note": "projected starter"
+     },
+     {
+      "n": "Schmid",
+      "full": "Akira Schmid",
+      "cap": 2.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "aschmid",
       "note": "backup"
      }
     ],
@@ -671,7 +671,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
-  "_starter": "Schmid",
+  "_starter": "Markstrom",
   "_starter_status": null,
   "_dfo_upd": "2026-12-29T14:51:47.505Z",
   "_dressed": {
@@ -747,13 +747,13 @@
     "Kulikov",
     1.18
    ],
-   "aschmid": [
-    "Schmid",
-    2.0
-   ],
    "jmarkstrom": [
     "Markstrom",
     6.0
+   ],
+   "aschmid": [
+    "Schmid",
+    2.0
    ]
   }
  },
@@ -772,16 +772,16 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.85,
-   "home": 2.0,
-   "take": "Ellis ($0.85M, projected starter) vs Schmid ($2.00M, projected starter): Schmid costs $1.15M more in the crease."
+   "away": 4.75,
+   "home": 6.0,
+   "take": "Luukkonen ($4.75M, projected starter) vs Markstrom ($6.00M, projected starter): Markstrom costs $1.25M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Dahlin (BUF) at $11.00M.",
   "Bargain in a top spot: Helenius (BUF) plays L2 for $0.95M.",
   "Contracts ending this season: Helenius (BUF, $0.95M, RFA), Quinn (BUF, $3.38M, RFA), Danforth (BUF, $1.80M, UFA), Polin (BUF, $0.85M, UFA), Carrick (BUF, $1.00M, UFA).",
-  "BUF's injured or out players carry $24.37M in cap hit (Crevier, Grzelcyk, Samuelsson, Ostlund, Luukkonen, Norris, Zucker).",
+  "BUF's injured or out players carry $20.47M in cap hit (Crevier, Ellis, Grzelcyk, Samuelsson, Ostlund, Norris, Zucker).",
   "FLA's injured or out players carry $1.75M in cap hit (Imama, Gadjovich)."
  ],
  "sources": [
@@ -803,14 +803,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 7:15 PM ET",
- "lineup_checked": "2026-12-29T19:15-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Wed Dec 30, 7:00 AM ET",
+ "lineup_checked": "2026-12-30T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "BUF: Luukkonen ($4.75M) in; Ellis ($0.85M) out",
+  "BUF: Luukkonen now in net (was Ellis)",
+  "FLA: Markstrom now in net (was Schmid)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-30T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-30T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
