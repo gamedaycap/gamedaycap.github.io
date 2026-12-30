@@ -4,7 +4,7 @@
  "nhl_id": 2026020632,
  "away_nick": "Sharks",
  "home_nick": "Flames",
- "headline": "Flames dress $0.27M more than the Sharks tonight",
+ "headline": "Flames dress $0.34M more than the Sharks tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "8:00 PM ET",
  "venue": "Scotiabank Saddledome",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, SJS",
-   "value": "$5.34M",
-   "sub": "Giles, Allan, Askarov, Ostapchuk"
+   "value": "$6.28M",
+   "sub": "Lund, Allan, Askarov, Ostapchuk"
   },
   {
    "label": "Not dressed, CGY",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.53,
-  "fwd": 39.01,
+  "dressed_total": 73.46,
+  "fwd": 38.94,
   "def": 30.37,
   "goalies": 4.15,
   "avg_skater": 3.85,
   "top_paid": "Nurse $9.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:55 AM ET (based on last game, Dec 28)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 6:24 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -170,16 +170,16 @@
       "key": "tdellandrea"
      },
      {
-      "n": "Lund",
-      "full": "Cameron Lund",
-      "cap": 0.942,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "clund"
+      "n": "Giles",
+      "full": "Patrick Giles",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "pgiles"
      }
     ],
-    "total": 6.21
+    "total": 6.14
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ecomrie",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Nedeljkovic",
@@ -282,9 +282,9 @@
   ],
   "injuries": [
    {
-    "n": "Giles",
+    "n": "Lund",
     "status": "Healthy scratch (projected)",
-    "cap": null
+    "cap": 0.942
    },
    {
     "n": "Allan",
@@ -309,8 +309,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Comrie",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-29T14:55:22.613Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-29T23:24:22.540Z",
   "_dressed": {
    "istenberg": [
     "Stenberg",
@@ -356,9 +356,9 @@
     "Dellandrea",
     1.625
    ],
-   "clund": [
-    "Lund",
-    0.942
+   "pgiles": [
+    "Giles",
+    0.875
    ],
    "dnurse": [
     "Nurse",
@@ -775,14 +775,14 @@
    "label": "Goalie vs goalie",
    "away": 1.15,
    "home": 7.5,
-   "take": "Comrie ($1.15M, projected starter) vs Wolf ($7.50M, confirmed starter): Wolf costs $6.35M more in the crease."
+   "take": "Comrie ($1.15M, confirmed starter) vs Wolf ($7.50M, confirmed starter): Wolf costs $6.35M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Huberdeau (CGY) at $10.50M.",
   "Bargain in a top spot: Cagnoni (SJS) plays D1 for $0.92M.",
-  "Contracts ending this season: Celebrini (SJS, $0.97M, RFA), Gaudette (SJS, $2.00M, UFA), Goodrow (SJS, $3.64M, UFA), Lund (SJS, $0.94M, RFA), Cagnoni (SJS, $0.92M, RFA).",
-  "SJS's injured or out players carry $5.34M in cap hit (Askarov, Ostapchuk, Misa).",
+  "Contracts ending this season: Celebrini (SJS, $0.97M, RFA), Gaudette (SJS, $2.00M, UFA), Goodrow (SJS, $3.64M, UFA), Cagnoni (SJS, $0.92M, RFA), Dickinson (SJS, $0.95M, RFA).",
+  "SJS's injured or out players carry $6.28M in cap hit (Lund, Askarov, Ostapchuk, Misa).",
   "CGY's injured or out players carry $8.41M in cap hit (Englund, Pachal, Bahl, Othmann)."
  ],
  "sources": [
@@ -804,11 +804,12 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 5:00 PM ET",
- "lineup_checked": "2026-12-29T17:00-05:00",
+ "generated": "Updated Tue Dec 29, 7:30 PM ET",
+ "lineup_checked": "2026-12-29T19:30-05:00",
  "lineup_checks": [
   "dfo",
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
@@ -816,12 +817,14 @@
  "lineup_changes": [
   "CGY: Wolf now in net (was Cooley)",
   "SJS: Comrie now in net (was Nedeljkovic)",
-  "CGY: Wolf confirmed as starter"
+  "CGY: Wolf confirmed as starter",
+  "SJS: Giles ($0.88M) in; Lund ($0.94M) out",
+  "SJS: Comrie confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-29T18:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-29T20:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
