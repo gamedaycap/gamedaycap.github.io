@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$5.90M vs $4.50M",
-   "sub": "Grubauer vs Lankinen"
+   "value": "$5.00M vs $1.10M",
+   "sub": "Daccord vs Merilainen"
   },
   {
    "label": "Not dressed, SEA",
@@ -36,9 +36,9 @@
   "abbr": "SEA",
   "color": "#727272",
   "cap_total": 88.2,
-  "cap_space": 29.47,
+  "cap_space": 29.75,
   "ltir": "n/a",
-  "roster": "22/23 active",
+  "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
   "dressed_total": 81.47,
   "fwd": 44.53,
@@ -47,7 +47,7 @@
   "avg_skater": 3.92,
   "top_paid": "Dunn $7.35M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 2:08 PM ET (via Sound of Hockey)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 11:01 PM ET (via Sound of Hockey)",
   "lines": [
    {
     "label": "L1",
@@ -110,8 +110,7 @@
       "yrs": "3 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "msamoskevich",
-      "note": "game-time decision"
+      "key": "msamoskevich"
      }
     ],
     "total": 15.1
@@ -258,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Grubauer",
-      "full": "Philipp Grubauer",
-      "cap": 5.9,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "pgrubauer",
-      "note": "projected starter"
-     },
-     {
       "n": "Daccord",
       "full": "Joey Daccord",
       "cap": 5.0,
@@ -275,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jdaccord",
+      "note": "projected starter"
+     },
+     {
+      "n": "Grubauer",
+      "full": "Philipp Grubauer",
+      "cap": 5.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pgrubauer",
       "note": "backup"
      }
     ],
@@ -309,9 +308,9 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
-  "_starter": "Grubauer",
+  "_starter": "Daccord",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-28T19:08:05.913Z",
+  "_dfo_upd": "2026-12-30T04:01:15.279Z",
   "_dressed": {
    "kkakko": [
     "Kakko",
@@ -385,13 +384,13 @@
     "Fleury",
     0.89
    ],
-   "pgrubauer": [
-    "Grubauer",
-    5.9
-   ],
    "jdaccord": [
     "Daccord",
     5.0
+   ],
+   "pgrubauer": [
+    "Grubauer",
+    5.9
    ]
   }
  },
@@ -400,7 +399,7 @@
   "abbr": "VAN",
   "color": "#07346F",
   "cap_total": 90.58,
-  "cap_space": 25.04,
+  "cap_space": 25.28,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -621,16 +620,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Lankinen",
-      "full": "Kevin Lankinen",
-      "cap": 4.5,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "klankinen",
-      "note": "projected starter"
-     },
-     {
       "n": "Merilainen",
       "full": "Leevi Merilainen",
       "cap": 1.1,
@@ -638,6 +627,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "lmerilainen",
+      "note": "projected starter"
+     },
+     {
+      "n": "Lankinen",
+      "full": "Kevin Lankinen",
+      "cap": 4.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "klankinen",
       "note": "backup"
      }
     ],
@@ -697,7 +696,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
-  "_starter": "Lankinen",
+  "_starter": "Merilainen",
   "_starter_status": null,
   "_dfo_upd": "2026-12-29T14:58:13.033Z",
   "_dressed": {
@@ -773,13 +772,13 @@
     "Schenn",
     2.25
    ],
-   "klankinen": [
-    "Lankinen",
-    4.5
-   ],
    "lmerilainen": [
     "Merilainen",
     1.1
+   ],
+   "klankinen": [
+    "Lankinen",
+    4.5
    ]
   }
  },
@@ -798,9 +797,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 5.9,
-   "home": 4.5,
-   "take": "Grubauer ($5.90M, projected starter) vs Lankinen ($4.50M, projected starter): Grubauer costs $1.40M more in the crease."
+   "away": 5.0,
+   "home": 1.1,
+   "take": "Daccord ($5.00M, projected starter) vs Merilainen ($1.10M, projected starter): Daccord costs $3.90M more in the crease."
   }
  ],
  "notes": [
@@ -829,14 +828,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 9:30 PM ET",
- "lineup_checked": "2026-12-29T21:30-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Wed Dec 30, 9:30 AM ET",
+ "lineup_checked": "2026-12-30T09:30-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "SEA: Daccord now in net (was Grubauer)",
+  "VAN: Merilainen now in net (was Lankinen)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-30T09:30:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-30T15:30:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
