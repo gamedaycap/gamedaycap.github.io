@@ -47,7 +47,7 @@
   "avg_skater": 4.7,
   "top_paid": "Matthews $13.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:40 PM ET (via David Alter)",
+  "lineup_source": "Daily Faceoff, updated Dec 30, 10:12 AM ET (based on last game, Dec 29)",
   "lines": [
    {
     "label": "L1",
@@ -320,7 +320,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
   "_starter": "Bobrovsky",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-30T02:40:03.513Z",
+  "_dfo_upd": "2026-12-30T15:12:52.065Z",
   "_dressed": {
    "kmarchenko": [
     "Marchenko",
@@ -813,9 +813,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 10:00 AM ET",
- "lineup_checked": "2026-12-30T10:00-05:00",
+ "generated": "Updated Wed Dec 30, 2:00 PM ET",
+ "lineup_checked": "2026-12-30T14:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [
