@@ -8,7 +8,7 @@
  "date": "Tue, Dec 29, 2026",
  "time": "8:00 PM ET",
  "venue": "United Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -46,8 +46,8 @@
   "goalies": 8.25,
   "avg_skater": 4.77,
   "top_paid": "Eichel $13.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:46 AM ET (based on last game, Dec 28)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ahill",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Hart",
@@ -283,7 +283,7 @@
   "injuries": [
    {
     "n": "Kmec",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -304,7 +304,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
   "_starter": "Hill",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-29T14:46:11.075Z",
   "_dressed": {
    "tconnelly": [
@@ -404,8 +404,8 @@
   "goalies": 6.71,
   "avg_skater": 2.78,
   "top_paid": "Nazar $6.60M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 4:33 PM ET (via Ben Pope)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -622,7 +622,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sknight",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Commesso",
@@ -641,12 +641,12 @@
   "injuries": [
    {
     "n": "Boucher",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
     "n": "Korchinski",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -667,8 +667,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
   "_starter": "Knight",
-  "_starter_status": "Likely",
-  "_dfo_upd": "2026-12-29T21:33:13.737Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-30T00:39:06.527Z",
   "_dressed": {
    "afrondell": [
     "Frondell",
@@ -769,7 +769,7 @@
    "label": "Goalie vs goalie",
    "away": 6.25,
    "home": 5.833,
-   "take": "Hill ($6.25M, projected starter) vs Knight ($5.83M, likely starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Hill ($6.25M, confirmed starter) vs Knight ($5.83M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -798,10 +798,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 7:30 PM ET",
- "lineup_checked": "2026-12-29T19:30-05:00",
+ "generated": "Updated Tue Dec 29, 8:15 PM ET",
+ "lineup_checked": "2026-12-29T20:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -810,12 +811,11 @@
  ],
  "lineup_changes": [
   "VGK: Hill now in net (was Hart)",
-  "CHI: Mangiapane ($3.60M) in; Kane ($8.00M) out"
+  "CHI: Mangiapane ($3.60M) in; Kane ($8.00M) out",
+  "VGK: Hill confirmed as starter",
+  "CHI: Knight confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-29T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

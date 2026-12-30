@@ -8,7 +8,7 @@
  "date": "Tue, Dec 29, 2026",
  "time": "8:00 PM ET",
  "venue": "Scotiabank Saddledome",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,7 +27,7 @@
   },
   {
    "label": "Not dressed, CGY",
-   "value": "$8.41M",
+   "value": "$7.44M",
    "sub": "Tsyplakov, Englund, Pachal, Bahl"
   }
  ],
@@ -46,8 +46,8 @@
   "goalies": 4.15,
   "avg_skater": 3.85,
   "top_paid": "Nurse $9.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 6:24 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -161,15 +161,6 @@
       "key": "bgoodrow"
      },
      {
-      "n": "Dellandrea",
-      "full": "Ty Dellandrea",
-      "cap": 1.625,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "tdellandrea"
-     },
-     {
       "n": "Giles",
       "full": "Patrick Giles",
       "cap": 0.875,
@@ -177,6 +168,15 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "pgiles"
+     },
+     {
+      "n": "Dellandrea",
+      "full": "Ty Dellandrea",
+      "cap": 1.625,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tdellandrea"
      }
     ],
     "total": 6.14
@@ -283,12 +283,12 @@
   "injuries": [
    {
     "n": "Lund",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.942
    },
    {
     "n": "Allan",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -352,13 +352,13 @@
     "Goodrow",
     3.642
    ],
-   "tdellandrea": [
-    "Dellandrea",
-    1.625
-   ],
    "pgiles": [
     "Giles",
     0.875
+   ],
+   "tdellandrea": [
+    "Dellandrea",
+    1.625
    ],
    "dnurse": [
     "Nurse",
@@ -409,8 +409,8 @@
   "goalies": 8.85,
   "avg_skater": 3.61,
   "top_paid": "Huberdeau $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 2:06 PM ET (via Pat Steinberg)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -449,39 +449,6 @@
     "label": "L2",
     "players": [
      {
-      "n": "Farabee",
-      "full": "Joel Farabee",
-      "cap": 5.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jfarabee"
-     },
-     {
-      "n": "Frost",
-      "full": "Morgan Frost",
-      "cap": 4.375,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "mfrost"
-     },
-     {
-      "n": "Suniev",
-      "full": "Aydar Suniev",
-      "cap": 0.923,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "asuniev"
-     }
-    ],
-    "total": 10.3
-   },
-   {
-    "label": "L3",
-    "players": [
-     {
       "n": "Sharangovich",
       "full": "Yegor Sharangovich",
       "cap": 5.75,
@@ -510,6 +477,39 @@
      }
     ],
     "total": 15.5
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Farabee",
+      "full": "Joel Farabee",
+      "cap": 5.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jfarabee"
+     },
+     {
+      "n": "Frost",
+      "full": "Morgan Frost",
+      "cap": 4.375,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mfrost"
+     },
+     {
+      "n": "Suniev",
+      "full": "Aydar Suniev",
+      "cap": 0.923,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "asuniev"
+     }
+    ],
+    "total": 10.3
    },
    {
     "label": "L4",
@@ -611,8 +611,7 @@
       "yrs": "1 yr, RFA",
       "exp_this_season": true,
       "kind": "RFA",
-      "key": "zparekh",
-      "note": "game-time decision"
+      "key": "zparekh"
      }
     ],
     "total": 1.77
@@ -647,34 +646,29 @@
   "injuries": [
    {
     "n": "Tsyplakov",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Englund",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.9
    },
    {
     "n": "Pachal",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.188
    },
    {
     "n": "Bahl",
     "status": "IR",
     "cap": 5.35
-   },
-   {
-    "n": "Othmann",
-    "status": "Day-to-day",
-    "cap": 0.975
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
   "_starter": "Wolf",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-28T19:06:29.903Z",
+  "_dfo_upd": "2026-12-30T00:40:01.733Z",
   "_dressed": {
    "jhuberdeau": [
     "Huberdeau",
@@ -688,18 +682,6 @@
     "Gridin",
     0.954
    ],
-   "jfarabee": [
-    "Farabee",
-    5.0
-   ],
-   "mfrost": [
-    "Frost",
-    4.375
-   ],
-   "asuniev": [
-    "Suniev",
-    0.923
-   ],
    "ysharangovich": [
     "Sharangovich",
     5.75
@@ -711,6 +693,18 @@
    "mcoronato": [
     "Coronato",
     6.5
+   ],
+   "jfarabee": [
+    "Farabee",
+    5.0
+   ],
+   "mfrost": [
+    "Frost",
+    4.375
+   ],
+   "asuniev": [
+    "Suniev",
+    0.923
    ],
    "rstrome": [
     "Strome",
@@ -804,10 +798,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 7:30 PM ET",
- "lineup_checked": "2026-12-29T19:30-05:00",
+ "generated": "Updated Tue Dec 29, 8:15 PM ET",
+ "lineup_checked": "2026-12-29T20:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -823,8 +818,5 @@
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-29T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
