@@ -4,11 +4,11 @@
  "nhl_id": 2026020634,
  "away_nick": "Devils",
  "home_nick": "Mammoth",
- "headline": "Mammoth dress $4.79M more than the Devils tonight",
+ "headline": "Mammoth dress $4.78M more than the Devils tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "9:00 PM ET",
  "venue": "Delta Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -28,7 +28,7 @@
   {
    "label": "Not dressed, UTA",
    "value": "$3.62M",
-   "sub": "Borikov, DeSimone, Jones, Lamoureux"
+   "sub": "O'Brien, DeSimone, Jones, Lamoureux"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 9.9,
   "avg_skater": 4.38,
   "top_paid": "Hamilton $9.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 2:24 PM ET (via Amanda Stein)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -265,7 +265,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "chellebuyck",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Allen",
@@ -284,12 +284,12 @@
   "injuries": [
    {
     "n": "Lombardi",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.875
    },
    {
     "n": "Steeves",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
@@ -305,7 +305,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
   "_starter": "Hellebuyck",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-29T19:24:26.374Z",
   "_dressed": {
    "tmeier": [
@@ -399,14 +399,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 93.52,
-  "fwd": 62.15,
+  "dressed_total": 93.51,
+  "fwd": 62.14,
   "def": 24.62,
   "goalies": 6.75,
   "avg_skater": 4.82,
   "top_paid": "Cooley $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 2:09 PM ET (via Brogan Houston)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -478,6 +478,39 @@
     "label": "L3",
     "players": [
      {
+      "n": "Borikov",
+      "full": "Yegor Borikov",
+      "cap": 0.995,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "yborikov"
+     },
+     {
+      "n": "Trocheck",
+      "full": "Vincent Trocheck",
+      "cap": 5.625,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vtrocheck"
+     },
+     {
+      "n": "Yamamoto",
+      "full": "Kailer Yamamoto",
+      "cap": 1.75,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kyamamoto"
+     }
+    ],
+    "total": 8.37
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
       "n": "McBain",
       "full": "Jack McBain",
       "cap": 4.25,
@@ -508,39 +541,6 @@
     "total": 11.78
    },
    {
-    "label": "L4",
-    "players": [
-     {
-      "n": "O'Brien",
-      "full": "Liam O'Brien",
-      "cap": 1.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "lobrien"
-     },
-     {
-      "n": "Trocheck",
-      "full": "Vincent Trocheck",
-      "cap": 5.625,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "vtrocheck"
-     },
-     {
-      "n": "Yamamoto",
-      "full": "Kailer Yamamoto",
-      "cap": 1.75,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "kyamamoto"
-     }
-    ],
-    "total": 8.38
-   },
-   {
     "label": "D1",
     "players": [
      {
@@ -568,30 +568,6 @@
     "label": "D2",
     "players": [
      {
-      "n": "Simashev",
-      "full": "Dmitri Simashev",
-      "cap": 0.973,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dsimashev"
-     },
-     {
-      "n": "Peeke",
-      "full": "Andrew Peeke",
-      "cap": 1.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "apeeke"
-     }
-    ],
-    "total": 1.97
-   },
-   {
-    "label": "D3",
-    "players": [
-     {
       "n": "Schmidt",
       "full": "Nate Schmidt",
       "cap": 3.5,
@@ -611,6 +587,30 @@
      }
     ],
     "total": 7.9
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Simashev",
+      "full": "Dmitri Simashev",
+      "cap": 0.973,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dsimashev"
+     },
+     {
+      "n": "Peeke",
+      "full": "Andrew Peeke",
+      "cap": 1.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "apeeke"
+     }
+    ],
+    "total": 1.97
    },
    {
     "label": "G",
@@ -641,23 +641,23 @@
   ],
   "injuries": [
    {
-    "n": "Borikov",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.995
+    "n": "O'Brien",
+    "status": "Healthy scratch",
+    "cap": 1.0
    },
    {
     "n": "DeSimone",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Jones",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.875
    },
    {
     "n": "Lamoureux",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -669,7 +669,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
   "_starter": "Vejmelka",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-28T19:09:36.974Z",
+  "_dfo_upd": "2026-12-30T01:36:21.902Z",
   "_dressed": {
    "ckeller": [
     "Keller",
@@ -695,6 +695,18 @@
     "Guenther",
     7.143
    ],
+   "yborikov": [
+    "Borikov",
+    0.995
+   ],
+   "vtrocheck": [
+    "Trocheck",
+    5.625
+   ],
+   "kyamamoto": [
+    "Yamamoto",
+    1.75
+   ],
    "jmcbain": [
     "McBain",
     4.25
@@ -707,18 +719,6 @@
     "Stenlund",
     2.75
    ],
-   "lobrien": [
-    "O'Brien",
-    1.0
-   ],
-   "vtrocheck": [
-    "Trocheck",
-    5.625
-   ],
-   "kyamamoto": [
-    "Yamamoto",
-    1.75
-   ],
    "msergachev": [
     "Sergachev",
     8.5
@@ -727,14 +727,6 @@
     "Weegar",
     6.25
    ],
-   "dsimashev": [
-    "Simashev",
-    0.973
-   ],
-   "apeeke": [
-    "Peeke",
-    1.0
-   ],
    "nschmidt": [
     "Schmidt",
     3.5
@@ -742,6 +734,14 @@
    "jmarino": [
     "Marino",
     4.4
+   ],
+   "dsimashev": [
+    "Simashev",
+    0.973
+   ],
+   "apeeke": [
+    "Peeke",
+    1.0
    ],
    "kvejmelka": [
     "Vejmelka",
@@ -770,7 +770,7 @@
    "label": "Goalie vs goalie",
    "away": 8.098,
    "home": 4.75,
-   "take": "Hellebuyck ($8.10M, likely starter) vs Vejmelka ($4.75M, confirmed starter): Hellebuyck costs $3.35M more in the crease."
+   "take": "Hellebuyck ($8.10M, confirmed starter) vs Vejmelka ($4.75M, confirmed starter): Hellebuyck costs $3.35M more in the crease."
   }
  ],
  "notes": [
@@ -778,7 +778,7 @@
   "Bargain in a top spot: Brown (NJD) plays L1 for $3.00M.",
   "Contracts ending this season: Hischier (NJD, $7.25M, UFA), Evangelista (NJD, $3.00M, RFA), Boqvist (NJD, $1.50M, UFA), Glass (NJD, $2.50M, UFA), Rodrigues (NJD, $3.08M, UFA).",
   "NJD's injured or out players carry $16.23M in cap hit (Lombardi, Steeves, Pesce, L. Hughes).",
-  "UTA's injured or out players carry $3.62M in cap hit (Borikov, Jones, Carcone)."
+  "UTA's injured or out players carry $3.62M in cap hit (O'Brien, Jones, Carcone)."
  ],
  "sources": [
   {
@@ -799,10 +799,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 8:30 PM ET",
- "lineup_checked": "2026-12-29T20:30-05:00",
+ "generated": "Updated Tue Dec 29, 9:15 PM ET",
+ "lineup_checked": "2026-12-29T21:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -812,12 +813,11 @@
  "lineup_changes": [
   "NJD: Hellebuyck now in net (was Allen)",
   "NJD: Glass ($2.50M), Kovacevic ($4.00M) in; Lombardi ($0.88M), L. Hughes ($9.00M) out",
-  "UTA: Vejmelka confirmed as starter"
+  "UTA: Vejmelka confirmed as starter",
+  "NJD: Hellebuyck confirmed as starter",
+  "UTA: Borikov ($0.99M) in; O'Brien ($1.00M) out"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-29T21:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

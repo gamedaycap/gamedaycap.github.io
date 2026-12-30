@@ -4,11 +4,11 @@
  "nhl_id": 2026020633,
  "away_nick": "Blues",
  "home_nick": "Avalanche",
- "headline": "Avalanche dress $5.55M more than the Blues tonight",
+ "headline": "Avalanche dress $6.80M more than the Blues tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "9:00 PM ET",
  "venue": "Ball Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, COL",
-   "value": "$9.70M",
-   "sub": "Juulsen, Reilly, Blackwood, O'Connor"
+   "value": "$8.45M",
+   "sub": "Svechkov, Juulsen, Reilly, Blackwood"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 9.4,
   "avg_skater": 4.44,
   "top_paid": "Thomas $8.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 1:08 PM ET (via Chris Pinkert)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "jhofer",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Binnington",
@@ -283,12 +283,12 @@
   "injuries": [
    {
     "n": "Johnston",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 2.0
    },
    {
     "n": "Tucker",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -299,7 +299,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
   "_starter": "Hofer",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-29T18:08:51.137Z",
   "_dressed": {
    "jneighbours": [
@@ -393,14 +393,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 94.91,
-  "fwd": 61.13,
+  "dressed_total": 96.16,
+  "fwd": 62.38,
   "def": 30.3,
   "goalies": 3.48,
-  "avg_skater": 5.08,
+  "avg_skater": 5.15,
   "top_paid": "MacKinnon $12.60M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 2:55 PM ET (via @HockeyMtnHighCO)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -490,16 +490,16 @@
       "key": "nkadri"
      },
      {
-      "n": "Svechkov",
-      "full": "Fedor Svechkov",
-      "cap": 1.25,
-      "yrs": "2 yrs, RFA",
+      "n": "Kelly",
+      "full": "Parker Kelly",
+      "cap": 1.7,
+      "yrs": "4 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "fsvechkov"
+      "kind": "UFA",
+      "key": "pkelly"
      }
     ],
-    "total": 11.5
+    "total": 11.95
    },
    {
     "label": "L4",
@@ -523,16 +523,16 @@
       "key": "nroy"
      },
      {
-      "n": "Kelly",
-      "full": "Parker Kelly",
-      "cap": 1.7,
-      "yrs": "4 yrs, UFA",
+      "n": "O'Connor",
+      "full": "Logan O'Connor",
+      "cap": 2.5,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "pkelly"
+      "key": "loconnor"
      }
     ],
-    "total": 5.58
+    "total": 6.38
    },
    {
     "label": "D1",
@@ -586,15 +586,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Burns",
-      "full": "Brent Burns",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "bburns"
-     },
-     {
       "n": "Manson",
       "full": "Josh Manson",
       "cap": 3.95,
@@ -602,6 +593,15 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jmanson"
+     },
+     {
+      "n": "Burns",
+      "full": "Brent Burns",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "bburns"
      }
     ],
     "total": 4.8
@@ -635,30 +635,30 @@
   ],
   "injuries": [
    {
+    "n": "Svechkov",
+    "status": "Healthy scratch",
+    "cap": 1.25
+   },
+   {
     "n": "Juulsen",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.1
    },
    {
     "n": "Reilly",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
     "n": "Blackwood",
     "status": "Out",
     "cap": 5.25
-   },
-   {
-    "n": "O'Connor",
-    "status": "Out",
-    "cap": 2.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
   "_starter": "Wedgewood",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-28T19:55:06.550Z",
+  "_dfo_upd": "2026-12-30T01:45:29.813Z",
   "_dressed": {
    "alehkonen": [
     "Lehkonen",
@@ -692,9 +692,9 @@
     "Kadri",
     7.0
    ],
-   "fsvechkov": [
-    "Svechkov",
-    1.25
+   "pkelly": [
+    "Kelly",
+    1.7
    ],
    "zlheureux": [
     "L'Heureux",
@@ -704,9 +704,9 @@
     "Roy",
     3.0
    ],
-   "pkelly": [
-    "Kelly",
-    1.7
+   "loconnor": [
+    "O'Connor",
+    2.5
    ],
    "bkulak": [
     "Kulak",
@@ -724,13 +724,13 @@
     "Malinski",
     4.75
    ],
-   "bburns": [
-    "Burns",
-    0.85
-   ],
    "jmanson": [
     "Manson",
     3.95
+   ],
+   "bburns": [
+    "Burns",
+    0.85
    ],
    "swedgewood": [
     "Wedgewood",
@@ -759,7 +759,7 @@
    "label": "Goalie vs goalie",
    "away": 3.4,
    "home": 2.5,
-   "take": "Hofer ($3.40M, likely starter) vs Wedgewood ($2.50M, confirmed starter): Hofer costs $0.90M more in the crease."
+   "take": "Hofer ($3.40M, confirmed starter) vs Wedgewood ($2.50M, confirmed starter): Hofer costs $0.90M more in the crease."
   }
  ],
  "notes": [
@@ -767,7 +767,7 @@
   "Bargain in a top spot: Snuggerud (STL) plays L1 for $0.95M.",
   "Contracts ending this season: Neighbours (STL, $3.75M, RFA), Snuggerud (STL, $0.95M, RFA), Berggren (STL, $2.00M, RFA), Kaskimaki (STL, $0.94M, RFA), Stenberg (STL, $0.94M, RFA).",
   "STL's injured or out players carry $2.85M in cap hit (Johnston, Dube).",
-  "COL's injured or out players carry $9.70M in cap hit (Juulsen, Reilly, Blackwood, O'Connor)."
+  "COL's injured or out players carry $8.45M in cap hit (Svechkov, Juulsen, Reilly, Blackwood)."
  ],
  "sources": [
   {
@@ -788,10 +788,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 8:30 PM ET",
- "lineup_checked": "2026-12-29T20:30-05:00",
+ "generated": "Updated Tue Dec 29, 9:15 PM ET",
+ "lineup_checked": "2026-12-29T21:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -802,12 +803,11 @@
   "COL: Nabokov now in net (was Wedgewood)",
   "COL: Manson ($3.95M) in; Juulsen ($1.10M) out",
   "COL: Wedgewood now in net (was Nabokov)",
-  "STL: Stenberg ($0.94M) in; Johnston ($2.00M) out"
+  "STL: Stenberg ($0.94M) in; Johnston ($2.00M) out",
+  "STL: Hofer confirmed as starter",
+  "COL: O'Connor ($2.50M) in; Svechkov ($1.25M) out"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-29T21:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
