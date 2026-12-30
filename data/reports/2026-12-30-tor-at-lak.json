@@ -4,7 +4,7 @@
  "nhl_id": 2026020641,
  "away_nick": "Maple Leafs",
  "home_nick": "Kings",
- "headline": "Maple Leafs dress $4.04M more than the Kings tonight",
+ "headline": "Toronto dresses $4.04M more than Los Angeles tonight",
  "date": "Wed, Dec 30, 2026",
  "time": "10:00 PM ET",
  "venue": "Crypto.com Arena",
@@ -420,7 +420,7 @@
   "avg_skater": 4.89,
   "top_paid": "Panarin $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:57 AM ET (based on last game, Dec 28)",
+  "lineup_source": "Daily Faceoff, updated Dec 30, 3:59 PM ET (via Zach Dooley)",
   "lines": [
    {
     "label": "L1",
@@ -474,7 +474,8 @@
       "yrs": "3 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "qbyfield"
+      "key": "qbyfield",
+      "note": "game-time decision"
      },
      {
       "n": "Zuccarello",
@@ -637,7 +638,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "aforsberg",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "George",
@@ -682,8 +683,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
   "_starter": "Forsberg",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-29T14:57:18.896Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-30T20:59:24.001Z",
   "_dressed": {
    "apanarin": [
     "Panarin",
@@ -772,27 +773,26 @@
    "label": "Top line vs top line",
    "away": 21.1,
    "home": 25.73,
-   "take": "Kings' top line costs $4.63M more; Maple Leafs need theirs to outplay the price tag."
+   "take": "Los Angeles features a $25.73M top line that edges Toronto's $21.10M first unit."
   },
   {
    "label": "Top pair vs top pair",
    "away": 13.01,
    "home": 8.4,
-   "take": "Maple Leafs' top pair costs $4.61M more; Kings need theirs to outplay the price tag."
+   "take": "Toronto's top defensive pairing costs $13.01M, outpacing the Kings' $8.40M duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 7.0,
    "home": 2.25,
-   "take": "Bobrovsky ($7.00M, projected starter) vs Forsberg ($2.25M, projected starter): Bobrovsky costs $4.75M more in the crease."
+   "take": "Toronto dresses $10.75M in goalies compared to just $3.18M for Los Angeles."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Matthews (TOR) at $13.25M.",
-  "Bargain in a top spot: Zuccarello (LAK) plays L2 for $1.00M.",
-  "Contracts ending this season: Marchenko (TOR, $3.85M, RFA), Zuccarello (LAK, $1.00M, UFA), Armia (LAK, $2.50M, UFA), Lee (LAK, $0.85M, RFA), Turcotte (LAK, $0.85M, RFA).",
-  "TOR's injured or out players carry $15.12M in cap hit (MacEwen, Danford, Mermis, Merzlikins, Domi, Rifai, Wood).",
-  "LAK's injured or out players carry $11.25M in cap hit (Helenius, Perry, Kuemper, Anderson)."
+  "Doughty carries an $11.00M salary on an expiring contract for Los Angeles.",
+  "Toronto deploys Nylander and his $11.50M contract on the third line.",
+  "Toronto has $5.40M parked on injured reserve with Merzlikins unable to dress.",
+  "Kuemper represents $5.25M sitting out of the Kings' lineup."
  ],
  "sources": [
   {
@@ -812,20 +812,22 @@
    "url": "https://www.nhl.com/gamecenter/2026020641"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 2:00 PM ET",
- "lineup_checked": "2026-12-30T14:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Wed Dec 30, 4:00 PM ET",
+ "lineup_checked": "2026-12-30T16:00-05:00",
  "lineup_checks": [
   "dfo",
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "TOR: Bobrovsky now in net (was Stolarz)"
+  "TOR: Bobrovsky now in net (was Stolarz)",
+  "LAK: Forsberg confirmed as starter"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-30T16:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-30T19:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
