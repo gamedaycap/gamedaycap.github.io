@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$5.38M vs $0.81M",
-   "sub": "Jarry vs DiPietro"
+   "value": "$0.81M vs $0.81M",
+   "sub": "Levi vs DiPietro"
   },
   {
    "label": "Not dressed, EDM",
@@ -36,7 +36,7 @@
   "abbr": "EDM",
   "color": "#003777",
   "cap_total": 102.85,
-  "cap_space": 2.17,
+  "cap_space": 2.19,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Jarry",
-      "full": "Tristan Jarry",
-      "cap": 5.375,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "tjarry",
-      "note": "projected starter"
-     },
-     {
       "n": "Levi",
       "full": "Devon Levi",
       "cap": 0.812,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "dlevi",
+      "note": "projected starter"
+     },
+     {
+      "n": "Jarry",
+      "full": "Tristan Jarry",
+      "cap": 5.375,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tjarry",
       "note": "backup"
      }
     ],
@@ -323,7 +323,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
-  "_starter": "Jarry",
+  "_starter": "Levi",
   "_starter_status": null,
   "_dfo_upd": "2026-12-29T14:52:29.025Z",
   "_dressed": {
@@ -399,13 +399,13 @@
     "Emberson",
     1.3
    ],
-   "tjarry": [
-    "Jarry",
-    5.375
-   ],
    "dlevi": [
     "Levi",
     0.812
+   ],
+   "tjarry": [
+    "Jarry",
+    5.375
    ]
   }
  },
@@ -414,7 +414,7 @@
   "abbr": "BOS",
   "color": "#000000",
   "cap_total": 99.59,
-  "cap_space": 8.23,
+  "cap_space": 8.31,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -783,9 +783,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 5.375,
+   "away": 0.812,
    "home": 0.812,
-   "take": "Jarry ($5.38M, projected starter) vs DiPietro ($0.81M, confirmed starter): Jarry costs $4.56M more in the crease."
+   "take": "Levi ($0.81M, projected starter) vs DiPietro ($0.81M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
@@ -814,14 +814,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 7:30 PM ET",
- "lineup_checked": "2026-12-29T19:30-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Wed Dec 30, 7:30 AM ET",
+ "lineup_checked": "2026-12-30T07:30-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "EDM: Levi now in net (was Jarry)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-30T07:30:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-30T13:30:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
