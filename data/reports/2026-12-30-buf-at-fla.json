@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "uluukkonen",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Lyon",
@@ -319,7 +319,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Luukkonen",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-30T04:00:14.388Z",
   "_dressed": {
    "zbenson": [
@@ -637,7 +637,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jmarkstrom",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Schmid",
@@ -672,7 +672,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
   "_starter": "Markstrom",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-29T14:51:47.505Z",
   "_dressed": {
    "btkachuk": [
@@ -774,7 +774,7 @@
    "label": "Goalie vs goalie",
    "away": 4.75,
    "home": 6.0,
-   "take": "Luukkonen ($4.75M, projected starter) vs Markstrom ($6.00M, projected starter): Markstrom costs $1.25M more in the crease."
+   "take": "Luukkonen ($4.75M, confirmed starter) vs Markstrom ($6.00M, confirmed starter): Markstrom costs $1.25M more in the crease."
   }
  ],
  "notes": [
@@ -803,20 +803,23 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 7:00 AM ET",
- "lineup_checked": "2026-12-30T07:00-05:00",
+ "generated": "Updated Wed Dec 30, 1:00 PM ET",
+ "lineup_checked": "2026-12-30T13:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
   "BUF: Luukkonen ($4.75M) in; Ellis ($0.85M) out",
   "BUF: Luukkonen now in net (was Ellis)",
-  "FLA: Markstrom now in net (was Schmid)"
+  "FLA: Markstrom now in net (was Schmid)",
+  "BUF: Luukkonen confirmed as starter",
+  "FLA: Markstrom confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-30T13:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-30T16:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

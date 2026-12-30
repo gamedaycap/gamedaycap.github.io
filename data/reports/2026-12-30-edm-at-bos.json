@@ -47,7 +47,7 @@
   "avg_skater": 4.36,
   "top_paid": "Draisaitl $14.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:52 AM ET (based on last game, Dec 28)",
+  "lineup_source": "Daily Faceoff, updated Dec 30, 12:52 PM ET (via Bob Stauffer)",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "dlevi",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Jarry",
@@ -324,8 +324,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
   "_starter": "Levi",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-29T14:52:29.025Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-30T17:52:12.709Z",
   "_dressed": {
    "vpodkolzin": [
     "Podkolzin",
@@ -814,9 +814,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 7:30 AM ET",
- "lineup_checked": "2026-12-30T07:30-05:00",
+ "generated": "Updated Wed Dec 30, 1:00 PM ET",
+ "lineup_checked": "2026-12-30T13:00-05:00",
  "lineup_checks": [
+  "dfo",
   "t720"
  ],
  "lineup_changes": [
