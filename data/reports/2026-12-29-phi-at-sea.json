@@ -4,7 +4,7 @@
  "nhl_id": 2026020635,
  "away_nick": "Flyers",
  "home_nick": "Kraken",
- "headline": "Seattle dresses $4.65M more than Philadelphia tonight",
+ "headline": "Kraken dress $4.65M more than the Flyers tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "9:40 PM ET",
  "venue": "Climate Pledge Arena",
@@ -47,7 +47,7 @@
   "avg_skater": 3.88,
   "top_paid": "Zegras $9.12M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 9:58 AM ET (based on last game, Dec 27)",
+  "lineup_source": "Daily Faceoff, updated Dec 29, 9:21 PM ET (via Jackie Spiegel)",
   "lines": [
    {
     "label": "L1",
@@ -310,7 +310,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Vladar",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-28T14:58:47.253Z",
+  "_dfo_upd": "2026-12-30T02:21:47.046Z",
   "_dressed": {
    "tzegras": [
     "Zegras",
@@ -628,7 +628,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pgrubauer",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Daccord",
@@ -673,7 +673,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
   "_starter": "Grubauer",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-28T19:08:05.913Z",
   "_dressed": {
    "kkakko": [
@@ -763,26 +763,27 @@
    "label": "Top line vs top line",
    "away": 23.02,
    "home": 17.17,
-   "take": "Philadelphia's top forward line carries $23.02M compared to Seattle's $17.17M trio."
+   "take": "Flyers' top line costs $5.85M more; Kraken need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.35,
    "home": 14.49,
-   "take": "Seattle's top pairing of Dunn and Montour costs $14.49M, topping Philadelphia's $11.35M first pair."
+   "take": "Kraken' top pair costs $3.14M more; Flyers need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.35,
    "home": 5.9,
-   "take": "Seattle dresses $10.90M in net led by likely starter Grubauer at $5.90M, while Philadelphia counters with $7.02M in goaltending behind starter Vladar at $3.35M."
+   "take": "Vladar ($3.35M, confirmed starter) vs Grubauer ($5.90M, confirmed starter): Grubauer costs $2.55M more in the crease."
   }
  ],
  "notes": [
-  "Philadelphia has $6.20M sitting out tonight with Tippett sidelined.",
-  "Kraken top earner Dunn is playing on an expiring $7.35M contract.",
-  "Philadelphia fourth-line center Couturier carries a $7.75M contract.",
-  "Seattle has Evans and Catton sidelined on IR representing over $3.00M in inactive money."
+  "Biggest cap hit in the game: Zegras (PHI) at $9.12M.",
+  "Bargain in a top spot: Barkey (PHI) plays L2 for $0.93M.",
+  "Contracts ending this season: Foerster (PHI, $3.75M, RFA), Barkey (PHI, $0.93M, RFA), Michkov (PHI, $0.95M, RFA), Bunting (PHI, $1.22M, UFA), Ristolainen (PHI, $5.10M, UFA).",
+  "PHI's injured or out players carry $14.30M in cap hit (Acciari, Jiricek, Seeler, Grebenkin, Tippett).",
+  "SEA's injured or out players carry $4.00M in cap hit (Meyers, Catton, Evans)."
  ],
  "sources": [
   {
@@ -802,10 +803,11 @@
    "url": "https://www.nhl.com/gamecenter/2026020635"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Tue Dec 29, 9:15 PM ET",
- "lineup_checked": "2026-12-29T21:15-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Tue Dec 29, 9:30 PM ET",
+ "lineup_checked": "2026-12-29T21:30-05:00",
  "lineup_checks": [
+  "dfo",
   "t180",
   "t20",
   "t360",
@@ -817,9 +819,10 @@
   "SEA: Daccord now in net (was Grubauer)",
   "PHI: Bunting ($1.22M), Bonk ($0.91M) in; Acciari ($2.80M), Seeler ($2.70M) out",
   "PHI: Vladar confirmed as starter",
-  "SEA: Grubauer now in net (was Daccord)"
+  "SEA: Grubauer now in net (was Daccord)",
+  "SEA: Grubauer confirmed as starter"
  ],
- "_ai": true,
+ "_ai": false,
  "code_v": 4,
  "next_check": {
   "at": "2026-12-29T21:40:00-05:00",
