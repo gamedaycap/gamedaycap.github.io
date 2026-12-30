@@ -954,6 +954,10 @@
 "cap": 0.875,
 "n": "Carter Mazur"
 },
+"djames": {
+"cap": 1.05,
+"n": "Dylan James"
+},
 "efinnie": {
 "cap": 0.922,
 "n": "Emmitt Finnie"
@@ -1731,6 +1735,10 @@
 "swright": {
 "cap": 0.887,
 "n": "Shane Wright"
+},
+"vpinchuk": {
+"cap": 1.025,
+"n": "Vitali Pinchuk"
 }
 },
 "NYI": {

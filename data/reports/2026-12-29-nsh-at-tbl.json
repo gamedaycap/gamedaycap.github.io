@@ -4,16 +4,16 @@
  "nhl_id": 2026020628,
  "away_nick": "Predators",
  "home_nick": "Lightning",
- "headline": "Lightning dress $2.99M more than the Predators tonight",
+ "headline": "Lightning dress $1.05M more than the Predators tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "7:00 PM ET",
  "venue": "Benchmark International Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$7.25M",
-   "sub": "NSH $18.00M vs TBL $25.25M"
+   "value": "$2.20M",
+   "sub": "NSH $18.00M vs TBL $20.20M"
   },
   {
    "label": "In net",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, NSH",
-   "value": "$12.25M",
-   "sub": "Pinchuk, Perbix, Bourque, Colton"
+   "value": "$11.34M",
+   "sub": "O'Hara, Hunt, Bourque, Colton"
   },
   {
    "label": "Not dressed, TBL",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 78.9,
-  "fwd": 45.19,
-  "def": 24.72,
+  "dressed_total": 80.84,
+  "fwd": 45.28,
+  "def": 26.57,
   "goalies": 8.99,
-  "avg_skater": 3.88,
+  "avg_skater": 3.99,
   "top_paid": "Josi $9.06M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 4:21 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -119,6 +119,39 @@
     "label": "L3",
     "players": [
      {
+      "n": "Pinchuk",
+      "full": "Vitali Pinchuk",
+      "cap": 1.025,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "vpinchuk"
+     },
+     {
+      "n": "Kerfoot",
+      "full": "Alex Kerfoot",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "akerfoot"
+     },
+     {
+      "n": "Niederreiter",
+      "full": "Nino Niederreiter",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nniederreiter"
+     }
+    ],
+    "total": 8.53
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
       "n": "Schaefer",
       "full": "Reid Schaefer",
       "cap": 0.887,
@@ -147,39 +180,6 @@
      }
     ],
     "total": 6.36
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
-      "n": "Niederreiter",
-      "full": "Nino Niederreiter",
-      "cap": 4.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "nniederreiter"
-     },
-     {
-      "n": "Kerfoot",
-      "full": "Alex Kerfoot",
-      "cap": 3.5,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "akerfoot"
-     },
-     {
-      "n": "O'Hara",
-      "full": "Cole O'Hara",
-      "cap": 0.935,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "cohara"
-     }
-    ],
-    "total": 8.44
    },
    {
     "label": "D1",
@@ -218,16 +218,16 @@
       "key": "bskjei"
      },
      {
-      "n": "Hunt",
-      "full": "Daemon Hunt",
-      "cap": 0.9,
-      "yrs": "1 yr, RFA",
+      "n": "Perbix",
+      "full": "Nick Perbix",
+      "cap": 2.75,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "dhunt"
+      "kind": "UFA",
+      "key": "nperbix"
      }
     ],
-    "total": 7.9
+    "total": 9.75
    },
    {
     "label": "D3",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jsaros",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Annunen",
@@ -282,14 +282,14 @@
   ],
   "injuries": [
    {
-    "n": "Pinchuk",
-    "status": "Healthy scratch (projected)",
-    "cap": null
+    "n": "O'Hara",
+    "status": "Healthy scratch",
+    "cap": 0.935
    },
    {
-    "n": "Perbix",
-    "status": "Healthy scratch (projected)",
-    "cap": 2.75
+    "n": "Hunt",
+    "status": "Healthy scratch",
+    "cap": 0.9
    },
    {
     "n": "Bourque",
@@ -304,8 +304,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
   "_starter": "Saros",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-29T21:21:11.692Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-29T23:41:13.931Z",
   "_dressed": {
    "sstamkos": [
     "Stamkos",
@@ -331,6 +331,18 @@
     "Hoglander",
     3.0
    ],
+   "vpinchuk": [
+    "Pinchuk",
+    1.025
+   ],
+   "akerfoot": [
+    "Kerfoot",
+    3.5
+   ],
+   "nniederreiter": [
+    "Niederreiter",
+    4.0
+   ],
    "rschaefer": [
     "Schaefer",
     0.887
@@ -342,18 +354,6 @@
    "aedstrom": [
     "Edstrom",
     0.975
-   ],
-   "nniederreiter": [
-    "Niederreiter",
-    4.0
-   ],
-   "akerfoot": [
-    "Kerfoot",
-    3.5
-   ],
-   "cohara": [
-    "O'Hara",
-    0.935
    ],
    "rjosi": [
     "Josi",
@@ -367,9 +367,9 @@
     "Skjei",
     7.0
    ],
-   "dhunt": [
-    "Hunt",
-    0.9
+   "nperbix": [
+    "Perbix",
+    2.75
    ],
    "nhague": [
     "Hague",
@@ -404,20 +404,20 @@
   "goalies": 10.34,
   "avg_skater": 3.97,
   "top_paid": "Point $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 10:13 AM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Cirelli",
-      "full": "Anthony Cirelli",
-      "cap": 6.25,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "acirelli"
+      "n": "Goncalves",
+      "full": "Gage Goncalves",
+      "cap": 1.2,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "ggoncalves"
      },
      {
       "n": "Point",
@@ -438,10 +438,43 @@
       "key": "nkucherov"
      }
     ],
-    "total": 25.25
+    "total": 20.2
    },
    {
     "label": "L2",
+    "players": [
+     {
+      "n": "Mikheyev",
+      "full": "Ilya Mikheyev",
+      "cap": 3.85,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "imikheyev"
+     },
+     {
+      "n": "Cirelli",
+      "full": "Anthony Cirelli",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "acirelli"
+     },
+     {
+      "n": "Girgensons",
+      "full": "Zemgus Girgensons",
+      "cap": 0.925,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "zgirgensons"
+     }
+    ],
+    "total": 11.03
+   },
+   {
+    "label": "L3",
     "players": [
      {
       "n": "Pelletier",
@@ -462,19 +495,19 @@
       "key": "djames"
      },
      {
-      "n": "Goncalves",
-      "full": "Gage Goncalves",
-      "cap": 1.2,
-      "yrs": "1 yr, RFA",
+      "n": "Abruzzese",
+      "full": "Nick Abruzzese",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
       "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ggoncalves"
+      "kind": "UFA",
+      "key": "nabruzzese"
      }
     ],
-    "total": 2.98
+    "total": 2.63
    },
    {
-    "label": "L3",
+    "label": "L4",
     "players": [
      {
       "n": "Viel",
@@ -484,39 +517,6 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jviel"
-     },
-     {
-      "n": "Girgensons",
-      "full": "Zemgus Girgensons",
-      "cap": 0.925,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "zgirgensons"
-     },
-     {
-      "n": "Mikheyev",
-      "full": "Ilya Mikheyev",
-      "cap": 3.85,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "imikheyev"
-     }
-    ],
-    "total": 7.28
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
-      "n": "Abruzzese",
-      "full": "Nick Abruzzese",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "nabruzzese"
      },
      {
       "n": "Mercuri",
@@ -537,7 +537,7 @@
       "key": "ssabourin"
      }
     ],
-    "total": 2.61
+    "total": 4.26
    },
    {
     "label": "D1",
@@ -683,11 +683,11 @@
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Hildeby",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-29T15:13:18.212Z",
+  "_dfo_upd": "2026-12-29T23:38:35.450Z",
   "_dressed": {
-   "acirelli": [
-    "Cirelli",
-    6.25
+   "ggoncalves": [
+    "Goncalves",
+    1.2
    ],
    "bpoint": [
     "Point",
@@ -697,6 +697,18 @@
     "Kucherov",
     9.5
    ],
+   "imikheyev": [
+    "Mikheyev",
+    3.85
+   ],
+   "acirelli": [
+    "Cirelli",
+    6.25
+   ],
+   "zgirgensons": [
+    "Girgensons",
+    0.925
+   ],
    "jpelletier": [
     "Pelletier",
     0.875
@@ -705,25 +717,13 @@
     "James",
     0.91
    ],
-   "ggoncalves": [
-    "Goncalves",
-    1.2
+   "nabruzzese": [
+    "Abruzzese",
+    0.85
    ],
    "jviel": [
     "Viel",
     2.5
-   ],
-   "zgirgensons": [
-    "Girgensons",
-    0.925
-   ],
-   "imikheyev": [
-    "Mikheyev",
-    3.85
-   ],
-   "nabruzzese": [
-    "Abruzzese",
-    0.85
    ],
    "lmercuri": [
     "Mercuri",
@@ -771,8 +771,8 @@
   {
    "label": "Top line vs top line",
    "away": 18.0,
-   "home": 25.25,
-   "take": "Lightning' top line costs $7.25M more; Predators need theirs to outplay the price tag."
+   "home": 20.2,
+   "take": "Lightning' top line costs $2.20M more; Predators need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
@@ -784,14 +784,14 @@
    "label": "Goalie vs goalie",
    "away": 7.74,
    "home": 0.842,
-   "take": "Saros ($7.74M, projected starter) vs Hildeby ($0.84M, confirmed starter): Saros costs $6.90M more in the crease."
+   "take": "Saros ($7.74M, confirmed starter) vs Hildeby ($0.84M, confirmed starter): Saros costs $6.90M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Point (TBL) at $9.50M.",
   "Bargain in a top spot: Wilsby (NSH) plays D1 for $0.85M.",
-  "Contracts ending this season: O'Reilly (NSH, $4.50M, UFA), Edstrom (NSH, $0.97M, RFA), Niederreiter (NSH, $4.00M, UFA), O'Hara (NSH, $0.94M, RFA), Wilsby (NSH, $0.85M, RFA).",
-  "NSH's injured or out players carry $12.25M in cap hit (Perbix, Bourque, Colton).",
+  "Contracts ending this season: O'Reilly (NSH, $4.50M, UFA), Pinchuk (NSH, $1.02M, RFA), Niederreiter (NSH, $4.00M, UFA), Edstrom (NSH, $0.97M, RFA), Wilsby (NSH, $0.85M, RFA).",
+  "NSH's injured or out players carry $11.34M in cap hit (O'Hara, Hunt, Bourque, Colton).",
   "TBL's injured or out players carry $22.93M in cap hit (Holmberg, Geekie, Lilleberg, Gourde, O'Reilly, Hagel, Guentzel, D'Astous)."
  ],
  "sources": [
@@ -813,10 +813,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 5:30 PM ET",
- "lineup_checked": "2026-12-29T17:30-05:00",
+ "generated": "Updated Tue Dec 29, 7:15 PM ET",
+ "lineup_checked": "2026-12-29T19:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -827,12 +828,11 @@
   "TBL: Pelletier ($0.88M), Abruzzese ($0.85M) in; Guentzel ($9.00M), D'Astous ($0.88M) out",
   "TBL: Hildeby now in net (was Vasilevskiy)",
   "TBL: Hildeby confirmed as starter",
-  "NSH: O'Hara ($0.94M) in; Colton ($4.00M) out"
+  "NSH: O'Hara ($0.94M) in; Colton ($4.00M) out",
+  "NSH: Pinchuk ($1.02M), Perbix ($2.75M) in; O'Hara ($0.94M), Hunt ($0.90M) out",
+  "NSH: Saros confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-29T18:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
- }
+ "next_check": null
 }

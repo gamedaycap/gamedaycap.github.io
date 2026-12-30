@@ -4,11 +4,11 @@
  "nhl_id": 2026020627,
  "away_nick": "Stars",
  "home_nick": "Senators",
- "headline": "Senators dress $22.57M more than the Stars tonight",
+ "headline": "Senators dress $21.69M more than the Stars tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "7:00 PM ET",
  "venue": "Canadian Tire Centre",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: DAL lineup lists only 11 forwards and 6 defensemen, so its dressed total may be low. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$44.14M",
-   "sub": "D. Hryckowian, Burroughs, Capobianco, Duchene"
+   "value": "$43.26M",
+   "sub": "D. Hryckowian, Burroughs, Duchene, Rantanen"
   },
   {
    "label": "Not dressed, OTT",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 65.08,
-  "fwd": 26.02,
+  "dressed_total": 65.96,
+  "fwd": 26.9,
   "def": 29.96,
   "goalies": 9.1,
-  "avg_skater": 3.29,
+  "avg_skater": 3.16,
   "top_paid": "Harley $10.59M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 12:24 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -173,6 +173,22 @@
     "total": 1.73
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "Capobianco",
+      "full": "Kyle Capobianco",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kcapobianco",
+      "note": "dressed, not in projected lines"
+     }
+    ],
+    "total": 0.88
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -274,18 +290,13 @@
   "injuries": [
    {
     "n": "D. Hryckowian",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.014
    },
    {
     "n": "Burroughs",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
-   },
-   {
-    "n": "Capobianco",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.875
    },
    {
     "n": "Duchene",
@@ -367,6 +378,10 @@
     "Seminoff",
     0.875
    ],
+   "kcapobianco": [
+    "Capobianco",
+    0.875
+   ],
    "elindell": [
     "Lindell",
     5.25
@@ -416,8 +431,8 @@
   "goalies": 10.45,
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 10:56 AM ET (via Andrew Wilimek)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -653,12 +668,12 @@
   "injuries": [
    {
     "n": "Tomasino",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.9
    },
    {
     "n": "Yakemchuk",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -783,7 +798,7 @@
   "Biggest cap hit in the game: Harley (DAL) at $10.59M.",
   "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
   "Contracts ending this season: Kiviranta (DAL, $1.00M, UFA), Benn (DAL, $0.85M, UFA), Back (DAL, $0.82M, UFA), Steel (DAL, $2.10M, UFA), Perron (DAL, $0.85M, UFA).",
-  "DAL's injured or out players carry $44.14M in cap hit (D. Hryckowian, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa, Robertson, DeSmith).",
+  "DAL's injured or out players carry $43.26M in cap hit (D. Hryckowian, Burroughs, Duchene, Rantanen, Seguin, Faksa, Robertson, DeSmith).",
   "OTT's injured or out players carry $10.00M in cap hit (Tomasino, Eklund, Foegele)."
  ],
  "sources": [
@@ -805,10 +820,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 5:30 PM ET",
- "lineup_checked": "2026-12-29T17:30-05:00",
+ "generated": "Updated Tue Dec 29, 7:15 PM ET",
+ "lineup_checked": "2026-12-29T19:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -819,12 +835,10 @@
   "OTT: Hodgson ($0.85M) in; Tomasino ($0.90M) out",
   "DAL: Seminoff ($0.88M) in; D. Hryckowian ($1.01M) out",
   "DAL: Oettinger confirmed as starter",
-  "OTT: Ullmark confirmed as starter"
+  "OTT: Ullmark confirmed as starter",
+  "DAL: Capobianco ($0.88M) in"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-29T18:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
- }
+ "next_check": null
 }

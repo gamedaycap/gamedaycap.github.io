@@ -4,11 +4,11 @@
  "nhl_id": 2026020629,
  "away_nick": "Red Wings",
  "home_nick": "Rangers",
- "headline": "Rangers dress $14.21M more than the Red Wings tonight",
+ "headline": "Rangers dress $16.36M more than the Red Wings tonight",
  "date": "Tue, Dec 29, 2026",
  "time": "7:00 PM ET",
  "venue": "Madison Square Garden",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for Tarasov (DET), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, DET",
-   "value": "$15.18M",
-   "sub": "James, Wallinder, Gibson, Montembeault"
+   "value": "$18.38M",
+   "sub": "Rasmussen, Wallinder, Gibson, Montembeault"
   },
   {
    "label": "Not dressed, NYR",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 71.99,
-  "fwd": 40.52,
+  "dressed_total": 69.84,
+  "fwd": 38.37,
   "def": 30.5,
   "goalies": 0.97,
-  "avg_skater": 3.95,
+  "avg_skater": 3.83,
   "top_paid": "Edvinsson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:48 AM ET (based on last game, Dec 28)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Rasmussen",
-      "full": "Michael Rasmussen",
-      "cap": 3.2,
-      "yrs": "2 yrs, UFA",
+      "n": "James",
+      "full": "Dylan James",
+      "cap": 1.05,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mrasmussen"
+      "kind": "RFA",
+      "key": "djames"
      },
      {
       "n": "Danielson",
@@ -179,7 +179,7 @@
       "key": "cmazur"
      }
     ],
-    "total": 4.98
+    "total": 2.83
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": null,
       "key": "dtarasov",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Postava",
@@ -282,23 +282,23 @@
   ],
   "injuries": [
    {
-    "n": "James",
-    "status": "Healthy scratch (projected)",
-    "cap": null
+    "n": "Rasmussen",
+    "status": "Healthy scratch",
+    "cap": 3.2
    },
    {
     "n": "Wallinder",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.875
    },
    {
     "n": "Gibson",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 6.4
    },
    {
     "n": "Montembeault",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -314,7 +314,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
   "_starter": "Tarasov",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-29T14:48:58.714Z",
   "_dressed": {
    "adebrincat": [
@@ -353,9 +353,9 @@
     "Kolesar",
     2.5
    ],
-   "mrasmussen": [
-    "Rasmussen",
-    3.2
+   "djames": [
+    "James",
+    1.05
    ],
    "ndanielson": [
     "Danielson",
@@ -410,8 +410,8 @@
   "goalies": 4.88,
   "avg_skater": 4.52,
   "top_paid": "Dorofeyev $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 28, 1:39 PM ET (via Vince Mercogliano)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -647,17 +647,17 @@
   "injuries": [
    {
     "n": "Raddysh",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.5
    },
    {
     "n": "Rempe",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.975
    },
    {
     "n": "Del Gaizo",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -689,7 +689,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
   "_starter": "Garand",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-28T18:39:38.932Z",
+  "_dfo_upd": "2026-12-29T23:45:51.500Z",
   "_dressed": {
    "gperreault": [
     "Perreault",
@@ -790,14 +790,14 @@
    "label": "Goalie vs goalie",
    "away": null,
    "home": 0.875,
-   "take": "Tarasov (unconfirmed, projected starter) vs Garand ($0.88M, confirmed starter): Garand costs $0.88M more in the crease."
+   "take": "Tarasov (unconfirmed, confirmed starter) vs Garand ($0.88M, confirmed starter): Garand costs $0.88M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Dorofeyev (NYR) at $11.00M.",
   "Bargain in a top spot: Kasper (DET) plays L2 for $0.89M.",
   "Contracts ending this season: DeBrincat (DET, $7.88M, UFA), Finnie (DET, $0.92M, RFA), Brandsegg-Nyg\u00e5rd (DET, $0.95M, RFA), Copp (DET, $5.62M, UFA), Dach (DET, $3.60M, UFA).",
-  "DET's injured or out players carry $15.18M in cap hit (Wallinder, Gibson, Appleton, Arvidsson).",
+  "DET's injured or out players carry $18.38M in cap hit (Rasmussen, Wallinder, Gibson, Appleton, Arvidsson).",
   "NYR's injured or out players carry $22.32M in cap hit (Raddysh, Rempe, Shesterkin, Veleno, Tolvanen, Bjorkstrand, Smits)."
  ],
  "sources": [
@@ -819,10 +819,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Tue Dec 29, 5:30 PM ET",
- "lineup_checked": "2026-12-29T17:30-05:00",
+ "generated": "Updated Tue Dec 29, 7:15 PM ET",
+ "lineup_checked": "2026-12-29T19:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -832,12 +833,11 @@
  "lineup_changes": [
   "DET: Chiarot ($3.85M) in; Wallinder ($0.88M) out",
   "DET: Tarasov now in net (was Postava)",
-  "NYR: Garand now in net (was Korpisalo)"
+  "NYR: Garand now in net (was Korpisalo)",
+  "DET: James ($1.05M) in; Rasmussen ($3.20M) out",
+  "DET: Tarasov confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-29T18:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
- }
+ "next_check": null
 }
