@@ -4,11 +4,11 @@
  "nhl_id": 2026020638,
  "away_nick": "Sabres",
  "home_nick": "Panthers",
- "headline": "Florida dresses $27.79M more than Buffalo tonight",
+ "headline": "Panthers dress $30.13M more than the Sabres tonight",
  "date": "Wed, Dec 30, 2026",
  "time": "7:00 PM ET",
  "venue": "Amerant Bank Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for C. Ellis, J.Kulich (BUF), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, BUF",
-   "value": "$19.10M",
-   "sub": "Crevier, Ellis, Grzelcyk, Samuelsson"
+   "value": "$20.59M",
+   "sub": "Kulich, Lyon, Metsa, Grzelcyk"
   },
   {
    "label": "Not dressed, FLA",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 77.37,
-  "fwd": 40.12,
-  "def": 31.0,
-  "goalies": 6.25,
-  "avg_skater": 3.95,
+  "dressed_total": 75.03,
+  "fwd": 39.23,
+  "def": 31.05,
+  "goalies": 4.75,
+  "avg_skater": 3.7,
   "top_paid": "Dahlin $11.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 1:02 PM ET (via Mike Harrington)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -95,15 +95,6 @@
       "key": "jzucker"
      },
      {
-      "n": "Kulich",
-      "full": "Jiri Kulich",
-      "cap": 0.887,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "jkulich"
-     },
-     {
       "n": "Helenius",
       "full": "Konsta Helenius",
       "cap": 0.954,
@@ -113,7 +104,7 @@
       "key": "khelenius"
      }
     ],
-    "total": 6.59
+    "total": 5.7
    },
    {
     "label": "L3",
@@ -128,15 +119,6 @@
       "key": "pkrebs"
      },
      {
-      "n": "Danforth",
-      "full": "Justin Danforth",
-      "cap": 1.8,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jdanforth"
-     },
-     {
       "n": "Kozak",
       "full": "Tyson Kozak",
       "cap": 0.875,
@@ -144,6 +126,15 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "tkozak"
+     },
+     {
+      "n": "Danforth",
+      "full": "Justin Danforth",
+      "cap": 1.8,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jdanforth"
      }
     ],
     "total": 7.17
@@ -152,13 +143,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Polin",
-      "full": "Jason Polin",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
+      "n": "Malenstyn",
+      "full": "Beck Malenstyn",
+      "cap": 2.917,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
       "kind": "UFA",
-      "key": "jpolin"
+      "key": "bmalenstyn"
      },
      {
       "n": "Carrick",
@@ -170,16 +161,38 @@
       "key": "scarrick"
      },
      {
-      "n": "Malenstyn",
-      "full": "Beck Malenstyn",
-      "cap": 2.917,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Polin",
+      "full": "Jason Polin",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "bmalenstyn"
+      "key": "jpolin"
      }
     ],
     "total": 4.77
+   },
+   {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "C. Ellis",
+      "full": "C. Ellis",
+      "cap": null,
+      "yrs": null,
+      "key": "cellis",
+      "note": "dressed; cap hit not found"
+     },
+     {
+      "n": "J.Kulich",
+      "full": "J.Kulich",
+      "cap": null,
+      "yrs": null,
+      "key": "j",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
    },
    {
     "label": "D1",
@@ -242,16 +255,16 @@
       "key": "ctimmins"
      },
      {
-      "n": "Metsa",
-      "full": "Zach Metsa",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
+      "n": "Crevier",
+      "full": "Louis Crevier",
+      "cap": 0.9,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "zmetsa"
+      "kind": "RFA",
+      "key": "lcrevier"
      }
     ],
-    "total": 3.05
+    "total": 3.1
    },
    {
     "label": "G",
@@ -265,30 +278,25 @@
       "kind": "UFA",
       "key": "uluukkonen",
       "note": "confirmed starter"
-     },
-     {
-      "n": "Lyon",
-      "full": "Alex Lyon",
-      "cap": 1.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "alyon",
-      "note": "backup"
      }
     ],
-    "total": 6.25
+    "total": 4.75
    }
   ],
   "injuries": [
    {
-    "n": "Crevier",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.9
+    "n": "Kulich",
+    "status": "Not dressed",
+    "cap": 0.887
    },
    {
-    "n": "Ellis",
-    "status": "Healthy scratch (projected)",
+    "n": "Lyon",
+    "status": "Not dressed",
+    "cap": 1.5
+   },
+   {
+    "n": "Metsa",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
@@ -320,7 +328,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
   "_starter": "Luukkonen",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-30T18:02:26.111Z",
+  "_dfo_upd": "2026-12-30T23:40:16.106Z",
   "_dressed": {
    "zbenson": [
     "Benson",
@@ -338,10 +346,6 @@
     "Zucker",
     4.75
    ],
-   "jkulich": [
-    "Kulich",
-    0.887
-   ],
    "khelenius": [
     "Helenius",
     0.954
@@ -350,25 +354,33 @@
     "Krebs",
     4.5
    ],
-   "jdanforth": [
-    "Danforth",
-    1.8
-   ],
    "tkozak": [
     "Kozak",
     0.875
    ],
-   "jpolin": [
-    "Polin",
-    0.85
+   "jdanforth": [
+    "Danforth",
+    1.8
+   ],
+   "bmalenstyn": [
+    "Malenstyn",
+    2.917
    ],
    "scarrick": [
     "Carrick",
     1.0
    ],
-   "bmalenstyn": [
-    "Malenstyn",
-    2.917
+   "jpolin": [
+    "Polin",
+    0.85
+   ],
+   "cellis": [
+    "C. Ellis",
+    null
+   ],
+   "j": [
+    "J.Kulich",
+    null
    ],
    "ozellweger": [
     "Zellweger",
@@ -390,17 +402,13 @@
     "Timmins",
     2.2
    ],
-   "zmetsa": [
-    "Metsa",
-    0.85
+   "lcrevier": [
+    "Crevier",
+    0.9
    ],
    "uluukkonen": [
     "Luukkonen",
     4.75
-   ],
-   "alyon": [
-    "Lyon",
-    1.5
    ]
   }
  },
@@ -419,8 +427,8 @@
   "goalies": 8.0,
   "avg_skater": 5.4,
   "top_paid": "Barkov $10.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:51 AM ET (based on last game, Dec 28)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -656,12 +664,12 @@
   "injuries": [
    {
     "n": "Imama",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
     "n": "Gudas",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
@@ -673,7 +681,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
   "_starter": "Markstrom",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-29T14:51:47.505Z",
+  "_dfo_upd": "2026-12-30T23:39:14.836Z",
   "_dressed": {
    "btkachuk": [
     "B. Tkachuk",
@@ -762,26 +770,27 @@
    "label": "Top line vs top line",
    "away": 21.59,
    "home": 26.83,
-   "take": "Florida's top line dresses $26.83M, which is $5.24M more than Buffalo's $21.59M unit."
+   "take": "Panthers' top line costs $5.24M more; Sabres need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 14.1,
    "home": 11.85,
-   "take": "Buffalo's top defensive pairing costs $14.10M, edging Florida's $11.85M top pair by $2.25M."
+   "take": "Sabres' top pair costs $2.25M more; Panthers need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 4.75,
    "home": 6.0,
-   "take": "In net, Florida starts Markstrom at $6.00M against Buffalo's Luukkonen at $4.75M."
+   "take": "Luukkonen ($4.75M, confirmed starter) vs Markstrom ($6.00M, confirmed starter): Markstrom costs $1.25M more in the crease."
   }
  ],
  "notes": [
-  "Buffalo leaves $7.95M on the sidelines with Norris listed as out.",
-  "Dahlin is the highest-paid player dressed tonight at $11.00M.",
-  "Zucker is playing on an expiring one-year deal at $4.75M for Buffalo.",
-  "Florida dresses an inexpensive third defensive pairing totaling just $2.05M."
+  "Biggest cap hit in the game: Dahlin (BUF) at $11.00M.",
+  "Bargain in a top spot: Helenius (BUF) plays L2 for $0.95M.",
+  "Contracts ending this season: Zucker (BUF, $4.75M, UFA), Helenius (BUF, $0.95M, RFA), Danforth (BUF, $1.80M, UFA), Carrick (BUF, $1.00M, UFA), Polin (BUF, $0.85M, UFA).",
+  "BUF's injured or out players carry $20.59M in cap hit (Kulich, Lyon, Metsa, Grzelcyk, Samuelsson, Ostlund, Norris, Quinn).",
+  "FLA's injured or out players carry $1.75M in cap hit (Imama, Gadjovich)."
  ],
  "sources": [
   {
@@ -801,11 +810,12 @@
    "url": "https://www.nhl.com/gamecenter/2026020638"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Wed Dec 30, 6:30 PM ET",
- "lineup_checked": "2026-12-30T18:30-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Wed Dec 30, 7:15 PM ET",
+ "lineup_checked": "2026-12-30T19:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -818,12 +828,10 @@
   "FLA: Markstrom now in net (was Schmid)",
   "BUF: Luukkonen confirmed as starter",
   "FLA: Markstrom confirmed as starter",
-  "BUF: Zucker ($4.75M) in; Quinn ($3.38M) out"
+  "BUF: Zucker ($4.75M) in; Quinn ($3.38M) out",
+  "BUF: C. Ellis (unconfirmed), J.Kulich (unconfirmed), Crevier ($0.90M) in; Kulich ($0.89M), Metsa ($0.85M), Lyon ($1.50M) out"
  ],
- "_ai": true,
+ "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-30T19:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
