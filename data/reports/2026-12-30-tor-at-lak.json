@@ -813,13 +813,14 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Wed Dec 30, 7:00 PM ET",
- "lineup_checked": "2026-12-30T19:00-05:00",
+ "generated": "Updated Wed Dec 30, 8:30 PM ET",
+ "lineup_checked": "2026-12-30T20:30-05:00",
  "lineup_checks": [
   "dfo",
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
   "TOR: Bobrovsky now in net (was Stolarz)",
@@ -828,7 +829,7 @@
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-30T20:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2026-12-30T21:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }
