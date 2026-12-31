@@ -4,30 +4,30 @@
  "nhl_id": 2026020649,
  "away_nick": "Rangers",
  "home_nick": "Stars",
- "headline": "Rangers dress $21.97M more than the Stars tonight",
+ "headline": "New York Rangers dresses $11.27M more than Dallas Stars tonight",
  "date": "Thu, Dec 31, 2026",
  "time": "9:00 PM ET",
  "venue": "American Airlines Center",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: DAL lineup lists only 11 forwards and 6 defensemen, so its dressed total may be low. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$6.57M",
-   "sub": "NYR $16.89M vs DAL $10.32M"
+   "value": "$2.28M",
+   "sub": "NYR $16.89M vs DAL $19.17M"
   },
   {
    "label": "In net",
-   "value": "$4.00M vs $8.25M",
-   "sub": "Korpisalo vs Oettinger"
+   "value": "$4.00M vs $1.05M",
+   "sub": "Korpisalo vs DeSmith"
   },
   {
    "label": "Not dressed, NYR",
-   "value": "$22.32M",
-   "sub": "Raddysh, Rempe, Del Gaizo, Shesterkin"
+   "value": "$22.12M",
+   "sub": "Raddysh, Rempe, Sasson, Del Gaizo"
   },
   {
    "label": "Not dressed, DAL",
-   "value": "$44.14M",
+   "value": "$33.24M",
    "sub": "D. Hryckowian, Burroughs, Capobianco, Duchene"
   }
  ],
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 86.2,
-  "fwd": 51.62,
+  "dressed_total": 86.4,
+  "fwd": 51.82,
   "def": 29.7,
   "goalies": 4.88,
-  "avg_skater": 4.52,
+  "avg_skater": 4.53,
   "top_paid": "Dorofeyev $11.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 9:28 AM ET (based on last game, Dec 29)",
+  "lineup_source": "Daily Faceoff, updated Dec 31, 1:05 PM ET (via Vince Mercogliano)",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Sasson",
-      "full": "Max Sasson",
-      "cap": 1.0,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Veleno",
+      "full": "Joe Veleno",
+      "cap": 1.2,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "msasson"
+      "key": "jveleno"
      },
      {
       "n": "Laba",
@@ -179,7 +179,7 @@
       "key": "jchmelar"
      }
     ],
-    "total": 2.89
+    "total": 3.09
    },
    {
     "label": "D1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jkorpisalo",
-      "note": "projected starter"
+      "note": "likely starter"
      },
      {
       "n": "Garand",
@@ -292,6 +292,11 @@
     "cap": 0.975
    },
    {
+    "n": "Sasson",
+    "status": "Healthy scratch (projected)",
+    "cap": 1.0
+   },
+   {
     "n": "Del Gaizo",
     "status": "Healthy scratch (projected)",
     "cap": null
@@ -302,9 +307,9 @@
     "cap": 11.568
    },
    {
-    "n": "Veleno",
+    "n": "Smits",
     "status": "IR",
-    "cap": 1.2
+    "cap": 1.075
    },
    {
     "n": "Tolvanen",
@@ -315,17 +320,12 @@
     "n": "Bjorkstrand",
     "status": "IR",
     "cap": 4.5
-   },
-   {
-    "n": "Smits",
-    "status": "IR",
-    "cap": 1.075
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
   "_starter": "Korpisalo",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-30T14:28:18.664Z",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2026-12-31T18:05:49.003Z",
   "_dressed": {
    "gperreault": [
     "Perreault",
@@ -363,9 +363,9 @@
     "Tarasenko",
     2.689
    ],
-   "msasson": [
-    "Sasson",
-    1.0
+   "jveleno": [
+    "Veleno",
+    1.2
    ],
    "nlaba": [
     "Laba",
@@ -418,26 +418,27 @@
   "ltir": "n/a",
   "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 64.23,
-  "fwd": 26.02,
+  "dressed_total": 75.13,
+  "fwd": 35.87,
   "def": 29.96,
-  "goalies": 8.25,
-  "avg_skater": 3.29,
+  "goalies": 9.3,
+  "avg_skater": 3.66,
   "top_paid": "Harley $10.59M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 31, 12:25 PM ET (based on last game, Dec 29)",
+  "lineup_source": "Daily Faceoff, updated Dec 31, 1:03 PM ET (via Robert Tiffin)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Kiviranta",
-      "full": "Joel Kiviranta",
-      "cap": 1.0,
+      "n": "Seguin",
+      "full": "Tyler Seguin",
+      "cap": 9.85,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "jkiviranta"
+      "key": "tseguin",
+      "note": "game-time decision"
      },
      {
       "n": "Hintz",
@@ -459,7 +460,7 @@
       "note": "game-time decision"
      }
     ],
-    "total": 10.32
+    "total": 19.17
    },
    {
     "label": "L2",
@@ -498,13 +499,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Back",
-      "full": "Oskar Back",
-      "cap": 0.825,
+      "n": "Kiviranta",
+      "full": "Joel Kiviranta",
+      "cap": 1.0,
       "yrs": "1 yr, UFA",
       "exp_this_season": true,
       "kind": "UFA",
-      "key": "oback"
+      "key": "jkiviranta"
      },
      {
       "n": "Steel",
@@ -516,21 +517,6 @@
       "key": "ssteel"
      },
      {
-      "n": "Perron",
-      "full": "David Perron",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "dperron"
-     }
-    ],
-    "total": 3.77
-   },
-   {
-    "label": "L4",
-    "players": [
-     {
       "n": "Blackwell",
       "full": "Colin Blackwell",
       "cap": 0.85,
@@ -538,6 +524,30 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "cblackwell"
+     }
+    ],
+    "total": 3.95
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Perron",
+      "full": "David Perron",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "dperron"
+     },
+     {
+      "n": "Back",
+      "full": "Oskar Back",
+      "cap": 0.825,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "oback"
      },
      {
       "n": "Seminoff",
@@ -549,7 +559,7 @@
       "key": "mseminoff"
      }
     ],
-    "total": 1.73
+    "total": 2.55
    },
    {
     "label": "D1",
@@ -627,16 +637,27 @@
     "label": "G",
     "players": [
      {
+      "n": "DeSmith",
+      "full": "Casey DeSmith",
+      "cap": 1.05,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "cdesmith",
+      "note": "confirmed starter"
+     },
+     {
       "n": "Oettinger",
       "full": "Jake Oettinger",
       "cap": 8.25,
       "yrs": "7 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "joettinger"
+      "key": "joettinger",
+      "note": "backup"
      }
     ],
-    "total": 8.25
+    "total": 9.3
    }
   ],
   "injuries": [
@@ -666,11 +687,6 @@
     "cap": 12.0
    },
    {
-    "n": "Seguin",
-    "status": "IR",
-    "cap": 9.85
-   },
-   {
     "n": "Faksa",
     "status": "IR",
     "cap": 2.0
@@ -679,21 +695,16 @@
     "n": "Robertson",
     "status": "Day-to-day",
     "cap": 12.0
-   },
-   {
-    "n": "DeSmith",
-    "status": "Out",
-    "cap": 1.05
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
-  "_starter": "Oettinger",
+  "_starter": "DeSmith",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-31T17:25:35.914Z",
+  "_dfo_upd": "2026-12-31T18:03:18.027Z",
   "_dressed": {
-   "jkiviranta": [
-    "Kiviranta",
-    1.0
+   "tseguin": [
+    "Seguin",
+    9.85
    ],
    "rhintz": [
     "Hintz",
@@ -715,21 +726,25 @@
     "Benn",
     0.85
    ],
-   "oback": [
-    "Back",
-    0.825
+   "jkiviranta": [
+    "Kiviranta",
+    1.0
    ],
    "ssteel": [
     "Steel",
     2.1
    ],
+   "cblackwell": [
+    "Blackwell",
+    0.85
+   ],
    "dperron": [
     "Perron",
     0.85
    ],
-   "cblackwell": [
-    "Blackwell",
-    0.85
+   "oback": [
+    "Back",
+    0.825
    ],
    "mseminoff": [
     "Seminoff",
@@ -759,6 +774,10 @@
     "Myers",
     3.0
    ],
+   "cdesmith": [
+    "DeSmith",
+    1.05
+   ],
    "joettinger": [
     "Oettinger",
     8.25
@@ -769,28 +788,27 @@
   {
    "label": "Top line vs top line",
    "away": 16.89,
-   "home": 10.32,
-   "take": "Rangers' top line costs $6.57M more; Stars need theirs to outplay the price tag."
+   "home": 19.17,
+   "take": "Dallas features the pricier top line tonight at $19.17M compared to $16.89M for New York's first unit."
   },
   {
    "label": "Top pair vs top pair",
    "away": 16.5,
    "home": 13.7,
-   "take": "Rangers' top pair costs $2.80M more; Stars need theirs to outplay the price tag."
+   "take": "New York holds the spending edge on the top defense pairing with $16.50M dressed against Dallas's $13.70M duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 4.0,
-   "home": 8.25,
-   "take": "Korpisalo ($4.00M, projected starter) vs Oettinger ($8.25M, starter): Oettinger costs $4.25M more in the crease."
+   "home": 1.05,
+   "take": "The Stars dress $9.30M in net tonight compared to $4.88M for the Rangers."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Dorofeyev (NYR) at $11.00M.",
-  "Bargain in a top spot: Benn (DAL) plays L2 for $0.85M.",
-  "Contracts ending this season: Perreault (NYR, $0.94M, RFA), Kartye (NYR, $1.25M, RFA), Cuylle (NYR, $3.90M, RFA), Tarasenko (NYR, $2.69M, UFA), Laba (NYR, $0.94M, RFA).",
-  "NYR's injured or out players carry $22.32M in cap hit (Raddysh, Rempe, Shesterkin, Veleno, Tolvanen, Bjorkstrand, Smits).",
-  "DAL's injured or out players carry $44.14M in cap hit (D. Hryckowian, Burroughs, Capobianco, Duchene, Rantanen, Seguin, Faksa, Robertson, DeSmith)."
+  "Dallas has massive money sidelined with Robertson and Rantanen both sitting out at $12.00M each.",
+  "Dorofeyev is the highest-paid player in uniform tonight at $11.00M on the Rangers' second line.",
+  "Harley leads all active Stars skaters with a $10.59M hit on the second defense pair.",
+  "Seguin is playing on an expiring $9.85M contract for Dallas."
  ],
  "sources": [
   {
@@ -810,9 +828,9 @@
    "url": "https://www.nhl.com/gamecenter/2026020649"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 31, 1:00 PM ET",
- "lineup_checked": "2026-12-31T13:00-05:00",
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Thu Dec 31, 1:30 PM ET",
+ "lineup_checked": "2026-12-31T13:30-05:00",
  "lineup_checks": [
   "dfo",
   "t720"
@@ -820,9 +838,12 @@
  "lineup_changes": [
   "NYR: Korpisalo now in net (was Garand)",
   "DAL: Halverson ($0.85M) out",
-  "DAL: Oettinger confirmed as starter"
+  "DAL: Oettinger confirmed as starter",
+  "NYR: Veleno ($1.20M) in; Sasson ($1.00M) out",
+  "DAL: Seguin ($9.85M), DeSmith ($1.05M) in",
+  "DAL: DeSmith now in net (was Oettinger)"
  ],
- "_ai": false,
+ "_ai": true,
  "code_v": 4,
  "next_check": {
   "at": "2026-12-31T15:00:00-05:00",
