@@ -47,7 +47,7 @@
   "avg_skater": 4.62,
   "top_paid": "Tuch $10.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 3:58 PM ET (via Sammi Silber)",
+  "lineup_source": "Daily Faceoff, updated Dec 31, 8:00 AM ET (based on last game, Dec 30)",
   "lines": [
    {
     "label": "L1",
@@ -305,7 +305,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Lindgren",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-30T20:58:07.655Z",
+  "_dfo_upd": "2026-12-31T13:00:45.442Z",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -793,9 +793,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 31, 2:00 AM ET",
- "lineup_checked": "2026-12-31T02:00-05:00",
+ "generated": "Updated Thu Dec 31, 8:00 AM ET",
+ "lineup_checked": "2026-12-31T08:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
@@ -804,7 +805,7 @@
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-31T08:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-31T11:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }

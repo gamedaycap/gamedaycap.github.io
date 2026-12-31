@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.95M vs $0.84M",
-   "sub": "Fowler vs Hildeby"
+   "value": "$0.95M vs $9.50M",
+   "sub": "Fowler vs Vasilevskiy"
   },
   {
    "label": "Not dressed, MTL",
@@ -627,16 +627,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hildeby",
-      "full": "Dennis Hildeby",
-      "cap": 0.842,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "dhildeby",
-      "note": "projected starter"
-     },
-     {
       "n": "Vasilevskiy",
       "full": "Andrei Vasilevskiy",
       "cap": 9.5,
@@ -644,6 +634,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "avasilevskiy",
+      "note": "projected starter"
+     },
+     {
+      "n": "Hildeby",
+      "full": "Dennis Hildeby",
+      "cap": 0.842,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "dhildeby",
       "note": "backup"
      }
     ],
@@ -688,7 +688,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
-  "_starter": "Hildeby",
+  "_starter": "Vasilevskiy",
   "_starter_status": null,
   "_dfo_upd": "2026-12-31T03:49:46.395Z",
   "_dressed": {
@@ -764,13 +764,13 @@
     "Crozier",
     0.875
    ],
-   "dhildeby": [
-    "Hildeby",
-    0.842
-   ],
    "avasilevskiy": [
     "Vasilevskiy",
     9.5
+   ],
+   "dhildeby": [
+    "Hildeby",
+    0.842
    ]
   }
  },
@@ -790,8 +790,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 0.946,
-   "home": 0.842,
-   "take": "Fowler ($0.95M, projected starter) vs Hildeby ($0.84M, projected starter): a wash in dollars, so it comes down to who's hotter."
+   "home": 9.5,
+   "take": "Fowler ($0.95M, projected starter) vs Vasilevskiy ($9.50M, projected starter): Vasilevskiy costs $8.55M more in the crease."
   }
  ],
  "notes": [
@@ -820,18 +820,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 31, 2:00 AM ET",
- "lineup_checked": "2026-12-31T02:00-05:00",
+ "generated": "Updated Thu Dec 31, 8:00 AM ET",
+ "lineup_checked": "2026-12-31T08:00-05:00",
  "lineup_checks": [
+  "t360",
   "t720"
  ],
  "lineup_changes": [
-  "TBL: Guentzel ($9.00M) in; Kucherov ($9.50M) out"
+  "TBL: Guentzel ($9.00M) in; Kucherov ($9.50M) out",
+  "TBL: Vasilevskiy now in net (was Hildeby)"
  ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-31T08:00:00-05:00",
-  "label": "about 6 hours before puck drop"
+  "at": "2026-12-31T11:00:00-05:00",
+  "label": "about 3 hours before puck drop"
  }
 }
