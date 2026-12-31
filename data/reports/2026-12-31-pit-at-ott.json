@@ -36,7 +36,7 @@
   "abbr": "PIT",
   "color": "#000000",
   "cap_total": 97.45,
-  "cap_space": 12.34,
+  "cap_space": 12.46,
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -408,10 +408,10 @@
   "name": "Ottawa Senators",
   "abbr": "OTT",
   "color": "#000000",
-  "cap_total": 100.96,
-  "cap_space": 5.73,
+  "cap_total": 100.46,
+  "cap_space": 6.73,
   "ltir": "n/a",
-  "roster": "22/23 active",
+  "roster": "21/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
   "dressed_total": 87.65,
   "fwd": 49.07,
@@ -803,14 +803,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 2:00 PM ET",
- "lineup_checked": "2026-12-30T14:00-05:00",
- "lineup_checks": [],
+ "generated": "Updated Thu Dec 31, 2:00 AM ET",
+ "lineup_checked": "2026-12-31T02:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-31T02:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-31T08:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

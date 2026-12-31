@@ -4,7 +4,7 @@
  "nhl_id": 2026020644,
  "away_nick": "Canadiens",
  "home_nick": "Lightning",
- "headline": "Lightning dress $5.42M more than the Canadiens today",
+ "headline": "Lightning dress $4.92M more than the Canadiens today",
  "date": "Thu, Dec 31, 2026",
  "time": "2:00 PM ET",
  "venue": "Benchmark International Arena",
@@ -12,8 +12,8 @@
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$0.27M",
-   "sub": "MTL $19.93M vs TBL $20.20M"
+   "value": "$0.23M",
+   "sub": "MTL $19.93M vs TBL $19.70M"
   },
   {
    "label": "In net",
@@ -27,7 +27,7 @@
   },
   {
    "label": "Not dressed, TBL",
-   "value": "$22.93M",
+   "value": "$13.93M",
    "sub": "Holmberg, Geekie, Lilleberg, Gourde"
   }
  ],
@@ -404,31 +404,32 @@
   "name": "Tampa Bay Lightning",
   "abbr": "TBL",
   "color": "#013E7D",
-  "cap_total": 103.46,
-  "cap_space": 1.02,
+  "cap_total": 98.46,
+  "cap_space": 10.53,
   "ltir": "n/a",
-  "roster": "23/23 active",
+  "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.89,
-  "fwd": 38.12,
+  "dressed_total": 81.39,
+  "fwd": 37.62,
   "def": 33.43,
   "goalies": 10.34,
-  "avg_skater": 3.97,
+  "avg_skater": 3.95,
   "top_paid": "Point $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 9:26 AM ET (based on last game, Dec 29)",
+  "lineup_source": "Daily Faceoff, updated Dec 30, 10:49 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Goncalves",
-      "full": "Gage Goncalves",
-      "cap": 1.2,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ggoncalves"
+      "n": "Guentzel",
+      "full": "Jake Guentzel",
+      "cap": 9.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jguentzel",
+      "note": "game-time decision"
      },
      {
       "n": "Point",
@@ -440,16 +441,16 @@
       "key": "bpoint"
      },
      {
-      "n": "Kucherov",
-      "full": "Nikita Kucherov",
-      "cap": 9.5,
-      "yrs": "1 yr, ufa",
+      "n": "Goncalves",
+      "full": "Gage Goncalves",
+      "cap": 1.2,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "ufa",
-      "key": "nkucherov"
+      "kind": "RFA",
+      "key": "ggoncalves"
      }
     ],
-    "total": 20.2
+    "total": 19.7
    },
    {
     "label": "L2",
@@ -681,11 +682,6 @@
     "cap": 6.5
    },
    {
-    "n": "Guentzel",
-    "status": "Day-to-day",
-    "cap": 9.0
-   },
-   {
     "n": "D'Astous",
     "status": "Day-to-day",
     "cap": 0.875
@@ -694,19 +690,19 @@
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Hildeby",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-30T14:26:54.730Z",
+  "_dfo_upd": "2026-12-31T03:49:46.395Z",
   "_dressed": {
-   "ggoncalves": [
-    "Goncalves",
-    1.2
+   "jguentzel": [
+    "Guentzel",
+    9.0
    ],
    "bpoint": [
     "Point",
     9.5
    ],
-   "nkucherov": [
-    "Kucherov",
-    9.5
+   "ggoncalves": [
+    "Goncalves",
+    1.2
    ],
    "imikheyev": [
     "Mikheyev",
@@ -782,8 +778,8 @@
   {
    "label": "Top line vs top line",
    "away": 19.93,
-   "home": 20.2,
-   "take": "Within $0.27M of each other: an even top line in dollars."
+   "home": 19.7,
+   "take": "Within $0.23M of each other: an even top line in dollars."
   },
   {
    "label": "Top pair vs top pair",
@@ -803,7 +799,7 @@
   "Bargain in a top spot: Girgensons (TBL) plays L2 for $0.93M.",
   "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Kreider (MTL, $2.15M, UFA), Anderson (MTL, $5.50M, UFA), F. Xhekaj (MTL, $0.94M, RFA).",
   "MTL's injured or out players carry $24.55M in cap hit (Berard, Reinbacher, Demidov, Slafkovsky, Larkin, Guhle).",
-  "TBL's injured or out players carry $22.93M in cap hit (Holmberg, Geekie, Lilleberg, Gourde, O'Reilly, Hagel, Guentzel, D'Astous)."
+  "TBL's injured or out players carry $13.93M in cap hit (Holmberg, Geekie, Lilleberg, Gourde, O'Reilly, Hagel, D'Astous)."
  ],
  "sources": [
   {
@@ -824,14 +820,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 2:00 PM ET",
- "lineup_checked": "2026-12-30T14:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Thu Dec 31, 2:00 AM ET",
+ "lineup_checked": "2026-12-31T02:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "TBL: Guentzel ($9.00M) in; Kucherov ($9.50M) out"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-31T02:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-31T08:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

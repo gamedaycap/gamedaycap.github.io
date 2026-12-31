@@ -4,7 +4,7 @@
  "nhl_id": 2026020645,
  "away_nick": "Capitals",
  "home_nick": "Blue Jackets",
- "headline": "Blue Jackets dress $6.62M more than the Capitals today",
+ "headline": "Blue Jackets dress $0.49M more than the Capitals today",
  "date": "Thu, Dec 31, 2026",
  "time": "2:00 PM ET",
  "venue": "Nationwide Arena",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, WSH",
-   "value": "$17.98M",
-   "sub": "Liljegren, St. Ivany, Jenner, Kyrou"
+   "value": "$11.85M",
+   "sub": "Frank, Liljegren, St. Ivany, Jenner"
   },
   {
    "label": "Not dressed, CBJ",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 85.89,
-  "fwd": 46.54,
+  "dressed_total": 92.02,
+  "fwd": 52.67,
   "def": 30.5,
   "goalies": 8.85,
-  "avg_skater": 4.28,
+  "avg_skater": 4.62,
   "top_paid": "Tuch $10.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 9:53 AM ET (based on last game, Dec 28)",
+  "lineup_source": "Daily Faceoff, updated Dec 30, 3:58 PM ET (via Sammi Silber)",
   "lines": [
    {
     "label": "L1",
@@ -152,13 +152,13 @@
     "label": "L4",
     "players": [
      {
-      "n": "Frank",
-      "full": "Ethen Frank",
-      "cap": 2.0,
-      "yrs": "2 yrs, UFA",
+      "n": "Miroshnichenko",
+      "full": "Ivan Miroshnichenko",
+      "cap": 0.925,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "efrank"
+      "kind": "RFA",
+      "key": "imiroshnichenko"
      },
      {
       "n": "Sourdif",
@@ -170,16 +170,16 @@
       "key": "jsourdif"
      },
      {
-      "n": "Miroshnichenko",
-      "full": "Ivan Miroshnichenko",
-      "cap": 0.925,
-      "yrs": "2 yrs, RFA",
+      "n": "Kyrou",
+      "full": "Jordan Kyrou",
+      "cap": 8.125,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "imiroshnichenko"
+      "kind": "UFA",
+      "key": "jkyrou"
      }
     ],
-    "total": 3.75
+    "total": 9.88
    },
    {
     "label": "D1",
@@ -282,6 +282,11 @@
   ],
   "injuries": [
    {
+    "n": "Frank",
+    "status": "Healthy scratch (projected)",
+    "cap": 2.0
+   },
+   {
     "n": "Liljegren",
     "status": "Healthy scratch (projected)",
     "cap": 3.25
@@ -295,17 +300,12 @@
     "n": "Jenner",
     "status": "Out",
     "cap": 5.75
-   },
-   {
-    "n": "Kyrou",
-    "status": "Day-to-day",
-    "cap": 8.125
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Lindgren",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-29T14:53:15.347Z",
+  "_dfo_upd": "2026-12-30T20:58:07.655Z",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -343,17 +343,17 @@
     "Beauvillier",
     2.75
    ],
-   "efrank": [
-    "Frank",
-    2.0
+   "imiroshnichenko": [
+    "Miroshnichenko",
+    0.925
    ],
    "jsourdif": [
     "Sourdif",
     0.825
    ],
-   "imiroshnichenko": [
-    "Miroshnichenko",
-    0.925
+   "jkyrou": [
+    "Kyrou",
+    8.125
    ],
    "jchychrun": [
     "Chychrun",
@@ -394,7 +394,7 @@
   "abbr": "CBJ",
   "color": "#00285C",
   "cap_total": 103.66,
-  "cap_space": 0.93,
+  "cap_space": 0.94,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -771,7 +771,7 @@
   "Biggest cap hit in the game: Fantilli (CBJ) at $13.75M.",
   "Bargain in a top spot: Del Bel Belluz (CBJ) plays L1 for $0.86M.",
   "Contracts ending this season: Leonard (WSH, $0.95M, RFA), I. Protas (WSH, $0.93M, RFA), Ovechkin (WSH, $4.25M, UFA), Beauvillier (WSH, $2.75M, UFA), Sourdif (WSH, $0.82M, RFA).",
-  "WSH's injured or out players carry $17.98M in cap hit (Liljegren, St. Ivany, Jenner, Kyrou).",
+  "WSH's injured or out players carry $11.85M in cap hit (Frank, Liljegren, St. Ivany, Jenner).",
   "CBJ's injured or out players carry $9.45M in cap hit (Lomberg, Christiansen, Olivier, Voronkov)."
  ],
  "sources": [
@@ -793,14 +793,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 2:00 PM ET",
- "lineup_checked": "2026-12-30T14:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Thu Dec 31, 2:00 AM ET",
+ "lineup_checked": "2026-12-31T02:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "WSH: Kyrou ($8.12M) in; Frank ($2.00M) out"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-31T02:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-31T08:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
