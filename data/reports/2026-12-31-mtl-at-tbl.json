@@ -4,16 +4,16 @@
  "nhl_id": 2026020644,
  "away_nick": "Canadiens",
  "home_nick": "Lightning",
- "headline": "Lightning dress $4.92M more than the Canadiens today",
+ "headline": "Lightning dress $6.57M more than the Canadiens today",
  "date": "Thu, Dec 31, 2026",
  "time": "2:00 PM ET",
  "venue": "Benchmark International Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$0.23M",
-   "sub": "MTL $19.93M vs TBL $19.70M"
+   "value": "$4.82M",
+   "sub": "MTL $19.93M vs TBL $24.75M"
   },
   {
    "label": "In net",
@@ -22,12 +22,12 @@
   },
   {
    "label": "Not dressed, MTL",
-   "value": "$24.55M",
-   "sub": "Berard, Reinbacher, Demidov, Slafkovsky"
+   "value": "$26.19M",
+   "sub": "Texier, Engstrom, Demidov, Slafkovsky"
   },
   {
    "label": "Not dressed, TBL",
-   "value": "$13.93M",
+   "value": "$13.06M",
    "sub": "Holmberg, Geekie, Lilleberg, Gourde"
   }
  ],
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 76.47,
-  "fwd": 44.06,
-  "def": 30.5,
+  "dressed_total": 74.84,
+  "fwd": 42.42,
+  "def": 30.51,
   "goalies": 1.91,
-  "avg_skater": 4.14,
+  "avg_skater": 4.05,
   "top_paid": "Dobson $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 12:57 PM ET (via Marc-Olivier Cook)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -86,16 +86,6 @@
     "label": "L2",
     "players": [
      {
-      "n": "Texier",
-      "full": "Alexandre Texier",
-      "cap": 2.5,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "atexier",
-      "note": "game-time decision"
-     },
-     {
       "n": "Newhook",
       "full": "Alex Newhook",
       "cap": 2.9,
@@ -103,6 +93,15 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "anewhook"
+     },
+     {
+      "n": "Danault",
+      "full": "Phillip Danault",
+      "cap": 5.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pdanault"
      },
      {
       "n": "Kapanen",
@@ -114,7 +113,7 @@
       "key": "okapanen"
      }
     ],
-    "total": 6.34
+    "total": 9.34
    },
    {
     "label": "L3",
@@ -162,15 +161,6 @@
       "key": "fxhekaj"
      },
      {
-      "n": "Danault",
-      "full": "Phillip Danault",
-      "cap": 5.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "pdanault"
-     },
-     {
       "n": "Beck",
       "full": "Owen Beck",
       "cap": 0.853,
@@ -178,9 +168,18 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "obeck"
+     },
+     {
+      "n": "Berard",
+      "full": "Brett Berard",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "bberard"
      }
     ],
-    "total": 7.29
+    "total": 2.65
    },
    {
     "label": "D1",
@@ -243,16 +242,16 @@
       "key": "axhekaj"
      },
      {
-      "n": "Engstrom",
-      "full": "Adam Engstrom",
-      "cap": 0.897,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
+      "n": "Reinbacher",
+      "full": "David Reinbacher",
+      "cap": 0.909,
+      "yrs": null,
+      "exp_this_season": false,
       "kind": "RFA",
-      "key": "aengstrom"
+      "key": "dreinbacher"
      }
     ],
-    "total": 2.4
+    "total": 2.41
    },
    {
     "label": "G",
@@ -265,7 +264,7 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "jfowler",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Dobes",
@@ -283,14 +282,14 @@
   ],
   "injuries": [
    {
-    "n": "Berard",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.85
+    "n": "Texier",
+    "status": "Healthy scratch",
+    "cap": 2.5
    },
    {
-    "n": "Reinbacher",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.909
+    "n": "Engstrom",
+    "status": "Healthy scratch",
+    "cap": 0.897
    },
    {
     "n": "Demidov",
@@ -315,8 +314,8 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
   "_starter": "Fowler",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-30T17:57:40.267Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-31T18:35:59.229Z",
   "_dressed": {
    "ccaufield": [
     "Caufield",
@@ -330,13 +329,13 @@
     "Bolduc",
     4.2
    ],
-   "atexier": [
-    "Texier",
-    2.5
-   ],
    "anewhook": [
     "Newhook",
     2.9
+   ],
+   "pdanault": [
+    "Danault",
+    5.5
    ],
    "okapanen": [
     "Kapanen",
@@ -358,13 +357,13 @@
     "F. Xhekaj",
     0.942
    ],
-   "pdanault": [
-    "Danault",
-    5.5
-   ],
    "obeck": [
     "Beck",
     0.853
+   ],
+   "bberard": [
+    "Berard",
+    0.85
    ],
    "lhutson": [
     "Hutson",
@@ -386,9 +385,9 @@
     "A. Xhekaj",
     1.5
    ],
-   "aengstrom": [
-    "Engstrom",
-    0.897
+   "dreinbacher": [
+    "Reinbacher",
+    0.909
    ],
    "jfowler": [
     "Fowler",
@@ -409,27 +408,26 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 81.39,
-  "fwd": 37.62,
-  "def": 33.43,
+  "dressed_total": 81.41,
+  "fwd": 44.77,
+  "def": 26.3,
   "goalies": 10.34,
   "avg_skater": 3.95,
   "top_paid": "Point $9.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 10:49 PM ET (projected)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
      {
-      "n": "Guentzel",
-      "full": "Jake Guentzel",
-      "cap": 9.0,
+      "n": "Cirelli",
+      "full": "Anthony Cirelli",
+      "cap": 6.25,
       "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "jguentzel",
-      "note": "game-time decision"
+      "key": "acirelli"
      },
      {
       "n": "Point",
@@ -441,16 +439,16 @@
       "key": "bpoint"
      },
      {
-      "n": "Goncalves",
-      "full": "Gage Goncalves",
-      "cap": 1.2,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "ggoncalves"
+      "n": "Guentzel",
+      "full": "Jake Guentzel",
+      "cap": 9.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jguentzel"
      }
     ],
-    "total": 19.7
+    "total": 24.75
    },
    {
     "label": "L2",
@@ -465,15 +463,6 @@
       "key": "imikheyev"
      },
      {
-      "n": "Cirelli",
-      "full": "Anthony Cirelli",
-      "cap": 6.25,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "acirelli"
-     },
-     {
       "n": "Girgensons",
       "full": "Zemgus Girgensons",
       "cap": 0.925,
@@ -481,9 +470,18 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "zgirgensons"
+     },
+     {
+      "n": "Hedman",
+      "full": "Victor Hedman",
+      "cap": 8.0,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vhedman"
      }
     ],
-    "total": 11.03
+    "total": 12.78
    },
    {
     "label": "L3",
@@ -507,16 +505,16 @@
       "key": "djames"
      },
      {
-      "n": "Abruzzese",
-      "full": "Nick Abruzzese",
-      "cap": 0.85,
-      "yrs": "1 yr, UFA",
+      "n": "Goncalves",
+      "full": "Gage Goncalves",
+      "cap": 1.2,
+      "yrs": "1 yr, RFA",
       "exp_this_season": true,
-      "kind": "UFA",
-      "key": "nabruzzese"
+      "kind": "RFA",
+      "key": "ggoncalves"
      }
     ],
-    "total": 2.63
+    "total": 2.98
    },
    {
     "label": "L4",
@@ -564,6 +562,30 @@
       "key": "jmoser"
      },
      {
+      "n": "Crozier",
+      "full": "Maxwell Crozier",
+      "cap": 0.875,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mcrozier"
+     }
+    ],
+    "total": 7.62
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "D'Astous",
+      "full": "Charle-Edouard D'Astous",
+      "cap": 0.875,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "cdastous"
+     },
+     {
       "n": "Carlson",
       "full": "John Carlson",
       "cap": 8.5,
@@ -573,10 +595,10 @@
       "key": "jcarlson"
      }
     ],
-    "total": 15.25
+    "total": 9.38
    },
    {
-    "label": "D2",
+    "label": "D3",
     "players": [
      {
       "n": "McDonagh",
@@ -600,30 +622,6 @@
     "total": 9.3
    },
    {
-    "label": "D3",
-    "players": [
-     {
-      "n": "Hedman",
-      "full": "Victor Hedman",
-      "cap": 8.0,
-      "yrs": "3 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "vhedman"
-     },
-     {
-      "n": "Crozier",
-      "full": "Maxwell Crozier",
-      "cap": 0.875,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mcrozier"
-     }
-    ],
-    "total": 8.88
-   },
-   {
     "label": "G",
     "players": [
      {
@@ -634,7 +632,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "avasilevskiy",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Hildeby",
@@ -680,41 +678,36 @@
     "n": "Hagel",
     "status": "Day-to-day",
     "cap": 6.5
-   },
-   {
-    "n": "D'Astous",
-    "status": "Day-to-day",
-    "cap": 0.875
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Vasilevskiy",
-  "_starter_status": null,
-  "_dfo_upd": "2026-12-31T03:49:46.395Z",
+  "_starter_status": "Confirmed",
+  "_dfo_upd": "2026-12-31T18:37:09.077Z",
   "_dressed": {
-   "jguentzel": [
-    "Guentzel",
-    9.0
+   "acirelli": [
+    "Cirelli",
+    6.25
    ],
    "bpoint": [
     "Point",
     9.5
    ],
-   "ggoncalves": [
-    "Goncalves",
-    1.2
+   "jguentzel": [
+    "Guentzel",
+    9.0
    ],
    "imikheyev": [
     "Mikheyev",
     3.85
    ],
-   "acirelli": [
-    "Cirelli",
-    6.25
-   ],
    "zgirgensons": [
     "Girgensons",
     0.925
+   ],
+   "vhedman": [
+    "Hedman",
+    8.0
    ],
    "jpelletier": [
     "Pelletier",
@@ -724,9 +717,9 @@
     "James",
     0.91
    ],
-   "nabruzzese": [
-    "Abruzzese",
-    0.85
+   "ggoncalves": [
+    "Goncalves",
+    1.2
    ],
    "jviel": [
     "Viel",
@@ -744,6 +737,14 @@
     "Moser",
     6.75
    ],
+   "mcrozier": [
+    "Crozier",
+    0.875
+   ],
+   "cdastous": [
+    "D'Astous",
+    0.875
+   ],
    "jcarlson": [
     "Carlson",
     8.5
@@ -755,14 +756,6 @@
    "ecernak": [
     "Cernak",
     5.2
-   ],
-   "vhedman": [
-    "Hedman",
-    8.0
-   ],
-   "mcrozier": [
-    "Crozier",
-    0.875
    ],
    "avasilevskiy": [
     "Vasilevskiy",
@@ -778,28 +771,28 @@
   {
    "label": "Top line vs top line",
    "away": 19.93,
-   "home": 19.7,
-   "take": "Within $0.23M of each other: an even top line in dollars."
+   "home": 24.75,
+   "take": "Lightning' top line costs $4.82M more; Canadiens need theirs to outplay the price tag."
   },
   {
    "label": "Top pair vs top pair",
    "away": 18.35,
-   "home": 15.25,
-   "take": "Canadiens' top pair costs $3.10M more; Lightning need theirs to outplay the price tag."
+   "home": 7.62,
+   "take": "Canadiens' top pair costs $10.73M more; Lightning need theirs to outplay the price tag."
   },
   {
    "label": "Goalie vs goalie",
    "away": 0.946,
    "home": 9.5,
-   "take": "Fowler ($0.95M, projected starter) vs Vasilevskiy ($9.50M, projected starter): Vasilevskiy costs $8.55M more in the crease."
+   "take": "Fowler ($0.95M, confirmed starter) vs Vasilevskiy ($9.50M, confirmed starter): Vasilevskiy costs $8.55M more in the crease."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Dobson (MTL) at $9.50M.",
-  "Bargain in a top spot: Girgensons (TBL) plays L2 for $0.93M.",
-  "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Kapanen (MTL, $0.94M, RFA), Kreider (MTL, $2.15M, UFA), Anderson (MTL, $5.50M, UFA), F. Xhekaj (MTL, $0.94M, RFA).",
-  "MTL's injured or out players carry $24.55M in cap hit (Berard, Reinbacher, Demidov, Slafkovsky, Larkin, Guhle).",
-  "TBL's injured or out players carry $13.93M in cap hit (Holmberg, Geekie, Lilleberg, Gourde, O'Reilly, Hagel, D'Astous)."
+  "Bargain in a top spot: Crozier (TBL) plays D1 for $0.88M.",
+  "Contracts ending this season: Newhook (MTL, $2.90M, RFA), Danault (MTL, $5.50M, UFA), Kapanen (MTL, $0.94M, RFA), Kreider (MTL, $2.15M, UFA), Anderson (MTL, $5.50M, UFA).",
+  "MTL's injured or out players carry $26.19M in cap hit (Texier, Engstrom, Demidov, Slafkovsky, Larkin, Guhle).",
+  "TBL's injured or out players carry $13.06M in cap hit (Holmberg, Geekie, Lilleberg, Gourde, O'Reilly, Hagel)."
  ],
  "sources": [
   {
@@ -820,9 +813,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 31, 1:30 PM ET",
- "lineup_checked": "2026-12-31T13:30-05:00",
+ "generated": "Updated Thu Dec 31, 2:15 PM ET",
+ "lineup_checked": "2026-12-31T14:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -831,12 +825,13 @@
  ],
  "lineup_changes": [
   "TBL: Guentzel ($9.00M) in; Kucherov ($9.50M) out",
-  "TBL: Vasilevskiy now in net (was Hildeby)"
+  "TBL: Vasilevskiy now in net (was Hildeby)",
+  "MTL: Berard ($0.85M), Reinbacher ($0.91M) in; Texier ($2.50M), Engstrom ($0.90M) out",
+  "MTL: Fowler confirmed as starter",
+  "TBL: D'Astous ($0.88M) in; Abruzzese ($0.85M) out",
+  "TBL: Vasilevskiy confirmed as starter"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-31T14:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

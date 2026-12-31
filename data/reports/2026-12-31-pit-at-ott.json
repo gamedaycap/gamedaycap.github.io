@@ -4,11 +4,11 @@
  "nhl_id": 2026020642,
  "away_nick": "Penguins",
  "home_nick": "Senators",
- "headline": "Ottawa dresses $18.64M more than Pittsburgh tonight",
+ "headline": "Ottawa dresses $14.77M more than Pittsburgh tonight",
  "date": "Thu, Dec 31, 2026",
  "time": "2:00 PM ET",
  "venue": "Canadian Tire Centre",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,8 +22,8 @@
   },
   {
    "label": "Not dressed, PIT",
-   "value": "$25.70M",
-   "sub": "Lapierre, Blankenburg, Graves, Chinakhov"
+   "value": "$21.83M",
+   "sub": "Calvert, Blankenburg, Carlile, Graves"
   },
   {
    "label": "Not dressed, OTT",
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 69.01,
-  "fwd": 37.39,
-  "def": 27.88,
+  "dressed_total": 72.88,
+  "fwd": 37.76,
+  "def": 31.38,
   "goalies": 3.74,
-  "avg_skater": 3.63,
+  "avg_skater": 3.84,
   "top_paid": "Karlsson $11.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 10:00 AM ET (based on last game, Dec 29)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -128,13 +128,13 @@
       "key": "rmcgroarty"
      },
      {
-      "n": "Zonnon",
-      "full": "Bill Zonnon",
-      "cap": 1.075,
-      "yrs": "3 yrs, RFA",
+      "n": "Lapierre",
+      "full": "Hendrix Lapierre",
+      "cap": 1.3,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "bzonnon"
+      "key": "hlapierre"
      },
      {
       "n": "Koivunen",
@@ -146,7 +146,7 @@
       "key": "vkoivunen"
      }
     ],
-    "total": 6.03
+    "total": 6.25
    },
    {
     "label": "L4",
@@ -161,6 +161,15 @@
       "key": "esoderblom"
      },
      {
+      "n": "Zonnon",
+      "full": "Bill Zonnon",
+      "cap": 1.075,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "bzonnon"
+     },
+     {
       "n": "Dewar",
       "full": "Connor Dewar",
       "cap": 2.25,
@@ -168,18 +177,9 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "cdewar"
-     },
-     {
-      "n": "Calvert",
-      "full": "Atley Calvert",
-      "cap": 0.93,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "acalvert"
      }
     ],
-    "total": 4.3
+    "total": 4.45
    },
    {
     "label": "D1",
@@ -209,13 +209,13 @@
     "label": "D2",
     "players": [
      {
-      "n": "Carlile",
-      "full": "Declan Carlile",
-      "cap": 1.5,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Girard",
+      "full": "Samuel Girard",
+      "cap": 5.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "dcarlile"
+      "key": "sgirard"
      },
      {
       "n": "Korczak",
@@ -227,7 +227,7 @@
       "key": "kkorczak"
      }
     ],
-    "total": 4.75
+    "total": 8.25
    },
    {
     "label": "D3",
@@ -282,14 +282,19 @@
   ],
   "injuries": [
    {
-    "n": "Lapierre",
-    "status": "Healthy scratch (projected)",
-    "cap": 1.3
+    "n": "Calvert",
+    "status": "Healthy scratch",
+    "cap": 0.93
    },
    {
     "n": "Blankenburg",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.4
+   },
+   {
+    "n": "Carlile",
+    "status": "Healthy scratch",
+    "cap": 1.5
    },
    {
     "n": "Graves",
@@ -310,17 +315,12 @@
     "n": "Lizotte",
     "status": "IR",
     "cap": 2.25
-   },
-   {
-    "n": "Girard",
-    "status": "Out",
-    "cap": 5.0
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
   "_starter": "Silovs",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-30T15:00:11.154Z",
+  "_dfo_upd": "2026-12-31T18:41:27.719Z",
   "_dressed": {
    "nrobertson": [
     "Robertson",
@@ -350,9 +350,9 @@
     "McGroarty",
     0.95
    ],
-   "bzonnon": [
-    "Zonnon",
-    1.075
+   "hlapierre": [
+    "Lapierre",
+    1.3
    ],
    "vkoivunen": [
     "Koivunen",
@@ -362,13 +362,13 @@
     "Soderblom",
     1.125
    ],
+   "bzonnon": [
+    "Zonnon",
+    1.075
+   ],
    "cdewar": [
     "Dewar",
     2.25
-   ],
-   "acalvert": [
-    "Calvert",
-    0.93
    ],
    "sstastney": [
     "Stastney",
@@ -378,9 +378,9 @@
     "Karlsson",
     11.5
    ],
-   "dcarlile": [
-    "Carlile",
-    1.5
+   "sgirard": [
+    "Girard",
+    5.0
    ],
    "kkorczak": [
     "Korczak",
@@ -419,8 +419,8 @@
   "goalies": 10.45,
   "avg_skater": 4.29,
   "top_paid": "St\u00fctzle $8.35M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 9:24 AM ET (based on last game, Dec 29)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -656,7 +656,7 @@
   "injuries": [
    {
     "n": "Tomasino",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.9
    },
    {
@@ -673,7 +673,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations",
   "_starter": "Ullmark",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-30T14:24:35.909Z",
+  "_dfo_upd": "2026-12-31T18:52:10.555Z",
   "_dressed": {
    "fzetterlund": [
     "Zetterlund",
@@ -762,26 +762,27 @@
    "label": "Top line vs top line",
    "away": 17.07,
    "home": 19.73,
-   "take": "Ottawa's top line of Zetterlund, St\u00fctzle, and Cozens comes in at $19.73M, edging Pittsburgh's top trio of Robertson, Crosby, and Rust at $17.07M."
+   "take": "Ottawa's top trio of Zetterlund, St\u00fctzle, and Cozens outprices Pittsburgh's first line $19.73M to $17.07M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 13.03,
    "home": 12.65,
-   "take": "Pittsburgh takes the top defense pairing edge with Karlsson and Stastney combining for $13.03M against Ottawa's Sanderson and Zub at $12.65M."
+   "take": "Pittsburgh holds the edge on the top defensive pair, with Karlsson and Stastney combining for $13.03M against Ottawa's $12.65M duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 2.8,
    "home": 8.25,
-   "take": "Between the pipes, Ottawa confirmed starter Ullmark commands an $8.25M hit compared to Pittsburgh starter Silovs at $2.80M."
+   "take": "The starting goaltender matchup tilts heavily toward Ottawa, with Ullmark at $8.25M compared to Silovs at $2.80M."
   }
  ],
  "notes": [
-  "Karlsson carries the highest cap figure in the matchup at $11.50M on an expiring one-year UFA contract.",
-  "Pittsburgh has heavy salary sidelined with Chinakhov ($6.25M), Rakell ($5.00M), Girard ($5.00M), and Graves ($4.50M) all unavailable.",
-  "Penguins veterans Crosby ($8.70M) and Malkin ($5.50M) are both skating on one-year UFA deals.",
-  "Ottawa has $9.10M scratched or injured, led by Eklund on IR at $5.60M and Foegele out at $3.50M."
+  "Biggest cap hit in the game: Karlsson (PIT) at $11.50M.",
+  "Bargain in a top spot: Kindel (PIT) plays L2 for $0.99M.",
+  "Contracts ending this season: Crosby (PIT, $8.70M, UFA), Novak (PIT, $3.50M, UFA), Malkin (PIT, $5.50M, UFA), McGroarty (PIT, $0.95M, RFA), Soderblom (PIT, $1.12M, RFA).",
+  "PIT's injured or out players carry $21.83M in cap hit (Calvert, Blankenburg, Carlile, Graves, Chinakhov, Rakell, Lizotte).",
+  "OTT's injured or out players carry $10.00M in cap hit (Tomasino, Eklund, Foegele)."
  ],
  "sources": [
   {
@@ -802,9 +803,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 31, 1:30 PM ET",
- "lineup_checked": "2026-12-31T13:30-05:00",
+ "generated": "Updated Thu Dec 31, 2:15 PM ET",
+ "lineup_checked": "2026-12-31T14:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -813,12 +815,10 @@
  ],
  "lineup_changes": [
   "PIT: Silovs confirmed as starter",
-  "OTT: Ullmark confirmed as starter"
+  "OTT: Ullmark confirmed as starter",
+  "PIT: Lapierre ($1.30M), Girard ($5.00M) in; Calvert ($0.93M), Carlile ($1.50M) out"
  ],
  "_ai": true,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-31T14:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }

@@ -8,12 +8,12 @@
  "date": "Thu, Dec 31, 2026",
  "time": "2:00 PM ET",
  "venue": "Nationwide Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
-   "value": "$8.00M",
-   "sub": "WSH $18.41M vs CBJ $10.41M"
+   "value": "$0.79M",
+   "sub": "WSH $18.41M vs CBJ $17.62M"
   },
   {
    "label": "In net",
@@ -46,8 +46,8 @@
   "goalies": 8.85,
   "avg_skater": 4.62,
   "top_paid": "Tuch $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 31, 8:00 AM ET (based on last game, Dec 30)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -283,17 +283,17 @@
   "injuries": [
    {
     "n": "Frank",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 2.0
    },
    {
     "n": "Liljegren",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 3.25
    },
    {
     "n": "St. Ivany",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
@@ -305,7 +305,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
   "_starter": "Lindgren",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-31T13:00:45.442Z",
+  "_dfo_upd": "2026-12-31T18:40:05.160Z",
   "_dressed": {
    "aprotas": [
     "A. Protas",
@@ -404,54 +404,12 @@
   "goalies": 5.95,
   "avg_skater": 4.81,
   "top_paid": "Fantilli $13.75M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 9:21 AM ET (based on last game, Dec 29)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
     "players": [
-     {
-      "n": "Knies",
-      "full": "Matthew Knies",
-      "cap": 7.75,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mknies"
-     },
-     {
-      "n": "Del Bel Belluz",
-      "full": "Luca Del Bel Belluz",
-      "cap": 0.86,
-      "yrs": null,
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "ldelbelbelluz"
-     },
-     {
-      "n": "Johnson",
-      "full": "Kent Johnson",
-      "cap": 1.8,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
-      "kind": "RFA",
-      "key": "kjohnson"
-     }
-    ],
-    "total": 10.41
-   },
-   {
-    "label": "L2",
-    "players": [
-     {
-      "n": "Nichushkin",
-      "full": "Valeri Nichushkin",
-      "cap": 6.125,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "vnichushkin"
-     },
      {
       "n": "Monahan",
       "full": "Sean Monahan",
@@ -469,12 +427,21 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ccoyle"
+     },
+     {
+      "n": "Nichushkin",
+      "full": "Valeri Nichushkin",
+      "cap": 6.125,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "vnichushkin"
      }
     ],
     "total": 17.62
    },
    {
-    "label": "L3",
+    "label": "L2",
     "players": [
      {
       "n": "Sillinger",
@@ -505,6 +472,39 @@
      }
     ],
     "total": 24.38
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Knies",
+      "full": "Matthew Knies",
+      "cap": 7.75,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mknies"
+     },
+     {
+      "n": "Del Bel Belluz",
+      "full": "Luca Del Bel Belluz",
+      "cap": 0.86,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "ldelbelbelluz"
+     },
+     {
+      "n": "Johnson",
+      "full": "Kent Johnson",
+      "cap": 1.8,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "kjohnson"
+     }
+    ],
+    "total": 10.41
    },
    {
     "label": "L4",
@@ -591,15 +591,6 @@
     "label": "D3",
     "players": [
      {
-      "n": "Gudbranson",
-      "full": "Erik Gudbranson",
-      "cap": 1.75,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "egudbranson"
-     },
-     {
       "n": "Fabbro",
       "full": "Dante Fabbro",
       "cap": 4.125,
@@ -607,6 +598,15 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "dfabbro"
+     },
+     {
+      "n": "Gudbranson",
+      "full": "Erik Gudbranson",
+      "cap": 1.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "egudbranson"
      }
     ],
     "total": 5.88
@@ -641,12 +641,12 @@
   "injuries": [
    {
     "n": "Lomberg",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.3
    },
    {
     "n": "Christiansen",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.975
    },
    {
@@ -663,24 +663,8 @@
   "_src": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
   "_starter": "Talbot",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-30T14:21:43.634Z",
+  "_dfo_upd": "2026-12-31T18:55:38.025Z",
   "_dressed": {
-   "mknies": [
-    "Knies",
-    7.75
-   ],
-   "ldelbelbelluz": [
-    "Del Bel Belluz",
-    0.86
-   ],
-   "kjohnson": [
-    "Johnson",
-    1.8
-   ],
-   "vnichushkin": [
-    "Nichushkin",
-    6.125
-   ],
    "smonahan": [
     "Monahan",
     5.5
@@ -688,6 +672,10 @@
    "ccoyle": [
     "Coyle",
     6.0
+   ],
+   "vnichushkin": [
+    "Nichushkin",
+    6.125
    ],
    "csillinger": [
     "Sillinger",
@@ -700,6 +688,18 @@
    "cgarland": [
     "Garland",
     6.0
+   ],
+   "mknies": [
+    "Knies",
+    7.75
+   ],
+   "ldelbelbelluz": [
+    "Del Bel Belluz",
+    0.86
+   ],
+   "kjohnson": [
+    "Johnson",
+    1.8
    ],
    "mpyyhtia": [
     "Pyyhtia",
@@ -729,13 +729,13 @@
     "Mateychuk",
     0.887
    ],
-   "egudbranson": [
-    "Gudbranson",
-    1.75
-   ],
    "dfabbro": [
     "Fabbro",
     4.125
+   ],
+   "egudbranson": [
+    "Gudbranson",
+    1.75
    ],
    "ctalbot": [
     "Talbot",
@@ -792,9 +792,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 31, 1:30 PM ET",
- "lineup_checked": "2026-12-31T13:30-05:00",
+ "generated": "Updated Thu Dec 31, 2:15 PM ET",
+ "lineup_checked": "2026-12-31T14:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -807,8 +808,5 @@
  ],
  "_ai": true,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-31T14:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
