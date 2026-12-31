@@ -4,11 +4,11 @@
  "nhl_id": 2026020639,
  "away_nick": "Oilers",
  "home_nick": "Bruins",
- "headline": "Oilers dress $19.68M more than the Bruins tonight",
+ "headline": "Oilers dress $10.13M more than the Bruins tonight",
  "date": "Wed, Dec 30, 2026",
  "time": "7:30 PM ET",
  "venue": "TD Garden",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: EDM lineup lists only 13 forwards and 5 defensemen, so its dressed total may be low; no cap figure found for J. Brown (EDM), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -22,12 +22,12 @@
   },
   {
    "label": "Not dressed, EDM",
-   "value": "$13.80M",
-   "sub": "Frederic, Janmark, Mukhamadullin, Regula"
+   "value": "$15.10M",
+   "sub": "Emberson, Frederic, Janmark, Mukhamadullin"
   },
   {
    "label": "Not dressed, BOS",
-   "value": "$34.30M",
+   "value": "$26.05M",
    "sub": "Kuraly, Harris, E. Lindholm, Zadorov"
   }
  ],
@@ -40,14 +40,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 84.61,
+  "dressed_total": 83.31,
   "fwd": 47.52,
-  "def": 30.9,
+  "def": 29.6,
   "goalies": 6.19,
-  "avg_skater": 4.36,
+  "avg_skater": 4.28,
   "top_paid": "Draisaitl $14.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 12:52 PM ET (via Bob Stauffer)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -182,6 +182,20 @@
     "total": 3.29
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "J. Brown",
+      "full": "J. Brown",
+      "cap": null,
+      "yrs": null,
+      "key": "jbrown",
+      "note": "dressed; cap hit not found"
+     }
+    ],
+    "total": 0
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -240,18 +254,9 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jwalman"
-     },
-     {
-      "n": "Emberson",
-      "full": "Ty Emberson",
-      "cap": 1.3,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "temberson"
      }
     ],
-    "total": 8.3
+    "total": 7.0
    },
    {
     "label": "G",
@@ -264,7 +269,7 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "dlevi",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Jarry",
@@ -282,18 +287,23 @@
   ],
   "injuries": [
    {
+    "n": "Emberson",
+    "status": "Not dressed",
+    "cap": 1.3
+   },
+   {
     "n": "Frederic",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 3.85
    },
    {
     "n": "Janmark",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Mukhamadullin",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.75
    },
    {
@@ -319,7 +329,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
   "_starter": "Levi",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-30T17:52:12.709Z",
   "_dressed": {
    "vpodkolzin": [
@@ -370,6 +380,10 @@
     "Brazeau",
     1.5
    ],
+   "jbrown": [
+    "J. Brown",
+    null
+   ],
    "mekholm": [
     "Ekholm",
     4.0
@@ -390,10 +404,6 @@
     "Walman",
     7.0
    ],
-   "temberson": [
-    "Emberson",
-    1.3
-   ],
    "dlevi": [
     "Levi",
     0.812
@@ -413,14 +423,14 @@
   "ltir": "n/a",
   "roster": "22/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 64.93,
-  "fwd": 44.41,
+  "dressed_total": 73.18,
+  "fwd": 52.66,
   "def": 19.71,
   "goalies": 0.81,
-  "avg_skater": 3.56,
+  "avg_skater": 3.81,
   "top_paid": "Pastrnak $11.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 29, 10:57 AM ET (via Belle Fraser)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -555,6 +565,22 @@
     "total": 5.82
    },
    {
+    "label": "Extra",
+    "players": [
+     {
+      "n": "Swayman",
+      "full": "Jeremy Swayman",
+      "cap": 8.25,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jswayman",
+      "note": "dressed, not in projected lines"
+     }
+    ],
+    "total": 8.25
+   },
+   {
     "label": "D1",
     "players": [
      {
@@ -646,12 +672,12 @@
   "injuries": [
    {
     "n": "Kuraly",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.85
    },
    {
     "n": "Harris",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
@@ -673,17 +699,12 @@
     "n": "Borgen",
     "status": "IR",
     "cap": 4.1
-   },
-   {
-    "n": "Swayman",
-    "status": "Day-to-day",
-    "cap": 8.25
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
   "_starter": "DiPietro",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-29T15:57:27.542Z",
+  "_dfo_upd": "2026-12-31T00:19:01.815Z",
   "_dressed": {
    "mgeekie": [
     "Geekie",
@@ -733,6 +754,10 @@
     "Kastelic",
     1.567
    ],
+   "jswayman": [
+    "Swayman",
+    8.25
+   ],
    "jaspirot": [
     "Aspirot",
     0.887
@@ -780,15 +805,15 @@
    "label": "Goalie vs goalie",
    "away": 0.812,
    "home": 0.812,
-   "take": "Levi ($0.81M, projected starter) vs DiPietro ($0.81M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
+   "take": "Levi ($0.81M, confirmed starter) vs DiPietro ($0.81M, confirmed starter): a wash in dollars, so it comes down to who's hotter."
   }
  ],
  "notes": [
   "Biggest cap hit in the game: Draisaitl (EDM) at $14.00M.",
   "Bargain in a top spot: Poitras (BOS) plays L2 for $0.85M.",
-  "Contracts ending this season: Kapanen (EDM, $2.60M, UFA), Formenton (EDM, $0.85M, UFA), Joseph (EDM, $1.00M, UFA), Brazeau (EDM, $1.50M, UFA), Emberson (EDM, $1.30M, UFA).",
-  "EDM's injured or out players carry $14.65M in cap hit (Frederic, Jones, Mukhamadullin, Regula, Andersen, Hyman, Hallander).",
-  "BOS's injured or out players carry $34.30M in cap hit (Kuraly, Harris, E. Lindholm, Zadorov, H. Lindholm, Borgen, Swayman)."
+  "Contracts ending this season: Kapanen (EDM, $2.60M, UFA), Formenton (EDM, $0.85M, UFA), Joseph (EDM, $1.00M, UFA), Brazeau (EDM, $1.50M, UFA), Levi (EDM, $0.81M, RFA).",
+  "EDM's injured or out players carry $15.10M in cap hit (Emberson, Frederic, Mukhamadullin, Regula, Andersen, Hyman, Hallander).",
+  "BOS's injured or out players carry $26.05M in cap hit (Kuraly, Harris, E. Lindholm, Zadorov, H. Lindholm, Borgen)."
  ],
  "sources": [
   {
@@ -809,10 +834,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 7:00 PM ET",
- "lineup_checked": "2026-12-30T19:00-05:00",
+ "generated": "Updated Wed Dec 30, 7:45 PM ET",
+ "lineup_checked": "2026-12-30T19:45-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -820,12 +846,12 @@
   "t90"
  ],
  "lineup_changes": [
-  "EDM: Levi now in net (was Jarry)"
+  "EDM: Levi now in net (was Jarry)",
+  "EDM: J. Brown (unconfirmed) in; Emberson ($1.30M) out",
+  "EDM: Levi confirmed as starter",
+  "BOS: Swayman ($8.25M) in"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-30T19:30:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
