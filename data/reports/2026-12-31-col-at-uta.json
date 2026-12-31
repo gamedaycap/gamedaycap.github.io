@@ -798,10 +798,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Thu Dec 31, 4:30 PM ET",
- "lineup_checked": "2026-12-31T16:30-05:00",
+ "generated": "Updated Thu Dec 31, 5:30 PM ET",
+ "lineup_checked": "2026-12-31T17:30-05:00",
  "lineup_checks": [
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
@@ -812,7 +813,7 @@
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-31T17:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2026-12-31T18:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
