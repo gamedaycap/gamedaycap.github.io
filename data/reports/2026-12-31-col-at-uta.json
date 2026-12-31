@@ -264,7 +264,7 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "swedgewood",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Nabokov",
@@ -304,7 +304,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
   "_starter": "Wedgewood",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-30T15:05:52.340Z",
   "_dressed": {
    "alehkonen": [
@@ -394,7 +394,7 @@
   "abbr": "UTA",
   "color": "#010101",
   "cap_total": 100.39,
-  "cap_space": 6.79,
+  "cap_space": 6.86,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -405,7 +405,7 @@
   "avg_skater": 4.82,
   "top_paid": "Cooley $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 10:08 AM ET (based on last game, Dec 29)",
+  "lineup_source": "Daily Faceoff, updated Dec 30, 10:00 PM ET (via Brogan Houston)",
   "lines": [
    {
     "label": "L1",
@@ -444,13 +444,13 @@
     "label": "L2",
     "players": [
      {
-      "n": "Lee",
-      "full": "Anders Lee",
-      "cap": 5.4,
-      "yrs": "3 yrs, UFA",
+      "n": "Yamamoto",
+      "full": "Kailer Yamamoto",
+      "cap": 1.75,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "alee"
+      "key": "kyamamoto"
      },
      {
       "n": "Cooley",
@@ -471,19 +471,19 @@
       "key": "dguenther"
      }
     ],
-    "total": 22.54
+    "total": 18.89
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "Borikov",
-      "full": "Yegor Borikov",
-      "cap": 0.995,
-      "yrs": "3 yrs, RFA",
+      "n": "Lee",
+      "full": "Anders Lee",
+      "cap": 5.4,
+      "yrs": "3 yrs, UFA",
       "exp_this_season": false,
-      "kind": "RFA",
-      "key": "yborikov"
+      "kind": "UFA",
+      "key": "alee"
      },
      {
       "n": "Trocheck",
@@ -495,16 +495,16 @@
       "key": "vtrocheck"
      },
      {
-      "n": "Yamamoto",
-      "full": "Kailer Yamamoto",
-      "cap": 1.75,
-      "yrs": "2 yrs, UFA",
+      "n": "Borikov",
+      "full": "Yegor Borikov",
+      "cap": 0.995,
+      "yrs": "3 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "kyamamoto"
+      "kind": "RFA",
+      "key": "yborikov"
      }
     ],
-    "total": 8.37
+    "total": 12.02
    },
    {
     "label": "L4",
@@ -567,30 +567,6 @@
     "label": "D2",
     "players": [
      {
-      "n": "Schmidt",
-      "full": "Nate Schmidt",
-      "cap": 3.5,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "nschmidt"
-     },
-     {
-      "n": "Marino",
-      "full": "John Marino",
-      "cap": 4.4,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "jmarino"
-     }
-    ],
-    "total": 7.9
-   },
-   {
-    "label": "D3",
-    "players": [
-     {
       "n": "Simashev",
       "full": "Dmitri Simashev",
       "cap": 0.973,
@@ -610,6 +586,30 @@
      }
     ],
     "total": 1.97
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Schmidt",
+      "full": "Nate Schmidt",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nschmidt"
+     },
+     {
+      "n": "Marino",
+      "full": "John Marino",
+      "cap": 4.4,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jmarino"
+     }
+    ],
+    "total": 7.9
    },
    {
     "label": "G",
@@ -668,7 +668,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
   "_starter": "Vejmelka",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-30T15:08:02.748Z",
+  "_dfo_upd": "2026-12-31T03:00:48.694Z",
   "_dressed": {
    "ckeller": [
     "Keller",
@@ -682,9 +682,9 @@
     "Crouse",
     4.3
    ],
-   "alee": [
-    "Lee",
-    5.4
+   "kyamamoto": [
+    "Yamamoto",
+    1.75
    ],
    "lcooley": [
     "Cooley",
@@ -694,17 +694,17 @@
     "Guenther",
     7.143
    ],
-   "yborikov": [
-    "Borikov",
-    0.995
+   "alee": [
+    "Lee",
+    5.4
    ],
    "vtrocheck": [
     "Trocheck",
     5.625
    ],
-   "kyamamoto": [
-    "Yamamoto",
-    1.75
+   "yborikov": [
+    "Borikov",
+    0.995
    ],
    "jmcbain": [
     "McBain",
@@ -726,14 +726,6 @@
     "Weegar",
     6.25
    ],
-   "nschmidt": [
-    "Schmidt",
-    3.5
-   ],
-   "jmarino": [
-    "Marino",
-    4.4
-   ],
    "dsimashev": [
     "Simashev",
     0.973
@@ -741,6 +733,14 @@
    "apeeke": [
     "Peeke",
     1.0
+   ],
+   "nschmidt": [
+    "Schmidt",
+    3.5
+   ],
+   "jmarino": [
+    "Marino",
+    4.4
    ],
    "kvejmelka": [
     "Vejmelka",
@@ -769,7 +769,7 @@
    "label": "Goalie vs goalie",
    "away": 2.5,
    "home": 4.75,
-   "take": "Wedgewood ($2.50M, projected starter) vs Vejmelka ($4.75M, confirmed starter): Vejmelka costs $2.25M more in the crease."
+   "take": "Wedgewood ($2.50M, confirmed starter) vs Vejmelka ($4.75M, confirmed starter): Vejmelka costs $2.25M more in the crease."
   }
  ],
  "notes": [
@@ -798,14 +798,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Wed Dec 30, 6:00 PM ET",
- "lineup_checked": "2026-12-30T18:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Thu Dec 31, 6:00 AM ET",
+ "lineup_checked": "2026-12-31T06:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "COL: Wedgewood confirmed as starter"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2026-12-31T06:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2026-12-31T12:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
