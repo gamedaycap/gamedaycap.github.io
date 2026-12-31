@@ -1,6 +1,6 @@
 {
  "version": 9,
- "fetched": "2026-12-31T01:00+00:00",
+ "fetched": "2026-12-31T02:00+00:00",
  "season": "20262027",
  "teams": {
   "CAR": {
@@ -1131,6 +1131,39 @@
     }
    ]
   },
+  "DAL": {
+   "top": [
+    {
+     "n": "Robertson",
+     "pts": 45,
+     "g": 19,
+     "a": 26,
+     "rk": 14
+    },
+    {
+     "n": "Johnston",
+     "pts": 44,
+     "g": 21,
+     "a": 23,
+     "rk": 17
+    },
+    {
+     "n": "Rantanen",
+     "pts": 42,
+     "g": 17,
+     "a": 25,
+     "rk": 22
+    }
+   ],
+   "d": [
+    {
+     "n": "Heiskanen",
+     "pts": 22,
+     "toi": "25:34",
+     "rk": 28
+    }
+   ]
+  },
   "DET": {
    "top": [
     {
@@ -1326,6 +1359,39 @@
      "pts": 37,
      "toi": "27:22",
      "rk": 9
+    }
+   ]
+  },
+  "NYR": {
+   "top": [
+    {
+     "n": "Lafreni\u00e8re",
+     "pts": 41,
+     "g": 18,
+     "a": 23,
+     "rk": 26
+    },
+    {
+     "n": "Fox",
+     "pts": 38,
+     "g": 3,
+     "a": 35,
+     "rk": 42
+    },
+    {
+     "n": "Zibanejad",
+     "pts": 36,
+     "g": 13,
+     "a": 23,
+     "rk": 51
+    }
+   ],
+   "d": [
+    {
+     "n": "Fox",
+     "pts": 38,
+     "toi": "22:55",
+     "rk": 7
     }
    ]
   },
@@ -1871,6 +1937,30 @@
     "sv_rk": 24
    }
   ],
+  "DAL": [
+   {
+    "n": "DeSmith",
+    "full": "Casey DeSmith",
+    "gp": 10,
+    "sv": 0.872727,
+    "gaa": 3.161361,
+    "gsax": -6.2,
+    "xga": 21.8,
+    "gsax_rk": 57,
+    "sv_rk": 60
+   },
+   {
+    "n": "Oettinger",
+    "full": "Jake Oettinger",
+    "gp": 30,
+    "sv": 0.903874,
+    "gaa": 2.284632,
+    "gsax": 13.7,
+    "xga": 80.7,
+    "gsax_rk": 4,
+    "sv_rk": 19
+   }
+  ],
   "DET": [
    {
     "n": "Gibson",
@@ -2068,6 +2158,63 @@
     "xga": 0.8,
     "gsax_rk": null,
     "sv_rk": null
+   }
+  ],
+  "NYR": [
+   {
+    "n": "Reimer",
+    "full": "James Reimer",
+    "gp": 1,
+    "sv": 0.625,
+    "gaa": 9.0,
+    "gsax": -2.0,
+    "xga": 1.0,
+    "gsax_rk": null,
+    "sv_rk": null
+   },
+   {
+    "n": "Korpisalo",
+    "full": "Joonas Korpisalo",
+    "gp": 13,
+    "sv": 0.893333,
+    "gaa": 3.150709,
+    "gsax": -0.2,
+    "xga": 39.8,
+    "gsax_rk": 35,
+    "sv_rk": 32
+   },
+   {
+    "n": "Martin",
+    "full": "Spencer Martin",
+    "gp": 1,
+    "sv": 0.833333,
+    "gaa": 5.091938,
+    "gsax": -1.1,
+    "xga": 1.9,
+    "gsax_rk": null,
+    "sv_rk": null
+   },
+   {
+    "n": "Shesterkin",
+    "full": "Igor Shesterkin",
+    "gp": 5,
+    "sv": 0.926606,
+    "gaa": 1.793164,
+    "gsax": 5.0,
+    "xga": 13.0,
+    "gsax_rk": 19,
+    "sv_rk": 3
+   },
+   {
+    "n": "Garand",
+    "full": "Dylan Garand",
+    "gp": 24,
+    "sv": 0.898477,
+    "gaa": 2.80578,
+    "gsax": 1.7,
+    "xga": 62.7,
+    "gsax_rk": 30,
+    "sv_rk": 23
    }
   ],
   "OTT": [
@@ -2425,14 +2572,14 @@
     "s": "The Hockey News"
    },
    {
-    "t": "Bruins Trade Pitch Sends Zacha To Oilers For Multiple Pieces",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzRBWTJVaEUzNVhsVmNkVmp2TFJvRk8xSlBuTlBwS1QtenQ3RzkzbzRqdmhXeUlYazlfYTNtMjJLeWNCR2NHeGFMR1FUYzBRMHJnVV9rcVlVY2pybkE1aUROZ2k2RmtybXhtQThQenJoWWJHOTVjaUUyWW55RGtJU2V2Z0VudllEMUpF?oc=5",
-    "s": "Yahoo Sports"
-   },
-   {
     "t": "Bruins Practice: Swayman Reveals Cardiac Issue; Injury Updates",
     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOTZ3UUplYW9MR00wMXFQeGZRM3VmQWNjU0FSdlpsY21aSDZxSjFNY0VzWmMyRkFkM2NleTREdEdvVUVMT1daU0p4aERDVHEwY0FpbnJLOXFFOTdMY1ctUGZtRFZtVm5lRlFvSGtsMWZIMzhjbGE4ZnRsQllCdjR5MWNCU1g2c2MwMEJZOVRqUzY4aXp3dFBaUlNpcTZQV1Q3UjB3bk5jLXFjUW5o?oc=5",
     "s": "Boston Hockey Now"
+   },
+   {
+    "t": "Bruins need more balance from top line",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOUI2WURjYTBIM2Rob3JpUmM0SFNNOXdlZ3JpekVzN2RpZlRrOXFndS1XRWI1N1ZkdVhMNTFYVGN5VEx5Z0xPSHpmV0g5Y2xUa1hvQjB5SzNPeDZMZmFzSkJ3WTNBa1lXVEozNmo4MWwxaU42QXJxQWl3aU05dHNzd3dLZ0FtUQ?oc=5",
+    "s": "Boston Herald"
    }
   ],
   "BUF": [
@@ -2481,6 +2628,11 @@
   ],
   "CBJ": [
    {
+    "t": "Game Preview: NYE at NWA",
+    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zeVpqVF9rNGVuX0pUb1FBZ19mVUE1enBBYkFwOVhfd1FoakhzM3VFbUVOU1FvOWxvczF1TzZNeVlYSlJnZVdlcDYtU3hRUy04Qzh5amhUb2VscUFkakJNdnZrZnpkemM?oc=5",
+    "s": "NHL.com"
+   },
+   {
     "t": "Mathieu Olivier A Full Participant At Blue Jackets Practice; Couple More Steps Before Returning",
     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWENzLUlaMUpEM1NtbHNoS3dMWDJBTm9BSnN6VnlpcDRDM05UbGdURlpjdmJzZ2JMUnZtNzZLbEU4M3dJbzVBc3F2VEh5WFA4SG5oLUxURTR0eGZEN3JmeEw0M3lyLWFUcGVVNnlnQjIyWUx3ekZhbFY4OGFBbEtqNWYteTBlVFZwdjhJSi1vUnJZRXJaQXlxdTZaM1lTRnA0dV9GRTduZVdvWW9QRm9Tbkd6T3pNYlY5MXBRazN0aXYxdGhpbG5kZzVLTUxuWG1WZloxUUJBaWlGbG5PdWFQbGlwLVE3dHNJMkRYUzM1MA?oc=5",
     "s": "The Hockey News"
@@ -2494,11 +2646,6 @@
     "t": "Mathieu Olivier is set to return, and the Blue Jackets will have some tough lineup decisions to make",
     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXJUZ2xVa2tCc2ZESmxDZWZvU1gzMF9XeFZEcThaSjJOVGpocWdabFJHQ0tYNzZjT1hSNFV2RmdMWENxMWxjY0h1bWtBVlRwbTFZSVJmRjNHb3Q0bldPRVp2Q3VoakdGcmVmdVJrV1hiQTB6UlRJVzBUbVNRZTFoZHVyd2I3cWV1OVo4TGZqWGtQeDFTVVZpci0wQlpJRHdnMlFRN1lwRGVZajY4RWRXTDN0aEhEQ1ZJaWFzUGJyeHdEUQ?oc=5",
     "s": "Union and Blue"
-   },
-   {
-    "t": "Game Preview: Hockey night in The City of Saints",
-    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RMkxGc1dwTFNja29UcExkSkpZcksyTlMzMlJRYWRRTUVFX0d1ejFCRXZGemxDaXo3M09yTjVlM0s1Mm5ZbGtqVmhsNHUtdS10TGxZWW4ybGI4di1aUlVtNEw2dGJ4bXM?oc=5",
-    "s": "NHL.com"
    }
   ],
   "CGY": [
@@ -2525,14 +2672,14 @@
   ],
   "COL": [
    {
-    "t": "Avalanche Should Take Swing at Auston Matthews, Writes Scribe",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTUwzSW5MaVlmX2lHQjZqbkk3VXZqYnZ0QVpsU21mSlVrbS1MRXI1eEs5MWNDX3A5bDVZbmpTZFpPTlhqRXNUSXJ0UzgwaUJwajFZWnZ1RFpPTlMtSm9KZmVVUzRtTjBoZ3RwYjEyTGVJSzJfd0ZTaVFldG52dUs2YWx2RGtfNWZZU3hOWXNFdkM5SjFWaXc?oc=5",
-    "s": "Yahoo Sports"
+    "t": "NHL hosts fan fest to preview Winter Classic game between Utah Mammoth, Colorado Avalanche",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObFhoWHB1MTk4Y3hJeEJHZmhNVDcyWmM4NXhyZU9ScHNhdTN5NnZycE5KNHJQTmlIQmd3dVhBRW9ldm12VkdueXhFSm1QOHg5SEx0dnlyT1Z2QmVIVlI2SUlpTkJINWRMU1NkVzZKeEh3SjQ0NS1kYlF5bGRnOVpSSWVkR1hBbk5xcVJyY2tJek9CZVRlYWdXbndnT1N2ZVhyb3pQS2pydEhwSmdSYzYtd2VjRWhJYlBNVWxqazM2eERZcnJ3?oc=5",
+    "s": "KUTV"
    },
    {
-    "t": "NHL hosts fan fest to preview Winter Classic game between Utah Mammoth, Colorado Avalanche",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTRIaGRQTHJFZFVPdjZIYkFfcWNjdXo4UGxYaS1EODdrREJyd29KckllVEVUc19JVlYzQm52S3lBa09NUi1IODdsdERXY2JmSU5Bb0xOWUlFUUtoczRwT1ZKRXpUUTdHUXd0Z3Z3Y0RDVVlxb1ZWVWRSSkREVjNDZGVjNlFJc1ZmWUM2eGI3T2NFUlh6TlZlN21CZnZFWFBVd25iQ2ZFT0d3VG5IWnFZWFFCZw?oc=5",
-    "s": "KUTV"
+    "t": "Avalanche Could Bolster Stanley Cup Bid With Trade for Unhappy Lightning Star",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTdRRmxQSzdtR0FGWDFNNkJZQm9STExTYlRpMElKN0NoOE55X0ZzRWUzU1FjaTdDSDFVRVJiT0FwUWp4Ni1LRHhMYk5CZzBXQ1VpdU1KNWVEVTJpYUEwb0pIeXAzWHhyRjh1RkJQbUg4eVI3djE5aHZHblo1dk96MEJjaTBUejFrb1BpXzNRNEpkeXNKRkNGMjZLdHVCWG5CN2I1NDRXVjlsMDBZem9UX3ZR?oc=5",
+    "s": "Sports Illustrated"
    },
    {
     "t": "Avalanche\u2019s Logan O\u2019Connor provides an instant reminder of his \u2018identity guy\u2019 value in his return",
@@ -2540,9 +2687,31 @@
     "s": "The Denver Post"
    },
    {
-    "t": "Avalanche Could Bolster Stanley Cup Bid With Trade for Unhappy Lightning Star",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTdRRmxQSzdtR0FGWDFNNkJZQm9STExTYlRpMElKN0NoOE55X0ZzRWUzU1FjaTdDSDFVRVJiT0FwUWp4Ni1LRHhMYk5CZzBXQ1VpdU1KNWVEVTJpYUEwb0pIeXAzWHhyRjh1RkJQbUg4eVI3djE5aHZHblo1dk96MEJjaTBUejFrb1BpXzNRNEpkeXNKRkNGMjZLdHVCWG5CN2I1NDRXVjlsMDBZem9UX3ZR?oc=5",
-    "s": "Sports Illustrated"
+    "t": "Josh Manson, Logan O\u2019Connor return as Avalanche nearing full health",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOEpQWF9VUXB0RU0zamlSV1lCNHh2VjdydjVXdm9tSVZuWG1ZQXN5WjF5RG5IdlZNSmlBdU1vMzhHYmxVT0hPY2dyOG11VHRERXpTT0dvUHdEYWc1RW9wbEpZa2FoYXpyZDFPclF0aUl3MXh0djdvamRsR2t0eUxud21obUlmNlpiMHhBbFJEV01NSU9lRF9meExkRWJfZzRVQ1BVZDBIaGFITTg?oc=5",
+    "s": "Denver Gazette"
+   }
+  ],
+  "DAL": [
+   {
+    "t": "Plano mayor says Dallas Stars arena project's future remains uncertain",
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUxMQm1IQmF0SFRMUTliS1dNYWE2Z2dYblJqUTdncHNjMmlha01talVhZ0w4SnNLOWRGZ1cyT3lJU2FKVG1BSEEyd2N5ekEzYlMtZUV4UUxmaEhGM01TcWRqSm4wWldCVHFNMDdnbXZxaWtYcGdBb3c1cmJmTl9UUU41TkdocTlYNWNYbjZKdldWSG85Tkt5VEY5d2ltckZvbGJn?oc=5",
+    "s": "CBS News"
+   },
+   {
+    "t": "3 affordable trade targets to help the injury-riddled Dallas Stars",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGdQRmROcmIzV3hvWDFkajc1T1FQb19aRzlHMzRTVmtib2RVU1ZBT2RRQTg2QWJfTl9VbHhfSW4wdkk2ZlRxdUx0T3UyamNYcjZ2ZFlXaXJJQUpXeW8wWGNzOVVwWEw4Mm5rVnAzb2tYb194ZmR1dU5sZ05ld3c3cm1fRVJvNThEdVJTQS14WS1EMDFuMENQMA?oc=5",
+    "s": "Blackout Dallas"
+   },
+   {
+    "t": "Report: Stars, Jason Robertson Expected to Resume Extension Talks in January",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU3VYUGU5ZjQ5enZJNENwLUdySWI0amtyNFdhUHhjcl9qb091VWh5bzlXNTBUR0pTRVBoQ3Q3T3k2dWk2OVFxTEFGUU9tUnI4OTZpbmlDTzNFYi12R0hJLTNJMk1MckJEaUkxcVM0dUw5QVlKb3FPcEtrSlRiU2RjWTFCcVZTekFtWno0R0d6c2tVX05r?oc=5",
+    "s": "Yahoo Sports"
+   },
+   {
+    "t": "Dallas Stars, Glen Gulutzan Feel Toll Of 5 Injured Forwards",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHBMbVpZaXZYWDA5MHhUWVlROUZ0N3l2ZERKdHI0aF8wVHFVeWxEbUo4bjY4SHFuYWlpa2NFd2h4c0Y5RmUzTDhuU01rUmV5OElwLWVzWDJ0SHlTdmQ0MFpzZEVDR19hWVg2SWY0ekpXMGJOQ2lkaDZvbzVZQmZobWpqN3NpZWN2YlRaYzA5NExOaTN4cGU5RlNwTG9lWlA0d20xUm01Yk1ac1dEc3R4NndCd2p5N3c3eWJjc0NJVGRMWkRUTmV4ZDJR?oc=5",
+    "s": "NewsBreak: Local News & Alerts"
    }
   ],
   "DET": [
@@ -2574,19 +2743,19 @@
     "s": "The New York Times"
    },
    {
-    "t": "Bruins Trade Pitch Sends Zacha To Oilers For Multiple Pieces",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzRBWTJVaEUzNVhsVmNkVmp2TFJvRk8xSlBuTlBwS1QtenQ3RzkzbzRqdmhXeUlYazlfYTNtMjJLeWNCR2NHeGFMR1FUYzBRMHJnVV9rcVlVY2pybkE1aUROZ2k2RmtybXhtQThQenJoWWJHOTVjaUUyWW55RGtJU2V2Z0VudllEMUpF?oc=5",
+    "t": "Oilers at Bruins Game Central: How to Watch, Lines, Injury Updates",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmliTDZLSFY3cjVVa2RHcHIyNXE2YUl2ajRtWDlkd2ktN3R1U0xjbUttVVpmSWgwVDAxNFB3X0FrcXRqckE0NGZJaUlEU0dGLXEteVBwa0hCMFI0OHRYNXFBaXRaMVZOT3hocV9EU29ka2hPek13WVVkUTEzTjVXRU1tLUp1VGc5Tm1tSnBn?oc=5",
     "s": "Yahoo Sports"
-   },
-   {
-    "t": "Bruins Game 40: Notes, Lines, and How to Watch vs. Oilers (UPDATED)",
-    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnlnRFZ6anNwT1oydW1aOW5iV1BQMWsyaEtXSmt1bWFyZlhkUEJobjJ3NnJLLUpXWDN0VERudEh2c0tueHZEUzRiUDg2TENNbFQtdFFTLTgzdWlqMUN6RWc2WmZVU0p2dGw0ZkNxaEQ3ejJNZGZIRHUxNU02X3FCLW5xTmNTdw?oc=5",
-    "s": "Boston Hockey Now"
    },
    {
     "t": "Oilers Face Intriguing Opportunity as Kucherov Trade Door Officially Opens",
     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX29tXzlVcGI3SHgteGtfQmN6akI3SDNtc2YxRzNkT2VDY2Y4Q3p0cWlDQlhMYUtwME0zWkU4TGc5VkNqcEdHa2ZYRjZsYmwwRkluZ0VhYzJuZ2Vwc2pGSEpxOG1NMklrR3I4RF84MGFXZEs3bTBWNE02NHE0T3pURzB4MUgta1J3dG9JUm1nQzdzM2Rac1F4Zkx4a280N0E4QzBpcklhVnNzM3JpbjFoa09YYjlPUTJJYy1VU0lhNE1xRnhzdndWT2VwLWs?oc=5",
     "s": "The Hockey News"
+   },
+   {
+    "t": "NHL Notebook: Lightning suspend Kucherov \u2018until a suitable trade can be arranged\u2019; Oilers\u2019 Max Jones clears waivers",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZF9FbWo1MlJ2c1A2M18wTlNqcG5pTnNfdUh5aFBfZ1hCTmlJcjNmdDk1dlZ3aFJqOWU2WTNHX1g0RWk1TzdVbVRRcjZERVNBbzJ6c1ByaDlwQ242bEpSU0U1aG54Q256Q0xsVTdyM0NWNDdSV1VSLUJyY2pvbEhxYkZScFMyN1BZTkNFN2c5VGh4UDJOdmZuNkpXZDF5M2lTSVdWQXN5VmY?oc=5",
+    "s": "Oilers Nation"
    }
   ],
   "FLA": [
@@ -2623,14 +2792,14 @@
     "s": "Tri-City Herald"
    },
    {
-    "t": "Angeles Analysis \u2013 Finding A Way",
-    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01ZXZqZDMySkZIRnl6WmZHbFNrNkg3N1dSMGg3azVYNkdaRzlYcTFuNXh5VldFWFluQm5pc0dtb0ZJVUdPeUdHZUNzLVRzeTNjMGxvc0EyY212QjRuSF9rSU1UUXU3WWRIcnVLVGFXekp0QWJ0UVZnaw?oc=5",
-    "s": "LA Kings Insider"
-   },
-   {
     "t": "Pre-Game Media Availability, 12/30",
     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQk1Ub1FmMWhra2JNM1dNY3ZCS2RsbVdGcldLU1pSSXF3ZTYzTzRGZjFXWTNYazlTNlduMDhXT3pSVlUyeFhjQmlkSnJBVDg5WDJGRTh1MDRuQm90elF5Qy1Tb1ZZMTF5MktzWWhCX2pmQnJZaHFEeV83RU9XQndrWFI5Tk0zQQ?oc=5",
     "s": "NHL.com"
+   },
+   {
+    "t": "Is Kings\u2019 Kirsanov the next best defensemen in Los Angeles?",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaU0yMjJQQzRQaVZiODloN29ITUNiUFIzazUza2JScGJIcXFINVpqbjBBN19XMFozM3FyQ05RT0ZEM1FqaElKejFUeWRCdW04dVlFNnNsYlJkWjk0NHRvUDMtWjZ5QnRrN0VfcG1YQzBQZC1yd0JnVUN0ZWtWTTI0UnUwV1VpVVBBdk1RcnNHMXlrekNsYzVLcEVMUG9vQQ?oc=5",
+    "s": "Los Angeles Sports Nation"
    }
   ],
   "MTL": [
@@ -2650,9 +2819,9 @@
     "s": "Yahoo Sports"
    },
    {
-    "t": "Why are Dylan Larkin and Juraj Slafkovsky facing extended layoffs as Montreal Canadiens confirm major NHL",
-    "u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTnNKOTZKMkt5MnJ5bTNsX0ZjNkcyMmZVdXhHMHBiZDlKdU1hc2xIM3otZE83TnZobF9lNXhVbzhRcl9MVEU1eWVrU3pEREhZem5rSWZoWFFseWV2emtMcjhZSjE4U3lCaGxWbW9TM3lQa1FmYlhscWp1ekVmNzBFMkZyZ2pUU1czeWtuU2N0RnBNZzJxbTFsSFV5Y3IwNFRrYzhYWEd1czE1ZzJkdlk5Z2JXdUthdllQLS1sVm1kQWtvQmh0Tk5qMGREbUNUWDdVbTBlaG5oQV9ZMlRFUWJPeFI0MktobU5Vd0NLd3oyRVpIVHJEVVdxZ0RYNm9hSFhDU05zbmdMaWhBQjE1clFLdmgwRVFUeHo1MGF3RnRBSzFPV290QWfSAasCQVVfeXFMT0FSb3c0SEZWR2VjNzNaaXVSalZfckVpdXgtS3JiQUlWTHNOSTRGSkpKUS14MEV0ZURFbjBBSF85V01Ucmdiei00ZGpnVDZYZVQ0TTZRTmpHVThGU0F5UFNFU1pRU1FFcENPTW9Kbi1QZVRmQUowTHZUU3lmR25lbURsdjE4WmdxSmtjTjR2ZEt5NkluUW5oNWdCUWx1MDNPa0xwTW5qOWs3YUlicmJpMTZqRENGRlRmX045YVA3U0ZhRVVNV3pqazlqb2ZLRUtMcWVyWU5hU1dmc3F6RnphYjJnazZweTQydDFORG4ycHFtN2h6b3U4VG5NMUlnazZ6MF93emRzdlp5LW95S0xTb3dIQmRjM2VFZENDcWotbnNpQlpIVk02WC13MDA?oc=5",
-    "s": "The Times of India"
+    "t": "Canadiens Recent Call-Up Must Seize Big Opportunity",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGluWUJYR2VxNWd6dmhYQ2FFNFE2am1UOEtObHluZmdMVFpBenJmSWJJLXJPVU9NaUtfTE1ZNzllVVkybFN4RnNwdWM3S2k1ZWJzYW1BNWdYR2kzb0JnNnNCVGlLVjhzc1dyVkFnUkhhUW9renlCSDVMX3ZZQUVRQ3MzWmRjVkNIVmJKbUZ3?oc=5",
+    "s": "Yahoo Sports"
    }
   ],
   "NYI": [
@@ -2672,9 +2841,31 @@
     "s": "NHL.com"
    },
    {
-    "t": "Ryan Pulock injury: Islanders D-man\u2019s 2026-27 season likely over",
-    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53SkZpc29lTzVaN29QSU84RUR1ZS0wTDFXb0E0TkNqZk9uQXhEM2JwSEtEN3JEUHNlU0JjOW9sQ0ZnY1lqNFU1OURmY3lxc1hsMUpfdDVuYm1Pd2dPS3VoSUw1ZjNvNWhSdkRPajN6S281eEhn?oc=5",
-    "s": "amNewYork"
+    "t": "Capitals 4, Islanders 2 (EN): Too many injuries, too few shots",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY0ZEUWhJbEltVEZLZjM4VU5oUldrZW1VWVUxZ3ZCZ3dELUF1VXRYU0RoMnA1VW1Ra242c3dBOTFnVFNYRmZSZV9EMUp3ZFR4ejc4dVhxbjRueUxkRVUxM0JPekdQaTJQalJLS1VORk1feUxzLTVrYUdpN3VMZEFVNnFuWWZ5cXpPZGJMWE5zczhYXzNaZWdvT0VzeEM2bDJtMjI5OFc4UWhIclZRT1drMGlrTzBDZXJBdl9Zcm1HTQ?oc=5",
+    "s": "Lighthouse Hockey"
+   }
+  ],
+  "NYR": [
+   {
+    "t": "New York Rangers in Question Amid Nikita Kucherov Uncertainty",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXNzbkNzR05RSkdqZGdPV3NUUkZtd1Q2dGlKTXZXMktSSVZ0NWZJTnFIYjhpT3ZjTjQxUy1MdnVxWWlianNOdGEzVW9WNGtqSy1keE5BSjVkNkpGbWplNWxndk93aC02V05NckxkUkk3MkRSbjR5OF85bF9udUdvTjdkenJXSVNLUFlocXpiUQ?oc=5",
+    "s": "Yahoo Sports"
+   },
+   {
+    "t": "Rangers need to be very careful before dangling Gabe Perreault in trade talks",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNclpTYjVXOU1sZ1BkSnlBaURzRWw5bkJuWXRHamFIclBINWotS2VhTVNfd1F6akxkOHdRcDdEQlN1QkpDQ1ZpRWhEbXdCVV9DUFZqcTB3TEhWbUVySWx6NGptelJsdnltZ05zSlNDdUtXbjlKZHNteHZibDFCTm9HNmZzVnFxdTdONEZRVmVXbk91dTdCUDRWV2czc3RWNExEeXBabTktLVIzM18zSHFNelZIcW5qMmhaNlE?oc=5",
+    "s": "Blue Line Station"
+   },
+   {
+    "t": "New-Look 3rd Line a True Difference Maker for NY Rangers",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQUM1M3MyYUtBN3ZYcExNWTJPWTJ1NGljZzZTQWhBMzI3ZlBRTEhrbVVqVkEzLVJ5blpmWmZDREhidEZrelh1UTE0TXdmS2Y4dm15MkxPR2NTTHNyNFNBOF9mSGR0VzhyeVNvZ0dpdFExVTdNZG12eU1lZmZlZTlFX3JpUlNhekNpc1dGM1oyNjNORU1RbWNNaExnamktdw?oc=5",
+    "s": "Sports Illustrated"
+   },
+   {
+    "t": "Rangers place Taylor Raddysh on waivers with Joseph Veleno return imminent",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa3gxZ0prV2NOVFc3RlZHb0RUZGdoTkJPYlE0MWF3YjBMd3V4OWVBWFNBVzJNZHNxNnNDTVR2eDRRVjhqR1FwU3JkUy1UM2pmM0Q1aW94Ui1BVEpxN3lWdXFnQWVRYnRHNk5jOFVTb3VkSlBVbGl1ZGxyV2ItUnB0UTViY1c1VDI0WXB0RUQ0eVdpVW13cVZzbDBURTFEMFhWVXJ3OW12dlVzaWdyWG5aX2VB?oc=5",
+    "s": "New York Post"
    }
   ],
   "OTT": [
@@ -2689,14 +2880,14 @@
     "s": "Raleigh News & Observer"
    },
    {
+    "t": "NHL rumors: Why insiders see Blues\u2019 Jordan Binnington as a fit for Mammoth, Senators",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWk5ISm9qQjFRajNPT08xZGE0eEpGc2V3ajhfZmxIelVSMmFMYm5Xd2Z6dGszeGx0Tk9PTWFWZHZkTlJadmd0NHpMeXAwRktKUXBQX2FJYUJ3UTI5bElWRjJ0QjVBZTFmREEyaGpHTUlHeFZkZExuSFNObUtQSGhCVFRHZ2E4RkE?oc=5",
+    "s": "Yahoo Sports"
+   },
+   {
     "t": "Senators penalty kill a force to be reckoned with | Ottawa Senators",
     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUHRhS2M5YmJMRUhBZGUzb2Vla2Itckl2ODJSTmFHY3VVdXBKa2FlVV94T0dXRnVZOWVTRzR1OEpscExuWEg0WVVtZXVOSV9Yc21jdFlEMGtiVkI3cnBCNGc3bXhmdU9vVUE5M05BdGdIVmZPVjRMS2Y5RVNtdFNqX3lUSGVsYjFmNUZr?oc=5",
     "s": "NHL.com"
-   },
-   {
-    "t": "Here are the top 10 Ottawa Senators goals of 2026",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczFuclg3d0tGYlplNmszZkJ0cWxkSFM3OHFaSVVGcTMtODBGVUNkd2Q2ejZXOUFnQzFTdnpvaS13SldSdV91SEotd2FfaFNyWjVMRElNaWd1aHF2R3piTFp4N1FMOXpMNW45SndyVTExOGFoVFJOZ0lpc1psR1FYa19ESzdGTHBnX19kVXM2SXdvaGcycWhFcjh1dGlhZE1LMzdxekRR?oc=5",
-    "s": "Ottawa Citizen"
    }
   ],
   "PIT": [
@@ -2711,14 +2902,14 @@
     "s": "Pittsburgh Hockey Now"
    },
    {
-    "t": "Penguins Predicted To Trade For Blue Jackets Big Winger",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEZNNHU1TGU5bThsS2ZVa3VRbWdzUlRkc0NuVEl6U2JtRWU2NEVySHRNWFMxVkVIOGV6WDJGQmtnZmVYVmRfUWJnZURoc0Nzb3hPUnNNTjJvaHh4bUJxc0FidHFaem0yTEhOcFFIRVAtS1BtSVIxektTbHNwclc3YndwYUhWandUSmsxMFBKc053WThQ?oc=5",
-    "s": "Yahoo Sports"
-   },
-   {
     "t": "Penguins Practice: New Lines, Injury Updates, Zonnon Gets Bump\u2026",
     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbXhtSzhVNWJIR1JXQmQyQUpVM1N5Uzl3elZvX3lWaEtkM3ZNWmQ2OEloQXQ1ODdaUTlsOTNabkh3YWplVDJ1Snd2OGZNbTdmaXlQV1ZzeDB6NlBKNVQ2LU9rczhySWVDZXZ4eHZ1MUFKd0dwR0xkUzVidFVWbVpMV2RvUXo5SVZTWXU1V0JpdDFOWkhtWklqcHNQbE1hR0pRVjFTZGxn?oc=5",
     "s": "Pittsburgh Hockey Now"
+   },
+   {
+    "t": "Penguins Predicted To Trade For Blue Jackets Big Winger",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEZNNHU1TGU5bThsS2ZVa3VRbWdzUlRkc0NuVEl6U2JtRWU2NEVySHRNWFMxVkVIOGV6WDJGQmtnZmVYVmRfUWJnZURoc0Nzb3hPUnNNTjJvaHh4bUJxc0FidHFaem0yTEhOcFFIRVAtS1BtSVIxektTbHNwclc3YndwYUhWandUSmsxMFBKc053WThQ?oc=5",
+    "s": "Yahoo Sports"
    }
   ],
   "SEA": [
@@ -2750,6 +2941,11 @@
     "s": "NHL.com"
    },
    {
+    "t": "Blues Fight Forward but One Major Concern Threatens Playoff Push",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmVpSU9Ld0NCYWlsQW9PNnk0cDAxQVFvd2IxMUFJUHhDeERya2FmUDZycHNWQ0dOUE9KZFFUZWRhV20zOXl4eUZCQl9pZTF4MFNiMlFkc3hSb3o5ZG1pdW5NUzhPYWNVbXZlUm1hUHFpdURQY0lRMUlsTm1oWTFHU2h5Q1BuVkxvQktzSlRfc2hXYmNlWmFNQm1IMFRQSEk?oc=5",
+    "s": "Sportsnaut"
+   },
+   {
     "t": "Blues sign Dagenais to 3-year, entry-level contract | St. Louis Blues",
     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Yd2tGTnAtR2w3akI1eUlIbU1SOFVrQlRHdXE4Yi1ZTWRCTXJuVUw3djRUeGViSWItY2N6RVFTX1FYdmtGU2NTd3Y3WVIyR3pXUnB2NGxQMFJIUmJSQkNNQ25qTUxyaUg1Vkw4Rjd4OHdhUHNmeVV4d1E2ZE1XY3c?oc=5",
     "s": "NHL.com"
@@ -2757,11 +2953,6 @@
    {
     "t": "Avalanche edge Blues in final game before Winter Classic",
     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGNQTlVzczJhc19ITE9IWmhnUE9ObDdHMXJkYkROTFBKbUtQWWJPQ3pjMzNUcTdHWks0Q1YyU0M0dExtR01oUnFBT19XUEFETnJmcjZSVEhfZFBRZkJVdVpGcGVBNXNFWFBrRTQ1M2lxTmVrSlUzZ3Zvc1M0ZW4xY3hQVzZYTVRfbXZ1cHdjTQ?oc=5",
-    "s": "NHL.com"
-   },
-   {
-    "t": "Binnington's Winter Classic mask to feature two Blues legends",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeEVmWXduajhRVDBaSjVldmFLbGlUOWJYZG85NTBQQXU3X1o1eWVHeDZEMTVvU0lXMkpIZFdMeXZfOVo4ZlFJVktzcFB6SXhEMWlFN0tOd1BxcUlodHpyOFl2anhrOEN4VW5FR0s2Wi14MWV3am9YUkZOakNwRkl4ekQ4UjlENjRjQjdoenBrRmJkYS1wYld2cHJHQ0ZmY00?oc=5",
     "s": "NHL.com"
    }
   ],
@@ -2812,7 +3003,7 @@
   "UTA": [
    {
     "t": "NHL hosts fan fest to preview Winter Classic game between Utah Mammoth, Colorado Avalanche",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTRIaGRQTHJFZFVPdjZIYkFfcWNjdXo4UGxYaS1EODdrREJyd29KckllVEVUc19JVlYzQm52S3lBa09NUi1IODdsdERXY2JmSU5Bb0xOWUlFUUtoczRwT1ZKRXpUUTdHUXd0Z3Z3Y0RDVVlxb1ZWVWRSSkREVjNDZGVjNlFJc1ZmWUM2eGI3T2NFUlh6TlZlN21CZnZFWFBVd25iQ2ZFT0d3VG5IWnFZWFFCZw?oc=5",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObFhoWHB1MTk4Y3hJeEJHZmhNVDcyWmM4NXhyZU9ScHNhdTN5NnZycE5KNHJQTmlIQmd3dVhBRW9ldm12VkdueXhFSm1QOHg5SEx0dnlyT1Z2QmVIVlI2SUlpTkJINWRMU1NkVzZKeEh3SjQ0NS1kYlF5bGRnOVpSSWVkR1hBbk5xcVJyY2tJek9CZVRlYWdXbndnT1N2ZVhyb3pQS2pydEhwSmdSYzYtd2VjRWhJYlBNVWxqazM2eERZcnJ3?oc=5",
     "s": "KUTV"
    },
    {
@@ -2865,14 +3056,14 @@
     "s": "NHL.com"
    },
    {
+    "t": "\u2018Great teammate\u2019 Jonas R\u00f8ndbjerg has well-earned moment in Knights win",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM09sdVZkRWl5dzh1M2xoSjUxUlIyYzFZRGlWUXNDUlVUX0RkNnAtZHEyOXhYUm1tU2VDZjNEdlpnWXJCdHItb2NRWHd2cE9lNEVOZmQtVXE3OTZWSjVoaUJ4SUc5cy1jMjBuci1aYWlkSmZ2ZUV1M3VjLTZmbTB6dENUUFV0dmkzMEZZWnpJSkp3eHpMbllyN1FFTUZ1QzVxcWt3UVlJTHZBSVl5NTlUNnIxa2FSQVRSXzdPUXQ1NUtlNW42U2dj?oc=5",
+    "s": "Las Vegas Review-Journal"
+   },
+   {
     "t": "Knights in the Morning: Adin Hill talks goals for this year",
     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnRMeG5pU2FPVGg3eDdCSnZiSXZQaW83dGV1dWU1X2x3amNtREtralpHSzlRZ2hSM1hiYjBpbjhRTHpDR1NsQmZBcFh6cUUwTkd6allRamhfYWlPYUVjN1Zock4zdFpRbUEwSThCbFhFMWZicXR5RUZpQ0FxV0t1YVZIcUNvZU5VYjg0WU5rTUZtNzNBd1VIX1JOTnNZRTJQTGk4?oc=5",
     "s": "KTNV Las Vegas"
-   },
-   {
-    "t": "\u2018Great teammate\u2019 Jonas R\u00f8ndbjerg has well-earned moment in Knights win",
-    "u": "https://news.google.com/rss/articles/CBMiswNBVV95cUxObXozVFA3em5XN1lkUGxUbDlYekNiVjVHNHQ3RUc1NEQ4ZmQta0tfM2lYbkd3MDJ5ZFY0Y3dVcHFWLU96RnlPdnlHOG03M0o2Z0l6Vk84OUJHR21nZFdaUmtSVzJZMF9CblYxNlFpUUNQN2ctYnBkSlByT21NaHp2UTZ6c0xOOS1wNVFhbExmdlJ5ejN4bEc2cXllVEF6TlRjZEtYZjgtU1I4ckdaeWhwT21GdW03a24xekdxaHVKN1VoLXF4VUxLQ3FiSk12X0swdHJRZ2UxcTkzbFVzZXpqSXRGc2x1UHRJT0Nnc3lHSTlFeXJSdnNZbzZZdDg0TGs1WGU4dU9nM0Faa0EyVlBDbWFSUDNlM3NkcHdyQU8tdUtQQjh5SEl5TVBWTWdHdmQ1U284MjIxN2E2d3RwdTZMa3I2X2toajU2TnhKVnRyZkJWWTNuYUFmaFZsY2xRMnRPNlJNTDZyalVhUENOMWFkLUd4TjdmLW9VRm1jZG9MdXpNT25hdmhhNWVRN3FxWjRHNnB6T2JBejktTzNzcUZxZVVBM3pUbktudG1qaHl3VGs5bXM?oc=5",
-    "s": "Las Vegas Review-Journal"
    }
   ],
   "WPG": [
@@ -2887,14 +3078,14 @@
     "s": "Inside The Rink"
    },
    {
-    "t": "Nico Daws Activated From IR: What It Means for the Jets",
-    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWHJ0SklNUjRVaE5rSE5oVUtPWE9YbWRqbjhMTzZtY0wtMUFzaXBqNE1PbVpHaktFU3REQndpcklnNVZyZGNRLTQ3bVRGVjNaWDdpbGtaYjB6SlBPZDlnc3UybVQ1anhBbzdzTDhkZUtJZmlV?oc=5",
-    "s": "Inside The Rink"
-   },
-   {
     "t": "Daws | 26.12.30",
     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80b0g0WGpqMHJuRl9NcGlfLWczZnR0MGpQMnBraGRtY0hBUmhzbHlYQmtsREd0Z2NfRGQ4Mk45V09pOXpqN2p6dXVEaU1KWFA5ZVRUNHR5c3lpemVvb0tIbjlPbEJKVXNXR2c?oc=5",
     "s": "NHL.com"
+   },
+   {
+    "t": "Winnipeg Jets Practice Report",
+    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yRjNkaHp0RlIyV08tZWh1QzBuQXlQUE1QSGgwdXRacWstVEx5S3J0SXJhbVQ3cGlJQ2xhVk1NVnEzN2V2cDllbm1OYUZxWW5QSnU1SXdDdlp6VG44akFtZ3hma1hnTW91R3Z3?oc=5",
+    "s": "Illegal Curve Hockey"
    }
   ],
   "WSH": [
@@ -2904,19 +3095,19 @@
     "s": "Eyes On Isles"
    },
    {
+    "t": "Capitals 4, Islanders 2 (EN): Too many injuries, too few shots",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY0ZEUWhJbEltVEZLZjM4VU5oUldrZW1VWVUxZ3ZCZ3dELUF1VXRYU0RoMnA1VW1Ra242c3dBOTFnVFNYRmZSZV9EMUp3ZFR4ejc4dVhxbjRueUxkRVUxM0JPekdQaTJQalJLS1VORk1feUxzLTVrYUdpN3VMZEFVNnFuWWZ5cXpPZGJMWE5zczhYXzNaZWdvT0VzeEM2bDJtMjI5OFc4UWhIclZRT1drMGlrTzBDZXJBdl9Zcm1HTQ?oc=5",
+    "s": "Lighthouse Hockey"
+   },
+   {
     "t": "NY Islanders Unable to Overcome Barrage of Injuries Against Capitals",
     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEliQjV0TTZLQm4tdXJLUnYyLTRNMHJpYkd4TkU0VXlidGcyM243QVB0b1ZyS00tZTZoczMxWWRMOHc2d2RaT1lFY1BJVW1iZDFZQkh3d1U5RTJLSjQyclhsWXJvc1dtaVU2SllNTXRQZXV2ZURLOHlMbm5nMzROeFpmWnhjRkE2eVZHVkllWDRtSDdJcmlvNHY4VElnaUF3RU5aSzQ2UDZxT3VXOTlLaA?oc=5",
     "s": "Sports Illustrated"
    },
    {
-    "t": "Capitals 4, Islanders 2 (EN): Too many injuries, too few shots",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONURldXJESVNnZzFQNlVjS09kYXA4TzNsX2pVR3lDX3Q3LTg5SDVEVnFhYnQ4czUyZFFQZ0Z2R3BrM2U3eGtELXZlT0NlaHpQbjFBM1czVzEzU2hqN0xzaWNaaEhmeTNOLVdURWhiRnBsd0xCY0lDdlZZWDY0NTc1NlZHRG4?oc=5",
-    "s": "Yahoo Sports"
-   },
-   {
-    "t": "Islanders lose three players to upper-body injuries at almost the same time during Capitals game",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONUlpSDBudVlzbFVVZlR4NXlFWHNVUFU3a2dXNjc5TGhrYnZXQXB4V3dLNmZab2pwTkN2Vl9WRjNKRFl6bXA5c2JtcklydXhzTzB0Zm9RTzVfNzJ1a19Td1JvT1hWZlV2STVGUFJjREhaNVVDVE1hZlYzcWlLUkE0YTV3SGdCRTluLWViX2V3YlVIcnI1QkZCcFpVMEdFMmNNYzJTRzk3cmhCZmp1MU9YT2FGTlhCWTQ?oc=5",
-    "s": "RMNB"
+    "t": "NY Islanders' Matchup Against Red Hot Washington Capitals Will Be Important",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQendHMzEzanZ1YnpSS0VPWWxDaEs3bWxSRlI4NGU5VUxJNTV3dWtTZTBsUnR0bUEyMnZCOU1kb2ZhY2d1UTV4UjBhdjJ1cjdZYnNXc0tVOWptMWUwQUNfMDNibXA3TjUwOVdna3RUcjhJaTFwaWphMGhULXFWOXBXa0FHTko4OGxSb3Z3Q244YVpQclhTeFVxNTlmSkhaZXlSVkNFS2RnaWc2RFJkNERJUWlaS25IV0dB?oc=5",
+    "s": "Sports Illustrated"
    }
   ]
  },
@@ -2927,12 +3118,14 @@
   "CBJ": "https://news.google.com/search?q=%22Columbus%20Blue%20Jackets%22&hl=en-US&gl=US&ceid=US:en",
   "CGY": "https://flamesaggr.com",
   "COL": "https://news.google.com/search?q=%22Colorado%20Avalanche%22&hl=en-US&gl=US&ceid=US:en",
+  "DAL": "https://news.google.com/search?q=%22Dallas%20Stars%22&hl=en-US&gl=US&ceid=US:en",
   "DET": "https://news.google.com/search?q=%22Detroit%20Red%20Wings%22&hl=en-US&gl=US&ceid=US:en",
   "EDM": "https://oilersaggr.com",
   "FLA": "https://news.google.com/search?q=%22Florida%20Panthers%22&hl=en-US&gl=US&ceid=US:en",
   "LAK": "https://news.google.com/search?q=%22Los%20Angeles%20Kings%22&hl=en-US&gl=US&ceid=US:en",
   "MTL": "https://canadiensaggr.com",
   "NYI": "https://news.google.com/search?q=%22New%20York%20Islanders%22&hl=en-US&gl=US&ceid=US:en",
+  "NYR": "https://news.google.com/search?q=%22New%20York%20Rangers%22&hl=en-US&gl=US&ceid=US:en",
   "OTT": "https://senatorsaggr.com",
   "PIT": "https://news.google.com/search?q=%22Pittsburgh%20Penguins%22&hl=en-US&gl=US&ceid=US:en",
   "SEA": "https://news.google.com/search?q=%22Seattle%20Kraken%22&hl=en-US&gl=US&ceid=US:en",
@@ -7051,6 +7244,298 @@
     "toi": 823
    }
   },
+  "NYR": {
+   "dorofeyev|lafrenire|zibanejad": {
+    "cf": 0.6441,
+    "xgf": 0.6222,
+    "toi": 1804
+   },
+   "chmelar|tolvanen|zibanejad": {
+    "cf": 0.2727,
+    "xgf": 0.2078,
+    "toi": 626
+   },
+   "bjorkstrand|laba|tolvanen": {
+    "cf": 0.2,
+    "xgf": 0.08,
+    "toi": 660
+   },
+   "kartye|miller|perreault": {
+    "cf": 0.47,
+    "xgf": 0.5663,
+    "toi": 2474
+   },
+   "durzi|pettersson": {
+    "cf": 0.4512,
+    "xgf": 0.4231,
+    "toi": 22350
+   },
+   "kartye|lafrenire|miller": {
+    "cf": 0.5057,
+    "xgf": 0.5219,
+    "toi": 5890
+   },
+   "cuylle|mcleod|tarasenko": {
+    "cf": 0.5065,
+    "xgf": 0.4977,
+    "toi": 2376
+   },
+   "chmelar|laba|tolvanen": {
+    "cf": 0.5522,
+    "xgf": 0.534,
+    "toi": 2209
+   },
+   "glendening|raddysh|tolvanen": {
+    "cf": 0.8333,
+    "xgf": 0.686,
+    "toi": 801
+   },
+   "bjorkstrand|dowling|raddysh": {
+    "cf": 0.4048,
+    "xgf": 0.5221,
+    "toi": 1157
+   },
+   "durzi|fox": {
+    "cf": 0.6,
+    "xgf": 0.7719,
+    "toi": 951
+   },
+   "chmelar|gawdin|tolvanen": {
+    "cf": 0.4286,
+    "xgf": 0.4464,
+    "toi": 698
+   },
+   "fox|smits": {
+    "cf": 0.5294,
+    "xgf": 0.543,
+    "toi": 1105
+   },
+   "raddysh|rempe|sasson": {
+    "cf": 0.6364,
+    "xgf": 0.7091,
+    "toi": 779
+   },
+   "fox|gavrikov": {
+    "cf": 0.517,
+    "xgf": 0.5603,
+    "toi": 32792
+   },
+   "morrow|schneider": {
+    "cf": 0.5938,
+    "xgf": 0.583,
+    "toi": 4616
+   },
+   "fox|pettersson": {
+    "cf": 0.5974,
+    "xgf": 0.7052,
+    "toi": 2345
+   },
+   "durzi|robertson": {
+    "cf": 0.4444,
+    "xgf": 0.3768,
+    "toi": 3254
+   },
+   "bjorkstrand|cuylle|tolvanen": {
+    "cf": 0.5,
+    "xgf": 0.5305,
+    "toi": 849
+   },
+   "durzi|morrow": {
+    "cf": 0.3448,
+    "xgf": 0.3333,
+    "toi": 1026
+   },
+   "fox|morrow": {
+    "cf": 0.75,
+    "xgf": 0.6383,
+    "toi": 670
+   },
+   "cuylle|laba|tolvanen": {
+    "cf": 0.4402,
+    "xgf": 0.472,
+    "toi": 6879
+   },
+   "cuylle|tarasenko|zibanejad": {
+    "cf": 0.36,
+    "xgf": 0.2187,
+    "toi": 789
+   },
+   "durzi|gavrikov": {
+    "cf": 0.4286,
+    "xgf": 0.5433,
+    "toi": 2932
+   },
+   "lafrenire|perreault|zibanejad": {
+    "cf": 0.4526,
+    "xgf": 0.5113,
+    "toi": 15290
+   },
+   "gavrikov|schneider": {
+    "cf": 0.5125,
+    "xgf": 0.4274,
+    "toi": 2497
+   },
+   "dorofeyev|kartye|miller": {
+    "cf": 0.578,
+    "xgf": 0.6089,
+    "toi": 9419
+   },
+   "pettersson|schneider": {
+    "cf": 0.4222,
+    "xgf": 0.4882,
+    "toi": 11227
+   },
+   "bjorkstrand|dorofeyev|miller": {
+    "cf": 0.5345,
+    "xgf": 0.5946,
+    "toi": 1717
+   },
+   "cuylle|dorofeyev|zibanejad": {
+    "cf": 0.5455,
+    "xgf": 0.3282,
+    "toi": 607
+   },
+   "beaudoin|bjorkstrand|chmelar": {
+    "cf": 0.4444,
+    "xgf": 0.3333,
+    "toi": 1320
+   },
+   "cuylle|lafrenire|sasson": {
+    "cf": 0.5769,
+    "xgf": 0.5455,
+    "toi": 690
+   },
+   "chmelar|laba|rempe": {
+    "cf": 0.4444,
+    "xgf": 0.5549,
+    "toi": 1377
+   },
+   "chmelar|laba|sasson": {
+    "cf": 0.5,
+    "xgf": 0.5648,
+    "toi": 1856
+   },
+   "cuylle|lafrenire|zibanejad": {
+    "cf": 0.3571,
+    "xgf": 0.2164,
+    "toi": 1331
+   },
+   "gawdin|raddysh|rempe": {
+    "cf": 0.3158,
+    "xgf": 0.473,
+    "toi": 1204
+   },
+   "cuylle|miller|tarasenko": {
+    "cf": 0.4516,
+    "xgf": 0.5214,
+    "toi": 1181
+   },
+   "morrow|smits": {
+    "cf": 0.5263,
+    "xgf": 0.6074,
+    "toi": 2158
+   },
+   "bjorkstrand|kartye|miller": {
+    "cf": 0.625,
+    "xgf": 0.642,
+    "toi": 2273
+   },
+   "cuylle|kartye|miller": {
+    "cf": 0.5714,
+    "xgf": 0.575,
+    "toi": 4111
+   },
+   "gavrikov|pettersson": {
+    "cf": 0.2941,
+    "xgf": 0.2256,
+    "toi": 1715
+   },
+   "pettersson|smits": {
+    "cf": 0.4706,
+    "xgf": 0.5309,
+    "toi": 738
+   },
+   "lafrenire|tarasenko|zibanejad": {
+    "cf": 0.5714,
+    "xgf": 0.5694,
+    "toi": 2380
+   },
+   "morrow|robertson": {
+    "cf": 0.4439,
+    "xgf": 0.4817,
+    "toi": 6692
+   },
+   "laba|raddysh|rempe": {
+    "cf": 0.4186,
+    "xgf": 0.419,
+    "toi": 1169
+   },
+   "chmelar|mcleod|sasson": {
+    "cf": 0.5077,
+    "xgf": 0.4811,
+    "toi": 2750
+   },
+   "gavrikov|morrow": {
+    "cf": 0.5152,
+    "xgf": 0.4,
+    "toi": 1084
+   },
+   "dorofeyev|perreault|zibanejad": {
+    "cf": 0.3562,
+    "xgf": 0.4299,
+    "toi": 2397
+   },
+   "blidh|laba|raddysh": {
+    "cf": 0.6,
+    "xgf": 0.3982,
+    "toi": 627
+   },
+   "kartye|miller|zibanejad": {
+    "cf": 0.8621,
+    "xgf": 0.8516,
+    "toi": 1157
+   },
+   "morrow|pettersson": {
+    "cf": 0.4524,
+    "xgf": 0.4772,
+    "toi": 3967
+   },
+   "pettersson|robertson": {
+    "cf": 0.3182,
+    "xgf": 0.2526,
+    "toi": 867
+   },
+   "bjorkstrand|cuylle|laba": {
+    "cf": 0.5,
+    "xgf": 0.7246,
+    "toi": 1913
+   },
+   "durzi|smits": {
+    "cf": 0.375,
+    "xgf": 0.4011,
+    "toi": 1004
+   },
+   "chmelar|kartye|veleno": {
+    "cf": 0.3077,
+    "xgf": 0.5088,
+    "toi": 632
+   },
+   "schneider|smits": {
+    "cf": 0.4389,
+    "xgf": 0.446,
+    "toi": 8776
+   },
+   "kartye|lafrenire|zibanejad": {
+    "cf": 0.5,
+    "xgf": 0.5983,
+    "toi": 1426
+   },
+   "cuylle|dorofeyev|laba": {
+    "cf": 0.4038,
+    "xgf": 0.2908,
+    "toi": 1344
+   }
+  },
   "DET": {
    "compher|copp|rasmussen": {
     "cf": 0.6383,
@@ -7603,6 +8088,313 @@
     "cf": 0.6739,
     "xgf": 0.6895,
     "toi": 1102
+   }
+  },
+  "DAL": {
+   "blackwell|hryckowian|seminoff": {
+    "cf": 0.4286,
+    "xgf": 0.6087,
+    "toi": 614
+   },
+   "bck|blackwell|kiviranta": {
+    "cf": 0.5333,
+    "xgf": 0.4684,
+    "toi": 1018
+   },
+   "bichsel|myers": {
+    "cf": 0.471,
+    "xgf": 0.4551,
+    "toi": 9954
+   },
+   "johnston|rantanen|steel": {
+    "cf": 0.5065,
+    "xgf": 0.5873,
+    "toi": 5427
+   },
+   "johnston|kiviranta|rantanen": {
+    "cf": 0.5,
+    "xgf": 0.4984,
+    "toi": 1161
+   },
+   "hintz|rantanen|robertson": {
+    "cf": 0.6774,
+    "xgf": 0.6038,
+    "toi": 3509
+   },
+   "hintz|rantanen|steel": {
+    "cf": 0.4091,
+    "xgf": 0.4944,
+    "toi": 668
+   },
+   "bck|perron|steel": {
+    "cf": 0.5,
+    "xgf": 0.3333,
+    "toi": 731
+   },
+   "hryckowian|seguin|steel": {
+    "cf": 0.48,
+    "xgf": 0.4563,
+    "toi": 3207
+   },
+   "hintz|hyry|robertson": {
+    "cf": 0.5577,
+    "xgf": 0.4896,
+    "toi": 7974
+   },
+   "benn|johnston|rantanen": {
+    "cf": 0.4881,
+    "xgf": 0.5078,
+    "toi": 3123
+   },
+   "bck|kiviranta|perron": {
+    "cf": 0.4318,
+    "xgf": 0.3416,
+    "toi": 1601
+   },
+   "benn|johnston|steel": {
+    "cf": 0.4516,
+    "xgf": 0.3253,
+    "toi": 989
+   },
+   "blackwell|faksa|kiviranta": {
+    "cf": 0.75,
+    "xgf": 0.6452,
+    "toi": 1105
+   },
+   "burroughs|lindell": {
+    "cf": 0.42,
+    "xgf": 0.492,
+    "toi": 1764
+   },
+   "myers|taylor": {
+    "cf": 0.4545,
+    "xgf": 0.4541,
+    "toi": 1389
+   },
+   "benn|hryckowian|hyry": {
+    "cf": 0.4186,
+    "xgf": 0.4737,
+    "toi": 1419
+   },
+   "hryckowian|johnston|rantanen": {
+    "cf": 0.5776,
+    "xgf": 0.6484,
+    "toi": 5322
+   },
+   "burroughs|harley": {
+    "cf": 0.5278,
+    "xgf": 0.4489,
+    "toi": 1761
+   },
+   "lundkvist|myers": {
+    "cf": 0.4444,
+    "xgf": 0.36,
+    "toi": 756
+   },
+   "johnston|rantanen|robertson": {
+    "cf": 0.5964,
+    "xgf": 0.6054,
+    "toi": 5577
+   },
+   "benn|hryckowian|johnston": {
+    "cf": 0.5577,
+    "xgf": 0.7138,
+    "toi": 1996
+   },
+   "capobianco|myers": {
+    "cf": 0.5846,
+    "xgf": 0.6194,
+    "toi": 2149
+   },
+   "benn|hintz|robertson": {
+    "cf": 0.6974,
+    "xgf": 0.7714,
+    "toi": 2576
+   },
+   "benn|hintz|seguin": {
+    "cf": 0.5,
+    "xgf": 0.6396,
+    "toi": 963
+   },
+   "burroughs|capobianco": {
+    "cf": 0.5455,
+    "xgf": 0.526,
+    "toi": 1193
+   },
+   "harley|myers": {
+    "cf": 0.4,
+    "xgf": 0.3591,
+    "toi": 2627
+   },
+   "lindell|myers": {
+    "cf": 0.4487,
+    "xgf": 0.5197,
+    "toi": 2996
+   },
+   "benn|hyry|steel": {
+    "cf": 0.6774,
+    "xgf": 0.4817,
+    "toi": 1093
+   },
+   "hyry|johnston|robertson": {
+    "cf": 0.5,
+    "xgf": 0.5149,
+    "toi": 1155
+   },
+   "benn|johnston|seguin": {
+    "cf": 0.7,
+    "xgf": 0.3871,
+    "toi": 670
+   },
+   "heiskanen|lindell": {
+    "cf": 0.4934,
+    "xgf": 0.5435,
+    "toi": 18178
+   },
+   "bichsel|harley": {
+    "cf": 0.3095,
+    "xgf": 0.2285,
+    "toi": 1676
+   },
+   "lundkvist|taylor": {
+    "cf": 0.5152,
+    "xgf": 0.5266,
+    "toi": 1340
+   },
+   "capobianco|heiskanen": {
+    "cf": 0.6667,
+    "xgf": 0.6735,
+    "toi": 1047
+   },
+   "hryckowian|hyry|seguin": {
+    "cf": 0.3725,
+    "xgf": 0.4852,
+    "toi": 1646
+   },
+   "hryckowian|hyry|steel": {
+    "cf": 0.5556,
+    "xgf": 0.6235,
+    "toi": 759
+   },
+   "benn|seguin|steel": {
+    "cf": 0.4659,
+    "xgf": 0.5095,
+    "toi": 3646
+   },
+   "capobianco|harley": {
+    "cf": 0.4348,
+    "xgf": 0.35,
+    "toi": 996
+   },
+   "bichsel|lundkvist": {
+    "cf": 0.4667,
+    "xgf": 0.5404,
+    "toi": 3749
+   },
+   "bichsel|lindell": {
+    "cf": 0.6071,
+    "xgf": 0.5856,
+    "toi": 1398
+   },
+   "harley|lundkvist": {
+    "cf": 0.5211,
+    "xgf": 0.5281,
+    "toi": 23712
+   },
+   "harley|heiskanen": {
+    "cf": 0.6755,
+    "xgf": 0.7259,
+    "toi": 11685
+   },
+   "lindell|lundkvist": {
+    "cf": 0.4859,
+    "xgf": 0.4985,
+    "toi": 5869
+   },
+   "hintz|robertson|seguin": {
+    "cf": 0.4649,
+    "xgf": 0.4914,
+    "toi": 4284
+   },
+   "burroughs|myers": {
+    "cf": 0.4767,
+    "xgf": 0.4188,
+    "toi": 3981
+   },
+   "capobianco|lundkvist": {
+    "cf": 0.425,
+    "xgf": 0.5691,
+    "toi": 1573
+   },
+   "bichsel|heiskanen": {
+    "cf": 0.5294,
+    "xgf": 0.3797,
+    "toi": 871
+   },
+   "burroughs|lundkvist": {
+    "cf": 0.4286,
+    "xgf": 0.3793,
+    "toi": 859
+   },
+   "heiskanen|lundkvist": {
+    "cf": 0.48,
+    "xgf": 0.3886,
+    "toi": 984
+   },
+   "blackwell|faksa|perron": {
+    "cf": 0.3704,
+    "xgf": 0.5147,
+    "toi": 1268
+   },
+   "bck|blackwell|faksa": {
+    "cf": 0.4444,
+    "xgf": 0.4385,
+    "toi": 1581
+   },
+   "kiviranta|perron|steel": {
+    "cf": 0.5238,
+    "xgf": 0.3758,
+    "toi": 615
+   },
+   "johnston|rantanen|seguin": {
+    "cf": 0.6429,
+    "xgf": 0.685,
+    "toi": 649
+   },
+   "benn|hryckowian|seguin": {
+    "cf": 0.5077,
+    "xgf": 0.4708,
+    "toi": 2194
+   },
+   "burroughs|taylor": {
+    "cf": 0.4038,
+    "xgf": 0.2312,
+    "toi": 1974
+   },
+   "faksa|kiviranta|perron": {
+    "cf": 0.4,
+    "xgf": 0.4389,
+    "toi": 2965
+   },
+   "hintz|hyry|kiviranta": {
+    "cf": 0.4167,
+    "xgf": 0.5642,
+    "toi": 1322
+   },
+   "bck|faksa|kiviranta": {
+    "cf": 0.5517,
+    "xgf": 0.4815,
+    "toi": 898
+   },
+   "benn|hintz|hyry": {
+    "cf": 0.5,
+    "xgf": 0.5255,
+    "toi": 1216
+   },
+   "harley|lindell": {
+    "cf": 0.5566,
+    "xgf": 0.5366,
+    "toi": 3441
    }
   },
   "WSH": {
