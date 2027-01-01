@@ -807,9 +807,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Jan 1, 9:00 AM ET",
- "lineup_checked": "2027-01-01T09:00-05:00",
+ "generated": "Updated Fri Jan 1, 12:00 PM ET",
+ "lineup_checked": "2027-01-01T12:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
@@ -817,7 +818,7 @@
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-01T12:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2027-01-01T13:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
