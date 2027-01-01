@@ -4,11 +4,11 @@
  "nhl_id": 2026020648,
  "away_nick": "Jets",
  "home_nick": "Flames",
- "headline": "Winnipeg dresses $8.09M more than Calgary tonight",
+ "headline": "Winnipeg dresses $8.43M more than Calgary tonight",
  "date": "Thu, Dec 31, 2026",
  "time": "8:00 PM ET",
  "venue": "Scotiabank Saddledome",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, CGY",
-   "value": "$7.44M",
-   "sub": "Tsyplakov, Englund, Pachal, Zarubin"
+   "value": "$8.79M",
+   "sub": "Tsyplakov, Englund, Pachal, Bahl"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 4.85,
   "avg_skater": 4.28,
   "top_paid": "Connor $12.00M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 31, 1:10 PM ET (via Mitchell Clinton)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -264,7 +264,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "sskinner",
-      "note": "likely starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Daws",
@@ -283,17 +283,17 @@
   "injuries": [
    {
     "n": "Rosen",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.925
    },
    {
     "n": "Fleury",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.95
    },
    {
     "n": "Thrun",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.85
    },
    {
@@ -309,7 +309,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
   "_starter": "Skinner",
-  "_starter_status": "Likely",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-31T18:10:41.936Z",
   "_dressed": {
    "kconnor": [
@@ -403,14 +403,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.8,
+  "dressed_total": 73.46,
   "fwd": 47.08,
   "def": 17.87,
-  "goalies": 8.85,
+  "goalies": 8.51,
   "avg_skater": 3.61,
   "top_paid": "Huberdeau $10.50M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 31, 12:56 PM ET (via Pat Steinberg)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -630,50 +630,50 @@
       "note": "confirmed starter"
      },
      {
-      "n": "Cooley",
-      "full": "Devin Cooley",
-      "cap": 1.35,
-      "yrs": "2 yrs, UFA",
+      "n": "Zarubin",
+      "full": "Kirill Zarubin",
+      "cap": 1.008,
+      "yrs": "3 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "dcooley",
+      "kind": "RFA",
+      "key": "kzarubin",
       "note": "backup"
      }
     ],
-    "total": 8.85
+    "total": 8.51
    }
   ],
   "injuries": [
    {
     "n": "Tsyplakov",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": null
    },
    {
     "n": "Englund",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 0.9
    },
    {
     "n": "Pachal",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.188
-   },
-   {
-    "n": "Zarubin",
-    "status": "Healthy scratch (projected)",
-    "cap": null
    },
    {
     "n": "Bahl",
     "status": "IR",
     "cap": 5.35
+   },
+   {
+    "n": "Cooley",
+    "status": "Day-to-day",
+    "cap": 1.35
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
   "_starter": "Wolf",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2026-12-31T17:56:46.549Z",
+  "_dfo_upd": "2027-01-01T00:43:39.127Z",
   "_dressed": {
    "jhuberdeau": [
     "Huberdeau",
@@ -751,9 +751,9 @@
     "Wolf",
     7.5
    ],
-   "dcooley": [
-    "Cooley",
-    1.35
+   "kzarubin": [
+    "Zarubin",
+    1.008
    ]
   }
  },
@@ -762,26 +762,26 @@
    "label": "Top line vs top line",
    "away": 21.57,
    "home": 13.95,
-   "take": "Winnipeg's top trio costs $21.57M, easily outspending Calgary's first line at $13.95M."
+   "take": "Winnipeg's top line checks in at $21.57M compared to $13.95M for Calgary's first trio led by Huberdeau."
   },
   {
    "label": "Top pair vs top pair",
    "away": 7.12,
    "home": 11.6,
-   "take": "Calgary counters on the blue line, dressing $11.60M on their top pairing compared to Winnipeg's $7.12M duo."
+   "take": "Calgary gains the edge on defense where its top pair costs $11.60M versus $7.12M for Winnipeg's top duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.75,
    "home": 7.5,
-   "take": "In net, Calgary confirmed starter Wolf earns $7.50M, exactly twice the $3.75M cap hit of Winnipeg starter Skinner."
+   "take": "In net, Calgary starter Wolf earns $7.50M compared to $3.75M for Winnipeg starter Skinner."
   }
  ],
  "notes": [
-  "Winnipeg has $9.25M sidelined on injured reserve between Vilardi ($7.50M) and Bjugstad ($1.75M).",
-  "Calgary defenseman Bahl is sitting out on injured reserve at $5.35M.",
-  "Connor is the highest-paid skater in the game at $12.00M, leading Calgary's top earner Huberdeau at $10.50M.",
-  "Winnipeg forward Namestnikov ($3.00M) and Calgary forward Strome ($5.00M) are both playing on expiring one-year contracts."
+  "Winnipeg leaves $7.50M on the sidelines with Vilardi placed on injured reserve.",
+  "Calgary is missing $5.35M on defense with Bahl out on injured reserve.",
+  "Connor is the highest-paid player on either roster tonight at $12.00M on his 8-year deal.",
+  "Strome carries Calgary's biggest expiring deal at $5.00M on a 1-year contract."
  ],
  "sources": [
   {
@@ -802,10 +802,11 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 31, 7:30 PM ET",
- "lineup_checked": "2026-12-31T19:30-05:00",
+ "generated": "Updated Thu Dec 31, 8:15 PM ET",
+ "lineup_checked": "2026-12-31T20:15-05:00",
  "lineup_checks": [
   "dfo",
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -814,12 +815,11 @@
  ],
  "lineup_changes": [
   "CGY: Wolf confirmed as starter",
-  "WPG: Koepke ($1.45M), Daws ($1.10M) in; Rosen ($0.93M), DiVincentiis ($0.91M) out"
+  "WPG: Koepke ($1.45M), Daws ($1.10M) in; Rosen ($0.93M), DiVincentiis ($0.91M) out",
+  "WPG: Skinner confirmed as starter",
+  "CGY: Zarubin ($1.01M) in; Cooley ($1.35M) out"
  ],
  "_ai": true,
  "code_v": 4,
- "next_check": {
-  "at": "2026-12-31T20:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
