@@ -4,11 +4,11 @@
  "nhl_id": 2026020654,
  "away_nick": "Wild",
  "home_nick": "Penguins",
- "headline": "Wild dress $24.19M more than the Penguins tonight",
+ "headline": "Wild dress $23.27M more than the Penguins tonight",
  "date": "Fri, Jan 1, 2027",
  "time": "6:00 PM ET",
  "venue": "PPG Paints Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: PIT lineup lists only 11 forwards and 6 defensemen, so its dressed total may be low. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, PIT",
-   "value": "$22.91M",
-   "sub": "Calvert, Zonnon, Blankenburg, Carlile"
+   "value": "$20.90M",
+   "sub": "Blankenburg, Carlile, Graves, Chinakhov"
   }
  ],
  "away": {
@@ -398,14 +398,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 71.81,
-  "fwd": 36.69,
+  "dressed_total": 72.73,
+  "fwd": 37.61,
   "def": 31.38,
   "goalies": 3.74,
-  "avg_skater": 4.0,
+  "avg_skater": 3.83,
   "top_paid": "Karlsson $11.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Jan 1, 10:25 AM ET (based on last game, Dec 31)",
+  "lineup_source": "Daily Faceoff, updated Jan 1, 10:52 AM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -526,9 +526,18 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "cdewar"
+     },
+     {
+      "n": "Calvert",
+      "full": "Atley Calvert",
+      "cap": 0.93,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "acalvert"
      }
     ],
-    "total": 3.38
+    "total": 4.3
    },
    {
     "label": "D1",
@@ -631,16 +640,6 @@
   ],
   "injuries": [
    {
-    "n": "Calvert",
-    "status": "Healthy scratch (projected)",
-    "cap": 0.93
-   },
-   {
-    "n": "Zonnon",
-    "status": "Healthy scratch (projected)",
-    "cap": 1.075
-   },
-   {
     "n": "Blankenburg",
     "status": "Healthy scratch (projected)",
     "cap": 1.4
@@ -674,7 +673,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
   "_starter": "Murashov",
   "_starter_status": null,
-  "_dfo_upd": "2027-01-01T15:25:57.162Z",
+  "_dfo_upd": "2027-01-01T15:52:28.597Z",
   "_dressed": {
    "nrobertson": [
     "Robertson",
@@ -719,6 +718,10 @@
    "cdewar": [
     "Dewar",
     2.25
+   ],
+   "acalvert": [
+    "Calvert",
+    0.93
    ],
    "sstastney": [
     "Stastney",
@@ -779,7 +782,7 @@
   "Bargain in a top spot: Kindel (PIT) plays L2 for $0.99M.",
   "Contracts ending this season: Coleman (MIN, $4.90M, UFA), Hartman (MIN, $4.00M, UFA), Shabanov (MIN, $1.60M, RFA), Brink (MIN, $2.75M, RFA), N. Foligno (MIN, $0.90M, UFA).",
   "MIN's injured or out players carry $7.60M in cap hit (Sturm, Spacek, Trenin, Bogosian).",
-  "PIT's injured or out players carry $22.91M in cap hit (Calvert, Zonnon, Blankenburg, Carlile, Graves, Chinakhov, Rakell, Lizotte)."
+  "PIT's injured or out players carry $20.90M in cap hit (Blankenburg, Carlile, Graves, Chinakhov, Rakell, Lizotte)."
  ],
  "sources": [
   {
@@ -800,15 +803,16 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Jan 1, 10:30 AM ET",
- "lineup_checked": "2027-01-01T10:30-05:00",
+ "generated": "Updated Fri Jan 1, 11:00 AM ET",
+ "lineup_checked": "2027-01-01T11:00-05:00",
  "lineup_checks": [
   "dfo",
   "t720"
  ],
  "lineup_changes": [
   "PIT: Zonnon ($1.07M) out",
-  "PIT: Murashov now in net (was Silovs)"
+  "PIT: Murashov now in net (was Silovs)",
+  "PIT: Calvert ($0.93M) in"
  ],
  "_ai": false,
  "code_v": 4,

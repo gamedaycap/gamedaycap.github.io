@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$6.00M vs $7.74M",
-   "sub": "Markstrom vs Saros"
+   "value": "$6.00M vs $1.25M",
+   "sub": "Markstrom vs Annunen"
   },
   {
    "label": "Not dressed, FLA",
@@ -610,16 +610,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Saros",
-      "full": "Juuse Saros",
-      "cap": 7.74,
-      "yrs": "7 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jsaros",
-      "note": "projected starter"
-     },
-     {
       "n": "Annunen",
       "full": "Justus Annunen",
       "cap": 1.25,
@@ -627,6 +617,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jannunen",
+      "note": "projected starter"
+     },
+     {
+      "n": "Saros",
+      "full": "Juuse Saros",
+      "cap": 7.74,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jsaros",
       "note": "backup"
      }
     ],
@@ -656,7 +656,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
-  "_starter": "Saros",
+  "_starter": "Annunen",
   "_starter_status": null,
   "_dfo_upd": "2026-12-30T14:25:29.240Z",
   "_dressed": {
@@ -732,13 +732,13 @@
     "Struble",
     1.413
    ],
-   "jsaros": [
-    "Saros",
-    7.74
-   ],
    "jannunen": [
     "Annunen",
     1.25
+   ],
+   "jsaros": [
+    "Saros",
+    7.74
    ]
   }
  },
@@ -758,8 +758,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 6.0,
-   "home": 7.74,
-   "take": "Markstrom ($6.00M, projected starter) vs Saros ($7.74M, projected starter): Saros costs $1.74M more in the crease."
+   "home": 1.25,
+   "take": "Markstrom ($6.00M, projected starter) vs Annunen ($1.25M, projected starter): Markstrom costs $4.75M more in the crease."
   }
  ],
  "notes": [
@@ -788,17 +788,20 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Jan 1, 8:00 AM ET",
- "lineup_checked": "2027-01-01T08:00-05:00",
+ "generated": "Updated Fri Jan 1, 11:00 AM ET",
+ "lineup_checked": "2027-01-01T11:00-05:00",
  "lineup_checks": [
+  "t180",
   "t360",
   "t720"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "NSH: Annunen now in net (was Saros)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-01T11:00:00-05:00",
-  "label": "about 3 hours before puck drop"
+  "at": "2027-01-01T12:30:00-05:00",
+  "label": "about 90 minutes before puck drop"
  }
 }
