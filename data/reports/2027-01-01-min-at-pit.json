@@ -4,7 +4,7 @@
  "nhl_id": 2026020654,
  "away_nick": "Wild",
  "home_nick": "Penguins",
- "headline": "Wild dress $23.27M more than the Penguins tonight",
+ "headline": "Wild dress $23.12M more than the Penguins tonight",
  "date": "Fri, Jan 1, 2027",
  "time": "6:00 PM ET",
  "venue": "PPG Paints Arena",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, PIT",
-   "value": "$21.98M",
-   "sub": "Zonnon, Blankenburg, Carlile, Graves"
+   "value": "$21.83M",
+   "sub": "Calvert, Blankenburg, Carlile, Graves"
   }
  ],
  "away": {
@@ -398,14 +398,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 72.73,
-  "fwd": 37.61,
+  "dressed_total": 72.88,
+  "fwd": 37.76,
   "def": 31.38,
   "goalies": 3.74,
-  "avg_skater": 3.83,
+  "avg_skater": 3.84,
   "top_paid": "Karlsson $11.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Jan 1, 10:52 AM ET (projected)",
+  "lineup_source": "Daily Faceoff, updated Jan 1, 12:57 PM ET (projected)",
   "lines": [
    {
     "label": "L1",
@@ -519,6 +519,15 @@
       "key": "esoderblom"
      },
      {
+      "n": "Zonnon",
+      "full": "Bill Zonnon",
+      "cap": 1.075,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "bzonnon"
+     },
+     {
       "n": "Dewar",
       "full": "Connor Dewar",
       "cap": 2.25,
@@ -526,18 +535,9 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "cdewar"
-     },
-     {
-      "n": "Calvert",
-      "full": "Atley Calvert",
-      "cap": 0.93,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
-      "kind": "RFA",
-      "key": "acalvert"
      }
     ],
-    "total": 4.3
+    "total": 4.45
    },
    {
     "label": "D1",
@@ -640,9 +640,9 @@
   ],
   "injuries": [
    {
-    "n": "Zonnon",
+    "n": "Calvert",
     "status": "Healthy scratch (projected)",
-    "cap": 1.075
+    "cap": 0.93
    },
    {
     "n": "Blankenburg",
@@ -678,7 +678,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
   "_starter": "Murashov",
   "_starter_status": null,
-  "_dfo_upd": "2027-01-01T15:52:28.597Z",
+  "_dfo_upd": "2027-01-01T17:57:15.413Z",
   "_dressed": {
    "nrobertson": [
     "Robertson",
@@ -720,13 +720,13 @@
     "Soderblom",
     1.125
    ],
+   "bzonnon": [
+    "Zonnon",
+    1.075
+   ],
    "cdewar": [
     "Dewar",
     2.25
-   ],
-   "acalvert": [
-    "Calvert",
-    0.93
    ],
    "sstastney": [
     "Stastney",
@@ -787,7 +787,7 @@
   "Bargain in a top spot: Kindel (PIT) plays L2 for $0.99M.",
   "Contracts ending this season: Coleman (MIN, $4.90M, UFA), Hartman (MIN, $4.00M, UFA), Shabanov (MIN, $1.60M, RFA), Brink (MIN, $2.75M, RFA), N. Foligno (MIN, $0.90M, UFA).",
   "MIN's injured or out players carry $7.60M in cap hit (Sturm, Spacek, Trenin, Bogosian).",
-  "PIT's injured or out players carry $20.90M in cap hit (Blankenburg, Carlile, Graves, Chinakhov, Rakell, Lizotte)."
+  "PIT's injured or out players carry $21.83M in cap hit (Calvert, Blankenburg, Carlile, Graves, Chinakhov, Rakell, Lizotte)."
  ],
  "sources": [
   {
@@ -808,8 +808,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Jan 1, 12:00 PM ET",
- "lineup_checked": "2027-01-01T12:00-05:00",
+ "generated": "Updated Fri Jan 1, 1:00 PM ET",
+ "lineup_checked": "2027-01-01T13:00-05:00",
  "lineup_checks": [
   "dfo",
   "t360",
@@ -818,7 +818,8 @@
  "lineup_changes": [
   "PIT: Zonnon ($1.07M) out",
   "PIT: Murashov now in net (was Silovs)",
-  "PIT: Calvert ($0.93M) in"
+  "PIT: Calvert ($0.93M) in",
+  "PIT: Zonnon ($1.07M) in; Calvert ($0.93M) out"
  ],
  "_ai": false,
  "code_v": 4,
