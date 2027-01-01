@@ -4,7 +4,7 @@
  "nhl_id": 2026020653,
  "away_nick": "Flyers",
  "home_nick": "Sharks",
- "headline": "Philadelphia dresses $6.64M more than San Jose tonight",
+ "headline": "Philadelphia dresses $10.26M more than San Jose tonight",
  "date": "Fri, Jan 1, 2027",
  "time": "4:00 PM ET",
  "venue": "SAP Center at San Jose",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, SJS",
-   "value": "$7.97M",
-   "sub": "Dellandrea, Gaudette, Allan, Askarov"
+   "value": "$12.47M",
+   "sub": "Dellandrea, Gaudette, Kesselring, Askarov"
   }
  ],
  "away": {
@@ -403,11 +403,11 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 71.77,
+  "dressed_total": 68.15,
   "fwd": 37.25,
-  "def": 30.37,
+  "def": 26.75,
   "goalies": 4.15,
-  "avg_skater": 3.76,
+  "avg_skater": 3.56,
   "top_paid": "Nurse $9.25M",
   "lineup_status": "Projected",
   "lineup_source": "Daily Faceoff, updated Dec 31, 11:17 PM ET (via Max Miller)",
@@ -606,16 +606,16 @@
       "key": "dorlov"
      },
      {
-      "n": "Kesselring",
-      "full": "Michael Kesselring",
-      "cap": 4.5,
-      "yrs": "3 yrs, UFA",
+      "n": "Allan",
+      "full": "Nolan Allan",
+      "cap": 0.875,
+      "yrs": "2 yrs, RFA",
       "exp_this_season": false,
-      "kind": "UFA",
-      "key": "mkesselring"
+      "kind": "RFA",
+      "key": "nallan"
      }
     ],
-    "total": 11.0
+    "total": 7.38
    },
    {
     "label": "G",
@@ -628,7 +628,7 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "anedeljkovic",
-      "note": "projected starter"
+      "note": "confirmed starter"
      },
      {
       "n": "Comrie",
@@ -656,9 +656,9 @@
     "cap": 2.0
    },
    {
-    "n": "Allan",
+    "n": "Kesselring",
     "status": "Healthy scratch (projected)",
-    "cap": null
+    "cap": 4.5
    },
    {
     "n": "Askarov",
@@ -673,7 +673,7 @@
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
-  "_starter_status": null,
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2027-01-01T04:17:01.302Z",
   "_dressed": {
    "istenberg": [
@@ -744,9 +744,9 @@
     "Orlov",
     6.5
    ],
-   "mkesselring": [
-    "Kesselring",
-    4.5
+   "nallan": [
+    "Allan",
+    0.875
    ],
    "anedeljkovic": [
     "Nedeljkovic",
@@ -763,26 +763,26 @@
    "label": "Top line vs top line",
    "away": 14.87,
    "home": 2.05,
-   "take": "Philadelphia's top line costs $14.87M, easily topping the $2.05M spent on San Jose's first trio."
+   "take": "Philadelphia's top line costs $14.87M, while San Jose dresses an entry-level first unit totaling just $2.05M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.35,
    "home": 10.17,
-   "take": "On the blue line, the Flyers' top pairing totals $11.35M compared to $10.17M for the Sharks."
+   "take": "The Flyers dress Sanheim and Ristolainen at $11.35M on the top pair, edging San Jose's top duo of Nurse and Cagnoni at $10.17M."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.667,
    "home": 3.0,
-   "take": "Philadelphia dresses $7.02M between the pipes, while San Jose counters with a $4.15M goalie tandem."
+   "take": "In net, Philadelphia dresses $7.02M in goaltending led by Woll, topping San Jose's $4.15M tandem featuring starter Nedeljkovic at $3.00M."
   }
  ],
  "notes": [
-  "Philadelphia has significant money sitting out tonight with Tippett ($6.20M) sidelined.",
-  "The Flyers dress an expensive fourth line anchored by Couturier at $7.75M.",
-  "San Jose commits major money to its defense with Nurse at $9.25M and Trouba at $8.25M.",
-  "Michkov provides high-end value on Philadelphia's second line at just $0.95M."
+  "Philadelphia has $6.20M sitting out with Tippett sidelined, while San Jose scratches Kesselring at $4.50M.",
+  "The Flyers carry significant fourth-line salary with Couturier making $7.75M with 4 years remaining on his contract.",
+  "Michkov represents a major bargain at $0.95M in the final year of his deal before reaching RFA status.",
+  "San Jose commits heavy money to its second pair, where Trouba carries an $8.25M salary."
  ],
  "sources": [
   {
@@ -803,20 +803,23 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Jan 1, 1:00 PM ET",
- "lineup_checked": "2027-01-01T13:00-05:00",
+ "generated": "Updated Fri Jan 1, 2:30 PM ET",
+ "lineup_checked": "2027-01-01T14:30-05:00",
  "lineup_checks": [
   "t180",
   "t360",
-  "t720"
+  "t720",
+  "t90"
  ],
  "lineup_changes": [
-  "SJS: Misa ($0.99M), Lund ($0.94M) in; Gaudette ($2.00M), Dellandrea ($1.62M) out"
+  "SJS: Misa ($0.99M), Lund ($0.94M) in; Gaudette ($2.00M), Dellandrea ($1.62M) out",
+  "SJS: Allan ($0.88M) in; Kesselring ($4.50M) out",
+  "SJS: Nedeljkovic confirmed as starter"
  ],
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-01T14:30:00-05:00",
-  "label": "about 90 minutes before puck drop"
+  "at": "2027-01-01T15:40:00-05:00",
+  "label": "about 20 minutes before puck drop"
  }
 }

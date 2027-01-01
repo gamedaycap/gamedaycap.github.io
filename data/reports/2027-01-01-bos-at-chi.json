@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$0.81M vs $5.83M",
-   "sub": "DiPietro vs Knight"
+   "value": "$8.25M vs $5.83M",
+   "sub": "Swayman vs Knight"
   },
   {
    "label": "Not dressed, BOS",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "DiPietro",
-      "full": "Michael DiPietro",
-      "cap": 0.812,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "mdipietro",
-      "note": "projected starter"
-     },
-     {
       "n": "Swayman",
       "full": "Jeremy Swayman",
       "cap": 8.25,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jswayman",
+      "note": "confirmed starter"
+     },
+     {
+      "n": "DiPietro",
+      "full": "Michael DiPietro",
+      "cap": 0.812,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mdipietro",
       "note": "backup"
      }
     ],
@@ -313,8 +313,8 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
-  "_starter": "DiPietro",
-  "_starter_status": null,
+  "_starter": "Swayman",
+  "_starter_status": "Confirmed",
   "_dfo_upd": "2026-12-31T17:56:08.641Z",
   "_dressed": {
    "mgeekie": [
@@ -389,13 +389,13 @@
     "Clifton",
     2.25
    ],
-   "mdipietro": [
-    "DiPietro",
-    0.812
-   ],
    "jswayman": [
     "Swayman",
     8.25
+   ],
+   "mdipietro": [
+    "DiPietro",
+    0.812
    ]
   }
  },
@@ -767,26 +767,26 @@
    "label": "Top line vs top line",
    "away": 21.5,
    "home": 7.56,
-   "take": "Boston's top line totals $21.50M led by Pastrnak at $11.25M, towering over Chicago's $7.56M first line."
+   "take": "Boston's top line carries a $21.50M total led by Pastrnak at $11.25M, easily outpacing Chicago's $7.56M opening trio."
   },
   {
    "label": "Top pair vs top pair",
    "away": 10.39,
    "home": 5.54,
-   "take": "On defense, Boston dresses $10.39M on its top pairing featuring McAvoy at $9.50M, outspending Chicago's $5.54M unit."
+   "take": "On the blue line, Boston dresses $10.39M on its top pairing anchored by McAvoy at $9.50M compared to Chicago's $5.54M top unit."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 0.812,
+   "away": 8.25,
    "home": 5.833,
-   "take": "Boston commits $9.06M to its goaltending tandem versus Chicago's $6.71M, with $8.25M Swayman serving as the backup."
+   "take": "Between the pipes, Boston commits $9.06M to its goalie tandem with Swayman at $8.25M, exceeding Chicago's $6.71M crease total."
   }
  ],
  "notes": [
-  "Chicago is missing massive star power with Bedard ($15.00M) out and Byram ($6.25M) on IR.",
-  "Boston has heavy money on injured reserve, including E. Lindholm ($7.75M), H. Lindholm ($6.50M), and Zadorov ($5.00M).",
-  "Chicago's top-paid player Kane ($8.00M) is slotted on the third line.",
-  "Chicago has $4.00M sitting out in the press box with Greenway designated as a healthy scratch."
+  "Chicago is missing major money with Bedard ($15.00M) ruled out and Byram ($6.25M) on injured reserve.",
+  "Boston has significant salary sidelined on injured reserve, including E. Lindholm ($7.75M), H. Lindholm ($6.50M), and Zadorov ($5.00M).",
+  "Kane is Chicago's highest-paid dressed skater at $8.00M, deployed on the third line.",
+  "Mittelstadt ($5.75M) and Zacha ($4.75M) both feature in Boston's lineup on expiring one-year UFA deals."
  ],
  "sources": [
   {
@@ -807,19 +807,22 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Jan 1, 1:30 PM ET",
- "lineup_checked": "2027-01-01T13:30-05:00",
+ "generated": "Updated Fri Jan 1, 2:30 PM ET",
+ "lineup_checked": "2027-01-01T14:30-05:00",
  "lineup_checks": [
   "t180",
+  "t20",
   "t360",
   "t720",
   "t90"
  ],
- "lineup_changes": [],
+ "lineup_changes": [
+  "BOS: Swayman now in net (was DiPietro)"
+ ],
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-01T14:40:00-05:00",
-  "label": "about 20 minutes before puck drop"
+  "at": "2027-01-01T15:00:00-05:00",
+  "label": "official game roster at puck drop"
  }
 }
