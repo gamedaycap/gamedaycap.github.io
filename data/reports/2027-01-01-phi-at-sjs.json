@@ -4,7 +4,7 @@
  "nhl_id": 2026020653,
  "away_nick": "Flyers",
  "home_nick": "Sharks",
- "headline": "Philadelphia dresses $4.95M more than San Jose tonight",
+ "headline": "Philadelphia dresses $6.64M more than San Jose tonight",
  "date": "Fri, Jan 1, 2027",
  "time": "4:00 PM ET",
  "venue": "SAP Center at San Jose",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, SJS",
-   "value": "$6.28M",
-   "sub": "Lund, Allan, Askarov, Ostapchuk"
+   "value": "$7.97M",
+   "sub": "Dellandrea, Gaudette, Allan, Askarov"
   }
  ],
  "away": {
@@ -36,7 +36,7 @@
   "abbr": "PHI",
   "color": "#c36133",
   "cap_total": 92.24,
-  "cap_space": 22.37,
+  "cap_space": 22.59,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -47,7 +47,7 @@
   "avg_skater": 3.97,
   "top_paid": "Zegras $9.12M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 31, 2:07 PM ET (via Charlie O'Connor)",
+  "lineup_source": "Daily Faceoff, updated Dec 31, 11:46 PM ET (via Jackie Spiegel)",
   "lines": [
    {
     "label": "L1",
@@ -310,7 +310,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Woll",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-31T19:07:31.374Z",
+  "_dfo_upd": "2027-01-01T04:46:55.844Z",
   "_dressed": {
    "abump": [
     "Bump",
@@ -399,18 +399,18 @@
   "abbr": "SJS",
   "color": "#05535D",
   "cap_total": 101.94,
-  "cap_space": 3.91,
+  "cap_space": 3.95,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 73.46,
-  "fwd": 38.94,
+  "dressed_total": 71.77,
+  "fwd": 37.25,
   "def": 30.37,
   "goalies": 4.15,
-  "avg_skater": 3.85,
+  "avg_skater": 3.76,
   "top_paid": "Nurse $9.25M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 30, 10:02 AM ET (based on last game, Dec 29)",
+  "lineup_source": "Daily Faceoff, updated Dec 31, 11:17 PM ET (via Max Miller)",
   "lines": [
    {
     "label": "L1",
@@ -449,13 +449,13 @@
     "label": "L2",
     "players": [
      {
-      "n": "Toffoli",
-      "full": "Tyler Toffoli",
-      "cap": 6.0,
-      "yrs": "2 yrs, UFA",
+      "n": "Marchment",
+      "full": "Mason Marchment",
+      "cap": 6.75,
+      "yrs": "5 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "ttoffoli"
+      "key": "mmarchment"
      },
      {
       "n": "Wennberg",
@@ -476,28 +476,29 @@
       "key": "ksherwood"
      }
     ],
-    "total": 17.75
+    "total": 18.5
    },
    {
     "label": "L3",
     "players": [
      {
-      "n": "Marchment",
-      "full": "Mason Marchment",
-      "cap": 6.75,
-      "yrs": "5 yrs, UFA",
+      "n": "Toffoli",
+      "full": "Tyler Toffoli",
+      "cap": 6.0,
+      "yrs": "2 yrs, UFA",
       "exp_this_season": false,
       "kind": "UFA",
-      "key": "mmarchment"
+      "key": "ttoffoli"
      },
      {
-      "n": "Gaudette",
-      "full": "Adam Gaudette",
-      "cap": 2.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "agaudette"
+      "n": "Misa",
+      "full": "Michael Misa",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mmisa",
+      "note": "game-time decision"
      },
      {
       "n": "Graf",
@@ -509,7 +510,7 @@
       "key": "cgraf"
      }
     ],
-    "total": 13.0
+    "total": 11.24
    },
    {
     "label": "L4",
@@ -533,16 +534,16 @@
       "key": "pgiles"
      },
      {
-      "n": "Dellandrea",
-      "full": "Ty Dellandrea",
-      "cap": 1.625,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "tdellandrea"
+      "n": "Lund",
+      "full": "Cameron Lund",
+      "cap": 0.942,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "clund"
      }
     ],
-    "total": 6.14
+    "total": 5.46
    },
    {
     "label": "D1",
@@ -645,9 +646,14 @@
   ],
   "injuries": [
    {
-    "n": "Lund",
+    "n": "Dellandrea",
     "status": "Healthy scratch (projected)",
-    "cap": 0.942
+    "cap": 1.625
+   },
+   {
+    "n": "Gaudette",
+    "status": "Healthy scratch (projected)",
+    "cap": 2.0
    },
    {
     "n": "Allan",
@@ -663,17 +669,12 @@
     "n": "Ostapchuk",
     "status": "IR",
     "cap": 2.35
-   },
-   {
-    "n": "Misa",
-    "status": "Day-to-day",
-    "cap": 0.986
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
   "_starter_status": null,
-  "_dfo_upd": "2026-12-30T15:02:59.864Z",
+  "_dfo_upd": "2027-01-01T04:17:01.302Z",
   "_dressed": {
    "istenberg": [
     "Stenberg",
@@ -687,9 +688,9 @@
     "Smith",
     null
    ],
-   "ttoffoli": [
-    "Toffoli",
-    6.0
+   "mmarchment": [
+    "Marchment",
+    6.75
    ],
    "awennberg": [
     "Wennberg",
@@ -699,13 +700,13 @@
     "Sherwood",
     5.75
    ],
-   "mmarchment": [
-    "Marchment",
-    6.75
+   "ttoffoli": [
+    "Toffoli",
+    6.0
    ],
-   "agaudette": [
-    "Gaudette",
-    2.0
+   "mmisa": [
+    "Misa",
+    0.986
    ],
    "cgraf": [
     "Graf",
@@ -719,9 +720,9 @@
     "Giles",
     0.875
    ],
-   "tdellandrea": [
-    "Dellandrea",
-    1.625
+   "clund": [
+    "Lund",
+    0.942
    ],
    "dnurse": [
     "Nurse",
@@ -762,26 +763,26 @@
    "label": "Top line vs top line",
    "away": 14.87,
    "home": 2.05,
-   "take": "Philadelphia's $14.87M top line vastly outspends San Jose's young first unit that costs just $2.05M."
+   "take": "Philadelphia's top line costs $14.87M, easily topping the $2.05M spent on San Jose's first trio."
   },
   {
    "label": "Top pair vs top pair",
    "away": 11.35,
    "home": 10.17,
-   "take": "The Flyers hold a slight edge on the top blue-line pairing, dressing $11.35M compared to the Sharks' $10.17M."
+   "take": "On the blue line, the Flyers' top pairing totals $11.35M compared to $10.17M for the Sharks."
   },
   {
    "label": "Goalie vs goalie",
    "away": 3.667,
    "home": 3.0,
-   "take": "Between the pipes, Philadelphia commits $7.02M in net compared to just $4.15M for San Jose."
+   "take": "Philadelphia dresses $7.02M between the pipes, while San Jose counters with a $4.15M goalie tandem."
   }
  ],
  "notes": [
-  "San Jose gets tremendous value on its top forward line, paying Celebrini, Stenberg, and Smith a combined $2.05M.",
-  "Philadelphia's fourth line includes major money with Couturier carrying a $7.75M cap figure.",
-  "The Flyers have $6.20M sitting out of action with Tippett sidelined.",
-  "San Jose invests heavily in third-pairing defense, dressing Orlov and Kesselring for a combined $11.00M."
+  "Philadelphia has significant money sitting out tonight with Tippett ($6.20M) sidelined.",
+  "The Flyers dress an expensive fourth line anchored by Couturier at $7.75M.",
+  "San Jose commits major money to its defense with Nurse at $9.25M and Trouba at $8.25M.",
+  "Michkov provides high-end value on Philadelphia's second line at just $0.95M."
  ],
  "sources": [
   {
@@ -802,14 +803,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Thu Dec 31, 4:06 PM ET",
- "lineup_checked": "2026-12-31T16:06-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Fri Jan 1, 4:00 AM ET",
+ "lineup_checked": "2027-01-01T04:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "SJS: Misa ($0.99M), Lund ($0.94M) in; Gaudette ($2.00M), Dellandrea ($1.62M) out"
+ ],
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-01T04:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2027-01-01T10:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
