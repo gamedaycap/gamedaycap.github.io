@@ -4,11 +4,11 @@
  "nhl_id": 2026020653,
  "away_nick": "Flyers",
  "home_nick": "Sharks",
- "headline": "Flyers dress $10.26M more than the Sharks today",
+ "headline": "Flyers dress $8.29M more than the Sharks today",
  "date": "Fri, Jan 1, 2027",
  "time": "4:00 PM ET",
  "venue": "SAP Center at San Jose",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are the NHL's official game rosters. Data gaps: no cap figure found for Smith (SJS), counted as $0. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,8 +27,8 @@
   },
   {
    "label": "Not dressed, SJS",
-   "value": "$12.47M",
-   "sub": "Dellandrea, Gaudette, Kesselring, Askarov"
+   "value": "$9.35M",
+   "sub": "Dellandrea, Giles, Kesselring, Ostapchuk"
   }
  ],
  "away": {
@@ -46,8 +46,8 @@
   "goalies": 7.02,
   "avg_skater": 3.97,
   "top_paid": "Zegras $9.12M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 31, 11:46 PM ET (via Jackie Spiegel)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -119,13 +119,13 @@
     "label": "L3",
     "players": [
      {
-      "n": "Knuble",
-      "full": "Cole Knuble",
-      "cap": 0.98,
-      "yrs": "2 yrs, RFA",
-      "exp_this_season": false,
+      "n": "Foerster",
+      "full": "Tyson Foerster",
+      "cap": 3.75,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
       "kind": "RFA",
-      "key": "cknuble"
+      "key": "tfoerster"
      },
      {
       "n": "Barkey",
@@ -137,13 +137,13 @@
       "key": "dbarkey"
      },
      {
-      "n": "Foerster",
-      "full": "Tyson Foerster",
-      "cap": 3.75,
-      "yrs": "1 yr, RFA",
-      "exp_this_season": true,
+      "n": "Knuble",
+      "full": "Cole Knuble",
+      "cap": 0.98,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
       "kind": "RFA",
-      "key": "tfoerster"
+      "key": "cknuble"
      }
     ],
     "total": 5.66
@@ -283,17 +283,17 @@
   "injuries": [
    {
     "n": "Bunting",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.215
    },
    {
     "n": "Jiricek",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.5
    },
    {
     "n": "Seeler",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 2.7
    },
    {
@@ -310,7 +310,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
   "_starter": "Woll",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2027-01-01T04:46:55.844Z",
+  "_dfo_upd": "2027-01-01T20:47:09.501Z",
   "_dressed": {
    "abump": [
     "Bump",
@@ -336,17 +336,17 @@
     "Michkov",
     0.95
    ],
-   "cknuble": [
-    "Knuble",
-    0.98
+   "tfoerster": [
+    "Foerster",
+    3.75
    ],
    "dbarkey": [
     "Barkey",
     0.926
    ],
-   "tfoerster": [
-    "Foerster",
-    3.75
+   "cknuble": [
+    "Knuble",
+    0.98
    ],
    "nacciari": [
     "Acciari",
@@ -403,14 +403,14 @@
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 68.15,
-  "fwd": 37.25,
+  "dressed_total": 70.12,
+  "fwd": 38.37,
   "def": 26.75,
-  "goalies": 4.15,
-  "avg_skater": 3.56,
+  "goalies": 5.0,
+  "avg_skater": 3.62,
   "top_paid": "Nurse $9.25M",
-  "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Dec 31, 11:17 PM ET (via Max Miller)",
+  "lineup_status": "Confirmed (NHL game roster)",
+  "lineup_source": "NHL.com game roster + Daily Faceoff",
   "lines": [
    {
     "label": "L1",
@@ -497,8 +497,7 @@
       "yrs": "2 yrs, RFA",
       "exp_this_season": false,
       "kind": "RFA",
-      "key": "mmisa",
-      "note": "game-time decision"
+      "key": "mmisa"
      },
      {
       "n": "Graf",
@@ -525,13 +524,13 @@
       "key": "bgoodrow"
      },
      {
-      "n": "Giles",
-      "full": "Patrick Giles",
-      "cap": 0.875,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
+      "n": "Gaudette",
+      "full": "Adam Gaudette",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
       "kind": "UFA",
-      "key": "pgiles"
+      "key": "agaudette"
      },
      {
       "n": "Lund",
@@ -543,7 +542,7 @@
       "key": "clund"
      }
     ],
-    "total": 5.46
+    "total": 6.58
    },
    {
     "label": "D1",
@@ -631,39 +630,34 @@
       "note": "confirmed starter"
      },
      {
-      "n": "Comrie",
-      "full": "Eric Comrie",
-      "cap": 1.15,
-      "yrs": "2 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "ecomrie",
+      "n": "Askarov",
+      "full": "Yaroslav Askarov",
+      "cap": 2.0,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "yaskarov",
       "note": "backup"
      }
     ],
-    "total": 4.15
+    "total": 5.0
    }
   ],
   "injuries": [
    {
     "n": "Dellandrea",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 1.625
    },
    {
-    "n": "Gaudette",
-    "status": "Healthy scratch (projected)",
-    "cap": 2.0
+    "n": "Giles",
+    "status": "Healthy scratch",
+    "cap": 0.875
    },
    {
     "n": "Kesselring",
-    "status": "Healthy scratch (projected)",
+    "status": "Healthy scratch",
     "cap": 4.5
-   },
-   {
-    "n": "Askarov",
-    "status": "IR",
-    "cap": 2.0
    },
    {
     "n": "Ostapchuk",
@@ -674,7 +668,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
   "_starter": "Nedeljkovic",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2027-01-01T04:17:01.302Z",
+  "_dfo_upd": "2027-01-01T20:50:27.604Z",
   "_dressed": {
    "istenberg": [
     "Stenberg",
@@ -716,9 +710,9 @@
     "Goodrow",
     3.642
    ],
-   "pgiles": [
-    "Giles",
-    0.875
+   "agaudette": [
+    "Gaudette",
+    2.0
    ],
    "clund": [
     "Lund",
@@ -752,9 +746,9 @@
     "Nedeljkovic",
     3.0
    ],
-   "ecomrie": [
-    "Comrie",
-    1.15
+   "yaskarov": [
+    "Askarov",
+    2.0
    ]
   }
  },
@@ -781,9 +775,9 @@
  "notes": [
   "Biggest cap hit in the game: Nurse (SJS) at $9.25M.",
   "Bargain in a top spot: Cagnoni (SJS) plays D1 for $0.92M.",
-  "Contracts ending this season: Michkov (PHI, $0.95M, RFA), Barkey (PHI, $0.93M, RFA), Foerster (PHI, $3.75M, RFA), Ristolainen (PHI, $5.10M, UFA), Benoit (PHI, $1.35M, UFA).",
+  "Contracts ending this season: Michkov (PHI, $0.95M, RFA), Foerster (PHI, $3.75M, RFA), Barkey (PHI, $0.93M, RFA), Ristolainen (PHI, $5.10M, UFA), Benoit (PHI, $1.35M, UFA).",
   "PHI's injured or out players carry $12.71M in cap hit (Bunting, Jiricek, Seeler, Grebenkin, Tippett).",
-  "SJS's injured or out players carry $12.47M in cap hit (Dellandrea, Gaudette, Kesselring, Askarov, Ostapchuk)."
+  "SJS's injured or out players carry $9.35M in cap hit (Dellandrea, Giles, Kesselring, Ostapchuk)."
  ],
  "sources": [
   {
@@ -804,9 +798,10 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Jan 1, 3:30 PM ET",
- "lineup_checked": "2027-01-01T15:30-05:00",
+ "generated": "Updated Fri Jan 1, 4:15 PM ET",
+ "lineup_checked": "2027-01-01T16:15-05:00",
  "lineup_checks": [
+  "roster",
   "t180",
   "t20",
   "t360",
@@ -817,12 +812,10 @@
   "SJS: Misa ($0.99M), Lund ($0.94M) in; Gaudette ($2.00M), Dellandrea ($1.62M) out",
   "SJS: Allan ($0.88M) in; Kesselring ($4.50M) out",
   "SJS: Nedeljkovic confirmed as starter",
-  "PHI: Woll confirmed as starter"
+  "PHI: Woll confirmed as starter",
+  "SJS: Gaudette ($2.00M), Askarov ($2.00M) in; Giles ($0.88M), Comrie ($1.15M) out"
  ],
  "_ai": false,
  "code_v": 4,
- "next_check": {
-  "at": "2027-01-01T16:00:00-05:00",
-  "label": "official game roster at puck drop"
- }
+ "next_check": null
 }
