@@ -415,7 +415,7 @@
   "avg_skater": 5.42,
   "top_paid": "Barkov $10.00M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Jan 1, 1:43 PM ET (via Rob Darragh)",
+  "lineup_source": "Daily Faceoff, updated Jan 2, 9:14 AM ET (based on last game, Jan 1)",
   "lines": [
    {
     "label": "L1",
@@ -668,7 +668,7 @@
   "_src": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
   "_starter": "Markstrom",
   "_starter_status": "Confirmed",
-  "_dfo_upd": "2027-01-01T18:43:39.072Z",
+  "_dfo_upd": "2027-01-02T14:14:39.054Z",
   "_dressed": {
    "btkachuk": [
     "B. Tkachuk",
@@ -798,8 +798,8 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Sat Jan 2, 7:00 AM ET",
- "lineup_checked": "2027-01-02T07:00-05:00",
+ "generated": "Updated Sat Jan 2, 9:30 AM ET",
+ "lineup_checked": "2027-01-02T09:30-05:00",
  "lineup_checks": [
   "dfo",
   "t360",
