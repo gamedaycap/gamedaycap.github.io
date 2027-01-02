@@ -1,0 +1,837 @@
+{
+ "id": "2027-01-02-nyi-at-sea",
+ "puck_drop": "2027-01-02T22:00:00-05:00",
+ "nhl_id": 2026020668,
+ "away_nick": "Islanders",
+ "home_nick": "Kraken",
+ "headline": "Kraken dress $13.89M more than the Islanders tonight",
+ "date": "Sat, Jan 2, 2027",
+ "time": "10:00 PM ET",
+ "venue": "Climate Pledge Arena",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$3.41M",
+   "sub": "NYI $13.76M vs SEA $17.17M"
+  },
+  {
+   "label": "In net",
+   "value": "$8.25M vs $5.00M",
+   "sub": "Sorokin vs Daccord"
+  },
+  {
+   "label": "Not dressed, NYI",
+   "value": "$34.87M",
+   "sub": "Engvall, Kessel, Romanov, Palmieri"
+  },
+  {
+   "label": "Not dressed, SEA",
+   "value": "$4.79M",
+   "sub": "Douglas, Firkus, Fleury, Catton"
+  }
+ ],
+ "away": {
+  "name": "New York Islanders",
+  "abbr": "NYI",
+  "color": "#00529B",
+  "cap_total": 103.47,
+  "cap_space": 1.02,
+  "ltir": "n/a",
+  "roster": "21/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 67.66,
+  "fwd": 39.51,
+  "def": 17.15,
+  "goalies": 11.0,
+  "avg_skater": 3.15,
+  "top_paid": "Barzal $9.15M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Jan 1, 4:44 PM ET (via Andrew Gross)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Finley",
+      "full": "Quinn Finley",
+      "cap": 0.98,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "qfinley"
+     },
+     {
+      "n": "Barzal",
+      "full": "Mathew Barzal",
+      "cap": 9.15,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mbarzal"
+     },
+     {
+      "n": "Holmstrom",
+      "full": "Simon Holmstrom",
+      "cap": 3.625,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "sholmstrom"
+     }
+    ],
+    "total": 13.76
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Heineman",
+      "full": "Emil Heineman",
+      "cap": 1.1,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "eheineman"
+     },
+     {
+      "n": "Schenn",
+      "full": "Brayden Schenn",
+      "cap": 6.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bschenn"
+     },
+     {
+      "n": "Maccelli",
+      "full": "Matias Maccelli",
+      "cap": 2.25,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mmaccelli"
+     }
+    ],
+    "total": 9.85
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Palat",
+      "full": "Ondrej Palat",
+      "cap": 6.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "opalat"
+     },
+     {
+      "n": "Pageau",
+      "full": "Jean-Gabriel Pageau",
+      "cap": 4.85,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jpageau"
+     },
+     {
+      "n": "Chaffee",
+      "full": "Mitchell Chaffee",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "mchaffee"
+     }
+    ],
+    "total": 11.7
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "MacLean",
+      "full": "Kyle MacLean",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "kmaclean"
+     },
+     {
+      "n": "Cizikas",
+      "full": "Casey Cizikas",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "ccizikas"
+     },
+     {
+      "n": "Foudy",
+      "full": "Liam Foudy",
+      "cap": 0.85,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "lfoudy"
+     }
+    ],
+    "total": 4.2
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Stanley",
+      "full": "Logan Stanley",
+      "cap": 1.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "lstanley"
+     },
+     {
+      "n": "Schaefer",
+      "full": "Matthew Schaefer",
+      "cap": 0.986,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "mschaefer"
+     }
+    ],
+    "total": 2.49
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Pelech",
+      "full": "Adam Pelech",
+      "cap": 5.75,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "apelech"
+     },
+     {
+      "n": "DeAngelo",
+      "full": "Tony DeAngelo",
+      "cap": 4.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "tdeangelo"
+     }
+    ],
+    "total": 10.25
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "George",
+      "full": "Isaiah George",
+      "cap": 0.913,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "igeorge"
+     },
+     {
+      "n": "Mayfield",
+      "full": "Scott Mayfield",
+      "cap": 3.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "smayfield",
+      "note": "game-time decision"
+     }
+    ],
+    "total": 4.41
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Sorokin",
+      "full": "Ilya Sorokin",
+      "cap": 8.25,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "isorokin",
+      "note": "likely starter"
+     },
+     {
+      "n": "Varlamov",
+      "full": "Semyon Varlamov",
+      "cap": 2.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "svarlamov",
+      "note": "backup"
+     }
+    ],
+    "total": 11.0
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Engvall",
+    "status": "Healthy scratch (projected)",
+    "cap": 3.0
+   },
+   {
+    "n": "Kessel",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.85
+   },
+   {
+    "n": "Romanov",
+    "status": "IR",
+    "cap": 6.25
+   },
+   {
+    "n": "Palmieri",
+    "status": "IR",
+    "cap": 4.75
+   },
+   {
+    "n": "Duclair",
+    "status": "IR",
+    "cap": 3.5
+   },
+   {
+    "n": "Hutton",
+    "status": "IR",
+    "cap": 0.9
+   },
+   {
+    "n": "Pulock",
+    "status": "IR",
+    "cap": 6.15
+   },
+   {
+    "n": "Horvat",
+    "status": "IR",
+    "cap": 8.5
+   },
+   {
+    "n": "Eklund",
+    "status": "Day-to-day",
+    "cap": 0.974
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
+  "_starter": "Sorokin",
+  "_starter_status": "Likely",
+  "_dfo_upd": "2027-01-01T21:44:05.964Z",
+  "_dressed": {
+   "qfinley": [
+    "Finley",
+    0.98
+   ],
+   "mbarzal": [
+    "Barzal",
+    9.15
+   ],
+   "sholmstrom": [
+    "Holmstrom",
+    3.625
+   ],
+   "eheineman": [
+    "Heineman",
+    1.1
+   ],
+   "bschenn": [
+    "Schenn",
+    6.5
+   ],
+   "mmaccelli": [
+    "Maccelli",
+    2.25
+   ],
+   "opalat": [
+    "Palat",
+    6.0
+   ],
+   "jpageau": [
+    "Pageau",
+    4.85
+   ],
+   "mchaffee": [
+    "Chaffee",
+    0.85
+   ],
+   "kmaclean": [
+    "MacLean",
+    0.85
+   ],
+   "ccizikas": [
+    "Cizikas",
+    2.5
+   ],
+   "lfoudy": [
+    "Foudy",
+    0.85
+   ],
+   "lstanley": [
+    "Stanley",
+    1.5
+   ],
+   "mschaefer": [
+    "Schaefer",
+    0.986
+   ],
+   "apelech": [
+    "Pelech",
+    5.75
+   ],
+   "tdeangelo": [
+    "DeAngelo",
+    4.5
+   ],
+   "igeorge": [
+    "George",
+    0.913
+   ],
+   "smayfield": [
+    "Mayfield",
+    3.5
+   ],
+   "isorokin": [
+    "Sorokin",
+    8.25
+   ],
+   "svarlamov": [
+    "Varlamov",
+    2.75
+   ]
+  }
+ },
+ "home": {
+  "name": "Seattle Kraken",
+  "abbr": "SEA",
+  "color": "#727272",
+  "cap_total": 88.2,
+  "cap_space": 30.34,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 81.55,
+  "fwd": 44.65,
+  "def": 26.0,
+  "goalies": 10.9,
+  "avg_skater": 3.93,
+  "top_paid": "Dunn $7.35M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Jan 1, 6:24 PM ET (via @CirclingSports)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Kakko",
+      "full": "Kaapo Kakko",
+      "cap": 4.525,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kkakko"
+     },
+     {
+      "n": "Beniers",
+      "full": "Matty Beniers",
+      "cap": 7.143,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mbeniers"
+     },
+     {
+      "n": "Eberle",
+      "full": "Jordan Eberle",
+      "cap": 5.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jeberle"
+     }
+    ],
+    "total": 17.17
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "McMann",
+      "full": "Bobby McMann",
+      "cap": 5.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmcmann"
+     },
+     {
+      "n": "Wood",
+      "full": "Matthew Wood",
+      "cap": 0.95,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "mwood"
+     },
+     {
+      "n": "Samoskevich",
+      "full": "Mackie Samoskevich",
+      "cap": 3.85,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "msamoskevich"
+     }
+    ],
+    "total": 10.55
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "McCann",
+      "full": "Jared McCann",
+      "cap": 5.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jmccann"
+     },
+     {
+      "n": "Stephenson",
+      "full": "Chandler Stephenson",
+      "cap": 6.25,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "cstephenson"
+     },
+     {
+      "n": "Winterton",
+      "full": "Ryan Winterton",
+      "cap": 1.125,
+      "yrs": "2 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "rwinterton"
+     }
+    ],
+    "total": 12.38
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Meyers",
+      "full": "Ben Meyers",
+      "cap": 1.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmeyers"
+     },
+     {
+      "n": "Gaudreau",
+      "full": "Frederick Gaudreau",
+      "cap": 2.1,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fgaudreau"
+     },
+     {
+      "n": "Melanson",
+      "full": "Jacob Melanson",
+      "cap": 1.45,
+      "yrs": "3 yrs, RFA",
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "jmelanson"
+     }
+    ],
+    "total": 4.55
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Dunn",
+      "full": "Vince Dunn",
+      "cap": 7.35,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "vdunn"
+     },
+     {
+      "n": "Montour",
+      "full": "Brandon Montour",
+      "cap": 7.143,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bmontour"
+     }
+    ],
+    "total": 14.49
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Mahura",
+      "full": "Joshua Mahura",
+      "cap": 0.907,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jmahura"
+     },
+     {
+      "n": "Larsson",
+      "full": "Adam Larsson",
+      "cap": 5.25,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "alarsson"
+     }
+    ],
+    "total": 6.16
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Lindgren",
+      "full": "Ryan Lindgren",
+      "cap": 4.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rlindgren"
+     },
+     {
+      "n": "Ottavainen",
+      "full": "Ville Ottavainen",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "vottavainen"
+     }
+    ],
+    "total": 5.35
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Daccord",
+      "full": "Joey Daccord",
+      "cap": 5.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdaccord",
+      "note": "projected starter"
+     },
+     {
+      "n": "Grubauer",
+      "full": "Philipp Grubauer",
+      "cap": 5.9,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pgrubauer",
+      "note": "backup"
+     }
+    ],
+    "total": 10.9
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Douglas",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
+    "n": "Firkus",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.892
+   },
+   {
+    "n": "Fleury",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.89
+   },
+   {
+    "n": "Catton",
+    "status": "IR",
+    "cap": 0.954
+   },
+   {
+    "n": "Evans",
+    "status": "IR",
+    "cap": 2.05
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
+  "_starter": "Daccord",
+  "_starter_status": null,
+  "_dfo_upd": "2027-01-01T23:24:15.429Z",
+  "_dressed": {
+   "kkakko": [
+    "Kakko",
+    4.525
+   ],
+   "mbeniers": [
+    "Beniers",
+    7.143
+   ],
+   "jeberle": [
+    "Eberle",
+    5.5
+   ],
+   "bmcmann": [
+    "McMann",
+    5.75
+   ],
+   "mwood": [
+    "Wood",
+    0.95
+   ],
+   "msamoskevich": [
+    "Samoskevich",
+    3.85
+   ],
+   "jmccann": [
+    "McCann",
+    5.0
+   ],
+   "cstephenson": [
+    "Stephenson",
+    6.25
+   ],
+   "rwinterton": [
+    "Winterton",
+    1.125
+   ],
+   "bmeyers": [
+    "Meyers",
+    1.0
+   ],
+   "fgaudreau": [
+    "Gaudreau",
+    2.1
+   ],
+   "jmelanson": [
+    "Melanson",
+    1.45
+   ],
+   "vdunn": [
+    "Dunn",
+    7.35
+   ],
+   "bmontour": [
+    "Montour",
+    7.143
+   ],
+   "jmahura": [
+    "Mahura",
+    0.907
+   ],
+   "alarsson": [
+    "Larsson",
+    5.25
+   ],
+   "rlindgren": [
+    "Lindgren",
+    4.5
+   ],
+   "vottavainen": [
+    "Ottavainen",
+    0.85
+   ],
+   "jdaccord": [
+    "Daccord",
+    5.0
+   ],
+   "pgrubauer": [
+    "Grubauer",
+    5.9
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 13.76,
+   "home": 17.17,
+   "take": "Kraken' top line costs $3.41M more; Islanders need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 2.49,
+   "home": 14.49,
+   "take": "Kraken' top pair costs $12.00M more; Islanders need theirs to outplay the price tag."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 8.25,
+   "home": 5.0,
+   "take": "Sorokin ($8.25M, likely starter) vs Daccord ($5.00M, projected starter): Sorokin costs $3.25M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Barzal (NYI) at $9.15M.",
+  "Bargain in a top spot: Wood (SEA) plays L2 for $0.95M.",
+  "Contracts ending this season: Holmstrom (NYI, $3.62M, RFA), Heineman (NYI, $1.10M, RFA), Maccelli (NYI, $2.25M, RFA), Palat (NYI, $6.00M, UFA), Chaffee (NYI, $0.85M, UFA).",
+  "NYI's injured or out players carry $34.87M in cap hit (Engvall, Kessel, Romanov, Palmieri, Duclair, Hutton, Pulock, Horvat, Eklund).",
+  "SEA's injured or out players carry $4.79M in cap hit (Firkus, Fleury, Catton, Evans)."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: New York Islanders lines",
+   "url": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Seattle Kraken lines",
+   "url": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-02"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020668"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Jan 1, 10:00 PM ET",
+ "lineup_checked": "2027-01-01T22:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "code_v": 4,
+ "next_check": {
+  "at": "2027-01-02T10:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
