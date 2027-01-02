@@ -1,0 +1,801 @@
+{
+ "id": "2027-01-02-nsh-at-car",
+ "puck_drop": "2027-01-02T19:00:00-05:00",
+ "nhl_id": 2026020659,
+ "away_nick": "Predators",
+ "home_nick": "Hurricanes",
+ "headline": "Hurricanes dress $9.84M more than the Predators tonight",
+ "date": "Sat, Jan 2, 2027",
+ "time": "7:00 PM ET",
+ "venue": "Lenovo Center",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "figures": [
+  {
+   "label": "Top lines gap comparison",
+   "value": "$6.76M",
+   "sub": "NSH $12.89M vs CAR $19.65M"
+  },
+  {
+   "label": "In net",
+   "value": "$1.25M vs $2.00M",
+   "sub": "Annunen vs Kochetkov"
+  },
+  {
+   "label": "Not dressed, NSH",
+   "value": "$11.84M",
+   "sub": "O'Hara, Hunt, Bourque, O'Reilly"
+  },
+  {
+   "label": "Not dressed, CAR",
+   "value": "$0.88M",
+   "sub": "Deslauriers, Kotkaniemi, V\u00e4lim\u00e4ki"
+  }
+ ],
+ "away": {
+  "name": "Nashville Predators",
+  "abbr": "NSH",
+  "color": "#98701c",
+  "cap_total": 94.44,
+  "cap_space": 18.37,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 80.34,
+  "fwd": 44.78,
+  "def": 26.57,
+  "goalies": 8.99,
+  "avg_skater": 3.96,
+  "top_paid": "Josi $9.06M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Jan 1, 1:43 PM ET (via Brooks Bratten)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Colton",
+      "full": "Ross Colton",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "rcolton"
+     },
+     {
+      "n": "Stamkos",
+      "full": "Steven Stamkos",
+      "cap": 8.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sstamkos"
+     },
+     {
+      "n": "Schaefer",
+      "full": "Reid Schaefer",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "rschaefer"
+     }
+    ],
+    "total": 12.89
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Forsberg",
+      "full": "Filip Forsberg",
+      "cap": 8.5,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "fforsberg"
+     },
+     {
+      "n": "Wright",
+      "full": "Shane Wright",
+      "cap": 0.887,
+      "yrs": null,
+      "exp_this_season": false,
+      "kind": "RFA",
+      "key": "swright"
+     },
+     {
+      "n": "Hoglander",
+      "full": "Nils Hoglander",
+      "cap": 3.0,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nhoglander"
+     }
+    ],
+    "total": 12.39
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Pinchuk",
+      "full": "Vitali Pinchuk",
+      "cap": 1.025,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "vpinchuk"
+     },
+     {
+      "n": "Kerfoot",
+      "full": "Alex Kerfoot",
+      "cap": 3.5,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "akerfoot"
+     },
+     {
+      "n": "Marchessault",
+      "full": "Jonathan Marchessault",
+      "cap": 5.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jmarchessault"
+     }
+    ],
+    "total": 10.03
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Niederreiter",
+      "full": "Nino Niederreiter",
+      "cap": 4.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nniederreiter"
+     },
+     {
+      "n": "Drury",
+      "full": "Jack Drury",
+      "cap": 4.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdrury"
+     },
+     {
+      "n": "Edstrom",
+      "full": "Adam Edstrom",
+      "cap": 0.975,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "aedstrom"
+     }
+    ],
+    "total": 9.47
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Josi",
+      "full": "Roman Josi",
+      "cap": 9.059,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "rjosi"
+     },
+     {
+      "n": "Wilsby",
+      "full": "Adam Wilsby",
+      "cap": 0.85,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "awilsby"
+     }
+    ],
+    "total": 9.91
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Skjei",
+      "full": "Brady Skjei",
+      "cap": 7.0,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bskjei"
+     },
+     {
+      "n": "Perbix",
+      "full": "Nick Perbix",
+      "cap": 2.75,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "nperbix"
+     }
+    ],
+    "total": 9.75
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Hague",
+      "full": "Nicolas Hague",
+      "cap": 5.5,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nhague"
+     },
+     {
+      "n": "Struble",
+      "full": "Jayden Struble",
+      "cap": 1.413,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "jstruble"
+     }
+    ],
+    "total": 6.91
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Annunen",
+      "full": "Justus Annunen",
+      "cap": 1.25,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jannunen",
+      "note": "projected starter"
+     },
+     {
+      "n": "Saros",
+      "full": "Juuse Saros",
+      "cap": 7.74,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jsaros",
+      "note": "backup"
+     }
+    ],
+    "total": 8.99
+   }
+  ],
+  "injuries": [
+   {
+    "n": "O'Hara",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.935
+   },
+   {
+    "n": "Hunt",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.9
+   },
+   {
+    "n": "Bourque",
+    "status": "Out",
+    "cap": 5.5
+   },
+   {
+    "n": "O'Reilly",
+    "status": "Day-to-day",
+    "cap": 4.5
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
+  "_starter": "Annunen",
+  "_starter_status": null,
+  "_dfo_upd": "2027-01-01T18:43:09.892Z",
+  "_dressed": {
+   "rcolton": [
+    "Colton",
+    4.0
+   ],
+   "sstamkos": [
+    "Stamkos",
+    8.0
+   ],
+   "rschaefer": [
+    "Schaefer",
+    0.887
+   ],
+   "fforsberg": [
+    "Forsberg",
+    8.5
+   ],
+   "swright": [
+    "Wright",
+    0.887
+   ],
+   "nhoglander": [
+    "Hoglander",
+    3.0
+   ],
+   "vpinchuk": [
+    "Pinchuk",
+    1.025
+   ],
+   "akerfoot": [
+    "Kerfoot",
+    3.5
+   ],
+   "jmarchessault": [
+    "Marchessault",
+    5.5
+   ],
+   "nniederreiter": [
+    "Niederreiter",
+    4.0
+   ],
+   "jdrury": [
+    "Drury",
+    4.5
+   ],
+   "aedstrom": [
+    "Edstrom",
+    0.975
+   ],
+   "rjosi": [
+    "Josi",
+    9.059
+   ],
+   "awilsby": [
+    "Wilsby",
+    0.85
+   ],
+   "bskjei": [
+    "Skjei",
+    7.0
+   ],
+   "nperbix": [
+    "Perbix",
+    2.75
+   ],
+   "nhague": [
+    "Hague",
+    5.5
+   ],
+   "jstruble": [
+    "Struble",
+    1.413
+   ],
+   "jannunen": [
+    "Annunen",
+    1.25
+   ],
+   "jsaros": [
+    "Saros",
+    7.74
+   ]
+  }
+ },
+ "home": {
+  "name": "Carolina Hurricanes",
+  "abbr": "CAR",
+  "color": "#E03A3E",
+  "cap_total": 96.67,
+  "cap_space": 14.08,
+  "ltir": "n/a",
+  "roster": "23/23 active",
+  "cap_source": "Daily Faceoff (PuckPedia data)",
+  "dressed_total": 90.18,
+  "fwd": 59.49,
+  "def": 26.79,
+  "goalies": 3.9,
+  "avg_skater": 4.79,
+  "top_paid": "Aho $9.75M",
+  "lineup_status": "Projected",
+  "lineup_source": "Daily Faceoff, updated Jan 1, 10:28 AM ET (based on last game, Dec 31)",
+  "lines": [
+   {
+    "label": "L1",
+    "players": [
+     {
+      "n": "Carrier",
+      "full": "William Carrier",
+      "cap": 2.15,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "wcarrier"
+     },
+     {
+      "n": "Aho",
+      "full": "Sebastian Aho",
+      "cap": 9.75,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "saho"
+     },
+     {
+      "n": "Svechnikov",
+      "full": "Andrei Svechnikov",
+      "cap": 7.75,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "asvechnikov"
+     }
+    ],
+    "total": 19.65
+   },
+   {
+    "label": "L2",
+    "players": [
+     {
+      "n": "Hall",
+      "full": "Taylor Hall",
+      "cap": 3.167,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "thall"
+     },
+     {
+      "n": "Stankoven",
+      "full": "Logan Stankoven",
+      "cap": 6.0,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "lstankoven"
+     },
+     {
+      "n": "Blake",
+      "full": "Jackson Blake",
+      "cap": 5.117,
+      "yrs": "8 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jblake"
+     }
+    ],
+    "total": 14.28
+   },
+   {
+    "label": "L3",
+    "players": [
+     {
+      "n": "Ehlers",
+      "full": "Nikolaj Ehlers",
+      "cap": 8.5,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "nehlers"
+     },
+     {
+      "n": "Staal",
+      "full": "Jordan Staal",
+      "cap": 2.975,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jstaal"
+     },
+     {
+      "n": "Jarvis",
+      "full": "Seth Jarvis",
+      "cap": 7.42,
+      "yrs": "6 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "sjarvis"
+     }
+    ],
+    "total": 18.89
+   },
+   {
+    "label": "L4",
+    "players": [
+     {
+      "n": "Robinson",
+      "full": "Eric Robinson",
+      "cap": 1.7,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "erobinson"
+     },
+     {
+      "n": "Jankowski",
+      "full": "Mark Jankowski",
+      "cap": 1.85,
+      "yrs": "2 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "mjankowski"
+     },
+     {
+      "n": "Martinook",
+      "full": "Jordan Martinook",
+      "cap": 3.125,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jmartinook"
+     }
+    ],
+    "total": 6.67
+   },
+   {
+    "label": "D1",
+    "players": [
+     {
+      "n": "Slavin",
+      "full": "Jaccob Slavin",
+      "cap": 6.396,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jslavin"
+     },
+     {
+      "n": "Chatfield",
+      "full": "Jalen Chatfield",
+      "cap": 3.075,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "jchatfield"
+     }
+    ],
+    "total": 9.47
+   },
+   {
+    "label": "D2",
+    "players": [
+     {
+      "n": "Miller",
+      "full": "K'Andre Miller",
+      "cap": 7.5,
+      "yrs": "7 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kmiller"
+     },
+     {
+      "n": "Walker",
+      "full": "Sean Walker",
+      "cap": 3.625,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "swalker"
+     }
+    ],
+    "total": 11.12
+   },
+   {
+    "label": "D3",
+    "players": [
+     {
+      "n": "Gostisbehere",
+      "full": "Shayne Gostisbehere",
+      "cap": 3.2,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "sgostisbehere"
+     },
+     {
+      "n": "Nikishin",
+      "full": "Alexander Nikishin",
+      "cap": 3.0,
+      "yrs": "1 yr, RFA",
+      "exp_this_season": true,
+      "kind": "RFA",
+      "key": "anikishin"
+     }
+    ],
+    "total": 6.2
+   },
+   {
+    "label": "G",
+    "players": [
+     {
+      "n": "Kochetkov",
+      "full": "Pyotr Kochetkov",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "pkochetkov",
+      "note": "projected starter"
+     },
+     {
+      "n": "Bussi",
+      "full": "Brandon Bussi",
+      "cap": 1.9,
+      "yrs": "3 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "bbussi",
+      "note": "backup"
+     }
+    ],
+    "total": 3.9
+   }
+  ],
+  "injuries": [
+   {
+    "n": "Deslauriers",
+    "status": "Healthy scratch (projected)",
+    "cap": 0.875
+   },
+   {
+    "n": "Kotkaniemi",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   },
+   {
+    "n": "V\u00e4lim\u00e4ki",
+    "status": "Healthy scratch (projected)",
+    "cap": null
+   }
+  ],
+  "_src": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
+  "_starter": "Kochetkov",
+  "_starter_status": null,
+  "_dfo_upd": "2027-01-01T15:28:18.401Z",
+  "_dressed": {
+   "wcarrier": [
+    "Carrier",
+    2.15
+   ],
+   "saho": [
+    "Aho",
+    9.75
+   ],
+   "asvechnikov": [
+    "Svechnikov",
+    7.75
+   ],
+   "thall": [
+    "Hall",
+    3.167
+   ],
+   "lstankoven": [
+    "Stankoven",
+    6.0
+   ],
+   "jblake": [
+    "Blake",
+    5.117
+   ],
+   "nehlers": [
+    "Ehlers",
+    8.5
+   ],
+   "jstaal": [
+    "Staal",
+    2.975
+   ],
+   "sjarvis": [
+    "Jarvis",
+    7.42
+   ],
+   "erobinson": [
+    "Robinson",
+    1.7
+   ],
+   "mjankowski": [
+    "Jankowski",
+    1.85
+   ],
+   "jmartinook": [
+    "Martinook",
+    3.125
+   ],
+   "jslavin": [
+    "Slavin",
+    6.396
+   ],
+   "jchatfield": [
+    "Chatfield",
+    3.075
+   ],
+   "kmiller": [
+    "Miller",
+    7.5
+   ],
+   "swalker": [
+    "Walker",
+    3.625
+   ],
+   "sgostisbehere": [
+    "Gostisbehere",
+    3.2
+   ],
+   "anikishin": [
+    "Nikishin",
+    3.0
+   ],
+   "pkochetkov": [
+    "Kochetkov",
+    2.0
+   ],
+   "bbussi": [
+    "Bussi",
+    1.9
+   ]
+  }
+ },
+ "matchups": [
+  {
+   "label": "Top line vs top line",
+   "away": 12.89,
+   "home": 19.65,
+   "take": "Hurricanes' top line costs $6.76M more; Predators need theirs to outplay the price tag."
+  },
+  {
+   "label": "Top pair vs top pair",
+   "away": 9.91,
+   "home": 9.47,
+   "take": "Within $0.44M of each other: an even top pair in dollars."
+  },
+  {
+   "label": "Goalie vs goalie",
+   "away": 1.25,
+   "home": 2.0,
+   "take": "Annunen ($1.25M, projected starter) vs Kochetkov ($2.00M, projected starter): Kochetkov costs $0.75M more in the crease."
+  }
+ ],
+ "notes": [
+  "Biggest cap hit in the game: Aho (CAR) at $9.75M.",
+  "Bargain in a top spot: Wilsby (NSH) plays D1 for $0.85M.",
+  "Contracts ending this season: Colton (NSH, $4.00M, UFA), Pinchuk (NSH, $1.02M, RFA), Niederreiter (NSH, $4.00M, UFA), Edstrom (NSH, $0.97M, RFA), Wilsby (NSH, $0.85M, RFA).",
+  "NSH's injured or out players carry $11.84M in cap hit (O'Hara, Hunt, Bourque, O'Reilly).",
+  "Saros is a $7.74M backup for NSH."
+ ],
+ "sources": [
+  {
+   "label": "Daily Faceoff: Nashville Predators lines",
+   "url": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: Carolina Hurricanes lines",
+   "url": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations"
+  },
+  {
+   "label": "Daily Faceoff: starting goalies",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-02"
+  },
+  {
+   "label": "NHL.com game center",
+   "url": "https://www.nhl.com/gamecenter/2026020659"
+  }
+ ],
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
+ "generated": "Updated Fri Jan 1, 7:00 PM ET",
+ "lineup_checked": "2027-01-01T19:00-05:00",
+ "lineup_checks": [],
+ "lineup_changes": [],
+ "_ai": false,
+ "code_v": 4,
+ "next_check": {
+  "at": "2027-01-02T07:00:00-05:00",
+  "label": "about 12 hours before puck drop"
+ }
+}
