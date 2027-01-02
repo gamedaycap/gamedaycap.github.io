@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$8.25M vs $5.00M",
-   "sub": "Sorokin vs Daccord"
+   "value": "$8.25M vs $5.90M",
+   "sub": "Sorokin vs Grubauer"
   },
   {
    "label": "Not dressed, NYI",
@@ -35,10 +35,10 @@
   "name": "New York Islanders",
   "abbr": "NYI",
   "color": "#00529B",
-  "cap_total": 103.47,
-  "cap_space": 1.02,
+  "cap_total": 104.38,
+  "cap_space": 2.35,
   "ltir": "n/a",
-  "roster": "21/23 active",
+  "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
   "dressed_total": 67.66,
   "fwd": 39.51,
@@ -420,7 +420,7 @@
   "abbr": "SEA",
   "color": "#727272",
   "cap_total": 88.2,
-  "cap_space": 30.34,
+  "cap_space": 30.64,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -641,16 +641,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Daccord",
-      "full": "Joey Daccord",
-      "cap": 5.0,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "jdaccord",
-      "note": "projected starter"
-     },
-     {
       "n": "Grubauer",
       "full": "Philipp Grubauer",
       "cap": 5.9,
@@ -658,6 +648,16 @@
       "exp_this_season": true,
       "kind": "UFA",
       "key": "pgrubauer",
+      "note": "projected starter"
+     },
+     {
+      "n": "Daccord",
+      "full": "Joey Daccord",
+      "cap": 5.0,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "jdaccord",
       "note": "backup"
      }
     ],
@@ -692,7 +692,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
-  "_starter": "Daccord",
+  "_starter": "Grubauer",
   "_starter_status": null,
   "_dfo_upd": "2027-01-01T23:24:15.429Z",
   "_dressed": {
@@ -768,13 +768,13 @@
     "Ottavainen",
     0.85
    ],
-   "jdaccord": [
-    "Daccord",
-    5.0
-   ],
    "pgrubauer": [
     "Grubauer",
     5.9
+   ],
+   "jdaccord": [
+    "Daccord",
+    5.0
    ]
   }
  },
@@ -794,8 +794,8 @@
   {
    "label": "Goalie vs goalie",
    "away": 8.25,
-   "home": 5.0,
-   "take": "Sorokin ($8.25M, likely starter) vs Daccord ($5.00M, projected starter): Sorokin costs $3.25M more in the crease."
+   "home": 5.9,
+   "take": "Sorokin ($8.25M, likely starter) vs Grubauer ($5.90M, projected starter): Sorokin costs $2.35M more in the crease."
   }
  ],
  "notes": [
@@ -824,14 +824,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Jan 1, 10:00 PM ET",
- "lineup_checked": "2027-01-01T22:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Sat Jan 2, 10:00 AM ET",
+ "lineup_checked": "2027-01-02T10:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "SEA: Grubauer now in net (was Daccord)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-02T10:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2027-01-02T16:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

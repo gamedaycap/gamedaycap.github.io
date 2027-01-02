@@ -4,7 +4,7 @@
  "nhl_id": 2026020666,
  "away_nick": "Canucks",
  "home_nick": "Mammoth",
- "headline": "Mammoth dress $39.62M more than the Canucks tonight",
+ "headline": "Utah Mammoth dresses $39.62M more than Vancouver Canucks tonight",
  "date": "Sat, Jan 2, 2027",
  "time": "10:00 PM ET",
  "venue": "Delta Center",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$1.10M vs $4.75M",
-   "sub": "Merilainen vs Vejmelka"
+   "value": "$1.10M vs $2.00M",
+   "sub": "Merilainen vs Cossa"
   },
   {
    "label": "Not dressed, VAN",
@@ -36,7 +36,7 @@
   "abbr": "VAN",
   "color": "#07346F",
   "cap_total": 90.58,
-  "cap_space": 25.78,
+  "cap_space": 26.04,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -424,7 +424,7 @@
   "abbr": "UTA",
   "color": "#010101",
   "cap_total": 100.39,
-  "cap_space": 6.93,
+  "cap_space": 6.99,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -645,16 +645,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Vejmelka",
-      "full": "Karel Vejmelka",
-      "cap": 4.75,
-      "yrs": "4 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "kvejmelka",
-      "note": "projected starter"
-     },
-     {
       "n": "Cossa",
       "full": "Sebastian Cossa",
       "cap": 2.0,
@@ -662,6 +652,16 @@
       "exp_this_season": false,
       "kind": "RFA",
       "key": "scossa",
+      "note": "projected starter"
+     },
+     {
+      "n": "Vejmelka",
+      "full": "Karel Vejmelka",
+      "cap": 4.75,
+      "yrs": "4 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "kvejmelka",
       "note": "backup"
      }
     ],
@@ -696,7 +696,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
-  "_starter": "Vejmelka",
+  "_starter": "Cossa",
   "_starter_status": null,
   "_dfo_upd": "2027-01-01T15:48:57.098Z",
   "_dressed": {
@@ -772,13 +772,13 @@
     "Marino",
     4.4
    ],
-   "kvejmelka": [
-    "Vejmelka",
-    4.75
-   ],
    "scossa": [
     "Cossa",
     2.0
+   ],
+   "kvejmelka": [
+    "Vejmelka",
+    4.75
    ]
   }
  },
@@ -787,27 +787,26 @@
    "label": "Top line vs top line",
    "away": 13.14,
    "home": 19.45,
-   "take": "Mammoth' top line costs $6.31M more; Canucks need theirs to outplay the price tag."
+   "take": "Utah's top line of Schmaltz, Keller, and Crouse costs $19.45M compared to Vancouver's $13.14M first unit led by Boeser."
   },
   {
    "label": "Top pair vs top pair",
    "away": 8.16,
    "home": 14.75,
-   "take": "Mammoth' top pair costs $6.59M more; Canucks need theirs to outplay the price tag."
+   "take": "On defense, Utah's top pair of Sergachev and Weegar commands $14.75M against Vancouver's $8.16M duo of Hronek and Pettersson."
   },
   {
    "label": "Goalie vs goalie",
    "away": 1.1,
-   "home": 4.75,
-   "take": "Merilainen ($1.10M, projected starter) vs Vejmelka ($4.75M, projected starter): Vejmelka costs $3.65M more in the crease."
+   "home": 2.0,
+   "take": "Between the pipes, Utah rolls with $2.00M starter Cossa while Vancouver counters with $1.10M starter Merilainen."
   }
  ],
  "notes": [
-  "Biggest cap hit in the game: Cooley (UTA) at $10.00M.",
-  "Bargain in a top spot: Ohgren (VAN) plays L1 for $0.89M.",
-  "Contracts ending this season: O'Connor (VAN, $2.50M, UFA), Mueller (VAN, $0.94M, RFA), Fix-Wolansky (VAN, $0.90M, UFA), Quillan (VAN, $0.85M, RFA), Cotter (VAN, $2.15M, UFA).",
-  "VAN's injured or out players carry $33.48M in cap hit (Crotty, Demko, Chytil, Buium, DeBrusk, E. Pettersson, Bains, Reinhardt).",
-  "UTA's injured or out players carry $3.62M in cap hit (O'Brien, Jones, Carcone)."
+  "Vancouver has massive money sitting out on injured reserve, including Pettersson at $11.60M, Demko at $8.50M, and DeBrusk at $5.50M.",
+  "Utah forward Cooley is the highest-paid player dressed in the game at $10.00M.",
+  "Vancouver fourth-line winger Gallagher carries a $6.50M cap hit on an expiring one-year deal.",
+  "Utah dresses an economical second defensive pairing of Simashev and Peeke combining for just $1.97M."
  ],
  "sources": [
   {
@@ -827,15 +826,19 @@
    "url": "https://www.nhl.com/gamecenter/2026020666"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Jan 1, 10:00 PM ET",
- "lineup_checked": "2027-01-01T22:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
- "_ai": false,
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sat Jan 2, 10:00 AM ET",
+ "lineup_checked": "2027-01-02T10:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "UTA: Cossa now in net (was Vejmelka)"
+ ],
+ "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-02T10:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2027-01-02T16:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }

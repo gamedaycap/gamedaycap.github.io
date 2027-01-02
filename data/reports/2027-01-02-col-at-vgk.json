@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$2.50M vs $2.00M",
-   "sub": "Wedgewood vs Hart"
+   "value": "$0.97M vs $6.25M",
+   "sub": "Nabokov vs Hill"
   },
   {
    "label": "Not dressed, COL",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Wedgewood",
-      "full": "Scott Wedgewood",
-      "cap": 2.5,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "swedgewood",
-      "note": "projected starter"
-     },
-     {
       "n": "Nabokov",
       "full": "Ilya Nabokov",
       "cap": 0.975,
@@ -274,6 +264,16 @@
       "exp_this_season": true,
       "kind": "RFA",
       "key": "inabokov",
+      "note": "projected starter"
+     },
+     {
+      "n": "Wedgewood",
+      "full": "Scott Wedgewood",
+      "cap": 2.5,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "swedgewood",
       "note": "backup"
      }
     ],
@@ -303,7 +303,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
-  "_starter": "Wedgewood",
+  "_starter": "Nabokov",
   "_starter_status": null,
   "_dfo_upd": "2027-01-01T15:48:16.347Z",
   "_dressed": {
@@ -379,13 +379,13 @@
     "Burns",
     0.85
    ],
-   "swedgewood": [
-    "Wedgewood",
-    2.5
-   ],
    "inabokov": [
     "Nabokov",
     0.975
+   ],
+   "swedgewood": [
+    "Wedgewood",
+    2.5
    ]
   }
  },
@@ -615,16 +615,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hart",
-      "full": "Carter Hart",
-      "cap": 2.0,
-      "yrs": "1 yr, UFA",
-      "exp_this_season": true,
-      "kind": "UFA",
-      "key": "chart",
-      "note": "projected starter"
-     },
-     {
       "n": "Hill",
       "full": "Adin Hill",
       "cap": 6.25,
@@ -632,6 +622,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "ahill",
+      "note": "projected starter"
+     },
+     {
+      "n": "Hart",
+      "full": "Carter Hart",
+      "cap": 2.0,
+      "yrs": "1 yr, UFA",
+      "exp_this_season": true,
+      "kind": "UFA",
+      "key": "chart",
       "note": "backup"
      }
     ],
@@ -661,7 +661,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
-  "_starter": "Hart",
+  "_starter": "Hill",
   "_starter_status": null,
   "_dfo_upd": "2027-01-01T15:43:46.766Z",
   "_dressed": {
@@ -737,13 +737,13 @@
     "Coghlan",
     0.875
    ],
-   "chart": [
-    "Hart",
-    2.0
-   ],
    "ahill": [
     "Hill",
     6.25
+   ],
+   "chart": [
+    "Hart",
+    2.0
    ]
   }
  },
@@ -762,9 +762,9 @@
   },
   {
    "label": "Goalie vs goalie",
-   "away": 2.5,
-   "home": 2.0,
-   "take": "Wedgewood ($2.50M, projected starter) vs Hart ($2.00M, projected starter): Wedgewood costs $0.50M more in the crease."
+   "away": 0.975,
+   "home": 6.25,
+   "take": "Nabokov ($0.97M, projected starter) vs Hill ($6.25M, projected starter): Hill costs $5.28M more in the crease."
   }
  ],
  "notes": [
@@ -793,14 +793,19 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Jan 1, 10:00 PM ET",
- "lineup_checked": "2027-01-01T22:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Sat Jan 2, 10:00 AM ET",
+ "lineup_checked": "2027-01-02T10:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "COL: Nabokov now in net (was Wedgewood)",
+  "VGK: Hill now in net (was Hart)"
+ ],
  "_ai": false,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-02T10:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2027-01-02T16:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
