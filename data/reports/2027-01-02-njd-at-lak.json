@@ -4,7 +4,7 @@
  "nhl_id": 2026020665,
  "away_nick": "Devils",
  "home_nick": "Kings",
- "headline": "Devils dress $8.75M more than the Kings tonight",
+ "headline": "New Jersey dresses $8.75M more than Los Angeles tonight",
  "date": "Sat, Jan 2, 2027",
  "time": "9:00 PM ET",
  "venue": "Crypto.com Arena",
@@ -17,8 +17,8 @@
   },
   {
    "label": "In net",
-   "value": "$8.10M vs $2.25M",
-   "sub": "Hellebuyck vs Forsberg"
+   "value": "$1.80M vs $2.25M",
+   "sub": "Allen vs Forsberg"
   },
   {
    "label": "Not dressed, NJD",
@@ -257,16 +257,6 @@
     "label": "G",
     "players": [
      {
-      "n": "Hellebuyck",
-      "full": "Connor Hellebuyck",
-      "cap": 8.098,
-      "yrs": "5 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "chellebuyck",
-      "note": "projected starter"
-     },
-     {
       "n": "Allen",
       "full": "Jake Allen",
       "cap": 1.8,
@@ -274,6 +264,16 @@
       "exp_this_season": false,
       "kind": "UFA",
       "key": "jallen",
+      "note": "projected starter"
+     },
+     {
+      "n": "Hellebuyck",
+      "full": "Connor Hellebuyck",
+      "cap": 8.098,
+      "yrs": "5 yrs, UFA",
+      "exp_this_season": false,
+      "kind": "UFA",
+      "key": "chellebuyck",
       "note": "backup"
      }
     ],
@@ -308,7 +308,7 @@
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
-  "_starter": "Hellebuyck",
+  "_starter": "Allen",
   "_starter_status": null,
   "_dfo_upd": "2027-01-01T20:56:53.736Z",
   "_dressed": {
@@ -384,13 +384,13 @@
     "Dillon",
     4.0
    ],
-   "chellebuyck": [
-    "Hellebuyck",
-    8.098
-   ],
    "jallen": [
     "Allen",
     1.8
+   ],
+   "chellebuyck": [
+    "Hellebuyck",
+    8.098
    ]
   }
  },
@@ -399,7 +399,7 @@
   "abbr": "LAK",
   "color": "#000000",
   "cap_total": 103.03,
-  "cap_space": 1.86,
+  "cap_space": 1.87,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -762,19 +762,19 @@
    "label": "Top line vs top line",
    "away": 19.8,
    "home": 25.73,
-   "take": "Kings' top line costs $5.93M more; Devils need theirs to outplay the price tag."
+   "take": "The Kings hold the high-end forward edge as their $25.73M top line of Panarin, Kempe, and Laferriere outprices New Jersey's $19.80M unit by $5.93M."
   },
   {
    "label": "Top pair vs top pair",
    "away": 13.0,
    "home": 8.4,
-   "take": "Devils' top pair costs $4.60M more; Kings need theirs to outplay the price tag."
+   "take": "New Jersey counters on defense, where their top pairing of L. Hughes and Kovacevic costs $13.00M compared to $8.40M for Los Angeles' duo of Clarke and Gustafsson."
   },
   {
    "label": "Goalie vs goalie",
-   "away": 8.098,
+   "away": 1.8,
    "home": 2.25,
-   "take": "Hellebuyck ($8.10M, projected starter) vs Forsberg ($2.25M, projected starter): Hellebuyck costs $5.85M more in the crease."
+   "take": "Between the pipes, projected starter Forsberg at $2.25M slightly edges Allen at $1.80M, though the Devils dress $9.90M overall in net compared to just $3.18M for the Kings."
   }
  ],
  "notes": [
@@ -802,15 +802,19 @@
    "url": "https://www.nhl.com/gamecenter/2026020665"
   }
  ],
- "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
- "generated": "Updated Fri Jan 1, 9:00 PM ET",
- "lineup_checked": "2027-01-01T21:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
- "_ai": false,
+ "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
+ "generated": "Updated Sat Jan 2, 9:00 AM ET",
+ "lineup_checked": "2027-01-02T09:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "NJD: Allen now in net (was Hellebuyck)"
+ ],
+ "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-02T09:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2027-01-02T15:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
