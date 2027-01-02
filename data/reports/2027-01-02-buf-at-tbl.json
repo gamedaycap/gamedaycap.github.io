@@ -4,11 +4,11 @@
  "nhl_id": 2026020657,
  "away_nick": "Sabres",
  "home_nick": "Lightning",
- "headline": "Tampa Bay dresses $7.77M more than Buffalo tonight",
+ "headline": "Tampa Bay dresses $1.27M more than Buffalo tonight",
  "date": "Sat, Jan 2, 2027",
  "time": "7:00 PM ET",
  "venue": "Benchmark International Arena",
- "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Cap figures come from Daily Faceoff (PuckPedia data).",
+ "status_note": "Lineups are Daily Faceoff projections until puck drop; they're re-checked about 12, 6 and 3 hours, then 90 and 20 minutes before the game. Data gaps: TBL lineup lists only 11 forwards and 6 defensemen, so its dressed total may be low. Cap figures come from Daily Faceoff (PuckPedia data).",
  "figures": [
   {
    "label": "Top lines gap comparison",
@@ -27,7 +27,7 @@
   },
   {
    "label": "Not dressed, TBL",
-   "value": "$5.88M",
+   "value": "$12.38M",
    "sub": "Crozier, Geekie, Lilleberg, Gourde"
   }
  ],
@@ -36,7 +36,7 @@
   "abbr": "BUF",
   "color": "#003087",
   "cap_total": 102.49,
-  "cap_space": 2.89,
+  "cap_space": 2.92,
   "ltir": "n/a",
   "roster": "23/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
@@ -409,19 +409,19 @@
   "name": "Tampa Bay Lightning",
   "abbr": "TBL",
   "color": "#013E7D",
-  "cap_total": 98.07,
-  "cap_space": 11.39,
+  "cap_total": 97.62,
+  "cap_space": 12.38,
   "ltir": "n/a",
-  "roster": "21/23 active",
+  "roster": "20/23 active",
   "cap_source": "Daily Faceoff (PuckPedia data)",
-  "dressed_total": 87.72,
-  "fwd": 43.95,
+  "dressed_total": 81.22,
+  "fwd": 37.45,
   "def": 33.43,
   "goalies": 10.34,
-  "avg_skater": 4.3,
+  "avg_skater": 4.17,
   "top_paid": "Point $9.50M",
   "lineup_status": "Projected",
-  "lineup_source": "Daily Faceoff, updated Jan 1, 12:50 PM ET (via Eduardo Encina)",
+  "lineup_source": "Daily Faceoff, updated Jan 1, 7:42 PM ET (via Eduardo Encina)",
   "lines": [
    {
     "label": "L1",
@@ -460,16 +460,6 @@
     "label": "L2",
     "players": [
      {
-      "n": "Hagel",
-      "full": "Brandon Hagel",
-      "cap": 6.5,
-      "yrs": "6 yrs, UFA",
-      "exp_this_season": false,
-      "kind": "UFA",
-      "key": "bhagel",
-      "note": "game-time decision"
-     },
-     {
       "n": "Cirelli",
       "full": "Anthony Cirelli",
       "cap": 6.25,
@@ -488,7 +478,7 @@
       "key": "djames"
      }
     ],
-    "total": 13.66
+    "total": 7.16
    },
    {
     "label": "L3",
@@ -681,12 +671,17 @@
     "n": "O'Reilly",
     "status": "Out",
     "cap": 0.936
+   },
+   {
+    "n": "Hagel",
+    "status": "Day-to-day",
+    "cap": 6.5
    }
   ],
   "_src": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
   "_starter": "Vasilevskiy",
   "_starter_status": null,
-  "_dfo_upd": "2027-01-01T17:50:37.647Z",
+  "_dfo_upd": "2027-01-02T00:42:05.415Z",
   "_dressed": {
    "jguentzel": [
     "Guentzel",
@@ -699,10 +694,6 @@
    "ggoncalves": [
     "Goncalves",
     1.2
-   ],
-   "bhagel": [
-    "Hagel",
-    6.5
    ],
    "acirelli": [
     "Cirelli",
@@ -775,26 +766,27 @@
    "label": "Top line vs top line",
    "away": 21.59,
    "home": 19.7,
-   "take": "Buffalo's top forward trio outspends Tampa Bay's top line $21.59M to $19.70M."
+   "take": "Buffalo's top forward trio totals $21.59M, edging Tampa Bay's $19.70M first line."
   },
   {
    "label": "Top pair vs top pair",
    "away": 14.1,
    "home": 15.25,
-   "take": "Tampa Bay's top defense pairing holds the spending advantage over Buffalo's top unit $15.25M to $14.10M."
+   "take": "Tampa Bay holds the spend advantage on the top blue-line pair at $15.25M compared to Buffalo's $14.10M duo."
   },
   {
    "label": "Goalie vs goalie",
    "away": 4.75,
    "home": 9.5,
-   "take": "In goal, Tampa Bay starter Andrei Vasilevskiy commands $9.50M against Buffalo's Ukko-Pekka Luukkonen at $4.75M."
+   "take": "Tampa Bay commits $10.34M in net led by $9.50M starter Vasilevskiy, while Buffalo dresses $6.25M between Luukkonen and Lyon."
   }
  ],
  "notes": [
-  "Buffalo is missing significant firepower with Josh Norris sitting out at $7.95M.",
-  "Victor Hedman anchors Tampa Bay's third defensive pair at an expensive $8.00M.",
-  "Buffalo forward Jason Zucker is playing on an expiring one-year contract paying $4.75M.",
-  "Tampa Bay invests heavily between the pipes, dedicating $10.34M to netminders versus $6.25M for Buffalo."
+  "Biggest cap hit in the game: Dahlin (BUF) at $11.00M.",
+  "Bargain in a top spot: Kulich (BUF) plays L2 for $0.89M.",
+  "Contracts ending this season: Zucker (BUF, $4.75M, UFA), Quinn (BUF, $3.38M, RFA), Helenius (BUF, $0.95M, RFA), Carrick (BUF, $1.00M, UFA), Danforth (BUF, $1.80M, UFA).",
+  "BUF's injured or out players carry $16.52M in cap hit (Polin, Metsa, Ellis, Grzelcyk, Samuelsson, Ostlund, Norris).",
+  "TBL's injured or out players carry $12.38M in cap hit (Crozier, Geekie, Lilleberg, Gourde, O'Reilly, Hagel)."
  ],
  "sources": [
   {
@@ -815,14 +807,18 @@
   }
  ],
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes written by Gemini from these numbers; every dollar figure was checked against the data.",
- "generated": "Updated Fri Jan 1, 7:00 PM ET",
- "lineup_checked": "2027-01-01T19:00-05:00",
- "lineup_checks": [],
- "lineup_changes": [],
+ "generated": "Updated Sat Jan 2, 7:00 AM ET",
+ "lineup_checked": "2027-01-02T07:00-05:00",
+ "lineup_checks": [
+  "t720"
+ ],
+ "lineup_changes": [
+  "TBL: Hagel ($6.50M) out"
+ ],
  "_ai": true,
  "code_v": 4,
  "next_check": {
-  "at": "2027-01-02T07:00:00-05:00",
-  "label": "about 12 hours before puck drop"
+  "at": "2027-01-02T13:00:00-05:00",
+  "label": "about 6 hours before puck drop"
  }
 }
