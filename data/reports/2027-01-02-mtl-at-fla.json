@@ -800,7 +800,9 @@
  "caveats": "Dressed totals count the players listed in the lineup. Headline and notes are generated from the numbers.",
  "generated": "Updated Fri Jan 1, 1:00 PM ET",
  "lineup_checked": "2027-01-01T13:00-05:00",
- "lineup_checks": [],
+ "lineup_checks": [
+  "t720"
+ ],
  "lineup_changes": [],
  "_ai": false,
  "code_v": 4,
